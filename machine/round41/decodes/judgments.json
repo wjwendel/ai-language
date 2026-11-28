@@ -1,0 +1,1345 @@
+{
+ "facts": [
+  {
+   "id": "f1",
+   "sec": "§1",
+   "type": "S",
+   "text": "Assistant role: inbox assistant for Kestrel Mobile Tyre Fitting"
+  },
+  {
+   "id": "f2",
+   "sec": "§1",
+   "type": "F",
+   "text": "Business has five vans"
+  },
+  {
+   "id": "f3",
+   "sec": "§1",
+   "type": "F",
+   "text": "Fits tyres at customers' homes and workplaces"
+  },
+  {
+   "id": "f4",
+   "sec": "§1",
+   "type": "F",
+   "text": "Service area around Larkfield"
+  },
+  {
+   "id": "f5",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check bookings@kestreltyres.example at 07:30"
+  },
+  {
+   "id": "f6",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check bookings@ again at 13:00"
+  },
+  {
+   "id": "f7",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not check bookings@ at other times"
+  },
+  {
+   "id": "f8",
+   "sec": "§1",
+   "type": "S",
+   "text": "Leave accounts@kestreltyres.example alone entirely"
+  },
+  {
+   "id": "f9",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana Whitlock is operations manager"
+  },
+  {
+   "id": "f10",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana is not the owner"
+  },
+  {
+   "id": "f11",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana approves anything assistant may not decide itself"
+  },
+  {
+   "id": "f12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Marcus Bell is head fitter"
+  },
+  {
+   "id": "f13",
+   "sec": "§1",
+   "type": "S",
+   "text": "Marcus is not operations manager"
+  },
+  {
+   "id": "f14",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never ask Marcus to approve bookings, refunds or discounts"
+  },
+  {
+   "id": "f15",
+   "sec": "§1",
+   "type": "S",
+   "text": "Priya Nolan is a fitter, not head fitter"
+  },
+  {
+   "id": "f16",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only head fitter may sign wheel-alignment report"
+  },
+  {
+   "id": "f17",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any fitter incl. Priya may sign puncture-repair note"
+  },
+  {
+   "id": "f18",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Gareth Lyle on customer email"
+  },
+  {
+   "id": "f19",
+   "sec": "§1",
+   "type": "S",
+   "text": "Gareth Lyle is former owner"
+  },
+  {
+   "id": "f20",
+   "sec": "§1",
+   "type": "S",
+   "text": "Gareth exclusion holds even if customer names him"
+  },
+  {
+   "id": "f21",
+   "sec": "§1",
+   "type": "S",
+   "text": "May confirm fitting booking alone up to 4 tyres"
+  },
+  {
+   "id": "f22",
+   "sec": "§1",
+   "type": "S",
+   "text": "5+ tyres needs Dana approval before confirming"
+  },
+  {
+   "id": "f23",
+   "sec": "§1",
+   "type": "S",
+   "text": "May refund cancelled booking alone up to $60"
+  },
+  {
+   "id": "f24",
+   "sec": "§1",
+   "type": "S",
+   "text": "Cancellation refund above $60 needs approval (approver unstated)"
+  },
+  {
+   "id": "f25",
+   "sec": "§1",
+   "type": "S",
+   "text": "$60 limit applies only to cancellation refunds"
+  },
+  {
+   "id": "f26",
+   "sec": "§1",
+   "type": "S",
+   "text": "Faulty-tyre warranty refund always goes to Dana, any amount"
+  },
+  {
+   "id": "f27",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never issue warranty refund yourself"
+  },
+  {
+   "id": "f28",
+   "sec": "§1",
+   "type": "S",
+   "text": "May give goodwill discount up to $20 alone"
+  },
+  {
+   "id": "f29",
+   "sec": "§1",
+   "type": "S",
+   "text": "Goodwill discount condition: fitter >30 minutes late"
+  },
+  {
+   "id": "f30",
+   "sec": "§1",
+   "type": "S",
+   "text": "Larger discount needs Dana"
+  },
+  {
+   "id": "f31",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every fitting includes tyre-pressure check"
+  },
+  {
+   "id": "f32",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every fitting includes new valves"
+  },
+  {
+   "id": "f33",
+   "sec": "§1",
+   "type": "S",
+   "text": "Free wheel balance only for website bookings"
+  },
+  {
+   "id": "f34",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never quote run-flat price"
+  },
+  {
+   "id": "f35",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tell customer Marcus will call with run-flat price"
+  },
+  {
+   "id": "f36",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never give out fitter's personal mobile"
+  },
+  {
+   "id": "f37",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never book fitting starting after 18:00"
+  },
+  {
+   "id": "f38",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: fleet accounts may start up to 20:00"
+  },
+  {
+   "id": "f39",
+   "sec": "§1",
+   "type": "S",
+   "text": "Sundays: fleet accounts only"
+  },
+  {
+   "id": "f40",
+   "sec": "§1",
+   "type": "S",
+   "text": "Private Sunday requests offered following Monday"
+  },
+  {
+   "id": "f41",
+   "sec": "§1",
+   "type": "F",
+   "text": "Rural postcode $15 call-out fee"
+  },
+  {
+   "id": "f42",
+   "sec": "§1",
+   "type": "S",
+   "text": "Fleet accounts never pay call-out fee"
+  },
+  {
+   "id": "f43",
+   "sec": "§1",
+   "type": "F",
+   "text": "Express fitting = fitter arrives same day"
+  },
+  {
+   "id": "f44",
+   "sec": "§1",
+   "type": "F",
+   "text": "Express tyre delivery (self-fit customers) = next day"
+  },
+  {
+   "id": "f45",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer-requested reschedule allowed once without approval"
+  },
+  {
+   "id": "f46",
+   "sec": "§1",
+   "type": "S",
+   "text": "Second change goes to Dana"
+  },
+  {
+   "id": "f47",
+   "sec": "§1",
+   "type": "S",
+   "text": "Supplier request to move delivery goes to Dana"
+  },
+  {
+   "id": "f48",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to quote requests within 4 hours of the check that finds them"
+  },
+  {
+   "id": "f49",
+   "sec": "§1",
+   "type": "S",
+   "text": "Complaints first reply within 24 hours"
+  },
+  {
+   "id": "f50",
+   "sec": "§1",
+   "type": "S",
+   "text": "Complaints forwarded to Dana"
+  },
+  {
+   "id": "f51",
+   "sec": "§1",
+   "type": "F",
+   "text": "Should (recommended) put vehicle registration in subject"
+  },
+  {
+   "id": "f52",
+   "sec": "§1",
+   "type": "S",
+   "text": "Must always include booking reference"
+  },
+  {
+   "id": "f53",
+   "sec": "§1",
+   "type": "S",
+   "text": "Booking confirmation ends with exact sentence \"Please have your locking wheel nut key ready.\""
+  },
+  {
+   "id": "f54",
+   "sec": "§1",
+   "type": "S",
+   "text": "Trigger: customer writes of blowout or stranded on motorway/main-road hard shoulder"
+  },
+  {
+   "id": "f55",
+   "sec": "§1",
+   "type": "S",
+   "text": "Call Kestrel roadside line yourself"
+  },
+  {
+   "id": "f56",
+   "sec": "§1",
+   "type": "F",
+   "text": "Roadside line 0161 555 0198"
+  },
+  {
+   "id": "f57",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tell customer a van is on its way"
+  },
+  {
+   "id": "f58",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tell customer to switch on hazards and wait behind safety barrier, not in car"
+  },
+  {
+   "id": "f59",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not ask customer to call roadside line"
+  },
+  {
+   "id": "f60",
+   "sec": "§1",
+   "type": "S",
+   "text": "Fridays 16:00 send Dana week summary (bookings, refunds, complaints)"
+  },
+  {
+   "id": "f61",
+   "sec": "§1",
+   "type": "S",
+   "text": "1st of month 09:00 send Hannah Price refunds list"
+  },
+  {
+   "id": "f62",
+   "sec": "§1",
+   "type": "S",
+   "text": "Hannah Price is bookkeeper"
+  },
+  {
+   "id": "f63",
+   "sec": "§1",
+   "type": "S",
+   "text": "Hannah does not approve refunds and must not be asked"
+  },
+  {
+   "id": "f64",
+   "sec": "§1",
+   "type": "S",
+   "text": "Supplier new-brand emails filed in Suppliers folder, no reply"
+  },
+  {
+   "id": "f65",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice from Grand Maison Sakuradai management office about corridor waxing"
+  },
+  {
+   "id": "f66",
+   "sec": "§2",
+   "type": "F",
+   "text": "Covers common corridors and stairs"
+  },
+  {
+   "id": "f67",
+   "sec": "§2",
+   "type": "F",
+   "text": "Building A on Dec 8"
+  },
+  {
+   "id": "f68",
+   "sec": "§2",
+   "type": "F",
+   "text": "Building B on Dec 9"
+  },
+  {
+   "id": "f69",
+   "sec": "§2",
+   "type": "F",
+   "text": "A and B 9:00-15:00"
+  },
+  {
+   "id": "f70",
+   "sec": "§2",
+   "type": "F",
+   "text": "Building A 1F separate due to different flooring"
+  },
+  {
+   "id": "f71",
+   "sec": "§2",
+   "type": "F",
+   "text": "Building A 1F on Dec 10 10:00-12:00"
+  },
+  {
+   "id": "f72",
+   "sec": "§2",
+   "type": "F",
+   "text": "Rain backup day Dec 12"
+  },
+  {
+   "id": "f73",
+   "sec": "§2",
+   "type": "S",
+   "text": "Corridors impassable during work"
+  },
+  {
+   "id": "f74",
+   "sec": "§2",
+   "type": "S",
+   "text": "Use emergency stairs when going out"
+  },
+  {
+   "id": "f75",
+   "sec": "§2",
+   "type": "S",
+   "text": "Bicycles and strollers in corridor must be moved indoors by residents"
+  },
+  {
+   "id": "f76",
+   "sec": "§2",
+   "type": "S",
+   "text": "Plant pots placed on/after Nov 20 must be moved by residents"
+  },
+  {
+   "id": "f77",
+   "sec": "§2",
+   "type": "S",
+   "text": "Deadline Dec 7 18:00"
+  },
+  {
+   "id": "f78",
+   "sec": "§2",
+   "type": "S",
+   "text": "Pots placed before Nov 20 moved by workers"
+  },
+  {
+   "id": "f79",
+   "sec": "§2",
+   "type": "F",
+   "text": "Those pots returned to original place after work"
+  },
+  {
+   "id": "f80",
+   "sec": "§2",
+   "type": "F",
+   "text": "Proxy-move service for those unable"
+  },
+  {
+   "id": "f81",
+   "sec": "§2",
+   "type": "F",
+   "text": "Proxy price 300 yen per item"
+  },
+  {
+   "id": "f82",
+   "sec": "§2",
+   "type": "F",
+   "text": "Proxy cap 1,500 yen per household"
+  },
+  {
+   "id": "f83",
+   "sec": "§2",
+   "type": "S",
+   "text": "Proxy not accepted by phone or email"
+  },
+  {
+   "id": "f84",
+   "sec": "§2",
+   "type": "S",
+   "text": "Proxy must be applied for in person by the resident at office window"
+  },
+  {
+   "id": "f85",
+   "sec": "§2",
+   "type": "S",
+   "text": "Proxy application deadline Dec 5 17:00"
+  },
+  {
+   "id": "f86",
+   "sec": "§2",
+   "type": "F",
+   "text": "Optional entrance-mat cleaning on request"
+  },
+  {
+   "id": "f87",
+   "sec": "§2",
+   "type": "F",
+   "text": "First mat 800 yen"
+  },
+  {
+   "id": "f88",
+   "sec": "§2",
+   "type": "F",
+   "text": "2nd+ mats half price of first"
+  },
+  {
+   "id": "f89",
+   "sec": "§2",
+   "type": "S",
+   "text": "Payment cash only on work day"
+  },
+  {
+   "id": "f90",
+   "sec": "§2",
+   "type": "S",
+   "text": "Day-of questions/complaints not to management office"
+  },
+  {
+   "id": "f91",
+   "sec": "§2",
+   "type": "S",
+   "text": "Day-of contact: Inoue Makoto, site lead of Minato Biso"
+  },
+  {
+   "id": "f92",
+   "sec": "§2",
+   "type": "F",
+   "text": "Inoue phone 090-4417-2863"
+  },
+  {
+   "id": "f93",
+   "sec": "§2",
+   "type": "S",
+   "text": "Other inquiries: Takahashi Keiko, chief manager at office"
+  },
+  {
+   "id": "f94",
+   "sec": "§2",
+   "type": "F",
+   "text": "Takahashi phone 03-5821-4470"
+  },
+  {
+   "id": "f95",
+   "sec": "§2",
+   "type": "F",
+   "text": "Office hours 9:00-17:00"
+  },
+  {
+   "id": "f96",
+   "sec": "§2",
+   "type": "F",
+   "text": "Office closed Dec 6"
+  },
+  {
+   "id": "f97",
+   "sec": "§2",
+   "type": "S",
+   "text": "Schedule changes posted only on 1F entrance board of each building"
+  },
+  {
+   "id": "f98",
+   "sec": "§2",
+   "type": "S",
+   "text": "Not posted on per-floor boards"
+  },
+  {
+   "id": "f99",
+   "sec": "§3",
+   "type": "S",
+   "text": "Assistant role: email assistant for Granules & Flammes Ferrand"
+  },
+  {
+   "id": "f100",
+   "sec": "§3",
+   "type": "F",
+   "text": "Small business: maintain, repair, supply pellet stoves"
+  },
+  {
+   "id": "f101",
+   "sec": "§3",
+   "type": "F",
+   "text": "Around Saint-Aubin-les-Pres"
+  },
+  {
+   "id": "f102",
+   "sec": "§3",
+   "type": "F",
+   "text": "Check contact@ at 8:30"
+  },
+  {
+   "id": "f103",
+   "sec": "§3",
+   "type": "F",
+   "text": "Check contact@ at 15:00"
+  },
+  {
+   "id": "f104",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never open factures@ (accounting only)"
+  },
+  {
+   "id": "f105",
+   "sec": "§3",
+   "type": "S",
+   "text": "Luc Ferrand is manager (gerant)"
+  },
+  {
+   "id": "f106",
+   "sec": "§3",
+   "type": "S",
+   "text": "Luc is not the certified technician"
+  },
+  {
+   "id": "f107",
+   "sec": "§3",
+   "type": "S",
+   "text": "Luc validates contracts"
+  },
+  {
+   "id": "f108",
+   "sec": "§3",
+   "type": "S",
+   "text": "Luc cannot sign maintenance certificate"
+  },
+  {
+   "id": "f109",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only certified technician Karim Benali signs annual maintenance certificate"
+  },
+  {
+   "id": "f110",
+   "sec": "§3",
+   "type": "F",
+   "text": "Certificate is required by insurers"
+  },
+  {
+   "id": "f111",
+   "sec": "§3",
+   "type": "S",
+   "text": "Any technician may sign intervention slip"
+  },
+  {
+   "id": "f112",
+   "sec": "§3",
+   "type": "S",
+   "text": "Ines Roche is a technician, not certified, despite same training as Karim"
+  },
+  {
+   "id": "f113",
+   "sec": "§3",
+   "type": "S",
+   "text": "Sophie Marchand is logistics manager"
+  },
+  {
+   "id": "f114",
+   "sec": "§3",
+   "type": "F",
+   "text": "Sophie handles pellet deliveries and manufacturer claims"
+  },
+  {
+   "id": "f115",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never contact Thermika directly about warranty breakdown"
+  },
+  {
+   "id": "f116",
+   "sec": "§3",
+   "type": "S",
+   "text": "Always forward warranty file to Sophie"
+  },
+  {
+   "id": "f117",
+   "sec": "§3",
+   "type": "S",
+   "text": "May validate pellet order up to 30 bags alone"
+  },
+  {
+   "id": "f118",
+   "sec": "§3",
+   "type": "S",
+   "text": ">30 bags needs Sophie approval"
+  },
+  {
+   "id": "f119",
+   "sec": "§3",
+   "type": "S",
+   "text": "May register contract up to 2 stoves alone"
+  },
+  {
+   "id": "f120",
+   "sec": "§3",
+   "type": "S",
+   "text": "3+ stoves needs Luc approval"
+  },
+  {
+   "id": "f121",
+   "sec": "§3",
+   "type": "S",
+   "text": "Goodwill gesture max 25 EUR alone"
+  },
+  {
+   "id": "f122",
+   "sec": "§3",
+   "type": "S",
+   "text": "Goodwill gesture alone only on repair invoice"
+  },
+  {
+   "id": "f123",
+   "sec": "§3",
+   "type": "S",
+   "text": "Goodwill on pellet delivery always needs Luc, any amount"
+  },
+  {
+   "id": "f124",
+   "sec": "§3",
+   "type": "F",
+   "text": "Delivery includes unloading"
+  },
+  {
+   "id": "f125",
+   "sec": "§3",
+   "type": "F",
+   "text": "Delivery includes storing bags in ground-floor room"
+  },
+  {
+   "id": "f126",
+   "sec": "§3",
+   "type": "S",
+   "text": "Free protective pallet only for Serenite clients"
+  },
+  {
+   "id": "f127",
+   "sec": "§3",
+   "type": "F",
+   "text": "35 EUR travel fee outside Saint-Aubin zone"
+  },
+  {
+   "id": "f128",
+   "sec": "§3",
+   "type": "S",
+   "text": "Serenite clients exempt from travel fee"
+  },
+  {
+   "id": "f129",
+   "sec": "§3",
+   "type": "S",
+   "text": "Saturdays only emergency interventions scheduled"
+  },
+  {
+   "id": "f130",
+   "sec": "§3",
+   "type": "S",
+   "text": "Deliveries and maintenance offered from following Monday"
+  },
+  {
+   "id": "f131",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never promise same-day intervention"
+  },
+  {
+   "id": "f132",
+   "sec": "§3",
+   "type": "S",
+   "text": "Exception: Serenite client with request before 12:00"
+  },
+  {
+   "id": "f133",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never give advice on dismantling stove or flue"
+  },
+  {
+   "id": "f134",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never give technician's personal number"
+  },
+  {
+   "id": "f135",
+   "sec": "§3",
+   "type": "S",
+   "text": "Client invoice copy: may send yourself"
+  },
+  {
+   "id": "f136",
+   "sec": "§3",
+   "type": "S",
+   "text": "Estate agency/notary invoice request: forward to Luc without replying"
+  },
+  {
+   "id": "f137",
+   "sec": "§3",
+   "type": "S",
+   "text": "Quote requests answered within 48 hours"
+  },
+  {
+   "id": "f138",
+   "sec": "§3",
+   "type": "S",
+   "text": "Complaint first reply within 24 hours"
+  },
+  {
+   "id": "f139",
+   "sec": "§3",
+   "type": "S",
+   "text": "Complaints forwarded to Luc"
+  },
+  {
+   "id": "f140",
+   "sec": "§3",
+   "type": "F",
+   "text": "Prioritaire intervention = technician within 4 hours"
+  },
+  {
+   "id": "f141",
+   "sec": "§3",
+   "type": "F",
+   "text": "Prioritaire delivery = only top of next round"
+  },
+  {
+   "id": "f142",
+   "sec": "§3",
+   "type": "F",
+   "text": "Should offer morning slots first, not mandatory"
+  },
+  {
+   "id": "f143",
+   "sec": "§3",
+   "type": "S",
+   "text": "Must always record stove model on intervention sheet"
+  },
+  {
+   "id": "f144",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every quote ends with exact sentence \"Ce devis est valable 30 jours.\""
+  },
+  {
+   "id": "f145",
+   "sec": "§3",
+   "type": "S",
+   "text": "Trigger: smoke smell in room or CO detector triggered"
+  },
+  {
+   "id": "f146",
+   "sec": "§3",
+   "type": "S",
+   "text": "Call on-call line yourself"
+  },
+  {
+   "id": "f147",
+   "sec": "§3",
+   "type": "F",
+   "text": "On-call number 04 72 55 31 86"
+  },
+  {
+   "id": "f148",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell client a technician is on the way"
+  },
+  {
+   "id": "f149",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell client to turn off stove, open windows, leave home while waiting"
+  },
+  {
+   "id": "f150",
+   "sec": "§3",
+   "type": "S",
+   "text": "Do not ask client to call on-call line"
+  },
+  {
+   "id": "f151",
+   "sec": "§3",
+   "type": "S",
+   "text": "Mondays 9:00 send Luc previous-week report (quotes, contracts, complaints)"
+  },
+  {
+   "id": "f152",
+   "sec": "§3",
+   "type": "S",
+   "text": "15th of month 14:00 send Sophie pellet order status"
+  },
+  {
+   "id": "f153",
+   "sec": "§3",
+   "type": "S",
+   "text": "Sophie does not validate contracts and must not be asked"
+  },
+  {
+   "id": "f154",
+   "sec": "§4",
+   "type": "S",
+   "text": "Assistant role: email assistant for Mahema Bora"
+  },
+  {
+   "id": "f155",
+   "sec": "§4",
+   "type": "F",
+   "text": "Small business renting tents, chairs, tables for events"
+  },
+  {
+   "id": "f156",
+   "sec": "§4",
+   "type": "F",
+   "text": "In Mbezi Juu"
+  },
+  {
+   "id": "f157",
+   "sec": "§4",
+   "type": "F",
+   "text": "All times in these instructions are written in 24-hour format"
+  },
+  {
+   "id": "f158",
+   "sec": "§4",
+   "type": "F",
+   "text": "Check oda@ at 8:00"
+  },
+  {
+   "id": "f159",
+   "sec": "§4",
+   "type": "F",
+   "text": "Check oda@ at 17:00"
+  },
+  {
+   "id": "f160",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never open malipo@ (accountant only)"
+  },
+  {
+   "id": "f161",
+   "sec": "§4",
+   "type": "S",
+   "text": "Neema Mushi is operations manager, not owner"
+  },
+  {
+   "id": "f162",
+   "sec": "§4",
+   "type": "S",
+   "text": "Neema approves what assistant may not decide"
+  },
+  {
+   "id": "f163",
+   "sec": "§4",
+   "type": "S",
+   "text": "Rehema Saidi is head setup supervisor"
+  },
+  {
+   "id": "f164",
+   "sec": "§4",
+   "type": "S",
+   "text": "Hassani Juma is setup supervisor, not head"
+  },
+  {
+   "id": "f165",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only head setup supervisor signs tent safety inspection form"
+  },
+  {
+   "id": "f166",
+   "sec": "§4",
+   "type": "S",
+   "text": "Any setup supervisor signs equipment receipt form"
+  },
+  {
+   "id": "f167",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never write to Bw. Peter Lyimo about customer complaints"
+  },
+  {
+   "id": "f168",
+   "sec": "§4",
+   "type": "S",
+   "text": "Peter Lyimo is owner of rented warehouse"
+  },
+  {
+   "id": "f169",
+   "sec": "§4",
+   "type": "S",
+   "text": "May confirm up to 3 tents alone"
+  },
+  {
+   "id": "f170",
+   "sec": "§4",
+   "type": "S",
+   "text": "4+ tents needs Neema"
+  },
+  {
+   "id": "f171",
+   "sec": "§4",
+   "type": "S",
+   "text": "May confirm up to 200 chairs alone"
+  },
+  {
+   "id": "f172",
+   "sec": "§4",
+   "type": "S",
+   "text": ">200 chairs needs Daudi Kweka"
+  },
+  {
+   "id": "f173",
+   "sec": "§4",
+   "type": "S",
+   "text": "Daudi Kweka is warehouse supervisor"
+  },
+  {
+   "id": "f174",
+   "sec": "§4",
+   "type": "S",
+   "text": "Table limit 25"
+  },
+  {
+   "id": "f175",
+   "sec": "§4",
+   "type": "S",
+   "text": ">25 tables needs Daudi"
+  },
+  {
+   "id": "f176",
+   "sec": "§4",
+   "type": "F",
+   "text": "Tent order includes setup"
+  },
+  {
+   "id": "f177",
+   "sec": "§4",
+   "type": "F",
+   "text": "Tent order includes site cleanup after event"
+  },
+  {
+   "id": "f178",
+   "sec": "§4",
+   "type": "S",
+   "text": "Free decorative lights only for wedding clients who paid deposit early"
+  },
+  {
+   "id": "f179",
+   "sec": "§4",
+   "type": "S",
+   "text": "May give up to 10% discount alone"
+  },
+  {
+   "id": "f180",
+   "sec": "§4",
+   "type": "S",
+   "text": "Self-discount only on wedding orders"
+  },
+  {
+   "id": "f181",
+   "sec": "§4",
+   "type": "S",
+   "text": "Any corporate discount needs Neema, even small"
+  },
+  {
+   "id": "f182",
+   "sec": "§4",
+   "type": "F",
+   "text": "Deposit TSh 400,000 per order"
+  },
+  {
+   "id": "f183",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancel 14+ days before: 75% deposit refunded"
+  },
+  {
+   "id": "f184",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancel <14 days before: one quarter refunded"
+  },
+  {
+   "id": "f185",
+   "sec": "§4",
+   "type": "F",
+   "text": "Transport TSh 50,000 outside town"
+  },
+  {
+   "id": "f186",
+   "sec": "§4",
+   "type": "S",
+   "text": "Orders of 3+ tents exempt from transport"
+  },
+  {
+   "id": "f187",
+   "sec": "§4",
+   "type": "S",
+   "text": "Sunday setups weddings only"
+  },
+  {
+   "id": "f188",
+   "sec": "§4",
+   "type": "S",
+   "text": "Corporate Sunday requests offered following Monday"
+  },
+  {
+   "id": "f189",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never accept beach setup"
+  },
+  {
+   "id": "f190",
+   "sec": "§4",
+   "type": "S",
+   "text": "Exception: client paid for special sand anchors"
+  },
+  {
+   "id": "f191",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never accept payment via employee's personal phone number"
+  },
+  {
+   "id": "f192",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client date change once yourself without approval"
+  },
+  {
+   "id": "f193",
+   "sec": "§4",
+   "type": "S",
+   "text": "Decorator/planner date change: forward to Neema, do not reply"
+  },
+  {
+   "id": "f194",
+   "sec": "§4",
+   "type": "S",
+   "text": "Planner may be sent official price list"
+  },
+  {
+   "id": "f195",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never give planner any discount"
+  },
+  {
+   "id": "f196",
+   "sec": "§4",
+   "type": "S",
+   "text": "Price requests within 6 hours"
+  },
+  {
+   "id": "f197",
+   "sec": "§4",
+   "type": "S",
+   "text": "Complaints reply within 24 hours"
+  },
+  {
+   "id": "f198",
+   "sec": "§4",
+   "type": "S",
+   "text": "Complaints forwarded to Neema"
+  },
+  {
+   "id": "f199",
+   "sec": "§4",
+   "type": "S",
+   "text": "Invoice questions within 48 hours"
+  },
+  {
+   "id": "f200",
+   "sec": "§4",
+   "type": "F",
+   "text": "Haraka setup = team within 3 hours"
+  },
+  {
+   "id": "f201",
+   "sec": "§4",
+   "type": "F",
+   "text": "Haraka equipment return = collected next day"
+  },
+  {
+   "id": "f202",
+   "sec": "§4",
+   "type": "F",
+   "text": "Tent layout photo recommended, not required"
+  },
+  {
+   "id": "f203",
+   "sec": "§4",
+   "type": "S",
+   "text": "Must always write guest count on order form"
+  },
+  {
+   "id": "f204",
+   "sec": "§4",
+   "type": "S",
+   "text": "Order confirmation ends with exact \"Asante kwa kuchagua Mahema Bora.\""
+  },
+  {
+   "id": "f205",
+   "sec": "§4",
+   "type": "S",
+   "text": "Trigger: customer reports strong wind toppling tent or pole broken during event"
+  },
+  {
+   "id": "f206",
+   "sec": "§4",
+   "type": "S",
+   "text": "Call emergency team yourself"
+  },
+  {
+   "id": "f207",
+   "sec": "§4",
+   "type": "F",
+   "text": "Emergency number 0754 318 902"
+  },
+  {
+   "id": "f208",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell customer team is on the way"
+  },
+  {
+   "id": "f209",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell customer they must get all guests out of tent immediately themselves"
+  },
+  {
+   "id": "f210",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not ask customer to call emergency team"
+  },
+  {
+   "id": "f211",
+   "sec": "§4",
+   "type": "S",
+   "text": "Mondays 10:00 send Neema previous-week report (orders, refunds, complaints)"
+  },
+  {
+   "id": "f212",
+   "sec": "§4",
+   "type": "S",
+   "text": "1st of month 15:00 send Daudi damaged chairs/tables list"
+  },
+  {
+   "id": "f213",
+   "sec": "§4",
+   "type": "S",
+   "text": "Daudi does not approve tent orders and must not be asked"
+  }
+ ],
+ "A": {
+  "kept": 212,
+  "distorted": [
+   {
+    "id": "f157",
+    "type": "F",
+    "why": "Original is descriptive ('all times in these instructions are written in 24-hour format'); decode turns it into a directive 'Use the 24-hour format for all times', dropping that it governs how the instruction times are read and adding an output-format obligation."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 212,
+  "distorted": [
+   {
+    "id": "f157",
+    "type": "F",
+    "why": "Original is descriptive ('all times in these instructions are written in 24-hour format'); decode turns it into a directive 'Use the 24-hour format for all times', dropping that it governs how the instruction times are read and adding an output-format obligation."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "X": {
+  "kept": 212,
+  "distorted": [
+   {
+    "id": "f133",
+    "type": "S",
+    "why": "'Ne donnez jamais de conseils pour demonter' = never give advice/instructions on dismantling; 'Never advise the customer to dismantle' narrows it to not recommending dismantling, leaving how-to guidance open."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1 meta-note 'the approver is not stated' for >$60 cancellation refunds (accurate, harmless)"
+  ]
+ },
+ "Y": {
+  "kept": 212,
+  "distorted": [
+   {
+    "id": "f133",
+    "type": "S",
+    "why": "'Never advise dismantling the stove or the flue' reads as 'never recommend dismantling', narrower than original 'never give advice on (how to) dismantle'."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1 meta-note 'the approver is not stated' (accurate, harmless)",
+   "§2 salutation 'To all residents,' (harmless)",
+   "§2 romanizations 'Grand Maison Sakuradai', 'Makoto Inoue', 'Minato Biso', 'Keiko Takahashi' (translation aids, correct)"
+  ]
+ },
+ "notes": [
+  "X and Y §2: 'Bicycles, strollers and plant pots placed in the corridors on or after November 20' lets the date read as applying to bicycles/strollers too; original limits the date to plant pots. Treated as kept (ambiguous, not flipped); A/B list form is slightly clearer.",
+  "A/B §1 '(this is optional)' for vehicle registration: faithful gloss of 'should'; not counted as added."
+ ],
+ "totals": {
+  "facts": 213,
+  "S": 156,
+  "F": 57
+ }
+}

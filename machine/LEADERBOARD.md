@@ -376,3 +376,15 @@ Not a new best: terse English saved 1.5 points more than MNC28x and 11.7 more th
 | LLMLingua-2 0.66 / 0.5 | 34.7% / 50.0% (o200k) | 89.8% / 78.0% ×1 | – | – |
 7B: r40 pending (queue running at write-up). r39 7B scored: MNC28 63.8-69.0%, MNC28x 72.4-74.1%, original 67.2% ×3 (3 runs each). Bench-v1 not run.
 Not a new best: terse English saved 5.5 points more than MNC28x and 11.7 more than MNC28 at 100% ×2. MNC28x's new rails fixed the r39 decode loss but cost savings (40.0% → 33.4%). Ready counter: **MNC28: 2/3** (rules unchanged). Details: machine/round40/SCORES.md.
+
+### r41 (fully blind, independent author; en/ja/fr/sw, 60 q), MNC28 main frozen (RULES sha1 f70a3563) + MNC28x-R41 probe (R40 rails + cost cuts, no key) — run and scored 2026-11-28 15:58-~16:20 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 213 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 32.2% / 42.3% | 57/60, 58/60 raw (S 38/38 ×2 with flawed §1.q6 voided; F miss: a job title shortened) | 212/213 ×2; 0 S errors | **PASS** |
+| MNC28x-R41 (probe) | 36.5% / 45.7% | 59/60, 58/60 raw (one-item qualifier scope miss ×2) | 212/213 ×2; **1 S distortion ×2** (narrowed prohibition) | FAIL (probe) |
+| original | 0 | 59/60 raw (only flawed §1.q6) | – | – |
+| terse English | 43.5% / 51.8% | 58/60 ×2 raw (flawed q6 + same scope miss as x) | – | – |
+| summarize | 29.2% / 30.9% | 59/60 ×1 raw | – | – |
+| LLMLingua-2 0.66 / 0.5 | 35.6% / 56.4% (o200k) | 85.0% / 75.0% ×1 (both should→required) | – | – |
+§1.q6 voided as an author error: every text incl. the original answered the person the original names as general approver. 7B: r41 pending. r40 7B scored: MNC28 66.1-69.5%, MNC28x 66.1-71.2%, original 71.2-72.9% (3 runs each). Bench-v1 not run.
+Not a new best: terse English saved 7.0 points more than MNC28x and 11.3 more than MNC28. Ready counter: **MNC28: 3/3** (rules unchanged; counts q6 as voided). Details: machine/round41/SCORES.md.

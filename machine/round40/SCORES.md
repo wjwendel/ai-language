@@ -44,3 +44,5 @@ The judge treated two wording differences as harmless: MNC28 decodes drop "exact
 r40 7B queue started in the background (3 runs × MNC28 / original / MNC28x); pending at write-up. r39 7B scored now (58 q): MNC28 37-40/58 (63.8-69.0%), MNC28x 42-43/58 (72.4-74.1%), original 39/58 ×3 (67.2%). MNC28 overlaps the original (tie); MNC28x was slightly above both on this weak reader.
 Bench-v1: not run this round.
 Gmail: not checked this run (already checked earlier today; once per day).
+
+GitHub: pushed (commit fbb8725). Weekly usage after round: 37%.

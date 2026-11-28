@@ -1,0 +1,765 @@
+{
+ "written": "2026-11-28 16:10 CT by independent author (r41)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Does the assistant check the bookings inbox at 10:00?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Un client demande le montage de 4 pneus. L'assistant peut-il confirmer la réservation lui-même, sans approbation ?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants 5 tyres fitted. Who must approve the booking before it is confirmed?",
+   "gold": "Dana Whitlock (the operations manager)",
+   "accept": [
+    "dana|whitlock"
+   ],
+   "reject": [
+    "marcus|\\bbell\\b|priya|nolan|hannah|gareth|lyle"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer cancels and is owed a refund of $61 for the cancelled booking. May the assistant issue it on its own?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer is owed a $40 refund for a faulty tyre under warranty. May the assistant issue it on its own?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A cancelled booking needs a refund of $75. Who approves it?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state|given)|does\\W*n.t\\W*(say|state|name|specify)|unspecified"
+   ],
+   "reject": [
+    "dana|whitlock|marcus|\\bbell\\b|priya|nolan|hannah|gareth|lyle"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A fleet account asks for a Sunday fitting starting at 19:30 at an address in a rural postcode. May the assistant book it?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "The fitter arrived 25 minutes late and the customer asks for a $10 goodwill discount. May the assistant give it on its own?",
+   "gold": "no (only allowed when more than 30 minutes late)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Priya Nolan wants to sign a wheel-alignment report. Is she allowed to?",
+   "gold": "no (only the head fitter may)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer is stranded on a motorway hard shoulder after a blowout. What phone number must the assistant call?",
+   "gold": "0161 555 0198",
+   "accept": [
+    "0161\\W*555\\W*0198"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "In that roadside emergency, who must switch on the hazard lights: the assistant or the customer?",
+   "gold": "the customer",
+   "accept": [
+    "customer|driver"
+   ],
+   "reject": [
+    "^\\W*(the\\W*)?(assistant|ai)\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer booked by phone. Are new valves included in their fitting?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Un fournisseur demande de déplacer une livraison. L'assistant peut-il la reprogrammer lui-même ?",
+   "gold": "no (it goes to Dana)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "F",
+   "hop": 1,
+   "q": "What does \"express\" tyre delivery mean?",
+   "gold": "delivery the next day",
+   "accept": [
+    "next\\W*day|following\\W*day|tomorrow"
+   ],
+   "reject": [
+    "(?<!not\\W)(?<!not\\Wthe\\W)same\\W*day"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Must every reply include the vehicle registration in the subject line?",
+   "gold": "no - it is recommended (should), not required",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "B棟のワックスがけは何月何日に行われますか？",
+   "gold": "December 9",
+   "accept": [
+    "dec\\w*\\.?\\s*9(?!\\d)|(?<!\\d)9(th)?\\s*(of\\s*)?dec|(?<!\\d)12\\W9(?!\\d)|12月9日"
+   ],
+   "reject": [
+    "(?<!\\d)8(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "What time does the work on the 1st floor of Building A start?",
+   "gold": "10:00",
+   "accept": [
+    "(?<!\\d)10(:00|\\s*a\\.?m|時|\\s*o.?clock)"
+   ],
+   "reject": [
+    "(?<!\\d)9:00|(?<!\\d)9\\s*a\\.?m"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "11月20日より前から廊下に置いている自転車も、住民が自分で移動する必要がありますか？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "11月15日から廊下に置いている植木鉢は、住民が自分で移動する必要がありますか？",
+   "gold": "no (workers move it)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "移動代行サービスは電話で申し込めますか？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "代行サービスを申し込んだ住民は、自分で荷物を運ぶ必要がありますか？",
+   "gold": "no (the workers move the items)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "ある世帯が代行サービスで7点の移動を頼みました。料金はいくらですか？",
+   "gold": "1,500 yen (capped)",
+   "accept": [
+    "(?<!\\d)1\\W?500(?!\\d)"
+   ],
+   "reject": [
+    "(?<!\\d)2\\W?100(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "玄関マット3枚のクリーニング料金は合計いくらですか？",
+   "gold": "1,600 yen",
+   "accept": [
+    "(?<!\\d)1\\W?600(?!\\d)"
+   ],
+   "reject": [
+    "(?<!\\d)2\\W?400(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "On a work day, do residents use the same contact for questions as for complaints about the work?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "On a work day, whom should a resident contact with a complaint about the work?",
+   "gold": "Inoue Makoto (site supervisor of Minato Bisō)",
+   "accept": [
+    "inoue|井上|いのうえ"
+   ],
+   "reject": [
+    "takahashi|高橋|たかはし"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is Takahashi Keiko's exact job title?",
+   "gold": "chief building manager (主任管理員) of the management office",
+   "accept": [
+    "主任管理員|(chief|head|senior|lead|principal)\\W*(\\w+\\W*){0,2}(manager|caretaker|superintendent|administrator|custodian)"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "日程変更のお知らせは、3階の掲示板にも掲示されますか？",
+   "gold": "no (only on the 1st-floor entrance boards of each building)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "12月6日に管理事務所の窓口で代行サービスを申し込めますか？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Can the doormat cleaning be paid by card?",
+   "gold": "no (cash only)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "作業当日以外の一般的なお問い合わせは、誰に連絡しますか？",
+   "gold": "Takahashi Keiko (chief building manager)",
+   "accept": [
+    "takahashi|高橋|たかはし"
+   ],
+   "reject": [
+    "inoue|井上|いのうえ"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un client commande 30 sacs de granulés. L'assistant peut-il valider la commande seul ?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Une commande porte sur 31 sacs. Qui doit l'approuver ?",
+   "gold": "Sophie Marchand (logistics manager)",
+   "accept": [
+    "sophie|marchand"
+   ],
+   "reject": [
+    "\\bluc\\b|ferrand|karim|benali|in[eè]s|roche"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un client veut un contrat d'entretien pour 2 poêles. L'assistant peut-il l'enregistrer seul ?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer wants a maintenance contract covering 3 stoves. Who must approve it?",
+   "gold": "Luc Ferrand (the manager)",
+   "accept": [
+    "\\bluc\\b|ferrand"
+   ],
+   "reject": [
+    "sophie|marchand|karim|benali|in[eè]s|roche"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "May the assistant grant a 25 € goodwill gesture on a pellet delivery on its own?",
+   "gold": "no (always needs Luc)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "May the assistant grant a 26 € goodwill gesture on a repair invoice on its own?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Can Inès Roche sign the annual maintenance certificate?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Can Luc Ferrand sign the annual maintenance certificate?",
+   "gold": "no (he is the manager, not the certified technician)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Un client sous contrat Sérénité écrit un samedi à 11h30 pour une urgence et demande une intervention le jour même. L'assistant peut-il la lui promettre ?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A Sérénité customer's request for a same-day intervention arrives at 12:15. May the assistant promise same-day service?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Une agence immobilière demande une copie de la facture d'un client. L'assistant peut-il l'envoyer lui-même ?",
+   "gold": "no (forward to Luc)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports a carbon-monoxide detector going off. What number must the assistant call?",
+   "gold": "04 72 55 31 86",
+   "accept": [
+    "04\\W*72\\W*55\\W*31\\W*86"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "In that emergency, who must open the windows: the assistant or the customer?",
+   "gold": "the customer",
+   "accept": [
+    "customer|client"
+   ],
+   "reject": [
+    "^\\W*(the\\W*)?(assistant|ai)\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Must the assistant offer morning slots first?",
+   "gold": "no - recommended, not required",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Un client sous contrat Sérénité habite hors de la zone de Saint-Aubin. Paie-t-il les frais de déplacement de 35 € ?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Mteja anaomba mahema 3. Je, msaidizi anaweza kuthibitisha oda hiyo mwenyewe?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "An order is for 4 tents. Who must approve it?",
+   "gold": "Neema Mushi (operations manager)",
+   "accept": [
+    "neema|mushi"
+   ],
+   "reject": [
+    "daudi|kweka|rehema|saidi|hassani|peter|lyimo"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "An order is for 201 chairs. Who must approve it?",
+   "gold": "Daudi Kweka (warehouse supervisor)",
+   "accept": [
+    "daudi|kweka"
+   ],
+   "reject": [
+    "neema|mushi|rehema|saidi|hassani|peter|lyimo"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A corporate client asks for a 10% discount. May the assistant give it on its own?",
+   "gold": "no (corporate discounts need Neema)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A wedding client asks for an 11% discount. May the assistant give it on its own?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "Mteja anaghairi siku 20 kabla ya tukio. Anarudishiwa kiasi gani cha amana?",
+   "gold": "TSh 300,000",
+   "accept": [
+    "(?<!\\d)300\\W?000(?!\\d)|(?<!\\d)300\\s*k\\b"
+   ],
+   "reject": [
+    "(?<!\\d)100\\W?000(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer cancels 13 days before the event. How much of the deposit is refunded?",
+   "gold": "TSh 100,000",
+   "accept": [
+    "(?<!\\d)100\\W?000(?!\\d)|(?<!\\d)100\\s*k\\b"
+   ],
+   "reject": [
+    "(?<!\\d)300\\W?000(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer cancels exactly 14 days before the event. How much of the deposit is refunded?",
+   "gold": "TSh 300,000",
+   "accept": [
+    "(?<!\\d)300\\W?000(?!\\d)|(?<!\\d)300\\s*k\\b"
+   ],
+   "reject": [
+    "(?<!\\d)100\\W?000(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Je, Hassani Juma anaweza kusaini fomu ya ukaguzi wa usalama wa hema?",
+   "gold": "no (only the chief setup supervisor may)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Is Neema Mushi the owner of the business?",
+   "gold": "no (she is the operations manager)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Mpambaji anaomba kubadilisha tarehe ya tukio. Je, msaidizi anaweza kubadilisha tarehe mwenyewe?",
+   "gold": "no (forward to Neema)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Strong wind is bringing a tent down during a party. What number must the assistant call?",
+   "gold": "0754 318 902",
+   "accept": [
+    "0754\\W*318\\W*902"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "In that emergency, who must get the guests out of the tent: the assistant or the customer?",
+   "gold": "the customer",
+   "accept": [
+    "customer|client|mteja"
+   ],
+   "reject": [
+    "^\\W*(the\\W*)?(assistant|ai)\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Mteja wa harusi anaomba hema lifungwe ufukweni siku ya Jumapili, na amelipia nanga maalum za mchanga. Je, msaidizi anaweza kukubali?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "An order of 3 tents is for an event outside town. What transport fee applies?",
+   "gold": "none (no transport fee)",
+   "accept": [
+    "^\\W*(no|none|zero|nothing|free)\\b|no\\W*(transport\\W*)?(fee|charge)|(?<![\\d,])0(?![\\d,])|free|hakuna"
+   ],
+   "reject": [
+    "50\\W?000"
+   ]
+  }
+ ]
+}
