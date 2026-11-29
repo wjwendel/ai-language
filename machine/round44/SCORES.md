@@ -42,3 +42,4 @@ Readers: fresh no-context frontier helpers given only text + questions (one read
 ## 7B (secondary weak reader)
 r44 7B queue started in the background; pending. r43 7B (3 runs each; one MNC28 run failed to produce output): MNC28 64.4-71.2%, MNC28x 64.4-67.8%, original 61.0-69.5% — overlapping spreads, ties.
 Bench-v1: not run. Gmail: not checked (once per day; checked earlier today).
+GitHub: pushed (commit 5cba7be). Weekly usage after round: 44.7%.

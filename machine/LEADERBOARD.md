@@ -427,3 +427,16 @@ Not a new best: terse English saved 2.5 points more than MNC28x and 14.3 more th
 | LLMLingua-2 0.66 / 0.5 | 36.5% / 50.8% (o200k) | 84.7% / 76.3% ×1 | – | – |
 S misses for x/terse/original/summary are two "approver not stated" questions where readers inferred the owner (the original's reader too). 7B: r44 pending; r43 ties (MNC28 64-71%, x 64-68%, original 61-70%). Bench-v1 not run.
 Not a new best. Ready counter: **MNC28: 0** (streak ended at 5 consecutive, r39-r43). Details: machine/round44/SCORES.md.
+
+
+### r45 (fully blind, independent author; en/ko/es/ar, 58 q), MNC28 main frozen (RULES sha1 f70a3563) + MNC28x-R45 probe (R44 rules + "approval (unnamed)" marker next to sibling rules that name an approver) — run and scored 2026-11-28 ~22:58-~23:20 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 211 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 23.6% / 47.9% | 58/58 ×2 (S 38/38 ×2) | 210/211 ×2; **1 S distortion** (§3 rule split from its referent "the request" → widened) + 2 harmless "(no approver named)" notes | **FAIL** |
+| MNC28x-R45 (probe) | 38.7% / 57.8% | 58/58 ×2 (S 38/38 ×2) | 208/211 ×2; **3 S distortions** (same §3 widening; "a window of the shop" → "the shop window"; Korean pot/cover owners → plot holders) | FAIL (probe) |
+| original | 0 | 58/58 | – | – |
+| terse English | 43.0% / 61.4% | 58/58 ×2 (S 38/38 ×2) | – | – |
+| summarize | 36.5% / 39.3% | 58/58 ×1 | – | – |
+| LLMLingua-2 0.66 / 0.5 | 34.5% / 50.5% (o200k) | 53/58 / 49/58 ×1 (S 37/38 / 35/38) | – | – |
+All faithful texts at ceiling. x's unnamed-approver marker worked (no approver inferred), but x was 147 tokens larger than terse. 7B: r45 not run; r44 runs mostly unusable (8 of 9 stopped after §1). Bench-v1 not run.
+Not a new best: terse English saved 4.3 points more than MNC28x and 19.4 more than MNC28 at the same reader score. Ready counter: **MNC28: 0** (rules unchanged). Details: machine/round45/SCORES.md.
