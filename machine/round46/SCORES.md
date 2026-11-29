@@ -54,5 +54,5 @@ Final (strict rule; overrides the judge on two facts — the judge itself marked
 r46 7B: queue (queue7b.sh) still running at write-up (01:05 CT). 1 of 9 runs finished: MNC28 r1 answered all four sections, **44/59 (S 38/45, F 6/14)** (`ANS=answers_7b/keep python3 ../tools2/score.py .`). Other 8 runs (original ×3, MNC28x ×3, MNC28 ×2) pending; no comparison drawn yet.
 r45 7B: not run.
 Bench-v1: not run. Gmail: not checked (this run started before 1 AM CT).
-GitHub: HASH_TBD
-Weekly usage after round: USAGE_TBD
+GitHub: pushed (commit 94237c2)
+Weekly usage after round: 48.5%
