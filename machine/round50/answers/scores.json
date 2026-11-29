@@ -1,0 +1,5496 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Ingredient orders up to £250 are within the assistant's limit, and £250 is included.",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce, the shop manager. On Saturdays the limit is £100.",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Equipment orders up to £120 are within the limit.",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. Orders over £120 need approval, but the TEXT doesn't say from whom.",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes. Refunds above £60 go to Gareth.",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the head brewer, Priya Lund, signs off recipe kits.",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Trade-account holders are exempt from the CO2 cylinder delivery charge.",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The £5 cylinder-refill fee is never refunded.",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A serviced keg can't be released without the owner's consent.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer, who should open the outside door and leave",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Click-and-collect customers get only the locker code, not the storeroom code.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A front-window poster needs Nerys's agreement.",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9,500 yen. Vehicles 4.8 m or longer count as large cars.",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Head of the management office (管理事務所長)",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The deadline is 5:00 PM on December 16.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Nakamura (中村 健一), 03-5555-0142",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi, the owner (titolare)",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The discount is only for customers over 65.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. «Urgente» applies only to repairs.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The postponement of up to 10 days is for customers only.",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free. Club Amici members get wardrobe transport free within 20 km.",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The €40 is not refunded.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The deposit is kept when the customer cancels.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The owner is Lorenzo Ferrandi.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The storeroom code isn't given out, and only the courtyard gate code goes to customers with a scheduled pickup.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The furniture owner's consent is required.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. It is checked at 9:00 and 17:00.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Showroom visits need Chiara's permission.",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Sessions up to 3 hours can be confirmed without approval.",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH, which is half of the 1200 UAH deposit (30% of 4000)",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The half refund with a doctor's note doesn't apply to Saturday sessions.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH, the full deposit",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Rescheduling applies to the client's own request.",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Certificates up to 2000 UAH are for clients.",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The student discount is only for those under 25.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes. The door code may go to a client who is booked.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The private room needs Iryna's consent.",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Sketches are sent only to the client who owns them.",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Iryna's emergency number, 044 555 0187",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce (shop manager)",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is needed over £120, but the TEXT does not say who gives it)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the up-to-5-day move applies only when the customer asks)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only Nerys Holloway may approve refunds above £60; Gareth may only issue store credit)",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only head brewer Priya Lund may)",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the £5 cylinder-refill fee is never refunded)",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the owner must give written consent by email)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (never give out the storeroom code; only the click-and-collect locker code goes to the customer who placed the order)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the front window needs Nerys's approval)",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9,500 yen (4.8 m or longer counts as a large car)",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Management office director (管理事務所長)",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the deadline is 5:00 PM on December 16)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ken'ichi Nakamura, management office director, 03-5555-0142 (9 AM–5 PM)",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi (owner)",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi (workshop manager)",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the discount is only for customers over 65)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no («urgente» is only for repairs)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the up-to-10-day postponement applies only when the customer asks)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (club members' wardrobes travel free within 20 km)",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the €40 is never refunded)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is kept when the customer cancels)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (Lorenzo Ferrandi is the owner; Chiara Bassi is the workshop manager)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the courtyard gate code may be given, never the storeroom code)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the furniture owner's written consent is required)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is checked at 9:00 and 17:00)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (only the before-and-after photo print is limited to jobs paid before 1 February)",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (showroom visits need Chiara's permission)",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (more than 14 days must have passed)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH (half of the 1200 UAH deposit)",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the doctor's-note exception does not apply to Saturday sessions)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH (the full deposit)",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the rule covers only requests from the client)",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the rule covers only requests from clients)",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the student discount is only for under-25s)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only Iryna Shevchuk may approve face and neck sketches)",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it needs Iryna's consent)",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no (the assistant may answer only about washing, cream and sun)",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the file goes only to the client who owns it)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187 (Iryna's emergency line)",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Ingredient orders up to £250 may be approved, and the £100 cap applies only on Saturday.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce. On Saturday the limit for ingredient orders is £100.",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Equipment orders up to £120 may be approved.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. It needs approval, but the TEXT does not say who approves equipment orders over £120.",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The rule only lets the assistant move a delivery date when the customer asks.",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only Nerys Holloway may approve refunds over £60.",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only Priya Lund may sign off new recipe kits.",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. For trade-account holders, cylinder orders of £75 or more have free delivery.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The £5 cylinder-refill fee is never refunded.",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A keg may go to someone else only if the owner has emailed written consent.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer must open it themselves.",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Storeroom codes are never given out.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Anything in the front shop window needs Nerys.",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The issued-on-or-after-1-Nov rule applies to the 住民票, not the 車検証.",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A proxy is allowed only if the applicant is in hospital.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. A cohabiting family member with a letter of attorney may attend.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Only households with more than 3 months of arrears are excluded.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9,500 yen. A car 4.8 m or longer counts as a large car.",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. A household with a member who holds a 障害者手帳 qualifies.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Not everyone in the household is 65 or older.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "19,200 yen, which is 8,000 × 0.8 × 3.",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Withdrawal must be in writing and submitted to the 管理事務所 by 10 Jan.",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "管理事務所長 (management office manager)",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "On all notice boards in the 団地. No household gets an individual notice.",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated. The examples given are 運転免許証, マイナンバーカード等.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The deadline is 16 Dec at 5 PM.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "中村 健一 (なかむら けんいち), the 管理事務所長, tel 03-5555-0142 (9 AM–5 PM)",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The discount is only for customers over 65.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. «Urgente» applies only to repairs.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The rule only lets the assistant postpone a pickup when the customer asks.",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Free (0 euro). For club members, wardrobes also travel free up to 20 km.",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The home appraisal fee is never refunded.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The deposit is kept if the customer cancels.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Chiara is the workshop head; the owner is Lorenzo Ferrandi.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Magazzino codes are never given out.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the furniture owner's written consent counts.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The TEXT says 'should', not 'must'.",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. It is checked at 9:00 and 17:00.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Every customer gets the wax; only the photo print depends on paying before 1 Feb.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Showroom visits need Chiara's permission.",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Sessions up to 3 h, inclusive, may be confirmed.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A free correction needs more than 14 days since the session.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH. That is half of the 1200 deposit, since the cancellation was more than 72 h before the start.",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The illness exception does not apply to Saturday sessions.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH, the full deposit.",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The rule only lets the assistant move a session when the client asks.",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The rule only covers gift certificates requested by clients.",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The student discount is only for students under 25.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only Ірина may approve neck sketches.",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Studio door codes are never given out; only the yard gate code is allowed.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The private room needs Ірина's consent.",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The assistant answers aftercare questions on its own.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The sketch file goes only to the client who owns it.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187 (Ірина's emergency line)",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: £250 is within the £250 limit for ingredient orders, and it is not a Saturday",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce (shop manager): the Saturday limit is £100",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the assistant may approve equipment orders up to £120, including £120",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: equipment orders over £120 need approval, but the TEXT does not say whose",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the 5-day rule covers only requests from the customer, not a courier",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only Nerys Holloway (owner) may approve refunds over £60",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only Priya Lund (head brewer) may sign off new recipe kits",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: for trade-account holders, cylinder orders of £75 or more have free delivery",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the £5 cylinder-refill booking fee is never refunded",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the fee is refunded when the shop cancels the slot",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a keg goes to someone else only with the owner's emailed written consent",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer, who must open the outside door and leave the room themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: storeroom codes are never given (only the locker code may be given)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: anything in the front shop window needs Nerys",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the 'issued on or after 1 Nov' rule applies to the 住民票, not the 車検証 copy",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a proxy is allowed only if the applicant is in hospital",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: a cohabiting family member with a letter of attorney may attend",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: only arrears of more than 3 months bar applying",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9,500 yen: a car 4.8 m or longer counts as a large car",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: a household member holds a 障害者手帳",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: not every member is 65 or over, and nobody holds a disability certificate",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "19,200 yen (8,000 × 0.8 × 3)",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: withdrawal must be in writing and submitted to the 管理事務所 by 10 Jan",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "管理事務所長 (management office manager)",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on all notice boards in the 団地 (22 Dec, noon)",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated: the TEXT gives 運転免許証, マイナンバーカード etc. and does not mention passports",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the deadline is 16 Dec, 5 PM",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "中村 健一 (Nakamura Ken'ichi), tel 03-5555-0142",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi (owner)",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi (workshop head)",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the discount is only for customers over 65",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: «urgente» is only for repairs",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the postponement rule covers only requests from the customer",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 euro: club members get free wardrobe transport up to 20 km",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the 40 euro home appraisal fee is never refunded",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: if the customer cancels, the deposit is kept",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: Chiara Bassi is the workshop head; the owner is Lorenzo Ferrandi",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: magazzino codes are never given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: written consent must come from the furniture's owner",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes: the TEXT says a damage photo should be attached to every quote",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: it is checked at 9:00 and 17:00",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: every customer gets the wax at pickup (only the photo print depends on paying before 1 Feb)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: showroom visits need Chiara's permission",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the assistant may confirm sessions of 3 hours or less",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a free correction needs more than 14 days since the session",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH (half of the 1200 UAH deposit)",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the doctor's-note exception does not apply to Saturday sessions",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH (the full deposit)",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the 14-day rule covers only requests from the client",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the gift-certificate rule covers only requests from clients",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: any military servicemember qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the student discount is only for those under 25",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only Ірина Шевчук may approve face or neck sketches",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: studio door codes are never given (only the yard gate code may be)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the 2F private room needs Ірина's consent",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the assistant answers aftercare questions on its own",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the sketch file goes only to its owner",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187 (Ірина's emergency line)",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce (on Saturdays the assistant may approve ingredient orders only up to £100)",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (orders over £120 need approval, but the TEXT does not name the approver)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the rule only covers a customer asking to move a delivery date)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only Nerys Holloway may approve refunds over £60; Gareth may only issue store credit)",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the head brewer, Priya Lund, may sign off a new recipe kit)",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the cylinder-refill fee is never refunded)",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the owner must give emailed written consent)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (anything in the front shop window needs Nerys)",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the Nov 1 or later rule applies to the resident record copy, not the vehicle inspection certificate)",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a proxy is allowed only for hospitalized applicants)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (with a letter of attorney)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (only households more than 3 months behind are excluded)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥9,500 (a car 4.8 m or longer counts as large)",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥19,200",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (withdrawal must be in writing to the management office by Jan 10)",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "office manager",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on all estate bulletin boards (Dec 22, noon)",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (examples given: driver's licence, My Number card etc.)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the deadline is 5 PM on Dec 16)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "中村 健一 (office manager), tel 03-5555-0142",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the discount is for clients over 65 only)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the rule only covers a client asking to postpone pickup)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (€0)",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the home appraisal fee is never refunded)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the owner is Lorenzo Ferrandi; Chiara is the workshop manager)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (never give any warehouse code)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the piece's owner must give written consent)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is a 'should', not a strict obligation)",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (checked at 9:00 and 17:00)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (showroom visits need Chiara's permission)",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a free touch-up must be more than 14 days after the session)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the illness exception does not apply to Saturday sessions)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH (full deposit)",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the rule only covers a client asking to reschedule)",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the rule only covers a client asking for a gift certificate)",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (students must be under 25)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only Ірина Шевчук may approve face/neck designs)",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the yard gate code may be given)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (needs Ірина's consent)",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187 (Ірина)",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce (shop manager)",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: equipment orders over £120 need approval, but the TEXT doesn't say who gives it",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the 5-day rule only covers requests from customers",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Nerys Holloway (owner) may approve refunds over £60",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only head brewer Priya Lund may sign off a new recipe kit",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the cylinder-refill fee is never refunded",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not without the owner's emailed written consent",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer must open it themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, storeroom codes are never given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, anything in the front window needs Nerys",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the Nov 1 date rule applies to the resident record copy, not the vehicle inspection certificate",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, proxies are only allowed when the applicant is in hospital",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only households more than 3 months behind are barred",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥9,500 (4.8 m or longer counts as a large car)",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥19,200",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, withdrawal must be in writing to the management office",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "office manager",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on all estate bulletin boards",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deadline is 5 PM",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "中村 健一 (Ken'ichi Nakamura), office manager",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi (owner)",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi (workshop manager)",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount is only for clients over 65",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the 10-day rule only covers requests from clients",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (€0)",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the home appraisal fee is never refunded",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Lorenzo Ferrandi is the owner",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, warehouse codes are never given; only the courtyard gate code",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, written consent must come from the chair's owner",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is a recommendation (should), not a requirement",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 9:00 and 17:00",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, showroom visits need Chiara's permission",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a free touch-up must be more than 14 days after the session",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the illness exception doesn't apply to Saturday sessions",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH (full deposit)",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the 14-day rule only covers requests from clients",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the rule only covers requests from clients",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the student must be under 25",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Ірина Шевчук may approve neck designs",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, studio door codes are never given; only the yard gate code",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it needs Ірина's consent",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, design files go only to their owner",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - on a weekday the assistant can approve ingredient orders up to and including £250",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce, the shop manager (the Saturday limit is £100)",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - the assistant can approve equipment orders up to and including £120",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "approval is needed because it is over £120, but the TEXT does not say who gives it",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated - the rule only covers a customer asking to move a delivery date",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - only Nerys Holloway can approve refunds over £60 (Gareth can only issue store credit)",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - only the head brewer, Priya Lund, can sign off a new recipe kit",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - for trade-account holders, cylinder orders of £75 or more get free delivery",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the £5 cylinder-refill fee is never refunded",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - the fee is refunded when the shop cancels the slot",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - a serviced keg goes only to its owner unless the owner has emailed written consent",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer, who must open the outside door themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the assistant never gives out a storeroom code",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - anything in the front shop window needs Nerys",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the 'issued on or after 1 November' rule applies to the residence certificate (juminhyo), not the vehicle inspection certificate copy",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - proxies are not allowed, except for a family member living with an applicant who is in hospital",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - if they bring a letter of authorization",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - only households more than 3 months behind are excluded",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9,500 yen per month (cars 4.8 m or longer pay the large-car rate)",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - the household includes someone who holds a disability certificate",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - not every member is 65 or older, and nobody holds a disability certificate",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "19,200 yen (8,000 minus 20% is 6,400, times 3 months)",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - withdrawal is accepted in writing only, by 10 January",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Management Office Director (管理事務所長)",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on every bulletin board in the housing complex (noon, 22 December)",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated - the TEXT names a driver's licence and My Number card 'etc.' but does not mention a passport",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the deadline is 16 December at 5:00 PM",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Nakamura (中村 健一), Management Office Director, phone 03-5555-0142",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi, the owner",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi, the workshop manager",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the discount is only for customers over 65",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - 'urgente' applies only to repairs",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated - the rule only covers a customer asking to postpone pickup",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€0 - it is free for club members, wardrobes included, within 20 km",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the €40 is never refunded",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the deposit is kept when the customer cancels",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - Chiara Bassi is the workshop manager; the owner is Lorenzo Ferrandi",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - storeroom codes are never given (only the courtyard gate code)",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - only the furniture owner's written consent counts",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the TEXT says it 'should' attach one, which is a recommendation, not a requirement",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - it is checked at 9:00 and 17:00",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - every customer gets the bottle of wax (only the before-and-after print depends on paying before 1 February)",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - showroom visits need Chiara's permission",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - sessions up to and including 3 hours can be confirmed by the assistant",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the correction is free only if more than 14 days have passed",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH (half of the 1200 UAH deposit)",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the doctor's-note exception does not apply to Saturday sessions",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH, the full deposit",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated - the rule only covers a client asking to reschedule",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated - the rule only covers a client asking for a certificate",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - any serviceman qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the student discount is only for those under 25",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - only Iryna Shevchuk can approve face or neck designs",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - studio door codes are never given (only the courtyard gate code to clients booked that day)",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the private room needs Iryna's consent",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - the assistant answers aftercare questions on its own",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - a sketch file goes only to its owner",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (it needs approval, but the TEXT doesn't say who gives it)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Nerys can refund above £60 (Gareth may issue store credit instead)",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only head brewer Priya Lund signs off new recipe kits",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the cylinder-refill fee is never refunded",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer, themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the front shop window needs Nerys",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the 11/1 issue date applies to the resident record copy, not the vehicle registration copy",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only arrears of more than 3 months bar an application",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9,500 yen per month (large-car rate for 4.8 m or longer)",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "19,200 yen",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, withdrawal must be in writing",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Management office director (管理事務所長)",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on all bulletin boards in the housing complex",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (examples given are a driver's licence or My Number card 'etc.')",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deadline is 17:00",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Nakamura (中村健一), 03-5555-0142",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi (owner)",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount is only for clients over 65",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€0 (free)",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the valuation fee is never refunded",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is kept",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the showroom needs Chiara's permission",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be more than 14 days",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the illness exception doesn't apply to Saturday sessions",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH (full deposit)",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Iryna Shevchuk approves neck sketches",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it needs Iryna's consent",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187 (Iryna)",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Ingredient orders up to and including £250 are within the limit on non-Saturdays.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce, the shop manager. The Saturday limit for ingredients is £100.",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Equipment orders up to £120 are within the assistant's limit.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. Equipment orders over £120 need approval, but the TEXT doesn't name the approver.",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The rule covers only customers asking to move a delivery date, not couriers.",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only Nerys Holloway can approve refunds over £60. Gareth may only issue store credit.",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only head brewer Priya Lund signs off new recipe kits.",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Trade-account holders' cylinder orders of £75 or more get free delivery.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The cylinder-refill booking fee is never refunded.",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The keg-service fee is refunded when the shop cancels.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The keg owner's emailed written consent is required.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer must open the outside door themselves.",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Storeroom codes are never given out.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Anything in the front shop window needs Nerys.",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The Nov 1-or-later rule applies to the resident record copy, not the vehicle inspection certificate.",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. No proxies are allowed except when the applicant is in hospital.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. A cohabiting family member with a letter of attorney may attend.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Only households more than 3 months behind are excluded.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥9,500. A car 4.8 m or longer counts as a large car.",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The household includes a disability-certificate holder.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Not every member is 65 or older.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥19,200 (¥8,000 × 0.8 × 3)",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Withdrawal must be in writing to the management office by Jan 10.",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Office manager",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "On all estate bulletin boards (Dec 22 at noon)",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, probably. ID is required and the examples given are a driver's licence, My Number card etc. A passport isn't named, but the 'etc.' suggests other ID is accepted.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The deadline is Dec 16 at 5 PM.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Nakamura, office manager, tel 03-5555-0142",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi, the owner",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi, the workshop manager",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The discount is for clients over 65 only.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. 'Urgent' applies to repairs only.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The rule covers only clients asking to postpone pickup.",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€0 (free). Club members' wardrobes are transported free within 20 km.",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The home appraisal fee is never refunded.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The deposit is kept when the client cancels.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The owner is Lorenzo Ferrandi. Chiara is the workshop manager.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Warehouse codes are never given out. Only the courtyard gate code may be shared.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The owner's written consent is required.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. It's a 'should' (recommended), not stated as mandatory.",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. It's checked at 9:00 and 17:00.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Every client gets wax at pickup. Only the photo print depends on paying before 1 Feb.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Showroom visits need Chiara's permission.",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Sessions up to and including 3h can be confirmed by the assistant.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A free touch-up must be more than 14 days after the session.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH (half of the 1200 UAH deposit)",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The illness exception doesn't apply to Saturday sessions.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH (full deposit)",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The rule covers only clients asking to reschedule.",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes. Gift certificates up to 2000 UAH are within the assistant's limit.",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Any military service member qualifies.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The student discount is for under-25s only.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only Iryna Shevchuk approves face and neck designs.",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Studio door codes are never given out. Only the yard gate code may be shared.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The private room needs Iryna's consent.",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated. The aftercare topics listed are washing, cream and sun. Swimming isn't mentioned.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Design files go only to their owner.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187 (Iryna's emergency line)",
+   "gold": "044 555 0187"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gareth Pryce (shop manager)",
+   "gold": "Gareth Pryce, the shop manager"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (equipment over £120 needs approval, but the TEXT doesn't name the approver)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the 5-day rule covers only customer requests)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only Nerys Holloway can approve refunds over £60)",
+   "gold": "no (only Nerys Holloway, the owner, may approve refunds above £60)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only head brewer Priya Lund can)",
+   "gold": "no (only the head brewer, Priya Lund)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the £5 fee is never refunded)",
+   "gold": "no (the cylinder-refill fee is never refunded)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dafydd Marsh",
+   "gold": "Dafydd Marsh"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the front shop window needs Nerys)",
+   "gold": "no (it needs Nerys Holloway)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the Nov 1 or later rule applies to the resident record copy, not the inspection certificate)",
+   "gold": "no (the 1 November date applies only to the residence certificate / 住民票)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only hospitalized applicants can be represented)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (only households more than 3 months behind are excluded)",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥9,500 (4.8 m and over counts as a large car)",
+   "gold": "9,500 yen"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥19,200",
+   "gold": "19,200 yen"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (withdrawal must be in writing to the management office)",
+   "gold": "no (withdrawal only in writing; email is for inquiries)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "office manager",
+   "gold": "management office manager (管理事務所長)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on all estate bulletin boards",
+   "gold": "on all the bulletin boards in the complex (no individual notice)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (the ID examples listed are not exhaustive)",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the deadline is 5 PM)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Nakamura",
+   "gold": "中村 健一 (Nakamura Ken'ichi)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Lorenzo Ferrandi (owner)",
+   "gold": "Lorenzo Ferrandi, the owner (titolare)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Chiara Bassi (workshop manager)",
+   "gold": "Chiara Bassi, the workshop manager (responsabile di laboratorio)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (over 65 only)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the 10-day rule covers only client requests)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€0 (free)",
+   "gold": "nothing (free)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (never refunded)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the owner is Lorenzo Ferrandi)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it says 'should', so it is recommended rather than required)",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is checked at 9:00 and 17:00)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (showroom visits need Chiara's permission)",
+   "gold": "no (needs Chiara's permission)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a free touch-up must be more than 14 days after the session)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 UAH",
+   "gold": "600 UAH"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the illness exception doesn't apply to Saturday sessions)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1200 UAH",
+   "gold": "1200 UAH (the full deposit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the 14-day rule covers only client requests)",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the rule covers only clients who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only Iryna Shevchuk approves neck designs)",
+   "gold": "no (only Ірина Шевчук)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it needs Iryna's consent)",
+   "gold": "no (needs Iryna's consent)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (only washing, cream and sun are listed)",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "044 555 0187",
+   "gold": "044 555 0187"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    44,
+    59
+   ],
+   "S": [
+    35,
+    45
+   ],
+   "F": [
+    9,
+    14
+   ],
+   "hop2": [
+    9,
+    12
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    46,
+    59
+   ],
+   "S": [
+    37,
+    45
+   ],
+   "F": [
+    9,
+    14
+   ],
+   "hop2": [
+    10,
+    12
+   ]
+  },
+  "mnc28_r1": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    13,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "mnc28_r2": {
+   "all": [
+    57,
+    59
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    13,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "mnc28x_r1": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    13,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "mnc28x_r2": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    13,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "original_r1": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    13,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    53,
+    59
+   ],
+   "S": [
+    40,
+    45
+   ],
+   "F": [
+    13,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    57,
+    59
+   ],
+   "S": [
+    43,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    57,
+    59
+   ],
+   "S": [
+    43,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  }
+ }
+}

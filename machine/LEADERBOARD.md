@@ -495,3 +495,17 @@ Not a new best. Ready counter: **MNC28: 0** (r48 strict-gate fail; rules unchang
 | LLMLingua-2 0.5 | 49.2% / 49.4% | 43/58 (S 34/46) | – | – |
 Who-asks actors survived in both MNC28 and x payloads; terse and the summary lost them. 7B: r49 queue started, pending. Bench-v1 not run.
 Not a new best (terse English saved 1.0 point more than x and 11.1 more than MNC28). Ready counter: **MNC28: 0/3** (r49 strict-gate fail; rules unchanged). Details: machine/round49/SCORES.md.
+
+
+### r50 (fully blind, independent author; en/ja/it/uk, 59 q), MNC28 main frozen (RULES sha1 f70a3563, + encoder checklist) + MNC28x-R50 experimental (rules changed: a/the on prohibition objects, exact role nouns, "may never" kept prohibitive, explicit exclusive thresholds; sha1 c4226799) — run and scored 2026-11-29 ~12:55-~13:25 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 231 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 35.6% / 48.7% | 58/59, 57/59 (S 45/45, 44/45: run 2 read an intact "should" line as required) | 225/231 ×2; **4 S distortions** each (article dropping: "a window" → "the window", "the outside door" → "an"; application limit read as holding limit; 3 of 4 judgment calls) | **FAIL** (strict gate) |
+| MNC28x-R50 | 40.3% / 52.9% (2182 o200k, cost target 2184 met) | 58/59 ×2 (S 45/45 ×2) | 224/231 and 229/231; **3 / 1 S distortions**, all judgment calls ("the outside door" → "an", per-household limit, ">limit" scope) | **FAIL** (not promoted) |
+| original | 0 | 58/59 (S 45/45) | – | – |
+| terse English | 41.2% / 54.6% | 57/59 ×2 (S 43/45 ×2: gift-certificate actor and "e.g." lost) | – | – |
+| summarize | 23.2% / 25.7% | 53/59 (S 40/45) | – | – |
+| LLMLingua-2 0.66 | 39.5% / 39.6% | 46/59 (S 37/45; Japanese §2 cut) | – | – |
+| LLMLingua-2 0.5 | 51.9% / 52.5% | 44/59 (S 35/45) | – | – |
+Every text that kept the Japanese ID list with 等 ("etc.") answered "not stated" to the passport question (§2.q12, gold "yes"), including the original; reported as a questionable gold, not overridden. Who-asks actors and open-list markers survived in both MNC forms; terse and the summary lost some. Two reader replies lost their id mapping and were discarded unscored and re-run. 7B: r50 queue running, pending. Bench-v1 not run.
+Not a new best (terse English saved 0.9 point more than x and 5.6 more than MNC28). Ready counter: **MNC28: 0/3** (r50 strict-gate fail; rules unchanged). Details: machine/round50/SCORES.md.
