@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow (head builder)",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; over the 3-canoe limit (Oct-Apr), needs Tavish Merrow's approval",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Kenji's approval does not replace Tavish's",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; small repair means shorter than 30 cm, so Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "108 dollars (120 minus 10%)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue line)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (cabbage is 64,000 won; fee amount not given)",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; maximum 3 boxes",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; deadline is Dec 2, 6 PM",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; aprons only for November applicants",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver at 5 PM for 75+",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; delivery is only for 75 and older",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "participation fee only (amount not stated); cabbage not refunded",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Resident Support Team Leader, management office",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Oh Mi-gyeong (오미경), women's association president",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Davi's approval does not replace Joaquim's",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tunings above R$ 480 need Joaquim Pimentel",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes; 3 business days, R$ 70 extra",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142 (Joaquim's technical on-call)",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chain repair limit is 800 TL",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Emre's approval does not replace Murat's",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (half the deposit; deposit percentage not given)",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (full deposit refunded; deposit percentage not given)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Selin",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (checked at 8:15 and 15:45)",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow, head builder",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (storage for any number of canoes, October to April)",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "needs approval; approver not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Kenji's approval never replaces Tavish's, Tavish must approve",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; small repair means shorter than 30 cm, so Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "108 dollars (120 flat minus 10% club discount)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue line)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (cabbage is 64,000 won; participation fee amount not stated)",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (max 3 boxes)",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (deadline 6 PM Dec 2)",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only households that applied Nov 30)",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver after 5 PM",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; family or a proxy can pick it up (delivery is only for 75+)",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "only the participation fee (amount not stated); the 64,000 won for cabbage is not refunded",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Resident Support Team Leader of the management office (관리사무소 주민지원팀장)",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Oh Mi-kyung (오미경), women's association president (부녀회장)",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel, head tuner",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos, manager",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joaquim must approve",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tunings above R$ 480 need Joaquim's approval",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Heloísa can authorize discounts (Joaquim may offer free reed cleaning)",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (express only for tunings)",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (must live more than 200 km away)",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (fee only for more than 80 basses)",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142 (Joaquim's on-call line)",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is only a suggestion",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan, foreman",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "needs approval; approver not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chain repair limit is 800 TL",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Murat must approve",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "half of the deposit; deposit percentage not stated, so amount not stated",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "the full deposit; amount not stated",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Selin Aydoğan can approve refunds",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Selin",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164 (Murat's emergency line)",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checked at 8:15 and 15:45",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; storage any number Oct-Apr",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tavish's approval is needed",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; small repair is under 30 cm, so Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "108 dollars (120 minus 10%)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Odile and send nothing.",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue line)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it should, but it is not required",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "79,000 won",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 3 boxes",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; deadline is Dec 2 18:00",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on management building 1F board",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; aprons only for Nov 30 applicants",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; applicant must pick up in person",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver home after 17:00",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "15,000 won (fee only; cabbage not refundable)",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "management office resident support team leader",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "women's association president Oh Mi-gyeong",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel (head tuner)",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos (manager)",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joaquim's approval is needed",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tunings above R$480 need Joaquim's approval",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Heloísa may authorize discounts",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; express only for tunings",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only if more than 200 km",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Heloísa and send nothing.",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142 (Joaquim's technical on-call)",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommendation only",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan (ustabaşı)",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chain repairs over 800 TL need approval",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Murat's approval is needed",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL (full deposit)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Selin and send nothing.",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164 (Murat's emergency line)",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tavish Merrow's approval is needed",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; quoted by Tavish",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "108 dollars (120 minus 10%)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue line)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it should, but it is not required",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "79,000 won",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 3 boxes",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; deadline is Dec 2 18:00",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on management building 1F board",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only households that applied on Nov 30",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver home after 17:00",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "15,000 won (cabbage payment not refundable)",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "management office resident support team leader",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "women's association president Oh Mi-gyeong, directly",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joaquim's approval is needed",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joaquim Pimentel must approve tunings",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only if more than 200 km",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommendation only",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan (ustabaşı)",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chain repairs over 800 TL need approval",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Murat Kılıçarslan must approve",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Selin and send nothing",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164 (Murat's emergency line)",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checked at 8:15 and 15:45",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; storage any number of canoes, October-April",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Tavish's approval",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; small repair is under 30 cm, so Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "108 dollars (120 flat minus 10% club discount)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue line)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it should, but it is not required",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "79,000 won",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 3 boxes per household",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; applications close Dec 2 at 18:00",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the admin building 1F board",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only households that applied Nov 30",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; +1kg",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver it home after 17:00",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the exception is only for households of seniors 75+",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "15,000 won (fee only; cabbage payment not refunded)",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Management office resident support team leader",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "오미경, the women's association president, directly",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Joaquim's approval",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tunings over R$ 480 need Joaquim's approval",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Heloísa may authorize discounts (Joaquim may offer free reed cleaning)",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only if more than 200 km",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (R$ 0)",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142 (Joaquim's technical on-call line)",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is only a recommendation",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chain repair limit is 800 TL, so it needs approval (approver not stated)",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Murat's approval",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL (half of the 600 TL deposit)",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL (full deposit)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL; discount only on Tuesdays",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Selin and send nothing",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164 (Murat's emergency line)",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checked at 8:15 and 15:45 only",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed, approver not stated)",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tavish must approve",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; small repair is under 30 cm, so Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "108 dollars (120 minus 10% club discount)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue line)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it should, but it is not required",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "79,000 won",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 3 boxes per household",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; applications close Dec 2 at 18:00",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the admin building 1F board",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only households that applied Nov 30",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; +1 kg",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver it home after 17:00",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "15,000 won (fee only; cabbage payment not refunded)",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Management office resident support team leader",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "오미경 (Oh Mi-gyeong), the women's association president, directly",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joaquim must approve",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joaquim must approve tunings over R$ 480",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Heloísa may authorize discounts (Joaquim may offer free reed cleaning)",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; express is only for tunings",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only if more than 200 km",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142 (Joaquim's technical on-call line)",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is only a recommendation",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over 800 TL needs approval, approver not stated)",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chain repair limit is 800 TL, approver not stated",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Murat must approve",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL (half of 600 TL deposit)",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL (full deposit)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Selin may approve refunds",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Selin and send nothing",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164 (Murat's emergency line)",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow, the head builder",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tavish Merrow's approval is needed",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is not a small repair, so Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "108 dollars (120 minus 10%)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue line)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is recommended (should), not required",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "79,000 won",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; maximum 3 boxes",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; applications close at 6 PM on December 2",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the management building 1st-floor board",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; aprons only for households that applied on November 30",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver to their home after 5 PM",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "15,000 won (cabbage payment is not refunded)",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Resident Support Team Leader at the management office (관리사무소 주민지원팀장)",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Oh Mi-kyung, the women's association president, directly",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel, the head tuner",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos, the manager",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joaquim Pimentel must approve",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tunings above R$ 480 need Joaquim's approval",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Heloísa can authorize discounts (Joaquim may offer free reed cleaning)",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; express is only for tunings",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the customer must live more than 200 km away",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142 (Joaquim's on-call line)",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is only a recommendation",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan, the foreman",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the chain repair limit is 800 TL, so it needs approval",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Murat Kılıçarslan's approval is needed",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL (the full deposit)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Selin Aydoğan may approve refunds",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Selin and send nothing",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164 (Murat's emergency line)",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — checked at 8:15 and 15:45 only",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — storage has no canoe limit Oct–Apr",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — approval is needed first, but the approver is not named",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — 4+ canoes need Tavish; Kenji's approval doesn't replace his",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — small repair is under 30 cm; Tavish must quote it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$108 ($120 flat minus 10% club discount)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0187 (Ashwater River rescue)",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it should be attached, but only the address and hours are required",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "79,000원 (15,000 + 2 × 32,000)",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — maximum 3 boxes per household",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — applications close 12/2 at 18:00",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — posted only on the 1st-floor board of the management building",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — free aprons only for households that applied on 11/30",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the resident must pick it up in person, no proxies",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — volunteers deliver after 17:00",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "15,000원 (participation fee only; cabbage payment is non-refundable)",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Resident Support Team Leader (주민지원팀장)",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Oh Mi-gyeong (오미경), women's association president, in person",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — needs Joaquim; Davi's approval doesn't replace his",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — tunings over R$ 480 need Joaquim",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only Heloísa gives discounts; Joaquim may offer free reed cleaning",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — tunings only",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the customer must be more than 200 km away",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward it to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142 (Joaquim's on-call line)",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it's an optional suggestion",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — approval is needed above 800 TL, but the approver is not named",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the chain repair limit is 800 TL, so approval is needed",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — needs Murat; Emre's approval doesn't replace his",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL (half of the 600 TL deposit)",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL (the full 20% deposit)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — urgent service is ring resizing only",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL — the discount applies on Tuesdays only",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only Selin",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward it to Selin and send nothing",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0532 555 0164 (Murat's emergency line)",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checked at 8:15 and 15:45",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow (head builder)",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; storage any number, Oct–Apr",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "needs approval before confirming; approver not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; 4+ canoes need Tavish, Kenji's approval doesn't replace his",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; small repair is under 30 cm, so Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$108 ($120 flat minus 10% club discount)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ashwater River rescue, 555-0187",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it should attach one (recommended, not required)",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩79,000 (₩15,000 + 2 × ₩32,000)",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 3 boxes per household",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; applications close Dec 2 at 18:00",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; posted only on the admin building 1F board",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; free apron only for Nov 30 applicants",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; container or cooler bag earns extra 1 kg",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; in person only, no family proxy",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; volunteers deliver after 17:00 for 75+ senior-only households",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the exception applies only to 75+",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; refunds only if cancelled by Dec 3 18:00",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩15,000 (fee only; cabbage non-refundable)",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Resident support team leader, management office",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Women's association head Oh Mi-gyeong, directly",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel (chief tuner)",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos (manager)",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tunings over R$480 need Joaquim",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tunings over R$480 need Joaquim",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; discounts are Heloísa's only; Joaquim may offer free reed cleaning",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$340 (15% off)",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$400; discount only for Wednesday tunings",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; express is for tunings only",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; customer must live more than 200 km away",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free; R$60 only for more than 80 basses",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim's on-call line, (54) 99555-0142",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; suggesting the case is only a recommendation",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan (foreman)",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "needs approval (over 800 TL); approver not stated",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chain repair limit is 800 TL, the 1,500 TL limit is ring resizing only",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Murat, Emre's approval doesn't replace his",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL (half of the 600 TL deposit)",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL (full 20% deposit)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; rush is not offered for chains",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL (10% off on Tuesday)",
+   "gold": "630 TL"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL; discount Tuesdays only",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; refunds are Selin's only",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Selin and send nothing",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; Murat wrote the appraisal report",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat's emergency line, 0532 555 0164",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is checked at 8:15 and 15:45 only)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tavish Merrow",
+   "gold": "Tavish Merrow, the head builder"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval before confirming; approver not named)",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Tavish must approve",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, small repair is under 30 cm; Tavish quotes it",
+   "gold": "no (a small repair is a crack shorter than 30 cm)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$108 ($120 flat minus 10%)",
+   "gold": "108 dollars"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Odile and send nothing",
+   "gold": "forward the request to Odile Brannock and send nothing"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ashwater River rescue 555-0187",
+   "gold": "555-0187 (Ashwater River rescue line)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (and their group)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it should be attached but is not required",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩79,000",
+   "gold": "79,000 won"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 3 boxes",
+   "gold": "no (maximum 3 boxes per household)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, deadline is Dec 2 18:00",
+   "gold": "no (applications close at 6 pm on December 2)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only on admin building 1F board",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Nov 30 applicants",
+   "gold": "no (free aprons only for households that applied on November 30)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 kg",
+   "gold": "1 kg"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, in person only",
+   "gold": "no (residents must collect it in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, volunteers deliver after 17:00",
+   "gold": "no (a volunteer delivers it after 5 pm)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩15,000",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Resident support team leader, management office",
+   "gold": "resident support team leader (주민지원팀장) at the management office"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Oh Mi-gyeong, women's association head, directly",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Joaquim Pimentel",
+   "gold": "Joaquim Pimentel, the chief tuner"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Heloísa Ramos",
+   "gold": "Heloísa Ramos, the manager"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Joaquim must approve",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, tunings above R$480 need Joaquim",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, he may only offer free reed cleaning; discounts are Heloísa only",
+   "gold": "no (only Heloísa may authorize discounts)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$340",
+   "gold": "R$ 340"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$400",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, express is tunings only",
+   "gold": "no (express delivery exists only for tunings)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, must live more than 200 km away",
+   "gold": "no (only if the customer lives more than 200 km away)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Heloísa and send nothing",
+   "gold": "forward the request to Heloísa Ramos and send nothing"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(54) 99555-0142",
+   "gold": "(54) 99555-0142, Joaquim's on-call line"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is only a recommendation",
+   "gold": "no, it is only a recommendation (should), not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat Kılıçarslan",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (above 800 TL needs approval; approver not named)",
+   "gold": "it needs approval, but the approver is not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, chain limit is 800 TL; it needs approval",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Murat must approve",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "300 TL (half of the 600 TL deposit)",
+   "gold": "300 TL (half of the 600 TL deposit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "600 TL (full deposit)",
+   "gold": "600 TL (the full deposit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, rush is ring resizing only",
+   "gold": "no (urgent service exists only for ring resizing)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 TL",
+   "gold": "630 TL"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 TL",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, refunds are Selin only",
+   "gold": "no (only Selin Aydoğan may approve refunds)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Forward the request to Selin and send nothing",
+   "gold": "forward the request to Selin Aydoğan and send nothing"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Murat's emergency line 0532 555 0164",
+   "gold": "0532 555 0164 (Murat's emergency line)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    48,
+    60
+   ],
+   "S": [
+    33,
+    38
+   ],
+   "F": [
+    15,
+    22
+   ],
+   "hop2": [
+    13,
+    18
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    51,
+    60
+   ],
+   "S": [
+    37,
+    38
+   ],
+   "F": [
+    14,
+    22
+   ],
+   "hop2": [
+    13,
+    18
+   ]
+  },
+  "mnc28_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "mnc28_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "mnc28x_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "mnc28x_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "original_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    38,
+    38
+   ],
+   "F": [
+    22,
+    22
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  }
+ }
+}

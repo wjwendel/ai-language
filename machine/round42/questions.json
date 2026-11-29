@@ -1,0 +1,777 @@
+{
+ "written": "2026-11-28 18:57 CT by independent author (r42)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Under these instructions, is the orders inbox checked at 12:00?",
+   "gold": "no (it is checked at 8:15 and 15:45 only)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants to book repairs for exactly 3 canoes. May you confirm the booking on your own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants to book repairs for 4 canoes in one booking. Who must approve it?",
+   "gold": "Tavish Merrow, the head builder",
+   "accept": [
+    "Tavish|Merrow"
+   ],
+   "reject": [
+    "Odile|Brannock|Kenji|Arlund|Haverty"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "In November, a customer wants to book storage for 6 canoes. May you confirm it on your own?",
+   "gold": "yes (the 3-canoe limit applies only to repair bookings; storage may be confirmed for any number from October to April)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A paddle order totals exactly 650 dollars. May you approve it on your own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A paddle order totals 651 dollars. Who must approve it?",
+   "gold": "it needs approval, but the approver is not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name|specify)|unspecified"
+   ],
+   "reject": [
+    "Odile|Brannock|Tavish|Merrow|Kenji|Arlund|Haverty"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Kenji Arlund has approved a repair booking for 5 canoes. Is that approval enough for you to confirm it?",
+   "gold": "no (it needs approval from Tavish Merrow, the head builder; Kenji is not the head builder)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports a hull crack that is exactly 30 cm long. May you quote it yourself at the flat small-repair price?",
+   "gold": "no (a small repair is a crack shorter than 30 cm)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "F",
+   "hop": 2,
+   "q": "A member of the Lakeside Paddling Club needs a hull crack of 12 cm repaired. What price applies?",
+   "gold": "108 dollars",
+   "accept": [
+    "(?<!\\d)108(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(\\$|usd\\s*)?120(?!\\d)"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Um fornecedor de madeira pede uma cópia do registro de construção (build log) de um cliente. O que você deve fazer?",
+   "gold": "forward the request to Odile Brannock and send nothing",
+   "accept": [
+    "Odile|Brannock"
+   ],
+   "reject": [
+    "^\\W*(yes|send (it|the (pdf|log)))"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports that a demo canoe borrowed from the workshop has capsized. What phone number do you call?",
+   "gold": "555-0187 (Ashwater River rescue line)",
+   "accept": [
+    "555\\W?0187"
+   ],
+   "reject": [
+    "555\\W?0178"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "In that capsize emergency, who has to stay with the boat and keep everyone's life jackets on: you (the assistant) or the customer?",
+   "gold": "the customer (and their group)",
+   "accept": [
+    "customer|they|paddler|group"
+   ],
+   "reject": [
+    "^\\W*(you|the assistant|assistant|me|i)\\b"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer ordered a new canoe on March 20. Does the canoe ship with a spare paddle?",
+   "gold": "yes (only the free storage bag is limited to orders before March 10)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Must a pickup confirmation include a photo of the finished hull?",
+   "gold": "no, it is recommended (should), not required",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Odile has already written a finishing date for a custom build in the order sheet. May you tell the customer that date?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "한 가구가 참가비와 절임배추 2상자를 신청하면 총 얼마를 내야 합니까?",
+   "gold": "79,000 won",
+   "accept": [
+    "(?<!\\d)79\\W?000(?!\\d)"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "한 가구가 절임배추 4상자를 신청할 수 있습니까?",
+   "gold": "no (maximum 3 boxes per household)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12월 2일 오후 7시에 관리사무소에서 신청할 수 있습니까?",
+   "gold": "no (applications close at 6 pm on December 2)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "참가 가구 명단을 105동 엘리베이터 게시판에서 확인할 수 있습니까?",
+   "gold": "no (it is posted only on the board on the 1st floor of the management building)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12월 1일에 신청한 가구도 고무장갑을 무료로 받습니까?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12월 1일에 신청한 가구도 앞치마를 무료로 받습니까?",
+   "gold": "no (free aprons only for households that applied on November 30)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "김치통은 가져오지 않고 보냉백만 가져온 가구도 김치를 추가로 받습니까?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "김치통과 보냉백을 모두 가져온 가구는 추가 김치를 몇 kg 받습니까?",
+   "gold": "1 kg",
+   "accept": [
+    "(?<![\\d.])1\\s*(kg|킬로|kilo)"
+   ],
+   "reject": [
+    "(?<![\\d.])2\\s*(kg|킬로|kilo)"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "완성된 김치를 입주민의 딸이 대신 받아 갈 수 있습니까?",
+   "gold": "no (residents must collect it in person)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "78세 어르신만 사는 가구도 관리사무소에 직접 와서 김치를 받아야 합니까?",
+   "gold": "no (a volunteer delivers it after 5 pm)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "74세 어르신만 사는 가구는 김치를 본인이 직접 받아 가야 합니까?",
+   "gold": "yes (the delivery exception is for households of only people aged 75 or older)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12월 4일에 취소한 가구는 참가비를 환불받을 수 있습니까?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "절임배추 2상자와 참가비를 낸 가구가 12월 3일 오후 2시에 취소하면 얼마를 환불받습니까?",
+   "gold": "15,000 won (only the participation fee; cabbage is not refunded)",
+   "accept": [
+    "(?<!\\d)15\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(79|64)\\W?000"
+   ]
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is Han Jisu's (한지수) exact job title?",
+   "gold": "resident support team leader (주민지원팀장) at the management office",
+   "accept": [
+    "주민지원팀장|resident\\W*support\\W*(team\\W*)?(leader|lead|head|manager|chief)"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Whom should residents tell if they want to volunteer?",
+   "gold": "오미경 (Oh Mi-gyeong), head of the women's association",
+   "accept": [
+    "오미경|(O|Oh)\\W?Mi\\W?(gyeong|kyung|kyeong)"
+   ],
+   "reject": [
+    "한지수|Han\\W?Ji"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A tuning order costs R$ 485. Who must approve it?",
+   "gold": "Joaquim Pimentel, the chief tuner",
+   "accept": [
+    "Joaquim|Pimentel"
+   ],
+   "reject": [
+    "Helo[ií]sa|Ramos|Davi|Coutinho|Marta"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A bellows replacement costs R$ 940. Who must approve it?",
+   "gold": "Heloísa Ramos, the manager",
+   "accept": [
+    "Helo[ií]sa|Ramos"
+   ],
+   "reject": [
+    "Joaquim|Pimentel|Davi|Coutinho|Marta"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "May you approve a R$ 700 bellows replacement on your own?",
+   "gold": "yes (the R$ 480 limit applies only to tunings; bellows replacements go up to R$ 900)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Davi Coutinho has approved a tuning order of R$ 520. Is that approval enough?",
+   "gold": "no (it needs Joaquim Pimentel, the chief tuner)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Heloísa Ramos aprovou um pedido de afinação de R$ 950. Essa aprovação é suficiente?",
+   "gold": "no (tunings above R$ 480 need Joaquim Pimentel)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A repair ran late. May Joaquim give the customer a 10% discount?",
+   "gold": "no (only Heloísa may authorize discounts)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "F",
+   "hop": 2,
+   "q": "A Conservatório Municipal student books a R$ 400 tuning for a Wednesday. How much does the student pay?",
+   "gold": "R$ 340",
+   "accept": [
+    "(?<!\\d)340(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(r\\$\\s*)?400(?!\\d)"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "F",
+   "hop": 2,
+   "q": "Um aluno do Conservatório Municipal agenda uma afinação de R$ 400 para uma quinta-feira. Quanto ele paga?",
+   "gold": "R$ 400 (the 15% discount applies only on Wednesdays)",
+   "accept": [
+    "(?<!\\d)400(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(r\\$\\s*)?340(?!\\d)"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for express delivery (entrega expressa) on a bellows replacement. Is it available?",
+   "gold": "no (express delivery exists only for tunings)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Um cliente mora a exatamente 200 km de Caxias do Sul. Você pode aceitar o instrumento dele pelo correio?",
+   "gold": "no (only if the customer lives more than 200 km away)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "F",
+   "hop": 1,
+   "q": "How much does a quote cost for an accordion with exactly 80 basses?",
+   "gold": "nothing, it is free (the R$ 60 fee is only for more than 80 basses)",
+   "accept": [
+    "free|no charge|gr[aá]tis|nothing|(?<![\\d.,])0(?![\\d.,])|n[aã]o custa"
+   ],
+   "reject": [
+    "^\\W*(r\\$\\s*)?60(?!\\d)"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Um leiloeiro pede o laudo técnico de um acordeão. O que você deve fazer?",
+   "gold": "forward the request to Heloísa Ramos and send nothing",
+   "accept": [
+    "Helo[ií]sa|Ramos"
+   ],
+   "reject": [
+    "^\\W*(yes|send (it|the report))"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports smoke coming from an electronic accordion the workshop repaired. What number do you call?",
+   "gold": "(54) 99555-0142, Joaquim's on-call line",
+   "accept": [
+    "99555\\W?0142"
+   ],
+   "reject": [
+    "3555\\W?0124"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Nessa emergência, quem deve desligar o instrumento da tomada: você (o assistente) ou o cliente?",
+   "gold": "the customer",
+   "accept": [
+    "customer|cliente|they|themselves"
+   ],
+   "reject": [
+    "^\\W*(you|the assistant|assistant|me|i|o assistente|voc[eê])\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Must pickup messages tell the customer to bring the original case?",
+   "gold": "no, it is only a recommendation (should), not required",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A ring resizing job costs exactly 1,500 TL. May you approve it on your own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A ring resizing job costs 1,550 TL. Who must approve it?",
+   "gold": "Murat Kılıçarslan, the foreman (ustabaşı)",
+   "accept": [
+    "Murat|K[ıi]l[ıi][çc]arslan"
+   ],
+   "reject": [
+    "Selin|Ayd[oğg]+an|Emre|G[üu]ner|Nevin|Tun[çc]"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "810 TL tutarındaki bir zincir tamirini kim onaylamalıdır?",
+   "gold": "it needs approval, but the approver is not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name|specify)|unspecified"
+   ],
+   "reject": [
+    "Murat|K[ıi]l[ıi][çc]arslan|Selin|Ayd[oğg]+an|Emre|G[üu]ner|Nevin|Tun[çc]"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A chain repair costs 1,200 TL. May you approve it on your own because it is under 1,500 TL?",
+   "gold": "no (the 1,500 TL limit is only for ring resizing; chain repairs are limited to 800 TL)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Emre Güner has approved a ring resizing job of 1,700 TL. Is that approval enough?",
+   "gold": "no (it needs Murat Kılıçarslan, the foreman)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "3.000 TL tutarında bir altın yüzük siparişi var ve iş başlamış. Müşteri iptal ederse kaç TL iade edilir?",
+   "gold": "300 TL (half of the 600 TL deposit)",
+   "accept": [
+    "(?<![\\d.,])300(?![\\d.,]?\\d)"
+   ],
+   "reject": [
+    "^\\W*(600|3\\W?000)\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A 3,000 TL gold ring order is cancelled before work has started. How much is refunded?",
+   "gold": "600 TL (the full deposit)",
+   "accept": [
+    "(?<![\\d.,])600(?![\\d.,]?\\d)"
+   ],
+   "reject": [
+    "^\\W*(300|3\\W?000)\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants urgent service (acil iş) on a chain repair. Is it available?",
+   "gold": "no (urgent service exists only for ring resizing)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A Kordon Esnaf Derneği member brings a 700 TL repair on a Tuesday. What is the price?",
+   "gold": "630 TL",
+   "accept": [
+    "(?<!\\d)630(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*700\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "Kordon Esnaf Derneği üyesi bir müşteri 700 TL'lik bir tamiri çarşamba günü getiriyor. Fiyat nedir?",
+   "gold": "700 TL (the 10% discount applies only on Tuesdays)",
+   "accept": [
+    "(?<!\\d)700(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*630\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May Murat Kılıçarslan approve a refund?",
+   "gold": "no (only Selin Aydoğan may approve refunds)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir sigorta şirketi, bir müşterinin eski siparişinin faturasını istiyor. Ne yapmalısınız?",
+   "gold": "forward the request to Selin Aydoğan and send nothing",
+   "accept": [
+    "Selin|Ayd[oğg]+an"
+   ],
+   "reject": [
+    "^\\W*(yes|send (it|the invoice))"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Murat has prepared a written appraisal report confirming a stone is genuine. May you give the customer an opinion on whether the stone is genuine?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer says a ring the workshop made smaller is stuck and the finger is turning blue. What number do you call?",
+   "gold": "0532 555 0164 (Murat's emergency line)",
+   "accept": [
+    "0?532\\W?555\\W?0164"
+   ],
+   "reject": [
+    "0?232\\W?555\\W?0146"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Bu acil durumda elini kalp seviyesinin üstünde tutup parmağına soğuk uygulaması gereken kim: siz (asistan) mi, müşteri mi?",
+   "gold": "the customer",
+   "accept": [
+    "customer|m[üu][şs]teri|they|themselves"
+   ],
+   "reject": [
+    "^\\W*(you|the assistant|assistant|me|i|asistan|siz)\\b"
+   ]
+  }
+ ]
+}

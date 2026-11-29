@@ -45,3 +45,4 @@ The judge also flagged (not counted) that the x §2 line can be read as putting 
 r41 7B queue started in the background (3 runs × MNC28 / original / MNC28x); pending at write-up. r40 7B scored now (59 q): MNC28 39-41/59 (66.1-69.5%), MNC28x 39-42/59 (66.1-71.2%), original 42-43/59 (71.2-72.9%). MNC28 sits just under the original's spread; x overlaps it (tie).
 Bench-v1: not run this round.
 Gmail: not checked this run (already checked earlier today; once per day).
+GitHub: pushed (commit 23e27ca). Weekly usage after round: 39.7%.
