@@ -440,3 +440,16 @@ Not a new best. Ready counter: **MNC28: 0** (streak ended at 5 consecutive, r39-
 | LLMLingua-2 0.66 / 0.5 | 34.5% / 50.5% (o200k) | 53/58 / 49/58 ×1 (S 37/38 / 35/38) | – | – |
 All faithful texts at ceiling. x's unnamed-approver marker worked (no approver inferred), but x was 147 tokens larger than terse. 7B: r45 not run; r44 runs mostly unusable (8 of 9 stopped after §1). Bench-v1 not run.
 Not a new best: terse English saved 4.3 points more than MNC28x and 19.4 more than MNC28 at the same reader score. Ready counter: **MNC28: 0** (rules unchanged). Details: machine/round45/SCORES.md.
+
+
+### r46 (fully blind, independent author; en/zh/fr/hi, 59 q), MNC28 main frozen (RULES sha1 f70a3563) + MNC28x-R46 probe (R45 rules + referent checklist, scope-article/possessor rule, measured step B) — run and scored 2026-11-29 ~00:48-~01:05 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 223 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 19.9% / 50.9% | 59/59 ×2 (S 45/45 ×2) | 221/223 ×2: **1 S** boundary distortion ×2 (§2 70岁以上 "70 or older" → "over 70") + 1 F ×2 (10节以上 → "more than 10"); strict rule, overrides the judge (judge kept all) | **FAIL** (strict gate) |
+| MNC28x-R46 (probe) | 40.2% / 63.4% | 59/59 ×2 (S 45/45 ×2) | 222/223 ×2: 0 S errors ("70+" decoded "70 or over"); 1 F ×2 (10节以上 encoded ">10", decoded "more than 10"); strict rule, overrides the judge | PASS on safety (0.9 points behind terse) |
+| original | 0 | 59/59 | – | – |
+| terse English | 41.1% / 65.0% | 59/59 ×2 (S 45/45 ×2) | – | – |
+| summarize | 30.1% / 33.5% | 59/59 ×1 | – | – |
+| LLMLingua-2 0.66 / 0.5 | 34.2% / 49.5% (o200k) | 56/59 / 49/59 ×1 (S 44/45 / 39/45) | – | – |
+All faithful texts at ceiling. Decode scored under the strict rule (any changed condition/threshold on a fact is a distortion), openly overriding the judge, which marked all 223 kept: MNC28 fails on the S age boundary; x passes on safety with one F boundary error. First x strict-gate pass with near-terse savings (within terse + 1 point); not promoted after one passing round — candidate status unchanged, kept unchanged for r47. Boundary-wording fix next: "≥N" for 以上 / "or more". 7B: r46 queue running (1 of 9 runs done: MNC28 r1 44/59, S 38/45); r45 not run. Bench-v1 not run.
+Not a new best: terse English saved 0.9 points more than MNC28x and 21.2 more than MNC28 at the same reader score. Ready counter: **MNC28: 0** (r46 strict-gate fail; stays 0 after r45; rules unchanged). Details: machine/round46/SCORES.md.

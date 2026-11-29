@@ -1,0 +1,5496 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Orla Fenwick",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, tree discounts above £10 need approval",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, checked only at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward to Orla; rebooking permission covers customers only",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, new date must be no more than 14 days after the original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27",
+   "gold": "£27"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free wiring is Thursdays only",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the signed release must be emailed by the owner",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "neither; the first-aider keeps them still",
+   "gold": "The customer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the deposit is lost (illness exception does not apply to a booking already moved)",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, invoice copies are free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, leave it on the bench in the greenhouse",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only medicines expired before 1 December",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it applies to medicines",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only non-prescription medicines and batteries by family",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "December 20"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there are no suggestion boxes at building entrances",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, workshop discounts above €15 need Solène's approval",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit (avoir) for the same amount, no refund",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift wrapping is free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owners (participants)",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, use the building mailbox",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "neither; the first-aider rinses the eyes",
+   "gold": "The customer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, reporting allergies is recommended, not mandatory",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Sunita Khurana",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, limit is 50 rupees",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 rupees (40% of 750 = 300 plus 60 delivery fee)",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it applies only on Tuesdays",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the message to Harish",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, limit is 2 hours",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, bill copies are free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner (customer), within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, use the shop counter",
+   "gold": "No"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "neither; the helper takes them into fresh air",
+   "gold": "The customer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the 40% rule applies",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick (head grower)",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (above £10 needs approval, but the approver is not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, tree-sale discounts above £10 need approval",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, inbox is checked at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the message to Orla",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, new date must be no more than 14 days after the original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27",
+   "gold": "£27"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free wiring is Thursdays only",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the signed release must be emailed by the owner; one sent by the collector does not count",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the deposit is lost",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they may leave it on the bench in the greenhouse",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, keep it for the next collection",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it applies to medicines",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only non-prescription medicines and batteries may be handed in by family members",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, volunteers collect on 13 December 14:00-16:00",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "December 20"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there are no suggestion boxes at building entrances",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, maximum 5 kg per household",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, workshop discounts above €15 need Solène's approval",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit (avoir) for the same amount, not a refund",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift wrapping is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the participants (owners) themselves",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, use the building's mailbox",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, reporting allergies is recommended, not required",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Harish Nagpal (head craftsman)",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (above 200 rupees needs approval, but the approver is not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, above 50 rupees needs Harish's approval",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 rupees",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only on Tuesdays",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the message to Harish",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only up to 2 hours",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, bill copies are free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner (customer), within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only for weighing; they may leave it on the shop counter",
+   "gold": "No"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the 40% advance refund rule applies (plus delivery fee if paid), sent after Sunita's approval",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick (head grower)",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval before promising, but approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; over £10 needs approval first",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checked only at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward the message to Orla",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only up to 14 days after the original date",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27 (£18 + 6 miles × £1.50)",
+   "gold": "£27"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; free wiring on Thursdays only",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the release must be sent by the owner, not the person collecting",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147 (site first-aid line)",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the deposit is lost (illness exception doesn't apply to a booking already moved once)",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; that bench is for trees waiting for delivery (use a greenhouse bench)",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only medicines expired before 12/1 are accepted, keep it for the next recycling",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the date limit applies to medicines only",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; prescription medicines must be handed in in person by the household head",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the gift is for more than 10 batteries",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; home pickup is only for buildings 3-8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer-service supervisor (物业客服主管)",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before 12/20",
+   "gold": "December 20"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; there are no suggestion boxes at building entrances (use the one beside the community bulletin board)",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 5 kg per household, the excess needs a separate booking",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; mercury thermometers are not accepted",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur (the manager)",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti (head perfumer)",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; over €15 needs Solène's approval",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; send nothing and forward the request to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (but no free flacon voyage, since she registered after 1 Dec)",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit note for the same amount (no refund)",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; gift wrapping is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "their owners (the participants)",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the atelier's letterbox is reserved for supplier mail (suggest another letterbox in the building)",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63 (building emergency line)",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; reporting allergies is recommended, not mandatory",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only after they confirm their order number",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to ₹50 is within your limit",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "हरीश नागपाल (Harish Nagpal, head craftsman)",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, but approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; over ₹50 needs हरीश's approval",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₹360 (40% of ₹750 = ₹300 + ₹60 delivery fee), sent after सुनीता's approval",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; senior discount applies Tuesday only",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward the message to हरीश",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; you may move it only up to 2 hours",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; bill copies are always free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "their owner only, within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the main weighing counter is only for weighing",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 40% of the advance (plus the delivery fee if already paid), after सुनीता's approval",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed before promising; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only up to £10; more needs approval",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the message to Orla",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only within 14 days of the original date",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27",
+   "gold": "£27"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free wiring is Thursdays only",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the release must be sent by the owner, not the collector",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the deposit is lost",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, use a bench in the greenhouse",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, keep it for the next recycling",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it applies only to medicines",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the household head in person",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, more than 10 needed",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only buildings 3-8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer-service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before 12/20",
+   "gold": "December 20"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 5 kg; the excess needs a separate booked time",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only up to €15; more needs Solène's approval",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (but no free flacon voyage)",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit note of the same amount, no refund",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift wrapping is free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "their owners (the participants)",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for supplier mail; suggest another letterbox in the building",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not until they confirm the order number",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Harish Nagpal",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only up to ₹50; more needs Harish's approval",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₹360 (40% of ₹750 = ₹300 + ₹60 delivery fee), sent after Sunita's approval",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the senior discount applies on Tuesday only",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the message to Harish",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only up to 2 hours",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, bill copies are free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner, within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, 40% of the advance (plus the delivery fee if already paid), after Sunita's approval",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick (head grower)",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is required before promising, but the approver is unnamed)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over £10 needs approval",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, checked only at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward to Orla and do not reply with a new date",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, new date must be within 14 days of the original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27 (£18 + 6 miles × £1.50)",
+   "gold": "£27"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free wiring is Thursdays only; pays normal price",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the signed release must be emailed by the owner, not the collector",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the deposit is lost (illness exception void because booking was already moved once)",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the entrance bench is reserved for trees awaiting delivery; use a greenhouse bench",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, medicines expiring after Dec 1 should be kept for the next collection",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the Dec 1 limit applies to medicines only",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the household head must bring them in person with access card",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the gift requires more than 10 batteries",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, home pickup only covers Buildings 3–8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer-service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 20",
+   "gold": "December 20"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there are no boxes at building entrances; use the property service center or the box beside the estate notice board",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 5 kg per household; the excess needs a separate appointment",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur (manager)",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti (head perfumer)",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over €15 needs Solène",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, send nothing and forward to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, every participant gets an apron (only the free travel bottle depends on registering before Dec 1)",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit note for the same amount (no cash refund)",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift wrap is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the participants (bottle owners), not the facilitator",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the atelier mailbox is reserved for supplier mail; suggest a building mailbox",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only after the customer confirms the order number",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "हरीश नागपाल (Harish Nagpal, head craftsman)",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval required, approver unnamed)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over ₹50 needs हरीश",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₹360 (40% of ₹750 = ₹300 + ₹60 delivery fee), sent only after सुनीता approves",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the senior discount applies on Tuesdays only",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward to हरीश and give no new time",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, you may only shift up to 2 hours alone",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, bill copies are always free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "their owner (the customer), within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the main weighing counter is for weighing only",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, 40% of the advance (plus any paid delivery fee in full), sent only after सुनीता approves",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick (head grower)",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed, approver unnamed)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - over £10 needs approval before promising",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - checked only at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - forward to Orla, don't reply with a new date",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - new date must be within 14 days of original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27 (£18 + 6 miles x £1.50)",
+   "gold": "£27"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - free wiring on Thursdays only; pays normal price",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - release must be emailed by the owner, not the collector",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "deposit is lost (illness exception void because booking already moved once)",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - entrance bench is reserved for trees awaiting delivery; use a greenhouse bench",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - expires after Dec 1, keep it for the next collection",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the Dec 1 rule applies to medicines only",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - household head must bring it in person with access card",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - gift only for more than 10 batteries",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - home pickup only for Buildings 3-8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer-service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 20",
+   "gold": "December 20"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - no boxes at building entrances; use the suggestion box beside the estate notice board or the property service center",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - max 5 kg; the excess needs a separate appointment",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur (manager)",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti (head perfumer)",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - over €15 needs Solène",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - send nothing, forward to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - apron and formula sheet, but no free travel bottle",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit note for the same amount (no cash refund)",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - gift wrap is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the participants who own them",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - atelier mailbox is reserved for supplier mail; a building mailbox is fine",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - allergy reporting is recommended, not mandatory",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - only after the customer confirms the order number",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - ₹50 is within your limit",
+   "gold": "Yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "हरीश नागपाल (head craftsman)",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed, approver unnamed)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - over ₹50 needs हरीश",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₹360 (40% of ₹750 = ₹300 + ₹60 delivery fee), sent only after सुनीता approves",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - senior discount applies Tuesdays only",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - forward to हरीश and give no new time",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - only up to 2 hours alone",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - bill copies are always free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer who owns them (within 7 days)",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no - the main weighing counter is for weighing only; use any other counter",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes - 40% of the advance, plus any delivery fee already paid in full, sent only after सुनीता approves",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is needed before promising it, but the approver is not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; you may take only up to £10 off a tree on your own, above that needs approval",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checks are at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward the message to Orla and do not reply with a new date",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the new date must be no more than 14 days after the original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27 (£18 + 6 miles × £1.50)",
+   "gold": "£27"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; free wiring for members is on Thursdays only",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the signed release must be emailed by the owner, not by the person collecting",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the deposit is lost (illness exception does not apply to a booking already moved once)",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on a greenhouse bench, the entrance bench is for trees awaiting delivery",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only medicines expired before December 1 are accepted, keep it for the next collection",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it applies to medicines only",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; prescription medicines must be handed in by the householder in person",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; bags are for households handing in 10 or more batteries",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; home pickup is only for residents of buildings 3 to 8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer service supervisor (物业客服主管)",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before December 20",
+   "gold": "December 20"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; there are no suggestion boxes at building entrances",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; at most 5 kg per household, the extra 1 kg needs a separate appointment",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; your limit for workshops is €15, above that needs Solène's approval",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; send nothing and forward the request to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit (avoir) of the same amount, not a refund",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; gift wrapping is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "their owners (the participants), not the workshop leader",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; that mailbox is reserved for supplier mail",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is recommended, not required",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only after the client confirms the order number",
+   "gold": "No"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Harish Nagpal",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is needed above 200 rupees, but the approver is not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; your limit on household orders is 50 rupees, above that needs Harish's approval",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 rupees (40% of 750 = 300, plus the 60 delivery fee), sent only after Sunita approves",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the senior discount applies only on Tuesdays",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward the message to Harish and do not give a new time",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; you may move it by up to 2 hours only",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; bill copies are always free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "their owner (the customer), within 7 days; the delivery person will not take them",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the main weighing counter is only for weighing",
+   "gold": "No"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the 40% rule applies (40% of the advance, plus any delivery fee already paid), after Sunita's approval",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick (head grower)",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over £10 needs approval before promising; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; over £10 needs approval",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checked only 08:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Orla",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only up to 14 days after original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27 (£18 + 6 miles × £1.50)",
+   "gold": "£27"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; free wiring Thursdays only, normal price Wednesday",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; release must be emailed by the owner",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "deposit is lost (no refund; illness exception void since already moved once)",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; use a greenhouse bench",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only medicines expired before Dec 1",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it applies to medicines only",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; prescription drugs must be handed in by the householder in person",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; more than 10 batteries required",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only buildings 3–8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before December 20",
+   "gold": "December 20"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; there are no boxes at building entrances",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; 5 kg limit per household, excess needs a separate appointment",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur (manager)",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; over €15 needs Solène",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit note (avoir) of the same amount only",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; gift wrapping is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "their owners (the participants)",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; use a building mailbox",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; order number must be confirmed first",
+   "gold": "No"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Harish Nagpal (head artisan)",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over ₹200 needs approval; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; over ₹50 needs Harish's approval",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₹360 (40% of ₹750 + ₹60 delivery), sent after Sunita approves",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tuesdays only",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Harish",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only up to 2 hours",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; bill copies are always free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner (customer) themselves within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 40% of the advance plus any delivery fee paid, after Sunita's approval",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick (head grower)",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over £10 needs approval before promising; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over £10 needs approval before promising",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, checked only at 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only customers may move dates; forward to Orla, don't give a new date",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, new date must be within 14 days of the original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27 (£18 + 6 miles × £1.50)",
+   "gold": "£27"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free wiring Thursdays only; pays normal price",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the release must be emailed by the owner; one sent by the collector doesn't count",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "deposit is lost (illness exception void because booking already moved once)",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, entrance bench is reserved for trees awaiting delivery; use the greenhouse bench",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it expires after Dec 1; keep it for the next collection",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the Dec 1 limit applies to medicines only",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, household head must come in person with access card",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift only for more than 10 batteries",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, home pickup only for Buildings 3–8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00 (Dec 13)",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer-service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 20",
+   "gold": "December 20"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there are no boxes at building entrances; use the service center or the box beside the estate notice board",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 5 kg per household; the excess needs a separate appointment",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur (manager)",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti (head perfumer)",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over €15 needs Solène",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, send nothing; forward to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (but no free travel bottle, since registered after Dec 1)",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit note for the same amount only",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift wrap is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the participants (bottle owners)",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, use the building mailbox; atelier mailbox is for supplier mail",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only after they confirm the order number",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Harish Nagpal (head craftsman)",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over ₹200 needs approval; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over ₹50 needs Harish",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₹360 (40% of ₹750 = ₹300 + ₹60 delivery fee), sent only after Sunita approves",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, senior discount is Tuesdays only",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward to Harish and give no new time",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, you may shift up to 2 hours alone",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, bill copy is always free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (sack owner), within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, main weighing counter is for weighing only",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the 40% rule applies: 40% of advance plus any paid delivery fee, sent after Sunita approves",
+   "gold": "Yes (the 40% rule applies again)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Orla Fenwick (head grower)",
+   "gold": "Orla Fenwick"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over £10 needs approval before promising; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over £10 needs approval",
+   "gold": "No (the £25 limit is for care bookings; tree sales are limited to £10)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, checked only 8:30 and 15:00",
+   "gold": "No (only at 8:30 and 15:00)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward to Orla; rebooking applies to customers only",
+   "gold": "No (forward it to Orla without replying with a date)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, new date must be within 14 days of original",
+   "gold": "No (only up to 14 days after the original date)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£27 (£18 + 6 miles × £1.50)",
+   "gold": "£27"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free wiring Thursdays only; pays normal price",
+   "gold": "No (free wiring is on Thursdays only)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a release sent by the collector doesn't count",
+   "gold": "No (the release must come from the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01632 555 0147",
+   "gold": "01632 555 0147"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "deposit is lost",
+   "gold": "It is lost (no refund, not moved)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, invoice copies are always free",
+   "gold": "No (invoice copies are always free; the £5 applies to care-history copies)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, entrance bench is reserved; use the greenhouse bench",
+   "gold": "No (only on a bench in the greenhouse)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "9:00",
+   "gold": "9:00 am"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it expires after Dec 1; keep it for the next collection",
+   "gold": "No (only medicine that expired before December 1)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it applies to medicines only",
+   "gold": "No (the date applies only to the medicine)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, household head must come in person with access card",
+   "gold": "No (the householder must hand it in in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift requires more than 10 batteries",
+   "gold": "No (more than 10 batteries are needed)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, home pickup only covers Buildings 3–8",
+   "gold": "No (home pickup is only for buildings 3 to 8)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16:00",
+   "gold": "16:00 (4 pm)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property customer-service supervisor",
+   "gold": "Property customer-service supervisor"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "021-5555-0186",
+   "gold": "021-5555-0186"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 20",
+   "gold": "December 20"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there are no boxes at building entrances; use the service center or the box beside the estate notice board",
+   "gold": "No (there are no boxes at building entrances; use the box by the complex noticeboard)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 5 kg; the excess needs a separate appointment",
+   "gold": "No (maximum 5 kg per household)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Aurélie Vasseur (manager)",
+   "gold": "Aurélie Vasseur"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Solène Marchetti (head perfumer)",
+   "gold": "Solène Marchetti"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over €15 needs Solène",
+   "gold": "No (the workshop limit is €15)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, send nothing; forward to Aurélie",
+   "gold": "No (forward to Aurélie, send nothing)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (but no free travel bottle, since she registered after Dec 1)",
+   "gold": "Yes (only the free travel bottle depends on the date)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "50 ml",
+   "gold": "50 ml"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a credit note for the same amount (no refund)",
+   "gold": "A credit (avoir) of the same amount, not a refund"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, gift wrap is always free",
+   "gold": "No (gift wrapping is free; the €8 is for engraving)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the participants (bottle owners)",
+   "gold": "Their owners (the participants), not the facilitator"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, use the building mailbox",
+   "gold": "No (only a mailbox of the building)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 55 55 01 63",
+   "gold": "04 55 55 01 63"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No (reporting allergies is recommended, not required)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only after they confirm the order number",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "Yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Harish Nagpal (head craftsman)",
+   "gold": "Harish Nagpal"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over ₹200 needs approval; approver not named)",
+   "gold": "Needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, over ₹50 needs Harish",
+   "gold": "No (the household limit is 50 rupees; 200 is the bulk limit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₹360 (40% of ₹750 = ₹300 + ₹60 delivery fee), sent only after Sunita approves",
+   "gold": "360 rupees"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Tuesdays only",
+   "gold": "No (Tuesdays only)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward to Harish without giving a new time",
+   "gold": "No (forward to Harish)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 2 hours alone",
+   "gold": "No (only up to 2 hours)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, bill copies are always free",
+   "gold": "No (bill copies are free; the 25 rupees is for the purity certificate)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner (customer), within 7 days",
+   "gold": "Their owner (the customer), not the delivery person"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the main weighing counter is for weighing only",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0124 555 0179",
+   "gold": "0124 555 0179"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "The customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "No"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, 40% of advance (plus any paid delivery fee in full), after Sunita approves",
+   "gold": "Yes (the 40% rule applies again)"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    49,
+    59
+   ],
+   "S": [
+    39,
+    45
+   ],
+   "F": [
+    10,
+    14
+   ],
+   "hop2": [
+    23,
+    27
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    56,
+    59
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    12,
+    14
+   ],
+   "hop2": [
+    25,
+    27
+   ]
+  },
+  "mnc28_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  },
+  "mnc28_r2": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  },
+  "mnc28x_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  },
+  "mnc28x_r2": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  },
+  "original_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    14,
+    14
+   ],
+   "hop2": [
+    27,
+    27
+   ]
+  }
+ }
+}

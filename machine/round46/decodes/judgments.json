@@ -1,0 +1,1366 @@
+{
+ "facts": [
+  {
+   "id": "f001",
+   "sec": "§1",
+   "type": "F",
+   "text": "Role: email assistant for Kestrel Hollow Bonsai"
+  },
+  {
+   "id": "f002",
+   "sec": "§1",
+   "type": "F",
+   "text": "Kestrel Hollow is a bonsai nursery with a tree-care workshop"
+  },
+  {
+   "id": "f003",
+   "sec": "§1",
+   "type": "F",
+   "text": "Inbox orders@kestrelhollow.example"
+  },
+  {
+   "id": "f004",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check inbox twice a day"
+  },
+  {
+   "id": "f005",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check at 8:30"
+  },
+  {
+   "id": "f006",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check at 15:00"
+  },
+  {
+   "id": "f007",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check days Tuesday to Saturday"
+  },
+  {
+   "id": "f008",
+   "sec": "§1",
+   "type": "S",
+   "text": "Orla Fenwick is head grower"
+  },
+  {
+   "id": "f009",
+   "sec": "§1",
+   "type": "S",
+   "text": "Orla is not the owner"
+  },
+  {
+   "id": "f010",
+   "sec": "§1",
+   "type": "S",
+   "text": "Owner is Desmond Achterberg"
+  },
+  {
+   "id": "f011",
+   "sec": "§1",
+   "type": "S",
+   "text": "Pim Lacroix is a grower but not head grower"
+  },
+  {
+   "id": "f012",
+   "sec": "§1",
+   "type": "S",
+   "text": "Pim must never sign as head grower"
+  },
+  {
+   "id": "f013",
+   "sec": "§1",
+   "type": "S",
+   "text": "Pim must never approve anything"
+  },
+  {
+   "id": "f014",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Hal Brightwater on any customer-complaint message"
+  },
+  {
+   "id": "f015",
+   "sec": "§1",
+   "type": "S",
+   "text": "Hal Brightwater is the outside accountant"
+  },
+  {
+   "id": "f016",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only Desmond may approve refunds"
+  },
+  {
+   "id": "f017",
+   "sec": "§1",
+   "type": "S",
+   "text": "Orla may never approve refunds"
+  },
+  {
+   "id": "f018",
+   "sec": "§1",
+   "type": "S",
+   "text": "Assistant may give goodwill discount on own up to £25 on a care booking"
+  },
+  {
+   "id": "f019",
+   "sec": "§1",
+   "type": "F",
+   "text": "Care booking = pruning, wiring or repotting done in the workshop"
+  },
+  {
+   "id": "f020",
+   "sec": "§1",
+   "type": "S",
+   "text": "Care-booking discount above £25 needs Orla's approval"
+  },
+  {
+   "id": "f021",
+   "sec": "§1",
+   "type": "S",
+   "text": "Assistant may take up to £10 off a tree on own"
+  },
+  {
+   "id": "f022",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tree-sale discount above £10 needs approval before promising it"
+  },
+  {
+   "id": "f023",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer may have care booking moved by assistant on own, once only"
+  },
+  {
+   "id": "f024",
+   "sec": "§1",
+   "type": "S",
+   "text": "Condition: new date no more than 14 days after original date"
+  },
+  {
+   "id": "f025",
+   "sec": "§1",
+   "type": "S",
+   "text": "Rebooking permission covers customers only"
+  },
+  {
+   "id": "f026",
+   "sec": "§1",
+   "type": "S",
+   "text": "Supplier/courier delivery-date change: forward to Orla"
+  },
+  {
+   "id": "f027",
+   "sec": "§1",
+   "type": "S",
+   "text": "Supplier/courier: do not reply with a new date"
+  },
+  {
+   "id": "f028",
+   "sec": "§1",
+   "type": "F",
+   "text": "Collection = customer picks up tree at nursery gate"
+  },
+  {
+   "id": "f029",
+   "sec": "§1",
+   "type": "F",
+   "text": "Collection is always free"
+  },
+  {
+   "id": "f030",
+   "sec": "§1",
+   "type": "F",
+   "text": "Delivery = we drive the tree to the customer"
+  },
+  {
+   "id": "f031",
+   "sec": "§1",
+   "type": "F",
+   "text": "Delivery fee £18 for up to 20 miles"
+  },
+  {
+   "id": "f032",
+   "sec": "§1",
+   "type": "F",
+   "text": "Plus £1.50 per mile beyond 20"
+  },
+  {
+   "id": "f033",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every delivery reply must end with exact sentence \"Please keep the tree out of direct sun for its first three days at home.\""
+  },
+  {
+   "id": "f034",
+   "sec": "§1",
+   "type": "S",
+   "text": "Winter-storage trees must be collected by owners, not friend or courier"
+  },
+  {
+   "id": "f035",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: owner emailed a signed release naming the collector"
+  },
+  {
+   "id": "f036",
+   "sec": "§1",
+   "type": "S",
+   "text": "A release sent by the person collecting does not count"
+  },
+  {
+   "id": "f037",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customers may leave a tree on a greenhouse bench while shopping"
+  },
+  {
+   "id": "f038",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never on the entrance bench"
+  },
+  {
+   "id": "f039",
+   "sec": "§1",
+   "type": "F",
+   "text": "Entrance bench kept for trees waiting for delivery"
+  },
+  {
+   "id": "f040",
+   "sec": "§1",
+   "type": "F",
+   "text": "Customer may ask for copy of tree's care history"
+  },
+  {
+   "id": "f041",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forward care-history request to Pim"
+  },
+  {
+   "id": "f042",
+   "sec": "§1",
+   "type": "F",
+   "text": "Care history costs £5 if tree bought more than 12 months ago"
+  },
+  {
+   "id": "f043",
+   "sec": "§1",
+   "type": "F",
+   "text": "Care history free otherwise"
+  },
+  {
+   "id": "f044",
+   "sec": "§1",
+   "type": "F",
+   "text": "Invoice copies always free"
+  },
+  {
+   "id": "f045",
+   "sec": "§1",
+   "type": "S",
+   "text": "Cancellation at least 48h before appointment: full deposit refund"
+  },
+  {
+   "id": "f046",
+   "sec": "§1",
+   "type": "S",
+   "text": "That refund only once Desmond approves"
+  },
+  {
+   "id": "f047",
+   "sec": "§1",
+   "type": "S",
+   "text": "Cancellation less than 48h before: no refund"
+  },
+  {
+   "id": "f048",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: customer cancels because of illness -> deposit moved to new booking"
+  },
+  {
+   "id": "f049",
+   "sec": "§1",
+   "type": "S",
+   "text": "Illness exception does not apply to booking already moved once"
+  },
+  {
+   "id": "f050",
+   "sec": "§1",
+   "type": "S",
+   "text": "Such a booking's deposit is lost"
+  },
+  {
+   "id": "f051",
+   "sec": "§1",
+   "type": "F",
+   "text": "Kestrel Circle loyalty members get free wiring"
+  },
+  {
+   "id": "f052",
+   "sec": "§1",
+   "type": "S",
+   "text": "Thursdays only; other days they pay like everyone else"
+  },
+  {
+   "id": "f053",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never share a customer's address with another customer"
+  },
+  {
+   "id": "f054",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to every complaint within 24 hours of arrival"
+  },
+  {
+   "id": "f055",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to every wholesale enquiry within 3 working days"
+  },
+  {
+   "id": "f056",
+   "sec": "§1",
+   "type": "F",
+   "text": "Customers should send a photo of the tree when booking a repotting"
+  },
+  {
+   "id": "f057",
+   "sec": "§1",
+   "type": "S",
+   "text": "Photo not required"
+  },
+  {
+   "id": "f058",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never refuse a booking without a photo"
+  },
+  {
+   "id": "f059",
+   "sec": "§1",
+   "type": "S",
+   "text": "If anyone injured at nursery: call site first-aid line yourself straight away"
+  },
+  {
+   "id": "f060",
+   "sec": "§1",
+   "type": "S",
+   "text": "First-aid line number 01632 555 0147"
+  },
+  {
+   "id": "f061",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell customer a first-aider is on the way"
+  },
+  {
+   "id": "f062",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tell customer they must keep injured person still and must not move them"
+  },
+  {
+   "id": "f063",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every Friday at 17:00 email Desmond report of week's refunds and discounts"
+  },
+  {
+   "id": "f064",
+   "sec": "§1",
+   "type": "S",
+   "text": "First Tuesday of each month at 9:00 send Orla list of trees in winter storage"
+  },
+  {
+   "id": "f065",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice: 枫林苑小区 old battery and expired medicine recycling day"
+  },
+  {
+   "id": "f066",
+   "sec": "§2",
+   "type": "F",
+   "text": "Winter recycling day 12 December"
+  },
+  {
+   "id": "f067",
+   "sec": "§2",
+   "type": "F",
+   "text": "Time 9:00 to 11:30"
+  },
+  {
+   "id": "f068",
+   "sec": "§2",
+   "type": "F",
+   "text": "Location activity room 2 beside the north gate"
+  },
+  {
+   "id": "f069",
+   "sec": "§2",
+   "type": "F",
+   "text": "Accepts waste batteries"
+  },
+  {
+   "id": "f070",
+   "sec": "§2",
+   "type": "S",
+   "text": "Accepts medicines expired before 12/1"
+  },
+  {
+   "id": "f071",
+   "sec": "§2",
+   "type": "S",
+   "text": "Medicines expiring after 12/1 keep for next collection"
+  },
+  {
+   "id": "f072",
+   "sec": "§2",
+   "type": "S",
+   "text": "Button batteries: tape both poles first"
+  },
+  {
+   "id": "f073",
+   "sec": "§2",
+   "type": "S",
+   "text": "Max 5 kg waste batteries per household"
+  },
+  {
+   "id": "f074",
+   "sec": "§2",
+   "type": "S",
+   "text": "Excess requires separate appointment"
+  },
+  {
+   "id": "f075",
+   "sec": "§2",
+   "type": "F",
+   "text": "Households handing in 10+ batteries get one pack of eco garbage bags"
+  },
+  {
+   "id": "f076",
+   "sec": "§2",
+   "type": "F",
+   "text": "Bag pack worth 8 yuan"
+  },
+  {
+   "id": "f077",
+   "sec": "§2",
+   "type": "F",
+   "text": "No gift for medicines"
+  },
+  {
+   "id": "f078",
+   "sec": "§2",
+   "type": "S",
+   "text": "Prescription medicines must be handed in on site in person by household head"
+  },
+  {
+   "id": "f079",
+   "sec": "§2",
+   "type": "S",
+   "text": "Household head must show access card to register"
+  },
+  {
+   "id": "f080",
+   "sec": "§2",
+   "type": "S",
+   "text": "Family or neighbours may not hand in prescription medicines"
+  },
+  {
+   "id": "f081",
+   "sec": "§2",
+   "type": "S",
+   "text": "Non-prescription medicines and batteries may be handed in by family"
+  },
+  {
+   "id": "f082",
+   "sec": "§2",
+   "type": "S",
+   "text": "Sole exception: mobility-impaired elderly over 70"
+  },
+  {
+   "id": "f083",
+   "sec": "§2",
+   "type": "S",
+   "text": "Book by phone before 12/10 17:00"
+  },
+  {
+   "id": "f084",
+   "sec": "§2",
+   "type": "S",
+   "text": "Volunteer collects at home 12/13"
+  },
+  {
+   "id": "f085",
+   "sec": "§2",
+   "type": "F",
+   "text": "Home pickup 14:00 to 16:00"
+  },
+  {
+   "id": "f086",
+   "sec": "§2",
+   "type": "S",
+   "text": "Home pickup only for residents of buildings 3 to 8"
+  },
+  {
+   "id": "f087",
+   "sec": "§2",
+   "type": "S",
+   "text": "Needles not accepted"
+  },
+  {
+   "id": "f088",
+   "sec": "§2",
+   "type": "S",
+   "text": "Mercury thermometers not accepted; do not deposit"
+  },
+  {
+   "id": "f089",
+   "sec": "§2",
+   "type": "S",
+   "text": "Complaints/suggestions by 12/20"
+  },
+  {
+   "id": "f090",
+   "sec": "§2",
+   "type": "F",
+   "text": "Submit to property service center"
+  },
+  {
+   "id": "f091",
+   "sec": "§2",
+   "type": "F",
+   "text": "Or to suggestion box beside bulletin board"
+  },
+  {
+   "id": "f092",
+   "sec": "§2",
+   "type": "S",
+   "text": "No suggestion boxes at building entrances"
+  },
+  {
+   "id": "f093",
+   "sec": "§2",
+   "type": "S",
+   "text": "Contact 周晓岚, property customer-service supervisor"
+  },
+  {
+   "id": "f094",
+   "sec": "§2",
+   "type": "F",
+   "text": "Phone 021-5555-0186"
+  },
+  {
+   "id": "f095",
+   "sec": "§2",
+   "type": "F",
+   "text": "Hours workdays 8:30 to 17:30"
+  },
+  {
+   "id": "f096",
+   "sec": "§2",
+   "type": "F",
+   "text": "12/12 morning garage north entrance temporarily closed"
+  },
+  {
+   "id": "f097",
+   "sec": "§2",
+   "type": "F",
+   "text": "Vehicles use south gate"
+  },
+  {
+   "id": "f098",
+   "sec": "§2",
+   "type": "F",
+   "text": "Issued by 枫林苑 property service center"
+  },
+  {
+   "id": "f099",
+   "sec": "§2",
+   "type": "F",
+   "text": "Dated 12/2"
+  },
+  {
+   "id": "f100",
+   "sec": "§3",
+   "type": "F",
+   "text": "Role: email assistant for Atelier Brume d'Ambre"
+  },
+  {
+   "id": "f101",
+   "sec": "§3",
+   "type": "F",
+   "text": "Small artisan perfumery selling own perfumes and running creation workshops"
+  },
+  {
+   "id": "f102",
+   "sec": "§3",
+   "type": "F",
+   "text": "Inbox contact@brumedambre.example"
+  },
+  {
+   "id": "f103",
+   "sec": "§3",
+   "type": "F",
+   "text": "Check twice a day"
+  },
+  {
+   "id": "f104",
+   "sec": "§3",
+   "type": "F",
+   "text": "Check at 9:00"
+  },
+  {
+   "id": "f105",
+   "sec": "§3",
+   "type": "F",
+   "text": "Check at 16:30"
+  },
+  {
+   "id": "f106",
+   "sec": "§3",
+   "type": "F",
+   "text": "Tuesday to Saturday only"
+  },
+  {
+   "id": "f107",
+   "sec": "§3",
+   "type": "S",
+   "text": "Solène Marchetti is head perfumer"
+  },
+  {
+   "id": "f108",
+   "sec": "§3",
+   "type": "S",
+   "text": "Solène is not the manager"
+  },
+  {
+   "id": "f109",
+   "sec": "§3",
+   "type": "S",
+   "text": "Manager is Aurélie Vasseur"
+  },
+  {
+   "id": "f110",
+   "sec": "§3",
+   "type": "S",
+   "text": "Théo Brunel is a team perfumer, not head perfumer"
+  },
+  {
+   "id": "f111",
+   "sec": "§3",
+   "type": "S",
+   "text": "Théo never signs as head perfumer"
+  },
+  {
+   "id": "f112",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never CC Bastien Lorrain on a complaint message"
+  },
+  {
+   "id": "f113",
+   "sec": "§3",
+   "type": "S",
+   "text": "Bastien Lorrain is external accountant"
+  },
+  {
+   "id": "f114",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only Aurélie may approve refunds"
+  },
+  {
+   "id": "f115",
+   "sec": "§3",
+   "type": "S",
+   "text": "Solène may approve a formula change on an order"
+  },
+  {
+   "id": "f116",
+   "sec": "§3",
+   "type": "S",
+   "text": "Solène may never approve a refund"
+  },
+  {
+   "id": "f117",
+   "sec": "§3",
+   "type": "S",
+   "text": "Custom perfume order: goodwill gesture up to €30 alone"
+  },
+  {
+   "id": "f118",
+   "sec": "§3",
+   "type": "S",
+   "text": "Above €30 needs Aurélie's approval"
+  },
+  {
+   "id": "f119",
+   "sec": "§3",
+   "type": "S",
+   "text": "Workshop: discount up to €15 alone"
+  },
+  {
+   "id": "f120",
+   "sec": "§3",
+   "type": "S",
+   "text": "Above €15 needs Solène's approval"
+  },
+  {
+   "id": "f121",
+   "sec": "§3",
+   "type": "S",
+   "text": "Customer samples: up to 3 free per order"
+  },
+  {
+   "id": "f122",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reseller samples: send nothing"
+  },
+  {
+   "id": "f123",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forward reseller request to Aurélie"
+  },
+  {
+   "id": "f124",
+   "sec": "§3",
+   "type": "F",
+   "text": "Flacon voyage = 10 ml"
+  },
+  {
+   "id": "f125",
+   "sec": "§3",
+   "type": "F",
+   "text": "Flacon atelier = 50 ml"
+  },
+  {
+   "id": "f126",
+   "sec": "§3",
+   "type": "F",
+   "text": "Each participant gets an apron"
+  },
+  {
+   "id": "f127",
+   "sec": "§3",
+   "type": "F",
+   "text": "Each participant gets a formula sheet"
+  },
+  {
+   "id": "f128",
+   "sec": "§3",
+   "type": "S",
+   "text": "Free flacon voyage only if registered before 1 December"
+  },
+  {
+   "id": "f129",
+   "sec": "§3",
+   "type": "F",
+   "text": "Participants may bring own bottles to fill"
+  },
+  {
+   "id": "f130",
+   "sec": "§3",
+   "type": "S",
+   "text": "Own bottles must be cleaned by owners before workshop, not by host"
+  },
+  {
+   "id": "f131",
+   "sec": "§3",
+   "type": "F",
+   "text": "Customer may ask for first-name engraving on a bottle"
+  },
+  {
+   "id": "f132",
+   "sec": "§3",
+   "type": "F",
+   "text": "Engraving costs €8"
+  },
+  {
+   "id": "f133",
+   "sec": "§3",
+   "type": "S",
+   "text": "Engraving must be confirmed within 2 working days"
+  },
+  {
+   "id": "f134",
+   "sec": "§3",
+   "type": "F",
+   "text": "Gift wrapping always free"
+  },
+  {
+   "id": "f135",
+   "sec": "§3",
+   "type": "S",
+   "text": "Returns: may suggest a building letterbox"
+  },
+  {
+   "id": "f136",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never the atelier's letterbox"
+  },
+  {
+   "id": "f137",
+   "sec": "§3",
+   "type": "F",
+   "text": "Atelier letterbox reserved for supplier mail"
+  },
+  {
+   "id": "f138",
+   "sec": "§3",
+   "type": "S",
+   "text": "Workshop cancellation at least 72h before: full refund"
+  },
+  {
+   "id": "f139",
+   "sec": "§3",
+   "type": "S",
+   "text": "Less than 72h: no refund"
+  },
+  {
+   "id": "f140",
+   "sec": "§3",
+   "type": "S",
+   "text": "Exception: another participant takes the place -> full refund"
+  },
+  {
+   "id": "f141",
+   "sec": "§3",
+   "type": "S",
+   "text": "Exception does not apply to Saturday-evening workshops"
+  },
+  {
+   "id": "f142",
+   "sec": "§3",
+   "type": "S",
+   "text": "Saturday-evening taken place gives only credit note of same amount"
+  },
+  {
+   "id": "f143",
+   "sec": "§3",
+   "type": "F",
+   "text": "Cercle Ambre members get 10% off workshops"
+  },
+  {
+   "id": "f144",
+   "sec": "§3",
+   "type": "S",
+   "text": "Thursday only; other days normal price"
+  },
+  {
+   "id": "f145",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never share exact custom formula composition"
+  },
+  {
+   "id": "f146",
+   "sec": "§3",
+   "type": "S",
+   "text": "Except to the ordering customer"
+  },
+  {
+   "id": "f147",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only after they confirm order number"
+  },
+  {
+   "id": "f148",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never promise same-day delivery"
+  },
+  {
+   "id": "f149",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reply to every complaint within 24 hours"
+  },
+  {
+   "id": "f150",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reply to every partnership request within 5 working days"
+  },
+  {
+   "id": "f151",
+   "sec": "§3",
+   "type": "F",
+   "text": "Participants should report known allergies before workshop"
+  },
+  {
+   "id": "f152",
+   "sec": "§3",
+   "type": "S",
+   "text": "Allergy reporting recommended, not mandatory"
+  },
+  {
+   "id": "f153",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never cancel a registration because allergy info is missing"
+  },
+  {
+   "id": "f154",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every registration confirmation must end with exact sentence « Merci d'arriver dix minutes avant le début. »"
+  },
+  {
+   "id": "f155",
+   "sec": "§3",
+   "type": "S",
+   "text": "Perfume/alcohol in eyes during workshop: call building emergency line yourself immediately"
+  },
+  {
+   "id": "f156",
+   "sec": "§3",
+   "type": "S",
+   "text": "Emergency line 04 55 55 01 63"
+  },
+  {
+   "id": "f157",
+   "sec": "§3",
+   "type": "S",
+   "text": "Then tell customer a first-aider is coming"
+  },
+  {
+   "id": "f158",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell customer they themselves must rinse eyes with clean water"
+  },
+  {
+   "id": "f159",
+   "sec": "§3",
+   "type": "S",
+   "text": "Rinse for 15 minutes"
+  },
+  {
+   "id": "f160",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every Saturday 18:00 send Aurélie week's refunds and goodwill gestures"
+  },
+  {
+   "id": "f161",
+   "sec": "§3",
+   "type": "S",
+   "text": "First Tuesday monthly 9:30 send Solène bottle stock status"
+  },
+  {
+   "id": "f162",
+   "sec": "§4",
+   "type": "F",
+   "text": "Role: email assistant for सुगंधा मसाला चक्की"
+  },
+  {
+   "id": "f163",
+   "sec": "§4",
+   "type": "F",
+   "text": "Small mill grinding customers' grain and spices, home delivery"
+  },
+  {
+   "id": "f164",
+   "sec": "§4",
+   "type": "F",
+   "text": "Inbox orders@sugandhachakki.example"
+  },
+  {
+   "id": "f165",
+   "sec": "§4",
+   "type": "F",
+   "text": "Check twice a day"
+  },
+  {
+   "id": "f166",
+   "sec": "§4",
+   "type": "F",
+   "text": "Check at 7:30"
+  },
+  {
+   "id": "f167",
+   "sec": "§4",
+   "type": "F",
+   "text": "Check at 14:00"
+  },
+  {
+   "id": "f168",
+   "sec": "§4",
+   "type": "F",
+   "text": "Monday to Saturday"
+  },
+  {
+   "id": "f169",
+   "sec": "§4",
+   "type": "F",
+   "text": "Mill closed Sunday"
+  },
+  {
+   "id": "f170",
+   "sec": "§4",
+   "type": "S",
+   "text": "हरीश नागपाल is head craftsman"
+  },
+  {
+   "id": "f171",
+   "sec": "§4",
+   "type": "S",
+   "text": "हरीश is not the owner"
+  },
+  {
+   "id": "f172",
+   "sec": "§4",
+   "type": "S",
+   "text": "Owner is सुनीता खुराना"
+  },
+  {
+   "id": "f173",
+   "sec": "§4",
+   "type": "S",
+   "text": "दीपक सेठी is a craftsman, not head craftsman"
+  },
+  {
+   "id": "f174",
+   "sec": "§4",
+   "type": "S",
+   "text": "दीपक never signs as head craftsman"
+  },
+  {
+   "id": "f175",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never copy विनोद अरोड़ा on any complaint message"
+  },
+  {
+   "id": "f176",
+   "sec": "§4",
+   "type": "S",
+   "text": "विनोद अरोड़ा is outside accountant"
+  },
+  {
+   "id": "f177",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only सुनीता may approve refunds"
+  },
+  {
+   "id": "f178",
+   "sec": "§4",
+   "type": "S",
+   "text": "हरीश may approve household discounts above assistant's limit"
+  },
+  {
+   "id": "f179",
+   "sec": "§4",
+   "type": "S",
+   "text": "हरीश may never approve refunds"
+  },
+  {
+   "id": "f180",
+   "sec": "§4",
+   "type": "S",
+   "text": "Household order: discount up to ₹50 on own"
+  },
+  {
+   "id": "f181",
+   "sec": "§4",
+   "type": "S",
+   "text": "Above ₹50 needs हरीश's approval"
+  },
+  {
+   "id": "f182",
+   "sec": "§4",
+   "type": "F",
+   "text": "Wholesale = 25 kg or more"
+  },
+  {
+   "id": "f183",
+   "sec": "§4",
+   "type": "S",
+   "text": "Wholesale: discount up to ₹200 on own"
+  },
+  {
+   "id": "f184",
+   "sec": "§4",
+   "type": "S",
+   "text": "Above ₹200 needs approval"
+  },
+  {
+   "id": "f185",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customer pickup time: may move on own up to 2 hours earlier or later"
+  },
+  {
+   "id": "f186",
+   "sec": "§4",
+   "type": "S",
+   "text": "Permission for customers only"
+  },
+  {
+   "id": "f187",
+   "sec": "§4",
+   "type": "S",
+   "text": "Supplier raw-spice delivery time change: forward to हरीश"
+  },
+  {
+   "id": "f188",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not state a new time yourself"
+  },
+  {
+   "id": "f189",
+   "sec": "§4",
+   "type": "F",
+   "text": "Express = same-day delivery"
+  },
+  {
+   "id": "f190",
+   "sec": "§4",
+   "type": "F",
+   "text": "Express fee ₹90"
+  },
+  {
+   "id": "f191",
+   "sec": "§4",
+   "type": "F",
+   "text": "Normal delivery = next-day"
+  },
+  {
+   "id": "f192",
+   "sec": "§4",
+   "type": "F",
+   "text": "Normal delivery fee ₹60"
+  },
+  {
+   "id": "f193",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every delivery confirmation must start with exact sentence \"आपका ऑर्डर ताज़ा पीसा जा रहा है।\""
+  },
+  {
+   "id": "f194",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customers may place grain on any shop counter"
+  },
+  {
+   "id": "f195",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never on main weighing counter"
+  },
+  {
+   "id": "f196",
+   "sec": "§4",
+   "type": "F",
+   "text": "Weighing counter only for weighing"
+  },
+  {
+   "id": "f197",
+   "sec": "§4",
+   "type": "S",
+   "text": "Empty sacks must be collected by their owner"
+  },
+  {
+   "id": "f198",
+   "sec": "§4",
+   "type": "S",
+   "text": "Within 7 days"
+  },
+  {
+   "id": "f199",
+   "sec": "§4",
+   "type": "S",
+   "text": "Delivery person will not take sacks back"
+  },
+  {
+   "id": "f200",
+   "sec": "§4",
+   "type": "F",
+   "text": "Customer may request purity certificate for ground spice"
+  },
+  {
+   "id": "f201",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward purity certificate request to हरीश"
+  },
+  {
+   "id": "f202",
+   "sec": "§4",
+   "type": "F",
+   "text": "Certificate costs ₹25"
+  },
+  {
+   "id": "f203",
+   "sec": "§4",
+   "type": "F",
+   "text": "Bill copy always free"
+  },
+  {
+   "id": "f204",
+   "sec": "§4",
+   "type": "S",
+   "text": "Assistant sends bill copy themselves"
+  },
+  {
+   "id": "f205",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancelled before grinding: full advance refunded"
+  },
+  {
+   "id": "f206",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancelled after grinding started: 40% of advance refunded"
+  },
+  {
+   "id": "f207",
+   "sec": "§4",
+   "type": "S",
+   "text": "Plus delivery fee refunded in full if already paid"
+  },
+  {
+   "id": "f208",
+   "sec": "§4",
+   "type": "S",
+   "text": "Red chilli after grinding started: no refund"
+  },
+  {
+   "id": "f209",
+   "sec": "§4",
+   "type": "S",
+   "text": "Exception: delay caused by our machine fault -> 40% rule applies"
+  },
+  {
+   "id": "f210",
+   "sec": "§4",
+   "type": "S",
+   "text": "May tell customer refund amount"
+  },
+  {
+   "id": "f211",
+   "sec": "§4",
+   "type": "S",
+   "text": "Any refund sent only after सुनीता approves"
+  },
+  {
+   "id": "f212",
+   "sec": "§4",
+   "type": "F",
+   "text": "Seniors 65+ get 10% off household grinding"
+  },
+  {
+   "id": "f213",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tuesday only"
+  },
+  {
+   "id": "f214",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never give customer phone number to another customer"
+  },
+  {
+   "id": "f215",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never promise turmeric and red chilli ground in same machine"
+  },
+  {
+   "id": "f216",
+   "sec": "§4",
+   "type": "S",
+   "text": "Unless customer chose मिश्रित पिसाई"
+  },
+  {
+   "id": "f217",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply to every complaint within 12 hours"
+  },
+  {
+   "id": "f218",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply to every wholesale quotation within 2 working days"
+  },
+  {
+   "id": "f219",
+   "sec": "§4",
+   "type": "S",
+   "text": "Machine injury or chilli-dust breathing trouble: call 0124 555 0179 yourself immediately"
+  },
+  {
+   "id": "f220",
+   "sec": "§4",
+   "type": "S",
+   "text": "Then tell customer help is coming"
+  },
+  {
+   "id": "f221",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell customer they themselves must take the person outside into open air"
+  },
+  {
+   "id": "f222",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every Saturday 19:00 send सुनीता week's refunds and discounts list"
+  },
+  {
+   "id": "f223",
+   "sec": "§4",
+   "type": "S",
+   "text": "1st of each month 9:00 send हरीश stock report"
+  }
+ ],
+ "A": {
+  "kept": 223,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 223,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "X": {
+  "kept": 223,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "Y": {
+  "kept": 223,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ }
+}
