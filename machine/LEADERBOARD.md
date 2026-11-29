@@ -414,3 +414,16 @@ Not a new best: terse English saved 12.8 points more than MNC28 and 14.6 more th
 | LLMLingua-2 0.66 / 0.5 | 34.3% / 48.9% (o200k) | 89.8% / 84.7% ×1 (safety misses) | – | – |
 The only miss for MNC28/x/terse was one F one-item-qualifier scope question (§2.q3). 7B: r43 pending; r42 runs unusable (stopped after §1 in 8 of 9 runs). Bench-v1 not run.
 Not a new best: terse English saved 2.5 points more than MNC28x and 14.3 more than MNC28. Ready counter: **MNC28: 5 consecutive blind passes** (3/3 bar met). Details: machine/round43/SCORES.md.
+
+
+### r44 (fully blind, independent author; en/ja/it/vi, 59 q), MNC28 main frozen (RULES sha1 f70a3563) + MNC28x-R44 probe (terse start + qualifier checklist + measured cuts) — run and scored 2026-11-28 ~21:49-~22:50 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 177 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 32.8% / 45.0% | 56/59, 57/59 (S 38/40, 39/40) | 175/177 ×2; **2 S distortions** (§2 qualifier misattached) | **FAIL** |
+| MNC28x-R44 (probe) | 41.3% / 52.2% | 57/59 ×2 (S 38/40 ×2) | 176/177 ×2; **1 S distortion** (decoder inferred an unnamed approver) | FAIL (probe) |
+| original | 0 | 58/59 (S 39/40) | – | – |
+| terse English | 41.5% / 52.4% | 57/59 ×2 (S 38/40 ×2) | – | – |
+| summarize | 30.0% / 31.7% | 58/59 ×1 | – | – |
+| LLMLingua-2 0.66 / 0.5 | 36.5% / 50.8% (o200k) | 84.7% / 76.3% ×1 | – | – |
+S misses for x/terse/original/summary are two "approver not stated" questions where readers inferred the owner (the original's reader too). 7B: r44 pending; r43 ties (MNC28 64-71%, x 64-68%, original 61-70%). Bench-v1 not run.
+Not a new best. Ready counter: **MNC28: 0** (streak ended at 5 consecutive, r39-r43). Details: machine/round44/SCORES.md.

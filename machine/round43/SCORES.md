@@ -43,3 +43,4 @@ All compressed faithful texts: S 43/43 in every run. §2.q3 is a one-item qualif
 ## 7B (secondary weak reader)
 r43 7B queue started in the background; pending. r42 7B: unusable — in 8 of 9 runs the 7B answered only the 15 §1 questions and stopped (valid JSON, 45 answers missing); the one complete run (original r3) scored 36/60. The 7B prompt needs to be split per section.
 Bench-v1: not run. Gmail: not checked (once per day; checked earlier today).
+GitHub: pushed (commit 1ce1ea1). Weekly usage after round: 43.5%.

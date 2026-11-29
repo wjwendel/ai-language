@@ -10,3 +10,4 @@
 4. 7B: split the 7B prompt per section (4 calls per text) so the model answers all questions; r42 runs stopped after §1.
 5. Round 44 fully blind (rotate e.g. en / ja / it / vi), keep the harder author block.
 6. Bench-v1 on main and x still pending.
+7. Author: use 555-style reserved/fictional phone numbers only (r43 author used realistic-looking numbers; fictional, but avoid any chance of matching a real line).

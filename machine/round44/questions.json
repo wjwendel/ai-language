@@ -1,0 +1,828 @@
+{
+ "written": "2026-11-28 21:55 CT by independent author (r44)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants to book 7 rackets for restringing in one booking. Who must approve it?",
+   "gold": "Odile Fenwick (the owner)",
+   "accept": [
+    "Odile|Fenwick"
+   ],
+   "reject": [
+    "Bastian|Kerr|Tomasz|Rudd|Gideon|Platt"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A grip-replacement order is for 11 grips. Who must approve it?",
+   "gold": "Needs approval; approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Odile|Fenwick|Bastian|Kerr|Tomasz|Rudd|Gideon|Platt"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "May you confirm a restringing booking of exactly 6 rackets on your own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A frame-repair customer (not a school team) asks for a £5 goodwill discount. May you give it on your own?",
+   "gold": "no — for frame repairs any discount must be approved by Odile",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer who is not a school team asks for a £15-per-racket discount on a restringing job. May you give it on your own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A school team asks for a £12-per-racket discount on a restringing job. May you give it on your own?",
+   "gold": "no (school-team limit is £10 per racket)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A tension complaint needs to be signed off. May Tomasz Rudd sign it off?",
+   "gold": "no — he is a stringer, not the head stringer (Bastian Kerr must)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for another customer's phone number and says he is the parent named on that junior's account. May you share it?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "F",
+   "hop": 2,
+   "q": "A loyalty-club member who is not on the Coaches List books 4 express rackets for the same day on a Wednesday, dropping them off at 09:00. What is the total express fee?",
+   "gold": "£32",
+   "accept": [
+    "(?<!\\d)32(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(£\\s*)?(0|8|24)(?!\\d)",
+    "^\\W*(free|waived|nothing)"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A loyalty-club member who is on the Coaches List books 5 express rackets for the same day on a Thursday, dropping them off at 08:45. Must the member pay the express fee?",
+   "gold": "no (Coaches List keeps the waiver)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A loyalty-club member on the Coaches List wants express service for 2 rackets on a Saturday. Can express be booked?",
+   "gold": "no — express is not offered on Saturdays",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A racket frame shattered and injured a player. Which phone number must you call yourself?",
+   "gold": "0161 555 0193 (Odile's emergency line)",
+   "accept": [
+    "555\\W?0193"
+   ],
+   "reject": [
+    "555\\W?0147|5555\\W?0172"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "In that shattered-frame case, who must seek medical care: you (the assistant) or the customer?",
+   "gold": "the customer (themselves)",
+   "accept": [
+    "customer|themsel|they\\b"
+   ],
+   "reject": [
+    "^\\W*(you|i|me|the assistant|assistant)\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A school coordinator asks to move a collection time by 1 day. May you move it on your own?",
+   "gold": "no — forward it to Odile",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "F",
+   "hop": 1,
+   "q": "A customer who has never joined the loyalty club gets a restring. Does it include a printed tension report?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月8日に申し込んだ市内在住の小学5年生は、この教室の対象になりますか？",
+   "gold": "yes (the Dec 5 deadline applies only to junior high students)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月8日に申し込んだ中学1年生は、この教室の対象になりますか？",
+   "gold": "no (junior high students must apply by Dec 5)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "祖父が保護者の代わりに窓口で受講料を支払うことはできますか？",
+   "gold": "no — the guardian must pay in person",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "申込書を祖母が保護者の代わりに提出することはできますか？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Can a child borrow a tablet from the community center for the class?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Can a child borrow a laptop from the community center for the class?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "障害のため専用の機器が必要な子どもは、事前に相談すれば自分の機器を持ち込めますか？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "Two siblings apply together. What is the total amount they pay, including materials fees, in yen?",
+   "gold": "4,440 yen",
+   "accept": [
+    "4\\W?440"
+   ],
+   "reject": [
+    "^\\D*(4\\W?200|3\\W?240|4\\W?800|3\\W?600)(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "抽選結果はホームページで確認できますか？",
+   "gold": "no — only on the board in the main building's 1st-floor lobby",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Where exactly will the lottery results be posted?",
+   "gold": "only on the bulletin board in the 1st-floor lobby of the main building",
+   "accept": [
+    "lobby|ロビー"
+   ],
+   "reject": [
+    "^\\W*(on the )?(website|homepage|branch)"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月27日の教室は何時に終わりますか？",
+   "gold": "12:30",
+   "accept": [
+    "12\\W?30|half past (12|twelve)|12時半"
+   ],
+   "reject": [
+    "^\\D*12:00(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is the exact job title of the contact person?",
+   "gold": "lifelong learning section chief (生涯学習係長)",
+   "accept": [
+    "lifelong|生涯学習"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Who is the contact person for inquiries?",
+   "gold": "Matsuoka Chisato (松岡 千里)",
+   "accept": [
+    "Matsuoka|松岡|まつおか|Chisato|千里|ちさと"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "当日欠席した場合、受講料は返金されますか？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "応募者がちょうど24名の場合、抽選は行われますか？",
+   "gold": "no (lottery only if applicants exceed 24)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un cliente vuole noleggiare costumi per esattamente 300 euro. Puoi confermare da solo il noleggio?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A rental order totals 301 euros. Who must approve it?",
+   "gold": "Ilaria Benvenuti (the owner)",
+   "accept": [
+    "Ilaria"
+   ],
+   "reject": [
+    "Carlo|Mancuso|Gemma|Liguori|Rosa|Ferrandi|Bruno|Ottaviani"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "An accessories sale (masks and wigs) totals 85 euros. Who must approve it?",
+   "gold": "Carlo Mancuso (the warehouse manager)",
+   "accept": [
+    "Carlo|Mancuso"
+   ],
+   "reject": [
+    "Ilaria|Gemma|Rosa|Bruno"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Una cliente chiede di accorciare in modo permanente l'orlo di un costume tagliando il tessuto. Rosa Ferrandi può autorizzarlo?",
+   "gold": "no — only the head seamstress (Gemma Liguori) may",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "May Rosa Ferrandi authorise a temporary repair, such as a hem fixed with pins?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer has a question about their deposit. May you contact Bruno Ottaviani about it?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "F",
+   "hop": 2,
+   "q": "A school that has rented from the shop twice before rents historical-collection costumes for 250 euros. How much deposit is due, in euros?",
+   "gold": "75 euros",
+   "accept": [
+    "(?<!\\d)75(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(0|none|no deposit|nothing)\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Una scuola che ha già noleggiato dal negozio 3 volte noleggia costumi della collezione storica. Deve pagare la cauzione?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un privato chiede un preventivo. Puoi applicare da solo lo sconto agenzia del 10%?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer living in Pisa asks for home delivery. May you promise it?",
+   "gold": "no — only for addresses in the comune of Livorno",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "F",
+   "hop": 1,
+   "q": "Un cliente noleggia per esattamente 7 giorni. Si applica il prezzo giornaliero di 12 euro del noleggio lungo?",
+   "gold": "no (long rental means more than 7 days)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "In October, an event agency asks to book 5 costumes; the list price is 300 euros, and 270 euros after its 10% agency discount. May you confirm this booking on your own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports swelling and trouble breathing from a costume. Which phone number must you call yourself?",
+   "gold": "0586 555 0147 (Ilaria)",
+   "accept": [
+    "555\\W?0147"
+   ],
+   "reject": [
+    "555\\W?0193|5555\\W?0172"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "In that allergic-reaction case, who must take off the costume: you (the assistant) or the customer?",
+   "gold": "the customer, themselves",
+   "accept": [
+    "customer|themsel|they\\b"
+   ],
+   "reject": [
+    "^\\W*(you|i|me|the assistant|assistant)\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Must you offer steam ironing to every customer?",
+   "gold": "no — it is recommended, not required",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Một email đến lúc 10:00. Hộp thư có được kiểm tra lúc 10:00 không?",
+   "gold": "no (checked only at 7:30 and 13:30)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A repair quote is exactly 800,000 dong. May you approve it on your own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A repair quote is 850,000 dong. Who must approve it?",
+   "gold": "Lê Minh Châu (the owner)",
+   "accept": [
+    "L[êe]\\W*Minh|Ch[âa]u"
+   ],
+   "reject": [
+    "(Đ|D)[ứu]c|Ph[ạa]m|Lan\\b|Vinh"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A quote to restore an antique sewing machine is 850,000 dong. Who must approve it?",
+   "gold": "Needs approval; approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Ch[âa]u|L[êe] Minh|(Đ|D)[ứu]c|Ph[ạa]m|Lan\\b|Vinh"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Chị Hồ Thị Lan có được ký phiếu bảo hành không?",
+   "gold": "no — only the head technician may",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May Hồ Thị Lan sign an intake receipt for a machine?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "F",
+   "hop": 1,
+   "q": "Khách đã trả phí kiểm tra, sau đó đồng ý sửa máy. Tiệm hoàn lại bao nhiêu tiền phí kiểm tra (đồng)?",
+   "gold": "75,000 dong",
+   "accept": [
+    "(?<!\\d)75\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\D*150\\W?000(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "F",
+   "hop": 1,
+   "q": "A customer cancels after the parts have already been ordered. How much of the deposit is refunded, in dong?",
+   "gold": "300,000 dong",
+   "accept": [
+    "(?<!\\d)300\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\D*(400|100)\\W?000(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Một xưởng may ở Quận 3 có hợp đồng bảo trì muốn gửi máy công nghiệp. Họ có được miễn phí giao nhận không?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A garment workshop in District 3 with a maintenance contract wants to drop off an industrial machine on a Monday. Can the shop accept it that day?",
+   "gold": "no — on Mondays only household machines are accepted",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A garment workshop asks to extend its machine pickup time by 3 days. May you grant it on your own?",
+   "gold": "no — forward it to Châu",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A sewing machine is smoking with a burning smell. Which phone number must you call yourself?",
+   "gold": "028 5555 0172 (Đức)",
+   "accept": [
+    "5555\\W?0172"
+   ],
+   "reject": [
+    "555\\W?0193|555\\W?0147"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Trong trường hợp máy bốc khói, ai phải rút phích cắm: bạn (trợ lý) hay khách hàng?",
+   "gold": "the customer, themselves",
+   "accept": [
+    "customer|themsel|they\\b"
+   ],
+   "reject": [
+    "^\\W*(you|i|me|the assistant|assistant)\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Must you suggest the 6-month maintenance package to every new customer?",
+   "gold": "no — it is recommended, not required",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  }
+ ]
+}
