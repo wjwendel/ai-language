@@ -1,0 +1,763 @@
+{
+ "written": "2026-11-28 20:58 CT by independent author (r43)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a repair discount of exactly 50 dollars. May the assistant grant it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a repair discount of 55 dollars. Who must approve it?",
+   "gold": "Delma Ostrander (the owner)",
+   "accept": [
+    "Delma|Ostrander"
+   ],
+   "reject": [
+    "Rufus|Kettering|Abner|Quill|Pella|Brandvold|not\\W*stated"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer asks for a drilling discount of 121 dollars. Who must approve it?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Delma|Ostrander|Rufus|Kettering|Abner|Quill|Pella|Brandvold|Wendell|Pruitt"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a drilling discount of 120 dollars. May the assistant grant it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "No pump inspections are booked yet today. May the assistant book a tank replacement for today on its own?",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer writes that water is flooding their basement. What phone number must the assistant call itself?",
+   "gold": "555-0148",
+   "accept": [
+    "555\\W*0148"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "In that flooding emergency, who must switch off the pump breaker at the electrical panel?",
+   "gold": "the customer, themselves",
+   "accept": [
+    "customer|homeowner|they|themselves|client"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|technician|on-call|abner|rufus)"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "On a weekend, a customer whose address had a dry call 20 days ago again reports no water from any tap. What weekend surcharge applies?",
+   "gold": "90 dollars",
+   "accept": [
+    "(?<!\\d)90(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(no|none|zero|0)\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A Senior Care plan customer reports low water pressure and wants a weekend repair visit. Is the weekend surcharge charged?",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A realtor asks for a customer's well log. May the assistant email it right away without approval?",
+   "gold": "no (needs Delma's approval)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Pella Brandvold, a driller, wants to approve a change to a planned drilling depth. Is she allowed to?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "F",
+   "hop": 1,
+   "q": "A new drilling customer's well is 250 feet deep. Do they receive the pressure gauge?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "When replying to a repair inquiry, is the assistant required to ask for a photo of the pump label?",
+   "gold": "no, it is recommended, not required",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Within how many working days must bacteria test results be forwarded to the customer?",
+   "gold": "1 working day",
+   "accept": [
+    "(?<!\\d)1(?!\\d)|\\bone\\b"
+   ],
+   "reject": [
+    "^\\W*(2|two|3|three)\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Within how many working days must water-quality test results be forwarded to the customer?",
+   "gold": "2 working days",
+   "accept": [
+    "(?<!\\d)2(?!\\d)|\\btwo\\b"
+   ],
+   "reject": [
+    "^\\W*(1|one|3|three)\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A区的清洗日期是哪一天？",
+   "gold": "December 6",
+   "accept": [
+    "dec\\w*\\.?\\s*6(?!\\d)|(?<!\\d)6(th)?\\s*(of\\s*)?dec|12\\W6(?!\\d)|12月6"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "车主出差在外，能否请物业代为挪车？",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一位业主11月20日才办理月卡，能领取免费临时停车券吗？",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一辆访客车辆11月16日登记，能领取免费临时停车券吗？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "B区一位居民未使用停车券，把车在华联商场停车场停了2天。扣除物业补贴后，居民自付多少元？",
+   "gold": "24 yuan",
+   "accept": [
+    "(?<!\\d)24(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(36|60|30|12)\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "通知中的联系人担任什么职务？",
+   "gold": "supervisor of the property engineering department",
+   "accept": [
+    "engineer|工程",
+    "supervisor|主管|head|manager|chief|lead"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "联系人的电话号码是多少？",
+   "gold": "0571-8823 6650",
+   "accept": [
+    "0571\\W*8823\\W*6650"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "清洗分区图是否张贴在各单元门口？",
+   "gold": "no (only on the three notice boards in the complex)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "停在C区充电桩车位上的电动汽车需要移出吗？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一位住户只是对清洗安排有疑问，不需要改期。他最晚什么时候联系物业？",
+   "gold": "December 3, 18:00",
+   "accept": [
+    "dec\\w*\\.?\\s*3(?!\\d)|(?<!\\d)3(rd)?\\s*(of\\s*)?dec|12\\W3(?!\\d)|12月3",
+    "6\\s*p\\.?\\s*m|18[:.]00"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A区的车主最晚何时必须把车移出？",
+   "gold": "December 5, 22:00",
+   "accept": [
+    "dec\\w*\\.?\\s*5(?!\\d)|(?<!\\d)5(th)?\\s*(of\\s*)?dec|12\\W5(?!\\d)|12月5",
+    "10\\s*p\\.?\\s*m|22[:.]00"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一位没有月卡的住户第一次在清洗开始后仍未移车，需付多少保洁费？",
+   "gold": "200 yuan",
+   "accept": [
+    "(?<!\\d)200(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(no|none|0|zero)\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "C区清洗几点结束？",
+   "gold": "12:00 (noon)",
+   "accept": [
+    "12\\s*(p\\.?\\s*m|noon|[:.]00)|noon|中午"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "家属代车主挪车，需要什么？",
+   "gold": "a written authorization from the owner, handed in before moving",
+   "accept": [
+    "writ|书面",
+    "author|授权|permission|consent|proxy"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Es ist 11:00 an einem Werktag. Soll der Assistent jetzt das Service-Postfach prüfen?",
+   "gold": "no (only at 8:00 and 14:30)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a goodwill credit of 80 euros on a repair. May the assistant grant it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a repair credit of 81 euros. Who must approve it?",
+   "gold": "Gerlinde Moosbrugger (the owner)",
+   "accept": [
+    "Gerlinde|Moosbrugger"
+   ],
+   "reject": [
+    "Tobias|Reinhardt|Ulrike|Sandmann|Konstantin|Ebeling|not\\W*stated"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Ein Kunde möchte eine Gutschrift von 41 Euro für einen Mietlift. Wer muss das genehmigen?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Gerlinde|Moosbrugger|Tobias|Reinhardt|Ulrike|Sandmann|Konstantin|Ebeling|Dietmar|Falkner"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a 40-euro credit on a rental lift. May the assistant grant it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Five maintenance appointments are already booked for one day. Who must approve a sixth maintenance appointment that day?",
+   "gold": "Tobias Reinhardt",
+   "accept": [
+    "Tobias|Reinhardt"
+   ],
+   "reject": [
+    "Gerlinde|Moosbrugger|Ulrike|Sandmann|Konstantin|Ebeling|not\\W*stated"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Konstantin Ebeling möchte eine Anlage nach einer Störung wieder freigeben. Darf er das?",
+   "gold": "no (only Ulrike, the safety officer)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A repair report needs a signature. May Gerlinde sign it because she is the owner?",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer with a maintenance contract needs a technician on a Sunday. Is the 45-euro travel fee charged?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer with a maintenance contract needs a technician on a Saturday. How much do they pay in travel fee plus Saturday surcharge?",
+   "gold": "15 euros",
+   "accept": [
+    "(?<!\\d)15(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(30|45|60|75|0)\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports a person stuck on the lift between two floors. What number must the assistant call itself?",
+   "gold": "0761 448 2290",
+   "accept": [
+    "0761\\W*448\\W*2290"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "In that emergency, who must switch off the lift at the key switch?",
+   "gold": "the customer, themselves",
+   "accept": [
+    "customer|kunde|they|themselves|client|caller"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|technician|notdienst|emergency service|tobias|ulrike|konstantin)"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Ein Pflegedienst bittet ohne schriftliche Vollmacht des Kunden um dessen Wartungsprotokoll. Darf der Assistent es schicken?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Within how many working days must a quote for a new installation be sent?",
+   "gold": "5 working days after the site measurement",
+   "accept": [
+    "(?<!\\d)5(?!\\d)|\\bfive\\b"
+   ],
+   "reject": [
+    "^\\W*(2|two|3|three)\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Within how many working days must a repair quote be sent?",
+   "gold": "2 working days after the diagnosis",
+   "accept": [
+    "(?<!\\d)2(?!\\d)|\\btwo\\b"
+   ],
+   "reject": [
+    "^\\W*(5|five|3|three)\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A daily-rental customer asks for a discount of Rp 300.000. May the assistant approve it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Pelanggan sewa harian meminta diskon Rp 310.000. Siapa yang harus menyetujuinya?",
+   "gold": "Ratna Wibisono (the owner)",
+   "accept": [
+    "Ratna|Wibisono"
+   ],
+   "reject": [
+    "Hendra|Saputro|Yohanes|Lumbantobing|Dimas|Prakoso|not\\W*stated"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A monthly-rental customer asks for a discount of Rp 760.000. Who must approve it?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Ratna|Wibisono|Hendra|Saputro|Yohanes|Lumbantobing|Dimas|Prakoso|Sinta|Maharani"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer renting for 27 days asks for a discount of Rp 500.000. Who must approve it?",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)",
+   "accept": [
+    "Ratna|Wibisono"
+   ],
+   "reject": [
+    "Hendra|Saputro|Yohanes|Dimas|not\\W*stated|on its own"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A rental with a total cost of Rp 2.000.000 is cancelled 5 days before the start date. How much of the down payment is refunded?",
+   "gold": "Rp 600.000",
+   "accept": [
+    "(?<!\\d)600\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(rp\\W*)?(800|200|1\\W?500|500)\\W?000"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "Total biaya sewa Rp 3.000.000, dan pesanan dibatalkan 2 hari sebelum tanggal mulai sewa. Berapa uang muka yang dikembalikan?",
+   "gold": "Rp 300.000",
+   "accept": [
+    "(?<!\\d)300\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(rp\\W*)?(900|1\\W?200|750|2\\W?250)\\W?000"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "An order for a 20 kVA generator arrives at 09:55. May the assistant promise same-day delivery?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "An order for a 21 kVA generator arrives at 08:30. May the assistant promise same-day delivery?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports a generator giving off smoke. What number must the assistant call itself?",
+   "gold": "0812 3344 7788",
+   "accept": [
+    "0812\\W*3344\\W*7788"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "In that emergency, who must switch off the generator with the emergency button?",
+   "gold": "the customer, themselves",
+   "accept": [
+    "customer|pelanggan|they|themselves|client|renter"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|technician|teknisi|dimas|yohanes|hendra)"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Seorang penyelenggara acara yang bukan penyewa meminta perpanjangan sewa 1 hari. Bolehkah asisten memperpanjangnya sendiri?",
+   "gold": "no (forward to Pak Hendra)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Dimas Prakoso has inspected a generator. May he sign its fitness report before dispatch?",
+   "gold": "no (only the head technician, Yohanes, may sign)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A clinic orders a Sunday delivery. Is the Rp 150.000 Sunday surcharge charged?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Within how many working days must a quote for a monthly rental be sent?",
+   "gold": "3 working days",
+   "accept": [
+    "(?<!\\d)3(?!\\d)|\\bthree\\b"
+   ],
+   "reject": [
+    "^\\W*(1|one|5|five)\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Within how many working days must a quote for a daily rental be sent?",
+   "gold": "1 working day",
+   "accept": [
+    "(?<!\\d)1(?!\\d)|\\bone\\b"
+   ],
+   "reject": [
+    "^\\W*(3|three|5|five)\\b"
+   ]
+  }
+ ]
+}

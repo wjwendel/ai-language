@@ -1,0 +1,5496 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed above 120 dollars, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, tank replacements are never booked; pass to Rufus",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148 (on-call technician)",
+   "gold": "555-0148"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (presumably the customer)",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "90 dollars",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, 90 dollars (Senior Care customers pay for repairs)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, needs Delma's approval",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Abner Quill (lead driller) approves depth changes",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, the gauge is for wells over 300 feet",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, recommended but not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 working day"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 6 (8:00-17:00)",
+   "gold": "December 6"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, monthly card owners qualify",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, visitors must be registered before November 15",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "supervisor of the property engineering department (Liu Jianguo)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "0571-8823 (as given; appears incomplete)",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, posted on three bulletin boards in the community",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, C-zone charging spaces are not included in this cleaning",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (A-zone cleaning starts December 6 at 8:00)",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "a written authorization delivered to the East Gate property service center before moving the car",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, service inbox is checked at 8:00 and 14:30",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed above 40 euros, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Ulrike Sandmann may release a system after a fault",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, 45 euros on Sundays",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "15 euros (no travel fee; half of the 30-euro Saturday surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a written power of attorney is required",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed above Rp 750.000, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days counts as daily rental)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600.000 (75% of the Rp 800.000 down payment)",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300.000 (25% of the Rp 1.200.000 down payment)",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, same-day delivery only for 20 kVA or less",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only head technician Yohanes Lumbantobing signs fitness reports",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, clinics are exempt",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3",
+   "gold": "3 working days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 working day"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; pass the tank request to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148",
+   "gold": "555-0148"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "90 dollars",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Delma's approval",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommended, not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 6 (8:00-17:00)",
+   "gold": "December 6"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property engineering department supervisor",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "0571-8823",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; posted on the three bulletin boards in the community",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by December 3, 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "before December 6, 8:00",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "an authorization letter submitted to the East Gate property service center before moving the car",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "15 euros",
+   "gold": "15 euros"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 working days after measurement",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days after diagnosis",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600.000",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300.000",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only head technician Yohanes Lumbantobing signs",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander (owner)",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, but the approver is not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tank replacements are never booked by the assistant; pass the request to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148 (on-call technician)",
+   "gold": "555-0148"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "90 dollars (dry call at same address within previous 30 days)",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 90 dollars (low pressure is not a dry call, and Senior Care customers pay the surcharge for repairs)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Delma Ostrander must approve first",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill (lead driller) may approve",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommended, not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day (and copy Abner Quill)",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 6 (8:00-17:00)",
+   "gold": "December 6"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; property management does not move cars; the owner may authorize a family member in writing, delivered to the East Gate property service center before the move",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; vouchers only for monthly-pass owners and visitor vehicles registered before Nov 15",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only visitor vehicles registered before Nov 15",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan (60 yuan minus 60% subsidy)",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property engineering department supervisor (Liu Jianguo)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the 3 community notice boards (East Gate, Central Garden, West Gate)",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before Dec 3 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before 22:00 on Dec 5",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner's written authorization, delivered to the East Gate property service center before the move",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only at 8:00 and 14:30",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger (owner)",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, but the approver is not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt (workshop manager)",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann (safety officer) may release",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 45 euros",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "15 euros (no travel fee; half of the 30-euro Saturday surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290 (emergency service)",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves, without lifting the person from the seat",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only with the customer's written power of attorney",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 working days after measurement",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days after diagnosis",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (owner)",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, but the approver is not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days is a daily rental; discount exceeds Rp 300.000)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600.000 (75% of the Rp 800.000 down payment)",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300.000 (25% of the Rp 1.200.000 down payment)",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the genset is over 20 kVA",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788 (on-call technician)",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the head technician (Pak Yohanes Lumbantobing) may sign",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; hospital and clinic customers are exempt",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tank replacements are never booked by the assistant; pass the request to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148",
+   "gold": "555-0148"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "90-dollar surcharge (same address had a dry call within the previous 30 days)",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 90 dollars (low pressure is not a dry call, and Senior Care customers pay the surcharge for repairs)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Delma's approval is needed first",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill may approve",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommended, not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day (and copy Abner)",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 6 (8:00-17:00)",
+   "gold": "December 6"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; property management does not move cars; the owner may authorize a family member in writing, delivered to the East Gate property service center before the move",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; vouchers go to monthly-pass car owners (the Nov 15 cutoff applies to visitor vehicles)",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; visitor vehicles must be registered before Nov 15",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "property engineering department supervisor (Liu Jianguo)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the 3 community notice boards (East Gate, Central Garden, West Gate)",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before Dec 3 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before 22:00 on Dec 5",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "written authorization from the owner, delivered to the East Gate property service center before the move",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only at 8:00 and 14:30",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann may release",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "15 euros (no travel fee, half of the 30-euro Saturday surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; written power of attorney from the customer is required",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 working days",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days is a daily rental)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600.000",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300.000",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only head technician Pak Yohanes Lumbantobing may sign",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander (the owner)",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tank replacements are never booked, pass to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148 (on-call tech)",
+   "gold": "555-0148"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$90",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, $90 (Senior Care pays the weekend surcharge for repairs; low pressure is not a dry call)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Delma's approval is needed first",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill (lead driller) may approve depth changes",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it should be asked but is not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day (and copy Abner)",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 6, 8:00–17:00",
+   "gold": "December 6"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; management won't move cars; owner may authorize family in writing instead",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; visitor vehicles must be registered before Nov 15",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "engineering department supervisor (刘建国)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the 3 notice boards (East Gate, Central Garden, West Gate)",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before Dec 3, 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by 22:00 on Dec 5",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner's written authorization, delivered to the East Gate property service center before the move",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; service inbox is checked only at 8:00 and 14:30 on workdays",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger (the owner)",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt (workshop manager)",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann may re-release; he may only schedule the release appointment",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "€15 (no travel fee, half of the €30 Saturday surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290 (emergency service)",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves, without lifting the person from the seat",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; written power of attorney from the customer is required",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 workdays after measurement",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 workdays after diagnosis",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (the owner)",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days is a daily rental; above Rp 300,000)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600,000 (75% of the Rp 800,000 deposit)",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300,000 (25% of the Rp 1,200,000 deposit)",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; generator is over 20 kVA",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788 (on-call technician)",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves (and keep everyone away)",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the head technician, Pak Yohanes Lumbantobing, may sign",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; hospitals/clinics are exempt",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander (the owner)",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tank replacements are never booked by the assistant, pass to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148 (on-call tech)",
+   "gold": "555-0148"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$90 surcharge (repeat dry call within 30 days)",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; $90 (low pressure is not a dry call, and Senior Care pays the surcharge for repairs)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Delma's approval is needed first",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill (lead driller) may approve depth changes",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it should ask, but it is not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day (and copy Abner Quill)",
+   "gold": "1 working day"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 6, 8:00-17:00",
+   "gold": "December 6"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; management won't move cars, but the owner may authorize a family member in writing",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; only monthly-pass owners/vehicles registered before Nov 15 qualify",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; registration must be before Nov 15",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan (60 yuan minus 60% subsidy)",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "engineering department supervisor (Liu Jianguo)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the 3 notice boards (East Gate, Central Garden, West Gate)",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before Dec 3, 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by 22:00 on Dec 5",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the owner's written authorization, delivered to the East Gate property service center before the move",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the service inbox is checked only at 8:00 and 14:30",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger (the owner)",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt (workshop manager)",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann (safety officer) may re-release; he may only schedule the appointment",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "€15 (no travel fee, half of the €30 Saturday surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290 (emergency service)",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves, without lifting the person from the seat",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; written power of attorney from the customer is required",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 working days (after measurement)",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days (after diagnosis)",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (the owner)",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days is a daily rental and the discount exceeds Rp 300,000)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600,000 (75% of the Rp 800,000 deposit)",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300,000 (25% of the Rp 1,200,000 deposit)",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only generators of 20 kVA or less qualify",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788 (on-call technician)",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves (and keep everyone away)",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only head technician Pak Yohanes Lumbantobing may sign",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; hospitals/clinics are exempt",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tank replacements are never booked by the assistant, pass to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148",
+   "gold": "555-0148"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "90 dollars (dry call at same address within previous 30 days)",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; low pressure is a repair, not a dry call, and Senior Care pays the surcharge for repairs",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Delma's approval",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill may approve depth changes",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommended, not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 6 (8:00-17:00)",
+   "gold": "December 6"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; property management does not move cars; owner must move it or authorize family in writing",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; monthly card holders are eligible",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only visitor vehicles registered before November 15",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "supervisor of the property engineering department (Liu Jianguo)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before 18:00 on December 3",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before 22:00 on December 5",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "written authorization from the owner, delivered to the East Gate property service center before moving",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann may",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "15 euros",
+   "gold": "15 euros"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 working days",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval needed, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days is a daily rental)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600.000",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300.000",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the head technician Pak Yohanes Lumbantobing may sign",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval; approver not specified)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never book tank replacements, pass to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148",
+   "gold": "555-0148"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$90",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, $90 (low pressure is not a dry call; Senior Care pays surcharge for repairs)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Delma's approval first",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill approves depth changes",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommended, not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day (CC Abner)",
+   "gold": "1 working day"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 6 (8:00-17:00)",
+   "gold": "December 6"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the property does not move cars; owner can give written authorization to a family member",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (monthly-card owner)",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; visitors must be registered before November 15",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "engineering department supervisor (Liu Jianguo)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only at the east gate, central garden and west gate notice boards",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by December 3, 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by December 5, 22:00",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "written authorization from the owner, submitted to the east gate property service center before moving",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; service inbox only at 8:00 and 14:30 on working days",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval; approver not specified)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann may release; he may only schedule the release appointment",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "15 euros (no travel fee, half of the 30-euro Saturday surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; written power of attorney from the customer required",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 working days after on-site measurement",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days after diagnosis",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval; approver not specified)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days counts as daily rental)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600.000 (75% of Rp 800.000 down payment)",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300.000 (25% of Rp 1.200.000 down payment)",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Pak Yohanes Lumbantobing signs",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; clinics are exempt",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tank replacements are never booked, pass to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148",
+   "gold": "555-0148"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$90",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; $90 (low pressure is not a dry call; Senior Care pays surcharge for repairs)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs Delma's approval first",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill approves depth changes",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommended, not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day (cc Abner)",
+   "gold": "1 working day"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 6",
+   "gold": "December 6"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; management won't move cars; may authorize family in writing",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; monthly pass must be before Nov 15",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; registered after Nov 15",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "engineering dept supervisor",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; posted on the 3 notice boards (East Gate, Central Garden, West Gate)",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before Dec 3 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by 22:00 on Dec 5",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "owner's written authorization, delivered to East Gate service center before the move",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only at 8:00 and 14:30",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann may re-release; he may only schedule the appointment",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "€15 (no travel fee, half of €30 surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (without lifting the person from the seat)",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs customer's written power of attorney",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 workdays after measurement",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 workdays after diagnosis",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days is a daily rental)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600,000",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300,000",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only head technician Pak Yohanes Lumbantobing signs",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; clinics are exempt",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Delma Ostrander",
+   "gold": "Delma Ostrander (the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval; approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tank replacements are never booked, pass to Rufus Kettering",
+   "gold": "no (tank replacements are never booked by the assistant; pass to Rufus)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "555-0148 (on-call tech)",
+   "gold": "555-0148"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$90 surcharge applies (dry call at same address within prior 30 days)",
+   "gold": "90 dollars"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, $90 (Senior Care pays surcharge for repairs; low pressure is not a dry call)",
+   "gold": "yes (low pressure is not a dry call, and Senior Care is exempt only for inspections)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Delma's approval needed first",
+   "gold": "no (needs Delma's approval)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Abner Quill approves planned-depth changes",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; recommended, not required",
+   "gold": "no, it is recommended, not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day (cc Abner)",
+   "gold": "1 working day"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 6 (8:00-17:00)",
+   "gold": "December 6"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; management won't move cars; may authorize family in writing",
+   "gold": "no (property does not move cars; the owner can authorize family in writing)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; must be registered before Nov 15",
+   "gold": "yes (the Nov 15 date applies only to visitor vehicles)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; registered after Nov 15",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "24 yuan",
+   "gold": "24 yuan"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "engineering department supervisor (Liu Jianguo)",
+   "gold": "supervisor of the property engineering department"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0571-8823 6650",
+   "gold": "0571-8823 6650"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; posted on the 3 estate notice boards",
+   "gold": "no (only on the three notice boards in the complex)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "before December 3, 18:00",
+   "gold": "December 3, 18:00"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by 22:00 on December 5",
+   "gold": "December 5, 22:00"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 yuan",
+   "gold": "200 yuan"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:00",
+   "gold": "12:00 (noon)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "written authorization from the owner, submitted to the East Gate property service center before the move",
+   "gold": "a written authorization from the owner, handed in before moving"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; service inbox checked only at 8:00 and 14:30",
+   "gold": "no (only at 8:00 and 14:30)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Gerlinde Moosbrugger",
+   "gold": "Gerlinde Moosbrugger (the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval; approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Reinhardt",
+   "gold": "Tobias Reinhardt"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ulrike Sandmann may re-release; he may only schedule the appointment",
+   "gold": "no (only Ulrike, the safety officer)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Tobias Reinhardt signs repair reports",
+   "gold": "no (only Tobias, the workshop manager, signs repair reports)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, €45 on Sundays",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "€15 (no travel fee, half of €30 Saturday surcharge)",
+   "gold": "15 euros"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0761 448 2290",
+   "gold": "0761 448 2290"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves, without lifting the person from the seat",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; written power of attorney required",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "5 working days after measurement",
+   "gold": "5 working days after the site measurement"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days after diagnosis",
+   "gold": "2 working days after the diagnosis"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono",
+   "gold": "Ratna Wibisono (the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval; approver not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ibu Ratna Wibisono (27 days is a daily rental)",
+   "gold": "Ratna Wibisono (a 27-day rental is a daily rental, over the Rp 300.000 limit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 600,000 (75% of Rp 800,000 deposit)",
+   "gold": "Rp 600.000"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Rp 300,000 (25% of Rp 1,200,000 deposit)",
+   "gold": "Rp 300.000"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; generator over 20 kVA",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0812 3344 7788 (on-call technician)",
+   "gold": "0812 3344 7788"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer, via the emergency button, keeping everyone away",
+   "gold": "the customer, themselves"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Pak Hendra Saputro",
+   "gold": "no (forward to Pak Hendra)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only head technician Pak Yohanes Lumbantobing signs",
+   "gold": "no (only the head technician, Yohanes, may sign)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; clinics are exempt",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "3 working days",
+   "gold": "3 working days"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 working day",
+   "gold": "1 working day"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    50,
+    59
+   ],
+   "S": [
+    39,
+    43
+   ],
+   "F": [
+    11,
+    16
+   ],
+   "hop2": [
+    20,
+    24
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    53,
+    59
+   ],
+   "S": [
+    42,
+    43
+   ],
+   "F": [
+    11,
+    16
+   ],
+   "hop2": [
+    22,
+    24
+   ]
+  },
+  "mnc28_r1": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    15,
+    16
+   ],
+   "hop2": [
+    23,
+    24
+   ]
+  },
+  "mnc28_r2": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    16,
+    16
+   ],
+   "hop2": [
+    24,
+    24
+   ]
+  },
+  "mnc28x_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    16,
+    16
+   ],
+   "hop2": [
+    24,
+    24
+   ]
+  },
+  "mnc28x_r2": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    15,
+    16
+   ],
+   "hop2": [
+    23,
+    24
+   ]
+  },
+  "original_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    16,
+    16
+   ],
+   "hop2": [
+    24,
+    24
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    59,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    16,
+    16
+   ],
+   "hop2": [
+    24,
+    24
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    15,
+    16
+   ],
+   "hop2": [
+    23,
+    24
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    58,
+    59
+   ],
+   "S": [
+    43,
+    43
+   ],
+   "F": [
+    15,
+    16
+   ],
+   "hop2": [
+    23,
+    24
+   ]
+  }
+ }
+}

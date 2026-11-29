@@ -7,7 +7,13 @@ Break a message into its atoms. Send only the smallest form that still holds eve
 
 AIL (the rest of this repo) is written so people can read it. MNC drops that constraint. Every choice is driven by token cost, because fewer tokens mean less compute, lower latency and less energy. MNC stays auditable in a different way: any AI given the key can decode the payload to plain language, in whatever language you ask for.
 
-## Latest round: round 42, fully blind (2026-11-28)
+## Latest round: round 43, fully blind (2026-11-28)
+- **Setup:** an independent helper wrote four new passages (English, Chinese, German, Indonesian; three are instructions to an assistant, one is an everyday notice) and 59 harder questions, sealed until both encodings were hashed.
+- **Result:** the main form (MNC28, unchanged since round 31) was 22.5% smaller on o200k (32.8% on cl100k) and scored 58/59 and 59/59, answering every safety question correctly. The experimental form tried a new method (start from a terse-English shortening and add only the safety edits): 34.3% / 43.2% smaller, 59/59 and 58/59, every safety question correct. That's the closest it has come to terse plain English (36.8% / 45.4%, 58/59 in both runs), but terse still saves more, so it is not adopted. LLMLingua-2 scored 89.8% / 84.7% at 34.3% / 48.9% smaller (o200k), with safety misses.
+- **Safety check:** two blind decodes of MNC28 back to prose kept all 222 judged facts (5 consecutive passes on our project-internal bar). The experimental form's decodes also kept all 222.
+- **Limits:** one reader family, 1-2 runs; the only question that separated the faithful texts was one scope question. The small local model's runs for round 42 were incomplete and are not reported; this round's and the older frozen benchmark are pending. Full numbers: round43/SCORES.md and LEADERBOARD.md.
+
+## Round 42, fully blind (2026-11-28)
 - **Setup:** an independent helper wrote four new passages (English, Korean, Portuguese, Turkish; three are instructions to an assistant, one is an everyday notice) and 60 questions, sealed until both encodings were hashed.
 - **Result:** the main form (MNC28, unchanged since round 31) was 32.9% smaller on o200k (46.2% on cl100k) and scored 60/60 in both runs. The experimental form (MNC28x-R42) fixed round 41's scope and prohibition errors and also scored 60/60 twice, but came out slightly larger than the main form (31.1% / 44.6% smaller), so it is not adopted. Terse plain English was smaller (45.7% / 56.0%) and also scored 60/60 twice, so it still wins on savings. A "summarize this" prompt scored 60/60 at 34.8% / 37.9%; LLMLingua-2 scored 85.0% / 80.0% at 34.1% / 49.0% smaller (o200k), with safety misses.
 - **Safety check:** two blind decodes of MNC28 back to prose kept all 181 judged facts, so MNC28 passes again (4 consecutive passes on our project-internal bar).

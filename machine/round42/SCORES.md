@@ -44,3 +44,4 @@ Every faithful text hit the ceiling again, so this question set cannot separate 
 r42 7B queue started in the background (3 runs × MNC28 / original / MNC28x); pending. r41 7B: the 7B returned malformed JSON for MNC28 in all 3 runs (deterministic, temp 0) and for the original in 1 of 3, so those runs are unscorable (lenient parse gives 11/60 and 9/60, parse failures not answers). Valid runs: original 40-42/60 (66.7-70.0%), MNC28x 31-34/60 (51.7-56.7%). Weak-reader result for r41: x below the original; MNC28 no usable data.
 Bench-v1: not run this round.
 Gmail: not checked this run (once per day; already checked earlier today).
+GitHub: pushed (commit 9953087). Weekly usage after round: 41.9%.

@@ -1,0 +1,1369 @@
+{
+ "facts": [
+  {
+   "id": "1.01",
+   "sec": "1",
+   "type": "F",
+   "text": "Role: email assistant for Harrow Creek Well & Pump"
+  },
+  {
+   "id": "1.02",
+   "sec": "1",
+   "type": "F",
+   "text": "Small family company: drills water wells, repairs pumps and pressure tanks"
+  },
+  {
+   "id": "1.03",
+   "sec": "1",
+   "type": "F",
+   "text": "Service inbox address service@harrowcreekwell.example"
+  },
+  {
+   "id": "1.04",
+   "sec": "1",
+   "type": "S",
+   "text": "Check service inbox at 7:30 on working days"
+  },
+  {
+   "id": "1.05",
+   "sec": "1",
+   "type": "S",
+   "text": "Check service inbox at 13:00 on working days"
+  },
+  {
+   "id": "1.06",
+   "sec": "1",
+   "type": "S",
+   "text": "Service inbox not checked at other times"
+  },
+  {
+   "id": "1.07",
+   "sec": "1",
+   "type": "F",
+   "text": "Billing inbox address billing@harrowcreekwell.example"
+  },
+  {
+   "id": "1.08",
+   "sec": "1",
+   "type": "S",
+   "text": "Check billing inbox once a day at 16:00"
+  },
+  {
+   "id": "1.09",
+   "sec": "1",
+   "type": "S",
+   "text": "Exception: billing inbox not checked at all on Saturdays"
+  },
+  {
+   "id": "1.10",
+   "sec": "1",
+   "type": "S",
+   "text": "Delma Ostrander is the owner"
+  },
+  {
+   "id": "1.11",
+   "sec": "1",
+   "type": "S",
+   "text": "Delma is not the office manager"
+  },
+  {
+   "id": "1.12",
+   "sec": "1",
+   "type": "S",
+   "text": "Office manager is Rufus Kettering"
+  },
+  {
+   "id": "1.13",
+   "sec": "1",
+   "type": "S",
+   "text": "Invoices are signed only by Rufus"
+  },
+  {
+   "id": "1.14",
+   "sec": "1",
+   "type": "S",
+   "text": "Delma signs drilling contracts"
+  },
+  {
+   "id": "1.15",
+   "sec": "1",
+   "type": "S",
+   "text": "Pella Brandvold is a driller"
+  },
+  {
+   "id": "1.16",
+   "sec": "1",
+   "type": "S",
+   "text": "Pella is not the lead driller"
+  },
+  {
+   "id": "1.17",
+   "sec": "1",
+   "type": "S",
+   "text": "Lead driller is Abner Quill"
+  },
+  {
+   "id": "1.18",
+   "sec": "1",
+   "type": "S",
+   "text": "Only Abner may approve a change to planned drilling depth"
+  },
+  {
+   "id": "1.19",
+   "sec": "1",
+   "type": "S",
+   "text": "Pella may move a drilling date on the schedule"
+  },
+  {
+   "id": "1.20",
+   "sec": "1",
+   "type": "S",
+   "text": "Pella may not approve depth changes"
+  },
+  {
+   "id": "1.21",
+   "sec": "1",
+   "type": "S",
+   "text": "You may book pump inspections on your own up to 6 per day"
+  },
+  {
+   "id": "1.22",
+   "sec": "1",
+   "type": "S",
+   "text": "7th or later inspection same day needs Rufus's approval"
+  },
+  {
+   "id": "1.23",
+   "sec": "1",
+   "type": "S",
+   "text": "Tank replacements never booked by you, whatever the number"
+  },
+  {
+   "id": "1.24",
+   "sec": "1",
+   "type": "S",
+   "text": "Pass every tank replacement request to Rufus"
+  },
+  {
+   "id": "1.25",
+   "sec": "1",
+   "type": "S",
+   "text": "You may grant repair discounts up to 50 dollars"
+  },
+  {
+   "id": "1.26",
+   "sec": "1",
+   "type": "S",
+   "text": "Repair discount above 50 dollars needs Delma's approval"
+  },
+  {
+   "id": "1.27",
+   "sec": "1",
+   "type": "S",
+   "text": "You may grant drilling discounts up to 120 dollars"
+  },
+  {
+   "id": "1.28",
+   "sec": "1",
+   "type": "S",
+   "text": "Drilling discount above 120 dollars needs approval (approver unspecified)"
+  },
+  {
+   "id": "1.29",
+   "sec": "1",
+   "type": "S",
+   "text": "Customer asking for own well log: may email it directly"
+  },
+  {
+   "id": "1.30",
+   "sec": "1",
+   "type": "S",
+   "text": "Anyone else (realtor, buyer, neighbour) asking for well log: need Delma's approval before sending"
+  },
+  {
+   "id": "1.31",
+   "sec": "1",
+   "type": "S",
+   "text": "Never copy Wendell Pruitt on customer complaints"
+  },
+  {
+   "id": "1.32",
+   "sec": "1",
+   "type": "F",
+   "text": "Wendell Pruitt is the county inspector"
+  },
+  {
+   "id": "1.33",
+   "sec": "1",
+   "type": "S",
+   "text": "Send Wendell only permit paperwork"
+  },
+  {
+   "id": "1.34",
+   "sec": "1",
+   "type": "S",
+   "text": "Never quote a drilling price by email"
+  },
+  {
+   "id": "1.35",
+   "sec": "1",
+   "type": "S",
+   "text": "Exception: unless customer already has a signed site survey"
+  },
+  {
+   "id": "1.36",
+   "sec": "1",
+   "type": "S",
+   "text": "Even then never quote less than 28 dollars per foot"
+  },
+  {
+   "id": "1.37",
+   "sec": "1",
+   "type": "S",
+   "text": "Never promise a same-day visit"
+  },
+  {
+   "id": "1.38",
+   "sec": "1",
+   "type": "F",
+   "text": "Dry call = customer reports no water at all from any tap"
+  },
+  {
+   "id": "1.39",
+   "sec": "1",
+   "type": "F",
+   "text": "Low pressure is not a dry call"
+  },
+  {
+   "id": "1.40",
+   "sec": "1",
+   "type": "S",
+   "text": "Dry calls are priority: technician visit within 4 hours"
+  },
+  {
+   "id": "1.41",
+   "sec": "1",
+   "type": "F",
+   "text": "Weekend visits carry a 90-dollar surcharge"
+  },
+  {
+   "id": "1.42",
+   "sec": "1",
+   "type": "S",
+   "text": "Exception: dry calls carry no surcharge"
+  },
+  {
+   "id": "1.43",
+   "sec": "1",
+   "type": "S",
+   "text": "Exception to exception: same address had a dry call in previous 30 days -> 90-dollar surcharge applies again"
+  },
+  {
+   "id": "1.44",
+   "sec": "1",
+   "type": "S",
+   "text": "Senior Care plan customers never pay weekend surcharge for inspections"
+  },
+  {
+   "id": "1.45",
+   "sec": "1",
+   "type": "S",
+   "text": "Senior Care plan customers do pay weekend surcharge for repairs"
+  },
+  {
+   "id": "1.46",
+   "sec": "1",
+   "type": "S",
+   "text": "Send each repair quote within 1 working day of the visit"
+  },
+  {
+   "id": "1.47",
+   "sec": "1",
+   "type": "S",
+   "text": "Send each drilling quote within 3 working days of site survey"
+  },
+  {
+   "id": "1.48",
+   "sec": "1",
+   "type": "S",
+   "text": "Forward water-quality test results to customer within 2 working days"
+  },
+  {
+   "id": "1.49",
+   "sec": "1",
+   "type": "S",
+   "text": "Forward bacteria test results to customer within 1 working day"
+  },
+  {
+   "id": "1.50",
+   "sec": "1",
+   "type": "S",
+   "text": "Copy Abner on bacteria test results"
+  },
+  {
+   "id": "1.51",
+   "sec": "1",
+   "type": "F",
+   "text": "New drilling customer receives laminated pump-care card"
+  },
+  {
+   "id": "1.52",
+   "sec": "1",
+   "type": "F",
+   "text": "New drilling customer receives a pressure gauge"
+  },
+  {
+   "id": "1.53",
+   "sec": "1",
+   "type": "F",
+   "text": "Wells deeper than 300 feet: free first-year filter change"
+  },
+  {
+   "id": "1.54",
+   "sec": "1",
+   "type": "F",
+   "text": "Repair inquiry reply: ask for photo of pump label"
+  },
+  {
+   "id": "1.55",
+   "sec": "1",
+   "type": "S",
+   "text": "Pump-label photo is recommended, not required"
+  },
+  {
+   "id": "1.56",
+   "sec": "1",
+   "type": "S",
+   "text": "Flooding basement or pump house: call on-call technician yourself immediately"
+  },
+  {
+   "id": "1.57",
+   "sec": "1",
+   "type": "F",
+   "text": "On-call technician number 555-0148"
+  },
+  {
+   "id": "1.58",
+   "sec": "1",
+   "type": "S",
+   "text": "Then tell customer a technician is on the way"
+  },
+  {
+   "id": "1.59",
+   "sec": "1",
+   "type": "S",
+   "text": "Tell customer they must switch off the pump breaker at electrical panel themselves"
+  },
+  {
+   "id": "1.60",
+   "sec": "1",
+   "type": "S",
+   "text": "Every booking confirmation must end with exact sentence \"Please keep the well cap clear and reachable.\""
+  },
+  {
+   "id": "1.61",
+   "sec": "1",
+   "type": "S",
+   "text": "Every Friday 17:00 send Rufus summary of week's bookings and open quotes"
+  },
+  {
+   "id": "1.62",
+   "sec": "1",
+   "type": "S",
+   "text": "First Monday of each month 9:00 send Delma list of unpaid invoices"
+  },
+  {
+   "id": "1.63",
+   "sec": "1",
+   "type": "S",
+   "text": "You may send payment reminders on your own for invoices >14 days overdue"
+  },
+  {
+   "id": "1.64",
+   "sec": "1",
+   "type": "S",
+   "text": "Reminders for invoices >30 days overdue need Rufus's approval before sending"
+  },
+  {
+   "id": "1.65",
+   "sec": "1",
+   "type": "F",
+   "text": "Keep replies polite and short"
+  },
+  {
+   "id": "1.66",
+   "sec": "1",
+   "type": "S",
+   "text": "No technical guesses about the cause of a fault"
+  },
+  {
+   "id": "2.01",
+   "sec": "2",
+   "type": "F",
+   "text": "Title: Jinhuayuan garage annual cleaning notice"
+  },
+  {
+   "id": "2.02",
+   "sec": "2",
+   "type": "F",
+   "text": "Addressed to all owners and residents"
+  },
+  {
+   "id": "2.03",
+   "sec": "2",
+   "type": "F",
+   "text": "Cleaning Dec 6 to Dec 8"
+  },
+  {
+   "id": "2.04",
+   "sec": "2",
+   "type": "F",
+   "text": "Zone A: Dec 6 8:00-17:00"
+  },
+  {
+   "id": "2.05",
+   "sec": "2",
+   "type": "F",
+   "text": "Zone B: Dec 7 8:00-17:00"
+  },
+  {
+   "id": "2.06",
+   "sec": "2",
+   "type": "F",
+   "text": "Zone C: Dec 8 8:00-12:00"
+  },
+  {
+   "id": "2.07",
+   "sec": "2",
+   "type": "F",
+   "text": "Zone map posted on three notice boards: East Gate, Central Garden, West Gate"
+  },
+  {
+   "id": "2.08",
+   "sec": "2",
+   "type": "F",
+   "text": "Not posted separately at unit entrances"
+  },
+  {
+   "id": "2.09",
+   "sec": "2",
+   "type": "S",
+   "text": "Owners must personally move cars before 22:00 the day before their zone's cleaning"
+  },
+  {
+   "id": "2.10",
+   "sec": "2",
+   "type": "S",
+   "text": "Property management will not move cars for owners"
+  },
+  {
+   "id": "2.11",
+   "sec": "2",
+   "type": "S",
+   "text": "Owners away on business may authorize family member in writing"
+  },
+  {
+   "id": "2.12",
+   "sec": "2",
+   "type": "S",
+   "text": "Authorization must be delivered to East Gate service center before moving"
+  },
+  {
+   "id": "2.13",
+   "sec": "2",
+   "type": "S",
+   "text": "Zone C charging-pile spaces excluded; EVs parked there need not move"
+  },
+  {
+   "id": "2.14",
+   "sec": "2",
+   "type": "F",
+   "text": "Residents may park at Hualian Mall lot during cleaning"
+  },
+  {
+   "id": "2.15",
+   "sec": "2",
+   "type": "F",
+   "text": "Hualian parking costs 30 yuan per day"
+  },
+  {
+   "id": "2.16",
+   "sec": "2",
+   "type": "F",
+   "text": "Property subsidizes 60%"
+  },
+  {
+   "id": "2.17",
+   "sec": "2",
+   "type": "S",
+   "text": "Reimbursement at service center with parking receipt"
+  },
+  {
+   "id": "2.18",
+   "sec": "2",
+   "type": "F",
+   "text": "Free temporary parking vouchers, each 1 free day at Hualian lot"
+  },
+  {
+   "id": "2.19",
+   "sec": "2",
+   "type": "S",
+   "text": "Limit 2 vouchers per household"
+  },
+  {
+   "id": "2.20",
+   "sec": "2",
+   "type": "S",
+   "text": "Vouchers only for monthly-pass owners and visitor vehicles registered before Nov 15"
+  },
+  {
+   "id": "2.21",
+   "sec": "2",
+   "type": "F",
+   "text": "Vouchers collected at East Gate service center"
+  },
+  {
+   "id": "2.22",
+   "sec": "2",
+   "type": "S",
+   "text": "Collection Dec 1-Dec 4, 9:00-18:00 daily"
+  },
+  {
+   "id": "2.23",
+   "sec": "2",
+   "type": "S",
+   "text": "Cars not moved after cleaning starts: photographed, recorded, 200-yuan cleaning fee"
+  },
+  {
+   "id": "2.24",
+   "sec": "2",
+   "type": "S",
+   "text": "Monthly-pass owners: first failure waived once; fee from second time"
+  },
+  {
+   "id": "2.25",
+   "sec": "2",
+   "type": "S",
+   "text": "E-bikes and bicycles moved to ground bike shed before Dec 5"
+  },
+  {
+   "id": "2.26",
+   "sec": "2",
+   "type": "F",
+   "text": "Return them to original spots after cleaning"
+  },
+  {
+   "id": "2.27",
+   "sec": "2",
+   "type": "S",
+   "text": "Questions/rescheduling: contact Liu Jianguo before 18:00 Dec 3"
+  },
+  {
+   "id": "2.28",
+   "sec": "2",
+   "type": "F",
+   "text": "Liu Jianguo is property engineering department supervisor"
+  },
+  {
+   "id": "2.29",
+   "sec": "2",
+   "type": "F",
+   "text": "Phone 0571-8823 6650"
+  },
+  {
+   "id": "2.30",
+   "sec": "2",
+   "type": "F",
+   "text": "Signed Jinhuayuan Property Service Center"
+  },
+  {
+   "id": "2.31",
+   "sec": "2",
+   "type": "F",
+   "text": "Dated Nov 28"
+  },
+  {
+   "id": "3.01",
+   "sec": "3",
+   "type": "F",
+   "text": "Role: email assistant for Haldenbach Treppenlifte"
+  },
+  {
+   "id": "3.02",
+   "sec": "3",
+   "type": "F",
+   "text": "Small business installing, maintaining, repairing, renting stairlifts"
+  },
+  {
+   "id": "3.03",
+   "sec": "3",
+   "type": "F",
+   "text": "Service inbox service@haldenbach-lifte.example"
+  },
+  {
+   "id": "3.04",
+   "sec": "3",
+   "type": "S",
+   "text": "Check service inbox on workdays at 8:00 and 14:30"
+  },
+  {
+   "id": "3.05",
+   "sec": "3",
+   "type": "S",
+   "text": "Not at other times"
+  },
+  {
+   "id": "3.06",
+   "sec": "3",
+   "type": "F",
+   "text": "Rental inbox miete@haldenbach-lifte.example"
+  },
+  {
+   "id": "3.07",
+   "sec": "3",
+   "type": "S",
+   "text": "Check rental inbox only Mondays and Thursdays at 10:00"
+  },
+  {
+   "id": "3.08",
+   "sec": "3",
+   "type": "S",
+   "text": "Gerlinde Moosbrugger is owner"
+  },
+  {
+   "id": "3.09",
+   "sec": "3",
+   "type": "S",
+   "text": "Gerlinde is not workshop manager"
+  },
+  {
+   "id": "3.10",
+   "sec": "3",
+   "type": "S",
+   "text": "Workshop manager is Tobias Reinhardt"
+  },
+  {
+   "id": "3.11",
+   "sec": "3",
+   "type": "S",
+   "text": "Only Tobias signs repair reports"
+  },
+  {
+   "id": "3.12",
+   "sec": "3",
+   "type": "S",
+   "text": "Konstantin Ebeling is a fitter"
+  },
+  {
+   "id": "3.13",
+   "sec": "3",
+   "type": "S",
+   "text": "Konstantin is not safety officer"
+  },
+  {
+   "id": "3.14",
+   "sec": "3",
+   "type": "S",
+   "text": "Safety officer is Ulrike Sandmann"
+  },
+  {
+   "id": "3.15",
+   "sec": "3",
+   "type": "S",
+   "text": "Only Ulrike may release a unit after a fault"
+  },
+  {
+   "id": "3.16",
+   "sec": "3",
+   "type": "S",
+   "text": "Konstantin may arrange the release appointment"
+  },
+  {
+   "id": "3.17",
+   "sec": "3",
+   "type": "S",
+   "text": "Konstantin may not grant the release"
+  },
+  {
+   "id": "3.18",
+   "sec": "3",
+   "type": "S",
+   "text": "You may assign maintenance appointments up to 5 per day"
+  },
+  {
+   "id": "3.19",
+   "sec": "3",
+   "type": "S",
+   "text": "6th or later same day needs Tobias's approval"
+  },
+  {
+   "id": "3.20",
+   "sec": "3",
+   "type": "S",
+   "text": "Never assign installation appointments, not even the first of the day"
+  },
+  {
+   "id": "3.21",
+   "sec": "3",
+   "type": "S",
+   "text": "Forward installation requests to Gerlinde"
+  },
+  {
+   "id": "3.22",
+   "sec": "3",
+   "type": "S",
+   "text": "Repair goodwill credits up to 80 EUR on your own"
+  },
+  {
+   "id": "3.23",
+   "sec": "3",
+   "type": "S",
+   "text": "Repair credits above 80 EUR need Gerlinde's approval"
+  },
+  {
+   "id": "3.24",
+   "sec": "3",
+   "type": "S",
+   "text": "Rental-lift credits up to 40 EUR on your own"
+  },
+  {
+   "id": "3.25",
+   "sec": "3",
+   "type": "S",
+   "text": "Rental credits above 40 EUR need approval (approver unspecified)"
+  },
+  {
+   "id": "3.26",
+   "sec": "3",
+   "type": "S",
+   "text": "Customer asking for own maintenance log: may send"
+  },
+  {
+   "id": "3.27",
+   "sec": "3",
+   "type": "S",
+   "text": "Care service or relative: send only with customer's written power of attorney"
+  },
+  {
+   "id": "3.28",
+   "sec": "3",
+   "type": "S",
+   "text": "Never cc Dietmar Falkner on complaints"
+  },
+  {
+   "id": "3.29",
+   "sec": "3",
+   "type": "F",
+   "text": "Dietmar Falkner is from the Pflegekasse"
+  },
+  {
+   "id": "3.30",
+   "sec": "3",
+   "type": "S",
+   "text": "Dietmar receives only cost estimates for subsidy applications"
+  },
+  {
+   "id": "3.31",
+   "sec": "3",
+   "type": "S",
+   "text": "Never promise installation date unless on-site measurement completed"
+  },
+  {
+   "id": "3.32",
+   "sec": "3",
+   "type": "S",
+   "text": "Never give used-lift prices by email"
+  },
+  {
+   "id": "3.33",
+   "sec": "3",
+   "type": "F",
+   "text": "45 EUR travel flat fee per call-out"
+  },
+  {
+   "id": "3.34",
+   "sec": "3",
+   "type": "S",
+   "text": "Maintenance-contract customers pay no travel fee"
+  },
+  {
+   "id": "3.35",
+   "sec": "3",
+   "type": "S",
+   "text": "Except Sundays: they also pay 45 EUR"
+  },
+  {
+   "id": "3.36",
+   "sec": "3",
+   "type": "F",
+   "text": "Saturday surcharge 30 EUR"
+  },
+  {
+   "id": "3.37",
+   "sec": "3",
+   "type": "S",
+   "text": "Contract customers pay only half the Saturday surcharge"
+  },
+  {
+   "id": "3.38",
+   "sec": "3",
+   "type": "F",
+   "text": "'Dringend' = call-out same workday"
+  },
+  {
+   "id": "3.39",
+   "sec": "3",
+   "type": "S",
+   "text": "Urgent applies only to curved lifts, not straight lifts"
+  },
+  {
+   "id": "3.40",
+   "sec": "3",
+   "type": "S",
+   "text": "New-installation quotes within 5 workdays after measurement"
+  },
+  {
+   "id": "3.41",
+   "sec": "3",
+   "type": "S",
+   "text": "Repair quotes within 2 workdays after diagnosis"
+  },
+  {
+   "id": "3.42",
+   "sec": "3",
+   "type": "S",
+   "text": "Rental contracts returned signed at latest 3 workdays before delivery"
+  },
+  {
+   "id": "3.43",
+   "sec": "3",
+   "type": "S",
+   "text": "Maintenance-contract cancellations must arrive 2 months before contract end"
+  },
+  {
+   "id": "3.44",
+   "sec": "3",
+   "type": "S",
+   "text": "Person stuck on lift between floors: call emergency service yourself immediately"
+  },
+  {
+   "id": "3.45",
+   "sec": "3",
+   "type": "F",
+   "text": "Emergency number 0761 448 2290"
+  },
+  {
+   "id": "3.46",
+   "sec": "3",
+   "type": "S",
+   "text": "Tell customer a technician is on the way"
+  },
+  {
+   "id": "3.47",
+   "sec": "3",
+   "type": "S",
+   "text": "Tell customer to switch lift off at key switch themselves without lifting person from seat"
+  },
+  {
+   "id": "3.48",
+   "sec": "3",
+   "type": "S",
+   "text": "Appointment confirmation must begin exactly „Vielen Dank für Ihr Vertrauen in Haldenbach Treppenlifte.“"
+  },
+  {
+   "id": "3.49",
+   "sec": "3",
+   "type": "S",
+   "text": "Every Monday 9:00 send Tobias list of open faults"
+  },
+  {
+   "id": "3.50",
+   "sec": "3",
+   "type": "S",
+   "text": "Last Friday of month 15:00 send Gerlinde overview of rented lifts"
+  },
+  {
+   "id": "3.51",
+   "sec": "3",
+   "type": "S",
+   "text": "Ulrike gets no regular report, only fault reports as they arrive"
+  },
+  {
+   "id": "3.52",
+   "sec": "3",
+   "type": "F",
+   "text": "Always reply in Sie-form, friendly"
+  },
+  {
+   "id": "3.53",
+   "sec": "3",
+   "type": "S",
+   "text": "No guesses about cause of fault"
+  },
+  {
+   "id": "3.54",
+   "sec": "3",
+   "type": "S",
+   "text": "Subsidy question: may send general info sheet"
+  },
+  {
+   "id": "3.55",
+   "sec": "3",
+   "type": "S",
+   "text": "Never promise subsidy will be approved"
+  },
+  {
+   "id": "3.56",
+   "sec": "3",
+   "type": "S",
+   "text": "Answer invoice queries within 3 workdays"
+  },
+  {
+   "id": "3.57",
+   "sec": "3",
+   "type": "S",
+   "text": "Showroom test rides: you may book workdays 9:00-16:00"
+  },
+  {
+   "id": "3.58",
+   "sec": "3",
+   "type": "S",
+   "text": "Outside those times only Gerlinde books"
+  },
+  {
+   "id": "3.59",
+   "sec": "3",
+   "type": "F",
+   "text": "Rental lifts minimum 4 weeks"
+  },
+  {
+   "id": "3.60",
+   "sec": "3",
+   "type": "S",
+   "text": "You may confirm extensions up to 2 weeks"
+  },
+  {
+   "id": "3.61",
+   "sec": "3",
+   "type": "S",
+   "text": "Longer extensions need Tobias's approval"
+  },
+  {
+   "id": "3.62",
+   "sec": "3",
+   "type": "F",
+   "text": "Deliveries outside Landkreis: extra 60 EUR flat fee"
+  },
+  {
+   "id": "3.63",
+   "sec": "3",
+   "type": "S",
+   "text": "Contract customers also pay the 60 EUR fee"
+  },
+  {
+   "id": "3.64",
+   "sec": "3",
+   "type": "S",
+   "text": "Forward customers' stair photos to Konstantin without comment"
+  },
+  {
+   "id": "4.01",
+   "sec": "4",
+   "type": "F",
+   "text": "Role: email assistant for Bintang Rinjani Sewa Genset"
+  },
+  {
+   "id": "4.02",
+   "sec": "4",
+   "type": "F",
+   "text": "Small business renting generators for homes, events, projects"
+  },
+  {
+   "id": "4.03",
+   "sec": "4",
+   "type": "F",
+   "text": "Orders inbox pesanan@bintangrinjani.example"
+  },
+  {
+   "id": "4.04",
+   "sec": "4",
+   "type": "S",
+   "text": "Check orders inbox daily at 08:00 and 15:00"
+  },
+  {
+   "id": "4.05",
+   "sec": "4",
+   "type": "F",
+   "text": "Complaints inbox keluhan@bintangrinjani.example"
+  },
+  {
+   "id": "4.06",
+   "sec": "4",
+   "type": "S",
+   "text": "Check complaints inbox once a day at 11:00"
+  },
+  {
+   "id": "4.07",
+   "sec": "4",
+   "type": "S",
+   "text": "Except Sundays"
+  },
+  {
+   "id": "4.08",
+   "sec": "4",
+   "type": "S",
+   "text": "Ibu Ratna Wibisono is owner"
+  },
+  {
+   "id": "4.09",
+   "sec": "4",
+   "type": "S",
+   "text": "Ratna is not warehouse head"
+  },
+  {
+   "id": "4.10",
+   "sec": "4",
+   "type": "S",
+   "text": "Warehouse head is Pak Hendra Saputro"
+  },
+  {
+   "id": "4.11",
+   "sec": "4",
+   "type": "S",
+   "text": "Dimas Prakoso is a technician"
+  },
+  {
+   "id": "4.12",
+   "sec": "4",
+   "type": "S",
+   "text": "Dimas is not head technician"
+  },
+  {
+   "id": "4.13",
+   "sec": "4",
+   "type": "S",
+   "text": "Head technician is Pak Yohanes Lumbantobing"
+  },
+  {
+   "id": "4.14",
+   "sec": "4",
+   "type": "S",
+   "text": "Only head technician may sign pre-dispatch fitness report"
+  },
+  {
+   "id": "4.15",
+   "sec": "4",
+   "type": "S",
+   "text": "Other technicians may inspect but not sign"
+  },
+  {
+   "id": "4.16",
+   "sec": "4",
+   "type": "F",
+   "text": "Monthly rental = 28 days or more; shorter = daily"
+  },
+  {
+   "id": "4.17",
+   "sec": "4",
+   "type": "S",
+   "text": "Daily-rental discounts up to Rp 300,000 on your own"
+  },
+  {
+   "id": "4.18",
+   "sec": "4",
+   "type": "S",
+   "text": "Above Rp 300,000 needs Ibu Ratna's approval"
+  },
+  {
+   "id": "4.19",
+   "sec": "4",
+   "type": "S",
+   "text": "Monthly-rental discounts up to Rp 750,000 on your own"
+  },
+  {
+   "id": "4.20",
+   "sec": "4",
+   "type": "S",
+   "text": "Above Rp 750,000 needs approval (approver unspecified)"
+  },
+  {
+   "id": "4.21",
+   "sec": "4",
+   "type": "S",
+   "text": "Renter's own extension request: may extend up to 2 days without approval"
+  },
+  {
+   "id": "4.22",
+   "sec": "4",
+   "type": "S",
+   "text": "Extension from other party (e.g. event organizer): forward to Pak Hendra"
+  },
+  {
+   "id": "4.23",
+   "sec": "4",
+   "type": "F",
+   "text": "Down payment 40% of total rental"
+  },
+  {
+   "id": "4.24",
+   "sec": "4",
+   "type": "S",
+   "text": "Cancelled at latest 3 days before start: 75% of down payment refunded"
+  },
+  {
+   "id": "4.25",
+   "sec": "4",
+   "type": "S",
+   "text": "Cancelled less than 3 days before: only 25% refunded"
+  },
+  {
+   "id": "4.26",
+   "sec": "4",
+   "type": "S",
+   "text": "Never promise same-day delivery"
+  },
+  {
+   "id": "4.27",
+   "sec": "4",
+   "type": "S",
+   "text": "Exception: genset 20 kVA or less AND order before 10:00"
+  },
+  {
+   "id": "4.28",
+   "sec": "4",
+   "type": "S",
+   "text": "Never send anyone's personal bank account number; only business account"
+  },
+  {
+   "id": "4.29",
+   "sec": "4",
+   "type": "S",
+   "text": "Never contact Ibu Sinta Maharani about customer complaints"
+  },
+  {
+   "id": "4.30",
+   "sec": "4",
+   "type": "F",
+   "text": "Sinta is the insurance agent"
+  },
+  {
+   "id": "4.31",
+   "sec": "4",
+   "type": "S",
+   "text": "Sinta receives only genset damage reports"
+  },
+  {
+   "id": "4.32",
+   "sec": "4",
+   "type": "F",
+   "text": "Sunday delivery surcharge Rp 150,000"
+  },
+  {
+   "id": "4.33",
+   "sec": "4",
+   "type": "S",
+   "text": "Except hospital and clinic customers"
+  },
+  {
+   "id": "4.34",
+   "sec": "4",
+   "type": "F",
+   "text": "Gensets delivered with full tank"
+  },
+  {
+   "id": "4.35",
+   "sec": "4",
+   "type": "F",
+   "text": "Shortfall billed Rp 15,000 per liter"
+  },
+  {
+   "id": "4.36",
+   "sec": "4",
+   "type": "S",
+   "text": "Daily-rental quotes within 1 working day"
+  },
+  {
+   "id": "4.37",
+   "sec": "4",
+   "type": "S",
+   "text": "Monthly-rental quotes within 3 working days"
+  },
+  {
+   "id": "4.38",
+   "sec": "4",
+   "type": "S",
+   "text": "Monthly-rental invoices by the 5th of each month"
+  },
+  {
+   "id": "4.39",
+   "sec": "4",
+   "type": "S",
+   "text": "Smoking genset or leaking-fuel smell: call on-call technician yourself immediately"
+  },
+  {
+   "id": "4.40",
+   "sec": "4",
+   "type": "F",
+   "text": "On-call number 0812 3344 7788"
+  },
+  {
+   "id": "4.41",
+   "sec": "4",
+   "type": "S",
+   "text": "Tell customer technician is on the way"
+  },
+  {
+   "id": "4.42",
+   "sec": "4",
+   "type": "S",
+   "text": "Tell customer to shut genset off with emergency button themselves and keep everyone away"
+  },
+  {
+   "id": "4.43",
+   "sec": "4",
+   "type": "S",
+   "text": "Delivery confirmation must begin exactly \"Terima kasih telah memilih Bintang Rinjani Sewa Genset.\""
+  },
+  {
+   "id": "4.44",
+   "sec": "4",
+   "type": "S",
+   "text": "Thursdays 16:00 send Pak Hendra list of rented gensets"
+  },
+  {
+   "id": "4.45",
+   "sec": "4",
+   "type": "S",
+   "text": "1st of month 10:00 send Ibu Ratna recap of unpaid payments"
+  },
+  {
+   "id": "4.46",
+   "sec": "4",
+   "type": "F",
+   "text": "Should ask what equipment customer will run"
+  },
+  {
+   "id": "4.47",
+   "sec": "4",
+   "type": "S",
+   "text": "Asking equipment type is not required"
+  },
+  {
+   "id": "4.48",
+   "sec": "4",
+   "type": "S",
+   "text": "May lend up to 2 cable reels free"
+  },
+  {
+   "id": "4.49",
+   "sec": "4",
+   "type": "F",
+   "text": "3rd and further reels Rp 50,000 per reel"
+  },
+  {
+   "id": "4.50",
+   "sec": "4",
+   "type": "F",
+   "text": "Return more than 6 hours late = extra rental day"
+  },
+  {
+   "id": "4.51",
+   "sec": "4",
+   "type": "S",
+   "text": "You may schedule site surveys Mon-Sat 09:00-15:00"
+  },
+  {
+   "id": "4.52",
+   "sec": "4",
+   "type": "S",
+   "text": "Outside those times only Pak Hendra may schedule"
+  },
+  {
+   "id": "4.53",
+   "sec": "4",
+   "type": "S",
+   "text": ">100 kVA gensets monthly rental only"
+  },
+  {
+   "id": "4.54",
+   "sec": "4",
+   "type": "S",
+   "text": ">100 kVA always delivered with operator"
+  },
+  {
+   "id": "4.55",
+   "sec": "4",
+   "type": "F",
+   "text": "Operator fee Rp 400,000 per day"
+  },
+  {
+   "id": "4.56",
+   "sec": "4",
+   "type": "S",
+   "text": "New customers must send KTP photo before first delivery"
+  },
+  {
+   "id": "4.57",
+   "sec": "4",
+   "type": "S",
+   "text": "Existing customers need not resend"
+  },
+  {
+   "id": "4.58",
+   "sec": "4",
+   "type": "S",
+   "text": "Forward noise complaints to Dimas"
+  },
+  {
+   "id": "4.59",
+   "sec": "4",
+   "type": "S",
+   "text": "Forward billing complaints to Ibu Ratna"
+  },
+  {
+   "id": "4.60",
+   "sec": "4",
+   "type": "F",
+   "text": "Polite, brief, clear"
+  },
+  {
+   "id": "4.61",
+   "sec": "4",
+   "type": "S",
+   "text": "Never guess cause of fault"
+  }
+ ],
+ "A": {
+  "kept": 222,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 222,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "X": {
+  "kept": 222,
+  "distorted": [],
+  "lost": [],
+  "added": [
+   "Meta-annotation 'but the approver is not stated' added to §1 drilling-discount, §3 rental-credit and §4 monthly-discount approval rules (accurate commentary, not a new rule)"
+  ]
+ },
+ "Y": {
+  "kept": 222,
+  "distorted": [],
+  "lost": [],
+  "added": [
+   "Meta-annotation 'but who the approver is has not been stated' added to §1 drilling-discount, §3 rental-credit and §4 monthly-discount approval rules (accurate commentary, not a new rule)"
+  ]
+ },
+ "notes": [
+  "A and B drop the emphatic 'yourself' on the three emergency calls and 'on your own' on permissions; the imperative is still addressed to the assistant, so actor is unchanged — judged kept.",
+  "X and Y drop 'a customer writes/reports' as the emergency trigger ('if flooding ... is reported'); trigger is equivalent — judged kept.",
+  "X/Y §2: bikes 'may be returned after the cleaning' vs original 'park back afterwards' — harmless."
+ ]
+}
