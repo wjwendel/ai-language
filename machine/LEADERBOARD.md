@@ -467,3 +467,17 @@ Not a new best: terse English saved 0.9 points more than MNC28x and 21.2 more th
 | LLMLingua-2 0.5 | 54.1% / 52.9% | 43/58 (S 38/41; Japanese §2 lost) | – | – |
 All inclusive/exclusive thresholds (the new boundary test) survived in both forms and all decodes. MNC28x was 18 tokens smaller than the terse text it started from (36.8% vs 36.2% o200k), but failed the strict gate on one qualifier-scope ambiguity shared with MNC28, one passive condition that lost its actor, and a reader slip on verbatim "should" wording. 7B: r47 queue chained after r46's; pending. Bench-v1 not run.
 Not a new best. Ready counter: **MNC28: 0** (r47 strict-gate fail; rules unchanged). Details: machine/round47/SCORES.md.
+
+
+### r48 (fully blind, independent author; en/ko/es/tr, 60 q, boundary + OR-alternative + who-asks tests), MNC28 main frozen (RULES sha1 f70a3563) + MNC28x-R48 experimental (rules changed: OR split, condition actors, "should:" label; sha1 43953fdd) — run and scored 2026-11-29 ~06:50-~07:45 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 212 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 29.6% / 42.8% | 59/60 ×2 (S 43/44 ×2: §1 voucher permission lost "a guest asks") | 212/212 ×2 | **FAIL** (strict gate) |
+| MNC28x-R48 | 43.9% / 54.0% | 57/60 ×2 (S 41/44 ×2: three who-asks actors dropped) | 209/212 ×2 (**3 S**: open "such as" lists closed) | **FAIL** |
+| original | 0 | 56/60 (4 "not stated" answers with correct reasoning, scored strictly) | – | – |
+| terse English | 44.7% / 54.6% | 55/60, 56/60 (S 39/44, 40/44) | – | – |
+| summarize | 32.6% / 35.5% | 56/60 (S 40/44) | – | – |
+| LLMLingua-2 0.66 | 34.1% / 33.8% | 56/60 (S 42/44) | – | – |
+| LLMLingua-2 0.5 | 49.5% / 50.0% | 48/60 (S 40/44) | – | – |
+OR-alternative qualifiers survived in every faithful text; the x form's "should:" label fixed the should/must reader slip (2/2 vs terse 0/2). Main failure: permissions triggered by who asks ("if a guest asks") lost their actor in MNC28 (1 of 3), x, terse and the summary (3 of 3). 7B: r47 queue running, r48 chained after; pending. Bench-v1 not run.
+Not a new best. Ready counter: **MNC28: 0** (r48 strict-gate fail; rules unchanged). Details: machine/round48/SCORES.md.

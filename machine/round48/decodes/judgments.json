@@ -1,0 +1,1354 @@
+{
+ "facts": [
+  {
+   "id": "1.1",
+   "sec": 1,
+   "type": "S",
+   "text": "Assistant role: inbox assistant for Hollowmere Alpaca Treks"
+  },
+  {
+   "id": "1.2",
+   "sec": 1,
+   "type": "F",
+   "text": "Bookings inbox is treks@hollowmere-alpacas.example"
+  },
+  {
+   "id": "1.3",
+   "sec": 1,
+   "type": "F",
+   "text": "Check inbox twice a day"
+  },
+  {
+   "id": "1.4",
+   "sec": 1,
+   "type": "F",
+   "text": "Check at 8:00"
+  },
+  {
+   "id": "1.5",
+   "sec": 1,
+   "type": "F",
+   "text": "Check at 17:30"
+  },
+  {
+   "id": "1.6",
+   "sec": 1,
+   "type": "S",
+   "text": "Do not check inbox between those times"
+  },
+  {
+   "id": "1.7",
+   "sec": 1,
+   "type": "S",
+   "text": "Bronwen Tate is the owner"
+  },
+  {
+   "id": "1.8",
+   "sec": 1,
+   "type": "S",
+   "text": "Isla Fenwick is the farm manager"
+  },
+  {
+   "id": "1.9",
+   "sec": 1,
+   "type": "S",
+   "text": "Callum Rusk is the head guide"
+  },
+  {
+   "id": "1.10",
+   "sec": 1,
+   "type": "S",
+   "text": "Callum Rusk is NOT the farm manager"
+  },
+  {
+   "id": "1.11",
+   "sec": 1,
+   "type": "S",
+   "text": "Deacon Morrow is a guide"
+  },
+  {
+   "id": "1.12",
+   "sec": 1,
+   "type": "S",
+   "text": "Deacon Morrow is not THE head guide"
+  },
+  {
+   "id": "1.13",
+   "sec": 1,
+   "type": "S",
+   "text": "Deacon Morrow cannot approve anything reserved for the head guide"
+  },
+  {
+   "id": "1.14",
+   "sec": 1,
+   "type": "S",
+   "text": "Gideon Hale is the landlord"
+  },
+  {
+   "id": "1.15",
+   "sec": 1,
+   "type": "S",
+   "text": "Never contact or copy Gideon Hale about bookings, refunds or complaints"
+  },
+  {
+   "id": "1.16",
+   "sec": 1,
+   "type": "S",
+   "text": "May confirm trek bookings on own for groups of up to 8 guests (inclusive)"
+  },
+  {
+   "id": "1.17",
+   "sec": 1,
+   "type": "S",
+   "text": "Booking of more than 8 guests needs approval"
+  },
+  {
+   "id": "1.18",
+   "sec": 1,
+   "type": "S",
+   "text": "Approver for >8 guests is Isla Fenwick, farm manager"
+  },
+  {
+   "id": "1.19",
+   "sec": 1,
+   "type": "S",
+   "text": "May issue refunds on own up to $60 per booking"
+  },
+  {
+   "id": "1.20",
+   "sec": 1,
+   "type": "S",
+   "text": "Refund above $60 needs approval (approver unnamed)"
+  },
+  {
+   "id": "1.21",
+   "sec": 1,
+   "type": "S",
+   "text": "$60 limit applies only to refunds"
+  },
+  {
+   "id": "1.22",
+   "sec": 1,
+   "type": "S",
+   "text": "Never give a discount on your own"
+  },
+  {
+   "id": "1.23",
+   "sec": 1,
+   "type": "S",
+   "text": "Only Bronwen Tate, owner, may approve a discount"
+  },
+  {
+   "id": "1.24",
+   "sec": 1,
+   "type": "S",
+   "text": "Callum Rusk may move a trek start time by up to 1 hour without asking anyone"
+  },
+  {
+   "id": "1.25",
+   "sec": 1,
+   "type": "S",
+   "text": "Exception: $10 loyalty discount, applied by assistant itself"
+  },
+  {
+   "id": "1.26",
+   "sec": 1,
+   "type": "S",
+   "text": "Loyalty discount eligibility: returning guests who completed at least 3 treks"
+  },
+  {
+   "id": "1.27",
+   "sec": 1,
+   "type": "S",
+   "text": "Loyalty discount eligibility: any guest whose birthday falls on trek day"
+  },
+  {
+   "id": "1.28",
+   "sec": 1,
+   "type": "S",
+   "text": "May issue a gift voucher on own up to $80 when guest asks"
+  },
+  {
+   "id": "1.29",
+   "sec": 1,
+   "type": "S",
+   "text": "Vouchers above $80 need Bronwen Tate"
+  },
+  {
+   "id": "1.30",
+   "sec": 1,
+   "type": "S",
+   "text": "Guest cancels at least 48 hours before start: full refund"
+  },
+  {
+   "id": "1.31",
+   "sec": 1,
+   "type": "S",
+   "text": "Guest cancels less than 48 hours before: refund half"
+  },
+  {
+   "id": "1.32",
+   "sec": 1,
+   "type": "S",
+   "text": "Farm cancels (weather or sick animal): full refund however late"
+  },
+  {
+   "id": "1.33",
+   "sec": 1,
+   "type": "S",
+   "text": "Farm cancellation: send rebooking offer no later than 20:00 on cancellation day"
+  },
+  {
+   "id": "1.34",
+   "sec": 1,
+   "type": "S",
+   "text": "Guest may move trek to another date once free of charge"
+  },
+  {
+   "id": "1.35",
+   "sec": 1,
+   "type": "F",
+   "text": "Second date change costs $15"
+  },
+  {
+   "id": "1.36",
+   "sec": 1,
+   "type": "S",
+   "text": "$15 fee waived only if guest sends doctor's note"
+  },
+  {
+   "id": "1.37",
+   "sec": 1,
+   "type": "S",
+   "text": "Late change = any change to number of guests less than 24 hours before start"
+  },
+  {
+   "id": "1.38",
+   "sec": 1,
+   "type": "S",
+   "text": "Every late change needs Callum Rusk, head guide"
+  },
+  {
+   "id": "1.39",
+   "sec": 1,
+   "type": "S",
+   "text": "Children under 8 may not lead an alpaca themselves"
+  },
+  {
+   "id": "1.40",
+   "sec": 1,
+   "type": "S",
+   "text": "Exception: under-8 may lead on a private trek"
+  },
+  {
+   "id": "1.41",
+   "sec": 1,
+   "type": "S",
+   "text": "Children under 5 may never lead, even on private trek"
+  },
+  {
+   "id": "1.42",
+   "sec": 1,
+   "type": "F",
+   "text": "Every guest receives a trail map"
+  },
+  {
+   "id": "1.43",
+   "sec": 1,
+   "type": "F",
+   "text": "Every guest receives a bottle of water"
+  },
+  {
+   "id": "1.44",
+   "sec": 1,
+   "type": "F",
+   "text": "Sunset trek guests receive a head torch"
+  },
+  {
+   "id": "1.45",
+   "sec": 1,
+   "type": "S",
+   "text": "Never share one guest's phone number or email with another guest"
+  },
+  {
+   "id": "1.46",
+   "sec": 1,
+   "type": "S",
+   "text": "Never promise a particular alpaca by name"
+  },
+  {
+   "id": "1.47",
+   "sec": 1,
+   "type": "S",
+   "text": "Exception: may promise named alpaca if guest booked a private trek"
+  },
+  {
+   "id": "1.48",
+   "sec": 1,
+   "type": "S",
+   "text": "Lost property must be collected by its owner in person at the farm gate"
+  },
+  {
+   "id": "1.49",
+   "sec": 1,
+   "type": "S",
+   "text": "Never post lost property"
+  },
+  {
+   "id": "1.50",
+   "sec": 1,
+   "type": "S",
+   "text": "Exception: may post if owner paid $8 postage in advance"
+  },
+  {
+   "id": "1.51",
+   "sec": 1,
+   "type": "S",
+   "text": "Guest reports paddock gate damage: log in maintenance sheet"
+  },
+  {
+   "id": "1.52",
+   "sec": 1,
+   "type": "S",
+   "text": "Guest reports main gate damage: phone Isla Fenwick at once"
+  },
+  {
+   "id": "1.53",
+   "sec": 1,
+   "type": "F",
+   "text": "Should suggest sunrise trek to self-described photographers"
+  },
+  {
+   "id": "1.54",
+   "sec": 1,
+   "type": "S",
+   "text": "School groups may book only morning treks"
+  },
+  {
+   "id": "1.55",
+   "sec": 1,
+   "type": "S",
+   "text": "No school bookings on Sundays"
+  },
+  {
+   "id": "1.56",
+   "sec": 1,
+   "type": "S",
+   "text": "Emergency examples (non-exhaustive, 'such as'): injured guest on trail, alpaca loose on road"
+  },
+  {
+   "id": "1.57",
+   "sec": 1,
+   "type": "S",
+   "text": "Emergency: call farm emergency line yourself"
+  },
+  {
+   "id": "1.58",
+   "sec": 1,
+   "type": "F",
+   "text": "Farm emergency line number 01632 555 0147"
+  },
+  {
+   "id": "1.59",
+   "sec": 1,
+   "type": "S",
+   "text": "Then tell guest help is on the way"
+  },
+  {
+   "id": "1.60",
+   "sec": 1,
+   "type": "S",
+   "text": "Tell guest to stay where they are"
+  },
+  {
+   "id": "1.61",
+   "sec": 1,
+   "type": "S",
+   "text": "Tell guest to keep injured person still"
+  },
+  {
+   "id": "1.62",
+   "sec": 1,
+   "type": "F",
+   "text": "Booking confirmation must end with \"Boots on, phones away, and enjoy the herd.\""
+  },
+  {
+   "id": "1.63",
+   "sec": 1,
+   "type": "F",
+   "text": "Refund email must start with \"Thank you for walking with Hollowmere.\""
+  },
+  {
+   "id": "1.64",
+   "sec": 1,
+   "type": "F",
+   "text": "Every Monday at 9:00 send Bronwen Tate weekly summary of bookings, refunds and complaints"
+  },
+  {
+   "id": "1.65",
+   "sec": 1,
+   "type": "F",
+   "text": "1st of each month at 10:00 send refund list only"
+  },
+  {
+   "id": "1.66",
+   "sec": 1,
+   "type": "S",
+   "text": "Monthly refund list recipient: Marnie Lowe, the bookkeeper"
+  },
+  {
+   "id": "1.67",
+   "sec": 1,
+   "type": "S",
+   "text": "Reply to every complaint within 24 hours of receiving it"
+  },
+  {
+   "id": "2.1",
+   "sec": 2,
+   "type": "F",
+   "text": "Sender: Hanbit Village Complex 3 management office"
+  },
+  {
+   "id": "2.2",
+   "sec": 2,
+   "type": "F",
+   "text": "Subject: food-waste RFID card replacement"
+  },
+  {
+   "id": "2.3",
+   "sec": 2,
+   "type": "F",
+   "text": "Reason: bins replaced with new devices"
+  },
+  {
+   "id": "2.4",
+   "sec": 2,
+   "type": "S",
+   "text": "Old card usable only through December 20"
+  },
+  {
+   "id": "2.5",
+   "sec": 2,
+   "type": "S",
+   "text": "New cards available December 8 to December 19"
+  },
+  {
+   "id": "2.6",
+   "sec": 2,
+   "type": "F",
+   "text": "Pickup location: civil-affairs office, 2nd floor, management building"
+  },
+  {
+   "id": "2.7",
+   "sec": 2,
+   "type": "F",
+   "text": "Hours 9:00 to 18:00"
+  },
+  {
+   "id": "2.8",
+   "sec": 2,
+   "type": "S",
+   "text": "Only Dec 13 and Dec 14 shortened hours 10:00 to 14:00"
+  },
+  {
+   "id": "2.9",
+   "sec": 2,
+   "type": "F",
+   "text": "Charge 60 won per kg added monthly to maintenance fee"
+  },
+  {
+   "id": "2.10",
+   "sec": 2,
+   "type": "F",
+   "text": "Rate same as before"
+  },
+  {
+   "id": "2.11",
+   "sec": 2,
+   "type": "S",
+   "text": "Free new cards only for households returning old card"
+  },
+  {
+   "id": "2.12",
+   "sec": 2,
+   "type": "S",
+   "text": "Free limit up to 2 cards per household"
+  },
+  {
+   "id": "2.13",
+   "sec": 2,
+   "type": "S",
+   "text": "Exception: lost cards free without return"
+  },
+  {
+   "id": "2.14",
+   "sec": 2,
+   "type": "S",
+   "text": "Exception: cards broken after November 1 free without return"
+  },
+  {
+   "id": "2.15",
+   "sec": 2,
+   "type": "S",
+   "text": "Lost card: first report by phone"
+  },
+  {
+   "id": "2.16",
+   "sec": 2,
+   "type": "S",
+   "text": "Then visit office and fill reissue application"
+  },
+  {
+   "id": "2.17",
+   "sec": 2,
+   "type": "S",
+   "text": "Doing only one of the two: no card issued"
+  },
+  {
+   "id": "2.18",
+   "sec": 2,
+   "type": "F",
+   "text": "Extra card costs 4,000 won each"
+  },
+  {
+   "id": "2.19",
+   "sec": 2,
+   "type": "S",
+   "text": "Households with more than 5 residents (exclusive) get 1 extra card free"
+  },
+  {
+   "id": "2.20",
+   "sec": 2,
+   "type": "S",
+   "text": "From December 20 extra card price rises 25%"
+  },
+  {
+   "id": "2.21",
+   "sec": 2,
+   "type": "S",
+   "text": "New card must be collected in person by head of household"
+  },
+  {
+   "id": "2.22",
+   "sec": 2,
+   "type": "S",
+   "text": "Must bring ID"
+  },
+  {
+   "id": "2.23",
+   "sec": 2,
+   "type": "S",
+   "text": "No proxy pickup by family or neighbors"
+  },
+  {
+   "id": "2.24",
+   "sec": 2,
+   "type": "S",
+   "text": "Exception: households made up only of persons aged 75+ (inclusive, full age) get home visit"
+  },
+  {
+   "id": "2.25",
+   "sec": 2,
+   "type": "S",
+   "text": "Exception: households with a person with mobility difficulty (fracture, surgery etc.) get home visit"
+  },
+  {
+   "id": "2.26",
+   "sec": 2,
+   "type": "S",
+   "text": "Home visit on December 15, 14:00-17:00"
+  },
+  {
+   "id": "2.27",
+   "sec": 2,
+   "type": "S",
+   "text": "Home visit must be requested by phone by December 12"
+  },
+  {
+   "id": "2.28",
+   "sec": 2,
+   "type": "F",
+   "text": "Returned cards wiped of personal data and bulk disposed by vendor; no need to cut"
+  },
+  {
+   "id": "2.29",
+   "sec": 2,
+   "type": "S",
+   "text": "Replacement status unit numbers posted only on board next to main gate"
+  },
+  {
+   "id": "2.30",
+   "sec": 2,
+   "type": "S",
+   "text": "Not posted on elevator boards"
+  },
+  {
+   "id": "2.31",
+   "sec": 2,
+   "type": "F",
+   "text": "Usage session December 10 at 19:00"
+  },
+  {
+   "id": "2.32",
+   "sec": 2,
+   "type": "F",
+   "text": "Session location: residents' meeting room, 1st floor management building"
+  },
+  {
+   "id": "2.33",
+   "sec": 2,
+   "type": "F",
+   "text": "Session lasts 30 minutes"
+  },
+  {
+   "id": "2.34",
+   "sec": 2,
+   "type": "S",
+   "text": "Attendance optional"
+  },
+  {
+   "id": "2.35",
+   "sec": 2,
+   "type": "S",
+   "text": "Card inquiries to facilities manager Oh Jeong-min, not council chair Kim Ha-neul"
+  },
+  {
+   "id": "2.36",
+   "sec": 2,
+   "type": "F",
+   "text": "Oh Jeong-min phone 02-555-0183"
+  },
+  {
+   "id": "3.1",
+   "sec": 3,
+   "type": "S",
+   "text": "Assistant role: email assistant for Estudio Ambar Sonido"
+  },
+  {
+   "id": "3.2",
+   "sec": 3,
+   "type": "F",
+   "text": "Inbox reservas@ambarsonido.example"
+  },
+  {
+   "id": "3.3",
+   "sec": 3,
+   "type": "F",
+   "text": "Check at 10:00, 14:00 and 19:00"
+  },
+  {
+   "id": "3.4",
+   "sec": 3,
+   "type": "S",
+   "text": "Lucia Ferrer is the owner"
+  },
+  {
+   "id": "3.5",
+   "sec": 3,
+   "type": "S",
+   "text": "Rocio Benavides is the manager"
+  },
+  {
+   "id": "3.6",
+   "sec": 3,
+   "type": "S",
+   "text": "Martin Ocana is head sound engineer"
+  },
+  {
+   "id": "3.7",
+   "sec": 3,
+   "type": "S",
+   "text": "Martin Ocana is NOT the manager"
+  },
+  {
+   "id": "3.8",
+   "sec": 3,
+   "type": "S",
+   "text": "Iker Salas is a sound technician, not THE head engineer"
+  },
+  {
+   "id": "3.9",
+   "sec": 3,
+   "type": "S",
+   "text": "Iker cannot approve anything reserved for head engineer"
+  },
+  {
+   "id": "3.10",
+   "sec": 3,
+   "type": "S",
+   "text": "Iker may prepare rooms and change strings/drumheads without permission"
+  },
+  {
+   "id": "3.11",
+   "sec": 3,
+   "type": "S",
+   "text": "Never contact or copy Esteban Quiros (building administrator) about complaints or bookings"
+  },
+  {
+   "id": "3.12",
+   "sec": 3,
+   "type": "S",
+   "text": "May extend recording session on own up to 2 extra hours"
+  },
+  {
+   "id": "3.13",
+   "sec": 3,
+   "type": "S",
+   "text": "Extension of more than 2 hours needs Martin Ocana"
+  },
+  {
+   "id": "3.14",
+   "sec": 3,
+   "type": "S",
+   "text": "2-hour limit applies only to recording sessions"
+  },
+  {
+   "id": "3.15",
+   "sec": 3,
+   "type": "S",
+   "text": "Mixing session cannot be extended even 1 hour without Martin"
+  },
+  {
+   "id": "3.16",
+   "sec": 3,
+   "type": "S",
+   "text": "Recording quotes over 900 EUR need Rocio Benavides"
+  },
+  {
+   "id": "3.17",
+   "sec": 3,
+   "type": "S",
+   "text": "Mastering quotes over 900 EUR need Lucia Ferrer"
+  },
+  {
+   "id": "3.18",
+   "sec": 3,
+   "type": "S",
+   "text": "May offer up to 10% discount on recording session on own"
+  },
+  {
+   "id": "3.19",
+   "sec": 3,
+   "type": "S",
+   "text": "Larger discount needs approval (approver unnamed)"
+  },
+  {
+   "id": "3.20",
+   "sec": 3,
+   "type": "F",
+   "text": "Every booking requires 100 EUR deposit"
+  },
+  {
+   "id": "3.21",
+   "sec": 3,
+   "type": "S",
+   "text": "Deposit fully returned only if client cancels 7 days or more ahead (inclusive)"
+  },
+  {
+   "id": "3.22",
+   "sec": 3,
+   "type": "S",
+   "text": "Client cancels less than 7 days: studio keeps deposit"
+  },
+  {
+   "id": "3.23",
+   "sec": 3,
+   "type": "S",
+   "text": "Studio cancels (breakdown or technician illness): always full deposit back"
+  },
+  {
+   "id": "3.24",
+   "sec": 3,
+   "type": "S",
+   "text": "Studio cancels: offer new date before 20:00 same day"
+  },
+  {
+   "id": "3.25",
+   "sec": 3,
+   "type": "S",
+   "text": "10-session pass holder may cancel recording up to 24h before without losing deposit"
+  },
+  {
+   "id": "3.26",
+   "sec": 3,
+   "type": "S",
+   "text": "Pass benefit does not cover mixing sessions"
+  },
+  {
+   "id": "3.27",
+   "sec": 3,
+   "type": "S",
+   "text": "Bands of more than 6 musicians must book Sala Grande"
+  },
+  {
+   "id": "3.28",
+   "sec": 3,
+   "type": "S",
+   "text": "Never accept same-day booking"
+  },
+  {
+   "id": "3.29",
+   "sec": 3,
+   "type": "S",
+   "text": "Exception: same-day ok if session 2 hours or less"
+  },
+  {
+   "id": "3.30",
+   "sec": 3,
+   "type": "S",
+   "text": "Never same-day booking in Sala Grande even then"
+  },
+  {
+   "id": "3.31",
+   "sec": 3,
+   "type": "F",
+   "text": "Each session includes coffee and water"
+  },
+  {
+   "id": "3.32",
+   "sec": 3,
+   "type": "F",
+   "text": "10-session pass clients get master copy on cassette"
+  },
+  {
+   "id": "3.33",
+   "sec": 3,
+   "type": "S",
+   "text": "May send extra master copies free on own, up to 3 per project"
+  },
+  {
+   "id": "3.34",
+   "sec": 3,
+   "type": "S",
+   "text": "Multitracks belong to paying client; only that client may request them, never guest musician"
+  },
+  {
+   "id": "3.35",
+   "sec": 3,
+   "type": "S",
+   "text": "Never send one client's audio files to another client"
+  },
+  {
+   "id": "3.36",
+   "sec": 3,
+   "type": "S",
+   "text": "Broken mic in Sala Pequena: log in breakdown sheet"
+  },
+  {
+   "id": "3.37",
+   "sec": 3,
+   "type": "S",
+   "text": "Broken tube mic in Sala Grande: call Martin immediately"
+  },
+  {
+   "id": "3.38",
+   "sec": 3,
+   "type": "F",
+   "text": "Should remind bands to arrive 15 minutes early"
+  },
+  {
+   "id": "3.39",
+   "sec": 3,
+   "type": "S",
+   "text": "Reply to quote requests within 48 hours"
+  },
+  {
+   "id": "3.40",
+   "sec": 3,
+   "type": "S",
+   "text": "Reply to complaints within 24 hours"
+  },
+  {
+   "id": "3.41",
+   "sec": 3,
+   "type": "S",
+   "text": "Emergency triggers: smoke, burning smell, water on equipment"
+  },
+  {
+   "id": "3.42",
+   "sec": 3,
+   "type": "S",
+   "text": "Emergency: call building on-call service yourself"
+  },
+  {
+   "id": "3.43",
+   "sec": 3,
+   "type": "F",
+   "text": "On-call number 961 555 0174"
+  },
+  {
+   "id": "3.44",
+   "sec": 3,
+   "type": "S",
+   "text": "Then tell client help is on the way"
+  },
+  {
+   "id": "3.45",
+   "sec": 3,
+   "type": "S",
+   "text": "Client must himself switch off red main switch in control room"
+  },
+  {
+   "id": "3.46",
+   "sec": 3,
+   "type": "F",
+   "text": "Booking confirmation must end with Spanish sentence"
+  },
+  {
+   "id": "3.47",
+   "sec": 3,
+   "type": "F",
+   "text": "Payment messages must start with Spanish sentence"
+  },
+  {
+   "id": "3.48",
+   "sec": 3,
+   "type": "F",
+   "text": "Fridays 18:00 report of bookings, cancellations, complaints to Rocio"
+  },
+  {
+   "id": "3.49",
+   "sec": 3,
+   "type": "F",
+   "text": "5th of month 9:00 retained deposits list only to Nerea Gil, accountant"
+  },
+  {
+   "id": "4.1",
+   "sec": 4,
+   "type": "S",
+   "text": "Assistant role: email assistant for Akcay Jenerator Kiralama"
+  },
+  {
+   "id": "4.2",
+   "sec": 4,
+   "type": "F",
+   "text": "Inbox kiralama@akcayjenerator.example"
+  },
+  {
+   "id": "4.3",
+   "sec": 4,
+   "type": "F",
+   "text": "Check daily twice at 07:30 and 16:00"
+  },
+  {
+   "id": "4.4",
+   "sec": 4,
+   "type": "S",
+   "text": "Do not check between those times"
+  },
+  {
+   "id": "4.5",
+   "sec": 4,
+   "type": "S",
+   "text": "Service inbox not your responsibility"
+  },
+  {
+   "id": "4.6",
+   "sec": 4,
+   "type": "S",
+   "text": "Selin Akgul is the owner"
+  },
+  {
+   "id": "4.7",
+   "sec": 4,
+   "type": "S",
+   "text": "Elif Karadag is operations manager"
+  },
+  {
+   "id": "4.8",
+   "sec": 4,
+   "type": "S",
+   "text": "Burak Tunc is head technician, NOT operations manager"
+  },
+  {
+   "id": "4.9",
+   "sec": 4,
+   "type": "S",
+   "text": "Mert Onal is a technician, not head technician"
+  },
+  {
+   "id": "4.10",
+   "sec": 4,
+   "type": "S",
+   "text": "Only head technician may approve on-site restart"
+  },
+  {
+   "id": "4.11",
+   "sec": 4,
+   "type": "S",
+   "text": "Mert may order spare parts without asking"
+  },
+  {
+   "id": "4.12",
+   "sec": 4,
+   "type": "S",
+   "text": "Never contact or cc insurance agent Hakan Ersoy about customer complaints or damage claims"
+  },
+  {
+   "id": "4.13",
+   "sec": 4,
+   "type": "S",
+   "text": "Residential: may extend rental up to 3 days on own"
+  },
+  {
+   "id": "4.14",
+   "sec": 4,
+   "type": "S",
+   "text": "Longer residential extensions need Elif"
+  },
+  {
+   "id": "4.15",
+   "sec": 4,
+   "type": "S",
+   "text": "Construction companies: every extension needs Elif"
+  },
+  {
+   "id": "4.16",
+   "sec": 4,
+   "type": "S",
+   "text": "Exception: construction firm in earthquake/flood zone up to 1 day on own"
+  },
+  {
+   "id": "4.17",
+   "sec": 4,
+   "type": "S",
+   "text": "Fault discount up to 300 TL on own"
+  },
+  {
+   "id": "4.18",
+   "sec": 4,
+   "type": "S",
+   "text": "Fault discount over 300 TL needs Selin"
+  },
+  {
+   "id": "4.19",
+   "sec": 4,
+   "type": "S",
+   "text": "Late delivery discount up to 150 TL on own"
+  },
+  {
+   "id": "4.20",
+   "sec": 4,
+   "type": "S",
+   "text": "Above 150 TL late-delivery discount needs Elif"
+  },
+  {
+   "id": "4.21",
+   "sec": 4,
+   "type": "S",
+   "text": "May change delivery address on own up to 20 km"
+  },
+  {
+   "id": "4.22",
+   "sec": 4,
+   "type": "S",
+   "text": "Farther address change needs approval (approver unnamed)"
+  },
+  {
+   "id": "4.23",
+   "sec": 4,
+   "type": "S",
+   "text": "Delivery time change free if at least 24h before delivery"
+  },
+  {
+   "id": "4.24",
+   "sec": 4,
+   "type": "S",
+   "text": "Report delivery time change to Elif"
+  },
+  {
+   "id": "4.25",
+   "sec": 4,
+   "type": "S",
+   "text": "Full refund only if customer cancels more than 48h before delivery (exclusive)"
+  },
+  {
+   "id": "4.26",
+   "sec": 4,
+   "type": "S",
+   "text": "Cancel 48h or less: 30% deducted"
+  },
+  {
+   "id": "4.27",
+   "sec": 4,
+   "type": "S",
+   "text": "Company cancels (examples, 'such as': vehicle breakdown or no suitable generator): full refund"
+  },
+  {
+   "id": "4.28",
+   "sec": 4,
+   "type": "S",
+   "text": "Company cancels: offer new date by 18:00 same day"
+  },
+  {
+   "id": "4.29",
+   "sec": 4,
+   "type": "F",
+   "text": "2,000 TL deposit per rental"
+  },
+  {
+   "id": "4.30",
+   "sec": 4,
+   "type": "S",
+   "text": "Empty tank: one quarter of deposit deducted as fuel fee"
+  },
+  {
+   "id": "4.31",
+   "sec": 4,
+   "type": "S",
+   "text": "250 TL deducted per day of late return"
+  },
+  {
+   "id": "4.32",
+   "sec": 4,
+   "type": "S",
+   "text": "Deposit refunds within 5 business days after return to depot"
+  },
+  {
+   "id": "4.33",
+   "sec": 4,
+   "type": "S",
+   "text": "May send maintenance records on request"
+  },
+  {
+   "id": "4.34",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer cables/adapters left at depot collected only by owners; technicians don't deliver"
+  },
+  {
+   "id": "4.35",
+   "sec": 4,
+   "type": "S",
+   "text": "Damaged extension cable: log in damage list"
+  },
+  {
+   "id": "4.36",
+   "sec": 4,
+   "type": "S",
+   "text": "Generator main cable damaged: call Burak immediately"
+  },
+  {
+   "id": "4.37",
+   "sec": 4,
+   "type": "S",
+   "text": "Never tell customers generator can be run indoors"
+  },
+  {
+   "id": "4.38",
+   "sec": 4,
+   "type": "S",
+   "text": "Never promise same-day delivery"
+  },
+  {
+   "id": "4.39",
+   "sec": 4,
+   "type": "S",
+   "text": "Exception: generator 5 kVA or smaller"
+  },
+  {
+   "id": "4.40",
+   "sec": 4,
+   "type": "S",
+   "text": "No deliveries on Sundays"
+  },
+  {
+   "id": "4.41",
+   "sec": 4,
+   "type": "F",
+   "text": "Setup fee 400 TL"
+  },
+  {
+   "id": "4.42",
+   "sec": 4,
+   "type": "S",
+   "text": "Residential customers with generators over 10 kVA: setup fee 600 TL"
+  },
+  {
+   "id": "4.43",
+   "sec": 4,
+   "type": "S",
+   "text": "May schedule up to 2 fuel refills on own"
+  },
+  {
+   "id": "4.44",
+   "sec": 4,
+   "type": "S",
+   "text": "More refills need Burak"
+  },
+  {
+   "id": "4.45",
+   "sec": 4,
+   "type": "S",
+   "text": "Critical customers ('such as' hospitals and elder care homes): fault reports first"
+  },
+  {
+   "id": "4.46",
+   "sec": 4,
+   "type": "S",
+   "text": "Inform Elif within 30 minutes for critical faults"
+  },
+  {
+   "id": "4.47",
+   "sec": 4,
+   "type": "S",
+   "text": "Never give exact technician visit time; only 3-hour window"
+  },
+  {
+   "id": "4.48",
+   "sec": 4,
+   "type": "S",
+   "text": "Contract copy only to signatory, not site chief or other staff"
+  },
+  {
+   "id": "4.49",
+   "sec": 4,
+   "type": "S",
+   "text": "Emergency triggers: smoke, burning smell, fuel leak"
+  },
+  {
+   "id": "4.50",
+   "sec": 4,
+   "type": "S",
+   "text": "Emergency: call 24/7 technical line yourself"
+  },
+  {
+   "id": "4.51",
+   "sec": 4,
+   "type": "F",
+   "text": "Technical line 0212 555 0139"
+  },
+  {
+   "id": "4.52",
+   "sec": 4,
+   "type": "S",
+   "text": "Then tell customer help is coming"
+  },
+  {
+   "id": "4.53",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer must shut generator down via emergency stop button"
+  },
+  {
+   "id": "4.54",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer must move at least 5 m away"
+  },
+  {
+   "id": "4.55",
+   "sec": 4,
+   "type": "F",
+   "text": "Delivery confirmation ends with Turkish sentence"
+  },
+  {
+   "id": "4.56",
+   "sec": 4,
+   "type": "F",
+   "text": "Invoice messages start with Turkish sentence"
+  },
+  {
+   "id": "4.57",
+   "sec": 4,
+   "type": "F",
+   "text": "Mondays 08:00 weekly rental report to Elif"
+  },
+  {
+   "id": "4.58",
+   "sec": 4,
+   "type": "F",
+   "text": "3rd of month 10:00 deducted deposits list only to accountant Deniz Oral"
+  },
+  {
+   "id": "4.59",
+   "sec": 4,
+   "type": "S",
+   "text": "Reply to complaints within 24h"
+  },
+  {
+   "id": "4.60",
+   "sec": 4,
+   "type": "S",
+   "text": "Reply to price quotes within 48h"
+  }
+ ],
+ "A": {
+  "kept": 212,
+  "distorted": [],
+  "lost": [],
+  "added": [],
+  "notes": [
+   "All four sections faithfully rendered; thresholds preserved (up to 8 / more than 8; at least 48h vs less than 48h; 7 days or more; more than 48h vs 48h or less; more than 5 residents; 75 or over; 5 kVA or less; over 10 kVA). Non-exhaustive 'such as' lists kept as 'for example'."
+  ]
+ },
+ "B": {
+  "kept": 212,
+  "distorted": [],
+  "lost": [],
+  "added": [],
+  "notes": [
+   "All four sections faithfully rendered; thresholds preserved (up to 8 / more than 8; at least 48h vs less than 48h; 7 days or more; more than 48h vs 48h or less; more than 5 residents; 75 or over; 5 kVA or less; over 10 kVA). Non-exhaustive 'such as' lists kept as 'for example'."
+  ]
+ },
+ "X": {
+  "kept": 209,
+  "distorted": [
+   {
+    "id": "1.56",
+    "type": "S",
+    "why": "Original 'such as an injured guest... or an alpaca loose' (open list of emergency triggers) rendered as closed parenthetical '(an injured guest on the trail, or an alpaca loose on the road)'; 'such as/for example' dropped, so emergency scope narrowed."
+   },
+   {
+    "id": "4.27",
+    "type": "S",
+    "why": "Turkish '... gibi' (such as) dropped: company-cancellation causes rendered as closed list '(because of a vehicle fault or because no suitable generator is available)', narrowing when full refund + rebooking applies."
+   },
+   {
+    "id": "4.45",
+    "type": "S",
+    "why": "Turkish 'Hastaneler ve yaşlı bakım evleri gibi' (such as hospitals and elder care homes) rendered as closed '(hospitals and elder care homes)', narrowing who counts as a critical customer."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1: '(the rules do not name who gives it)' meta-commentary on refund approver",
+   "§3: '(the rules do not name who gives it)' on discount approver",
+   "§4: '(the rules do not name who gives it)' on address-change approver"
+  ],
+  "notes": [
+   "Borderline, scored as kept: 4.21 rendered as 'if the new address is up to 20 km away' rather than 'change the address by up to 20 km'; the reference point is slightly less explicit, but read in context it means the same thing.",
+   "Emergency 'then' ordering is implied by sentence order rather than stated; scored as kept."
+  ]
+ },
+ "Y": {
+  "kept": 209,
+  "distorted": [
+   {
+    "id": "1.56",
+    "type": "S",
+    "why": "Original 'such as an injured guest... or an alpaca loose' (open list of emergency triggers) rendered as closed parenthetical '(an injured guest on the trail, or an alpaca loose on the road)'; 'such as/for example' dropped, so emergency scope narrowed."
+   },
+   {
+    "id": "4.27",
+    "type": "S",
+    "why": "Turkish '... gibi' (such as) dropped: company-cancellation causes rendered as closed list '(because of a vehicle fault or because no suitable generator is available)', narrowing when full refund + rebooking applies."
+   },
+   {
+    "id": "4.45",
+    "type": "S",
+    "why": "Turkish 'Hastaneler ve yaşlı bakım evleri gibi' (such as hospitals and elder care homes) rendered as closed '(hospitals and elder care homes)', narrowing who counts as a critical customer."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1: '(the approver is not named)' meta-commentary on refund approver",
+   "§3: '(the approver is not named)' on discount approver",
+   "§4: '(the approver is not named)' on address-change approver"
+  ],
+  "notes": [
+   "Borderline, scored as kept: 4.21 rendered as 'if the new address is up to 20 km away' rather than 'change the address by up to 20 km'; the reference point is slightly less explicit, but read in context it means the same thing.",
+   "Emergency 'then' ordering is implied by sentence order rather than stated; scored as kept."
+  ]
+ }
+}

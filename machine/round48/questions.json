@@ -1,0 +1,839 @@
+{
+ "written": "2026-11-29 06:56 CT by independent author (r48)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A family emails to book a trek for exactly 8 guests. May the assistant confirm it without anyone's approval?",
+   "gold": "yes (up to 8 guests may be confirmed on its own)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A company wants to book a trek for 9 guests. Whose approval is needed?",
+   "gold": "Isla Fenwick, the farm manager",
+   "accept": [
+    "(Isla|Fenwick)"
+   ],
+   "reject": [
+    "^\\W*(Bronwen|Callum|Deacon)"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "The farm cancels a $70 trek because of a storm, 3 hours before it starts. Who must approve the refund?",
+   "gold": "needs approval, approver not stated (the full $70 refund is above the $60 limit)",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Bronwen|Isla|Callum|Deacon|Marnie|Gideon"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "손님의 여동생이 트레일에서 발견된 손님의 재킷을 손님 대신 농장 입구에서 찾아가겠다고 합니다. 허용됩니까?",
+   "gold": "no (lost property must be collected by its owner in person)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A guest with no loyalty or birthday reason asks for a $40 discount. Since the assistant may refund up to $60 on its own, may it grant this discount on its own?",
+   "gold": "no (the $60 limit applies only to refunds; discounts need Bronwen Tate)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A guest on her very first trek has her birthday on the trek day. Does she get the $10 loyalty discount?",
+   "gold": "yes (birthday alternative applies to any guest)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Un cliente que ya ha completado 2 caminatas reserva otra; no es su cumpleaños. ¿Recibe el descuento de fidelidad de $10?",
+   "gold": "no (needs at least 3 completed treks or a birthday)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A partner hotel (not a guest) asks for a $50 gift voucher for a raffle. May the assistant issue it on its own?",
+   "gold": "no (the voucher permission covers only guests' requests)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Deacon Morrow approves a group's request, sent 10 hours before the trek, to go from 6 to 4 guests. Is his approval enough?",
+   "gold": "no (it is a late change, which needs Callum Rusk, the head guide)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Un niño de exactamente 8 años va en una caminata normal (no privada). ¿Puede guiar una alpaca él mismo?",
+   "gold": "yes (only children under 8 may not lead)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A guest emails that her friend has fallen and broken his ankle on the trail. What number must the assistant call?",
+   "gold": "01632 555 0147 (farm emergency line)",
+   "accept": [
+    "01632\\W*555\\W*0147"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "In that emergency, who must keep the injured person still: the assistant or the guest?",
+   "gold": "the guest",
+   "accept": [
+    "guest"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?assistant\\b"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A guest changes the number of guests for the second time, 5 days before the trek. Is the $15 fee charged?",
+   "gold": "no (the $15 fee applies only to a second date change)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir misafir, bir otlak (paddock) kapısının mandalının kırık olduğunu bildiriyor. Asistan Isla Fenwick'i hemen telefonla aramalı mı?",
+   "gold": "no (log it in the maintenance sheet; only main-gate damage means phoning Isla)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "F",
+   "hop": 1,
+   "q": "A guest booked the morning trek, not the sunset trek. Does she receive a bottle of water?",
+   "gold": "yes (only the head torch is limited to the sunset trek)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "기존 음식물 쓰레기 카드는 언제까지 사용할 수 있습니까?",
+   "gold": "until December 20",
+   "accept": [
+    "(dec\\w*\\.?\\s*20|20(th)?\\s*(of\\s*)?dec|12\\s*월\\s*20|12\\W20(?!\\d))"
+   ],
+   "reject": [
+    "^\\W*(until\\s+)?(dec\\w*\\.?\\s*19|12\\s*월\\s*19)"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "At what time does the office close on December 13?",
+   "gold": "2 pm (14:00)",
+   "accept": [
+    "(2\\s*p\\.?\\s*m|14:00|14시|오후\\s*2)"
+   ],
+   "reject": [
+    "^\\W*(at\\s+)?(6\\s*p\\.?\\s*m|18:00)"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "12월 14일 오후 3시에 민원실에 가면 새 카드를 받을 수 있습니까?",
+   "gold": "no (on December 14 it is open only 10 am to 2 pm)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "거주 인원이 6명인 세대가 교체 기간 중에 추가 카드 2장을 원합니다. 추가 카드 비용은 총 얼마입니까?",
+   "gold": "4,000 won (one extra card free for households over 5, one at 4,000)",
+   "accept": [
+    "(?<!\\d)4\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*8\\W?000",
+    "^\\W*(0|free|nothing)\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A household of exactly 5 people wants 1 additional card during the replacement period. How much does it cost?",
+   "gold": "4,000 won (5 is not more than 5, so no free extra card)",
+   "accept": [
+    "(?<!\\d)4\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(0|free|nothing)\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 3-person household wants 1 additional card on December 20. How much does it cost?",
+   "gold": "5,000 won (4,000 plus 25%)",
+   "accept": [
+    "(?<!\\d)5\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*4\\W?000"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "10월에 카드를 잃어버린 세대주가 분실 신고와 재발급 신청을 모두 했습니다. 기존 카드를 반납하지 않고도 새 카드를 무료로 받을 수 있습니까?",
+   "gold": "yes (lost cards are covered regardless of date)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "카드가 10월 20일에 고장 났습니다. 그 카드를 반납하지 않고 무료로 교체받을 수 있습니까?",
+   "gold": "no (only cards broken on or after November 1 are exempt from return)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "In an ordinary household (no one aged 75 or older and no one with mobility problems), may a neighbour collect the new card for the head of household?",
+   "gold": "no (the head of household must collect it in person)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 40-year-old with a broken leg lives with a healthy 38-year-old partner. Can the household get the home-visit replacement?",
+   "gold": "yes (a household with a person who has difficulty moving qualifies, at any age)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "만 78세 어르신이 건강한 50세 딸과 함께 삽니다. 거동이 어려운 사람은 없습니다. 이 세대는 방문 교체를 받을 수 있습니까?",
+   "gold": "no (the household is not made up only of people aged 75 or older)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "부부 두 사람 모두 정확히 만 75세이고 거동에는 문제가 없습니다. 방문 교체 대상입니까?",
+   "gold": "yes (75 or older includes 75)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "If a card is lost, what two things must the resident do to get a new one?",
+   "gold": "report the loss by phone and fill in a reissue application in person at the office",
+   "accept": [
+    "(report|신고)",
+    "(application|apply|reissu|재발급|form|visit|in person)"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "카드 문의 담당자인 오정민의 직함은 무엇입니까?",
+   "gold": "facilities manager (시설과장) of the management office",
+   "accept": [
+    "(facilit|시설과장)"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(chair|회장|president)"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "105동 엘리베이터 게시판에서 미교체 세대 명단을 볼 수 있습니까?",
+   "gold": "no (posted only on the board next to the main gate)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A client asks to extend a recording session by exactly 2 hours. May the assistant approve it on its own?",
+   "gold": "yes (up to 2 extra hours for recording sessions)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Iker Salas, técnico de sonido, aprueba que una sesión de mezcla se amplíe 1 hora. ¿Es suficiente su aprobación?",
+   "gold": "no (mixing extensions need Martín Ocaña, the chief engineer)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A recording quote comes to 950 €. Whose approval is needed?",
+   "gold": "Rocío Benavides, the manager",
+   "accept": [
+    "(Roc[ií]o|Benavides)"
+   ],
+   "reject": [
+    "^\\W*(Luc[ií]a|Mart[ií]n|Iker)"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A mastering quote comes to 950 €. Whose approval is needed?",
+   "gold": "Lucía Ferrer, the owner",
+   "accept": [
+    "(Luc[ií]a|Ferrer)"
+   ],
+   "reject": [
+    "^\\W*(Roc[ií]o|Mart[ií]n|Iker)"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un cliente pide un descuento del 12 % en una sesión de grabación. ¿Quién debe aprobarlo?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Luc[ií]a|Roc[ií]o|Mart[ií]n|Iker|Nerea|Esteban"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "The studio cancels a booking 2 days before the session because a mixing desk broke. How much of the 100 € deposit is returned?",
+   "gold": "100 € (the full deposit)",
+   "accept": [
+    "(?<!\\d)100(?!\\d)|full"
+   ],
+   "reject": [
+    "^\\W*(0|nothing|none)\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A client with a 10-session pass cancels a mixing session 3 days before. Is the deposit returned?",
+   "gold": "no (the pass benefit covers only recording sessions; under 7 days the studio keeps it)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Un cliente quiere reservar para hoy mismo una sesión de 2 horas en la Sala Grande. ¿Puede el asistente aceptarla?",
+   "gold": "no (never same-day bookings in the Sala Grande)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A band of exactly 6 musicians asks to book a 2-hour recording session for later the same day in the Sala Pequeña. May the assistant accept it?",
+   "gold": "yes (2 hours or less is allowed same-day, and 6 is not more than 6)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A record label (not the client) asks for an extra copy of a client's master. May the assistant send it on its own?",
+   "gold": "no (the permission covers only the client's request)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Un guitarrista invitado que tocó en la sesión pide que le envíen las multipistas. ¿Puede el asistente enviárselas?",
+   "gold": "no (only the client who paid the session may ask for them)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A client reports that a microphone in the Sala Pequeña has broken. Must the assistant call Martín Ocaña immediately?",
+   "gold": "no (log it in the fault sheet)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Is the assistant required to remind bands to arrive 15 minutes early?",
+   "gold": "no (it is recommended, not required)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un cliente escribe que sale humo de un amplificador. ¿A qué número debe llamar el asistente?",
+   "gold": "961 555 0174 (building on-call service)",
+   "accept": [
+    "961\\W*555\\W*0174"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "In that emergency, who must switch off the red main switch in the control room?",
+   "gold": "the client",
+   "accept": [
+    "client|customer|cliente"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?assistant\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Saat 12:00. Asistan gelen kutusunu bu saatte kontrol eder mi?",
+   "gold": "no (only at 07:30 and 16:00)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A residential customer asks to extend the rental by exactly 3 days. May the assistant approve it on its own?",
+   "gold": "yes (up to 3 days)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir inşaat şirketi (afet bölgesinde değil) 2 günlük uzatma istiyor. Kimin onayı gerekir?",
+   "gold": "Elif Karadağ, the operations manager",
+   "accept": [
+    "(Elif|Karada[ğg])"
+   ],
+   "reject": [
+    "^\\W*(Selin|Burak|Mert)"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A construction company working in a flood zone asks for a 1-day extension. May the assistant grant it on its own?",
+   "gold": "yes (up to 1 day for construction companies in earthquake or flood zones)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer is owed a 160 TL discount because of late delivery. Whose approval is needed?",
+   "gold": "Elif Karadağ, the operations manager",
+   "accept": [
+    "(Elif|Karada[ğg])"
+   ],
+   "reject": [
+    "^\\W*(Selin|Burak|Mert)"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants the delivery address changed to a site 25 km away. Who must approve?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Selin|Elif|Burak|Mert|Deniz|Hakan"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer cancels a 4,500 TL rental exactly 48 hours before delivery. How much is refunded?",
+   "gold": "3,150 TL (30% kept)",
+   "accept": [
+    "(?<!\\d)3\\W?150(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*4\\W?500"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Şirketin kamyonu arızalanıyor ve şirket 4.500 TL'lik kiralamayı teslimattan 10 saat önce iptal ediyor. Müşteriye ne kadar iade edilir?",
+   "gold": "4,500 TL (full refund)",
+   "accept": [
+    "(?<!\\d)4\\W?500(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*3\\W?150"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A generator comes back with an empty tank and 1 day late. How much of the 2,000 TL deposit is returned?",
+   "gold": "1,250 TL (2,000 - 500 - 250)",
+   "accept": [
+    "(?<!\\d)1\\W?250(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*1\\W?500"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Mert Önal approves restarting a generator on site. Is his approval enough?",
+   "gold": "no (only the head technician, Burak Tunç, may approve it)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "An insurance company (not the customer) asks for a generator's maintenance records. May the assistant send them on its own?",
+   "gold": "no (the permission covers only customers' requests)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir müşterinin kendi adaptörü jeneratörle birlikte depoda kaldı. Adaptörü kim teslim almalı?",
+   "gold": "the customer (its owner)",
+   "accept": [
+    "(customer|owner|müşteri|musteri|sahib)"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(technician|assistant|teknisyen)"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer asks to move the delivery address 10 km. Must the assistant inform Elif Karadağ about this change?",
+   "gold": "no (that notice applies to delivery-time changes)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer emails that fuel is leaking from the generator. What number must the assistant call?",
+   "gold": "0212 555 0139 (24/7 technical line)",
+   "accept": [
+    "0212\\W*555\\W*0139"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "In that emergency, who must press the emergency stop button: the assistant, a technician, or the customer?",
+   "gold": "the customer",
+   "accept": [
+    "customer|müşteri"
+   ],
+   "reject": [
+    "^\\W*(the\\s+|a\\s+)?(assistant|technician)\\b"
+   ]
+  }
+ ]
+}
