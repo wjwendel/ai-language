@@ -48,5 +48,5 @@ All faithful texts are at ceiling again; this question set does not separate the
 r45 7B: not run (round 44's 7B queue still held RAM at the start of this round). It is pending.
 r44 7B queue finished 23:10 CT (scored now with `ANS=answers_7b python3 ../tools2/score.py ../round44`): **mostly unusable.** In 8 of 9 runs the model answered only §1 (15 of 59 questions) and stopped. Scores: MNC28 11/59 ×3, original 11/59 ×3, MNC28x 13/59 and 11/59. Only MNC28x r1 answered every section (46/59, S 34/40). No comparison is drawn. (Same failure as r42; r44 fix 4, splitting prompts per section, was not done yet.)
 Bench-v1: not run. Gmail: not checked (once per day; checked earlier on Nov 28).
-GitHub: committed locally (push pending; see NEXT.md).
-Weekly usage after round: USAGE_TBD
+GitHub: pushed (commit 2c73731).
+Weekly usage after round: 46.2%
