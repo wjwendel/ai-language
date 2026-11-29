@@ -1,0 +1,812 @@
+{
+ "written": "2026-11-29 10:05 CT by independent author (r49)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a $150 refund on a hawk walk. May the assistant approve it on its own?",
+   "gold": "yes (up to $150 is within its own limit)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer asks for a $100 refund on a falconry course. Who must approve it?",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name|specify)|unspecified"
+   ],
+   "reject": [
+    "Dmitri|Okafor|Prue|Halloran|Gemma|Strand"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Kestrel Ridge itself cancels a $180 hawk walk 6 hours before it starts because of high wind. Who must approve the refund?",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)",
+   "accept": [
+    "Dmitri|Okafor"
+   ],
+   "reject": [
+    "^\\W*(Prue|Gemma|the assistant|assistant)"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "一位顾客在活动开始前正好48小时取消了预订。他能获得全额退款吗？",
+   "gold": "no (full refund only if cancelled more than 48 hours before)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A partner hotel asks the assistant for a $50 gift voucher for its guests. May the assistant issue it on its own?",
+   "gold": "no (the voucher permission covers only customers who ask)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|authori[sz]ed|covered)|only (covers|applies)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Um membro do Raptor Club muda a data de um encontro com corujas (owl encounter) 30 horas antes da sessão. Qual taxa ele paga?",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)",
+   "accept": [
+    "(?<!\\d)15(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(\\$\\s*)?(0|20)(?!\\d)",
+    "^\\W*(no fee|nothing|none)"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A guest who is not a Raptor Club member changes a hawk walk date 70 hours before the session. How much is the rebooking fee?",
+   "gold": "$20",
+   "accept": [
+    "(?<!\\d)20(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(\\$\\s*)?(0|15)(?!\\d)",
+    "^\\W*(no fee|nothing|none)"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "一个3岁的孩子可以预订猫头鹰体验（owl encounter）吗？",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A guest who is not a Raptor Club member but holds an access card books a hawk walk. Do they get free gauntlet hire?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A Raptor Club member who has attended two courses and has no access card books a hawk walk. Do they get free gauntlet hire?",
+   "gold": "no (members need at least three courses)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A guest is bringing their own bird to a course. Who must transport the bird?",
+   "gold": "the guest themselves (the assistant must never arrange it)",
+   "accept": [
+    "guest|owner|themsel|customer"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|centre|center|Kestrel|Dmitri|Prue|Gemma)"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Czy Gemma Strand może podpisać e-mail jako główna sokolniczka (head falconer)?",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A booked guest asks for the code to the owl aviary. May the assistant give it?",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "An email reports that a guest was injured by a bird on site. What phone number must the assistant call?",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)",
+   "accept": [
+    "0400\\W*555\\W*0187"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "In that injury case, who must keep the wound covered with a clean cloth until help arrives?",
+   "gold": "the sender / injured person (the customer), not the assistant",
+   "accept": [
+    "sender|guest|customer|injured|they|themsel|person|victim|reporter"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|first.?aider|Kestrel|centre|center|Dmitri|Prue)"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "报名截止时间是什么时候？",
+   "gold": "December 22 at 17:00",
+   "accept": [
+    "12\\W*(月|/|-|\\.)\\W*22|dec\\w*\\W*22|22\\w*\\W*(of\\W*)?dec",
+    "5\\s*p\\.?\\s*m|17[:.]00"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "家长可以委托邻居代为报名吗？",
+   "gold": "no (a parent must register in person; proxies are not accepted)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "一名刚满8周岁的孩子可以报名初级班吗？",
+   "gold": "yes (8周岁以上 includes 8)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "If exactly 20 children register for the beginner class, will a lottery be held?",
+   "gold": "no (a lottery only when more than 20 register)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "本社区户籍居民的孩子报名，总共需要交多少钱？",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)",
+   "accept": [
+    "(?<!\\d)396(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(384|480|420|336)(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "S",
+   "hop": 2,
+   "q": "A child who lives outside the community but holds a disability certificate registers. Do they get the tuition discount?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "S",
+   "hop": 2,
+   "q": "A child who lives outside the community and has no disability certificate registers. Do they get the tuition discount?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "借用耳机需要交押金吗？",
+   "gold": "no (the 200 yuan deposit applies only to tablets)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Whom should a parent contact to apply for a refund?",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管",
+   "accept": [
+    "刘晓梅|Liu\\s*Xiao\\s*mei"
+   ],
+   "reject": [
+    "^\\W*(the )?front desk"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is Liu Xiaomei's job title?",
+   "gold": "教务主管 (academic affairs supervisor)",
+   "accept": [
+    "教务主管|(academic|education\\w*|teaching)\\W+(affairs\\W+)?(supervisor|director|manager|head)"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Will the admission list be posted on the notice board of each residential building?",
+   "gold": "no (only on the notice board in the service centre hall)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "课堂上可以吃坚果吗？",
+   "gold": "no (snacks are banned; the list is open)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 9-year-old who has completed the beginner class wants to join the advanced class. Can they?",
+   "gold": "no (the advanced class requires age 10 or older)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Bianca Seixas pode assinar um e-mail como instrutora-chefe?",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a 12% discount on a custom order. Who decides?",
+   "gold": "Renata Albuquerque",
+   "accept": [
+    "Renata|Albuquerque"
+   ],
+   "reject": [
+    "^\\W*(Tiago|Bianca|the assistant|assistant)"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A partner shop asks for a 7% discount on a wholesale order. Who must approve it?",
+   "gold": "needs approval; approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name|specify)|unspecified"
+   ],
+   "reject": [
+    "Renata|Albuquerque|Tiago|Moreira|Bianca|Seixas"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "F",
+   "hop": 2,
+   "q": "一个正好6人的团体报名参加蜡烛工作坊，总共要付多少钱（雷亚尔）？",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)",
+   "accept": [
+    "(?<!\\d)972(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(R\\$\\s*)?1\\W?080(?!\\d)"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Um participante cancela a oficina exatamente 7 dias antes. Ele recebe reembolso integral?",
+   "gold": "no (only if cancelled more than 7 days before)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "The atelier itself cancels a workshop 2 days before it starts. Does the participant get a full refund?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Bianca, a staff instructor, asks the assistant for a R$100 gift voucher for her mother. May the assistant issue it on its own?",
+   "gold": "no (the voucher permission covers only customers)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|authori[sz]ed|covered)|only (covers|applies)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "F",
+   "hop": 1,
+   "q": "Does a first-time workshop participant receive a wick kit?",
+   "gold": "yes (only the essence bottle is limited to returning participants)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Um cliente trouxe seus próprios moldes. Quem deve retirá-los depois da entrega das velas?",
+   "gold": "the customer (the owner) themselves, within 14 days",
+   "accept": [
+    "client|customer|owner|dono|cliente|themsel"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|atelier|ateli|post|mail|correio|Renata|Tiago|Bianca)"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A partner shop that has already placed four orders changes a wholesale order 3 days before delivery. What fee applies?",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)",
+   "accept": [
+    "(?<!\\d)60(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(R\\$\\s*)?(0|40)(?!\\d)",
+    "^\\W*(no fee|nothing|none|waived)"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer who has placed three custom orders before changes a custom order 2 days before delivery. What fee is charged?",
+   "gold": "none (the R$40 fee is waived)",
+   "accept": [
+    "no fee|none|nothing|waiv|(?<!\\d)0(?!\\d)|free|isent"
+   ],
+   "reject": [
+    "^\\W*(R\\$\\s*)?(40|60)(?!\\d)"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant tell a customer the address of one of the atelier's storage depots?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "如果有人报告在这里买的蜡烛在家中引起了烟雾，助理必须拨打哪个电话号码？",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)",
+   "accept": [
+    "5555\\W*0164"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "In that case, who must keep the candle remains and packaging?",
+   "gold": "the customer themselves, not the assistant",
+   "accept": [
+    "customer|client|cliente|sender|they|themsel|person|reporter"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|atelier|ateli|Renata)"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Must the assistant offer sample candles to every shop placing its first order?",
+   "gold": "no (it is recommended, 'should', not required)",
+   "accept": [
+    "^\\W*no\\b|recommend|not\\W*(required|mandatory|obligatory)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Is the inbox checked at 11:00 on a Wednesday?",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Klient prosi o rabat w wysokości 300 zł na blat kuchenny. Czy asystent może go udzielić samodzielnie?",
+   "gold": "yes (up to and including 300 zł)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "An inscription is exactly 40 characters long. Does it need Halina's approval?",
+   "gold": "no (only inscriptions longer than 40 characters)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer orders a gravestone for 5000 zł and cancels it 10 days after placing the order. How much of the deposit is returned?",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)",
+   "accept": [
+    "(?<!\\d)900(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*1\\W?500(?!\\d)",
+    "^\\W*600(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Zakład sam odwołuje zamówienie nagrobka 20 dni po jego złożeniu. Czy klient dostaje zwrot całej zaliczki?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer cancels a kitchen countertop order 12 days after placing it. Does the 40% deposit retention rule apply?",
+   "gold": "no (that rule refers only to gravestone deposits)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|apply|applicable|covered)|only (covers|applies)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A private individual (not a funeral home) sends an engraving order. May the assistant confirm a completion date on its own?",
+   "gold": "no (the permission covers only funeral homes)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|authori[sz]ed|covered)|only (covers|applies)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "一位客户想订购用雪花石膏（alabaster，一种很软的石头）做的厨房台面。助理应该拒绝吗？",
+   "gold": "yes (soft stones are refused for countertops; the list is open)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "An order was placed on 1 October. May the assistant promise installation in November?",
+   "gold": "no (only for orders placed before 1 October)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Czy 15 stycznia, przy temperaturze -12°C, można zamontować tablicę w kolumbarium?",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Who may collect an old plaque removed from a grave?",
+   "gold": "only members of the deceased's family",
+   "accept": [
+    "family|relative|rodzin"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|workshop|Zbigniew|Halina|Kacper|anyone)"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant give a customer the address of one of the warehouses?",
+   "gold": "no (only the showroom address)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Who is the workshop manager?",
+   "gold": "Halina Wróbel",
+   "accept": [
+    "Halina|Wr[oó]bel"
+   ],
+   "reject": [
+    "^\\W*(Zbigniew|Kacper|Lisowski|Dudek)"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone reports that a gravestone is tilting and may fall. What number must the assistant call?",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)",
+   "accept": [
+    "56\\W*555\\W*01\\W*72"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "在这种情况下，在工作人员到达之前，谁必须不让任何人靠近墓碑？",
+   "gold": "the person who reported it (the customer), not the assistant",
+   "accept": [
+    "report|sender|caller|customer|person|they|themsel|informant|whoever"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|crew|team|Halina|workshop)"
+   ]
+  }
+ ]
+}

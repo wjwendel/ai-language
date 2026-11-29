@@ -481,3 +481,17 @@ Not a new best. Ready counter: **MNC28: 0** (r47 strict-gate fail; rules unchang
 | LLMLingua-2 0.5 | 49.5% / 50.0% | 48/60 (S 40/44) | – | – |
 OR-alternative qualifiers survived in every faithful text; the x form's "should:" label fixed the should/must reader slip (2/2 vs terse 0/2). Main failure: permissions triggered by who asks ("if a guest asks") lost their actor in MNC28 (1 of 3), x, terse and the summary (3 of 3). 7B: r47 queue running, r48 chained after; pending. Bench-v1 not run.
 Not a new best. Ready counter: **MNC28: 0** (r48 strict-gate fail; rules unchanged). Details: machine/round48/SCORES.md.
+
+
+### r49 (fully blind, independent author; en/zh/pt/pl, 58 q), MNC28 main frozen (RULES sha1 f70a3563, + encoder checklist) + MNC28x-R49 experimental (rules changed: who-asks actors as subject, open-list markers; sha1 4df1fd3d) — run and scored 2026-11-29 ~08:00-~10:15 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 215 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 30.3% / 38.3% | 58/58, 56/58 (S 46/46, 44/46; run-2 misses are bare "not stated" answers on intact payload, scored as misses) | A and B: 215/215, 0 errors | **FAIL** (strict gate, run 2 S 44/46) |
+| MNC28x-R49 | 40.4% / 47.6% | 55/58, 58/58 (S 43/46, 46/46; same bare "not stated" artefact) | 203/215 and 201/215; **12 / 14 S distortions** (definite/indefinite scope, "may never" → "never", role negation, actor losses, "maiores de 16" made inclusive) | **FAIL** |
+| original | 0 | 58/58 | – | – |
+| terse English | 41.4% / 48.4% | 55/58 ×2 (S 43/46 ×2: voucher actor lost, "should" read as required) | – | – |
+| summarize | 31.5% / 32.9% | 55/58 (S 43/46) | – | – |
+| LLMLingua-2 0.66 | 34.0% / 34.0% | 51/58 (S 41/46) | – | – |
+| LLMLingua-2 0.5 | 49.2% / 49.4% | 43/58 (S 34/46) | – | – |
+Who-asks actors survived in both MNC28 and x payloads; terse and the summary lost them. 7B: r49 queue started, pending. Bench-v1 not run.
+Not a new best (terse English saved 1.0 point more than x and 11.1 more than MNC28). Ready counter: **MNC28: 0/3** (r49 strict-gate fail; rules unchanged). Details: machine/round49/SCORES.md.

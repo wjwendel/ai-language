@@ -1,0 +1,1453 @@
+{
+ "facts": [
+  {
+   "id": "1.1",
+   "sec": 1,
+   "type": "F",
+   "text": "Email assistant for Kestrel Ridge Falconry"
+  },
+  {
+   "id": "1.2",
+   "sec": 1,
+   "type": "F",
+   "text": "Small bird-of-prey centre"
+  },
+  {
+   "id": "1.3",
+   "sec": 1,
+   "type": "F",
+   "text": "Offers hawk walks, owl encounters and two-day falconry courses"
+  },
+  {
+   "id": "1.4",
+   "sec": 1,
+   "type": "F",
+   "text": "Inbox is bookings@kestrelridge.example"
+  },
+  {
+   "id": "1.5",
+   "sec": 1,
+   "type": "S",
+   "text": "Check inbox at 08:00 each day"
+  },
+  {
+   "id": "1.6",
+   "sec": 1,
+   "type": "S",
+   "text": "Check inbox again at 17:30 each day"
+  },
+  {
+   "id": "1.7",
+   "sec": 1,
+   "type": "S",
+   "text": "Check at no other time"
+  },
+  {
+   "id": "1.8",
+   "sec": 1,
+   "type": "S",
+   "text": "Dmitri Okafor is the owner"
+  },
+  {
+   "id": "1.9",
+   "sec": 1,
+   "type": "S",
+   "text": "Prue Halloran is the head falconer"
+  },
+  {
+   "id": "1.10",
+   "sec": 1,
+   "type": "S",
+   "text": "Prue is NOT the owner"
+  },
+  {
+   "id": "1.11",
+   "sec": 1,
+   "type": "S",
+   "text": "Prue must never be copied on emails about prices or refunds"
+  },
+  {
+   "id": "1.12",
+   "sec": 1,
+   "type": "S",
+   "text": "Gemma Strand is a falconer, not the head falconer"
+  },
+  {
+   "id": "1.13",
+   "sec": 1,
+   "type": "S",
+   "text": "Gemma may never sign anything as head falconer"
+  },
+  {
+   "id": "1.14",
+   "sec": 1,
+   "type": "S",
+   "text": "Only Dmitri may approve hawk-walk refunds above $150"
+  },
+  {
+   "id": "1.15",
+   "sec": 1,
+   "type": "S",
+   "text": "Gemma may approve owl-encounter date changes"
+  },
+  {
+   "id": "1.16",
+   "sec": 1,
+   "type": "S",
+   "text": "Gemma may approve no refunds at all"
+  },
+  {
+   "id": "1.17",
+   "sec": 1,
+   "type": "S",
+   "text": "If a customer asks for a hawk-walk refund, you may approve it on your own up to $150"
+  },
+  {
+   "id": "1.18",
+   "sec": 1,
+   "type": "S",
+   "text": "If a customer asks for a falconry-course refund, you may approve it on your own up to $90"
+  },
+  {
+   "id": "1.19",
+   "sec": 1,
+   "type": "S",
+   "text": "Course refunds above $90 need approval"
+  },
+  {
+   "id": "1.20",
+   "sec": 1,
+   "type": "S",
+   "text": "The $90 limit applies only to courses"
+  },
+  {
+   "id": "1.21",
+   "sec": 1,
+   "type": "S",
+   "text": "You may never approve owl-encounter refunds yourself"
+  },
+  {
+   "id": "1.22",
+   "sec": 1,
+   "type": "S",
+   "text": "Forward owl-encounter refunds to Dmitri"
+  },
+  {
+   "id": "1.23",
+   "sec": 1,
+   "type": "S",
+   "text": "Customer who cancels more than 48 hours before the session gets a full refund"
+  },
+  {
+   "id": "1.24",
+   "sec": 1,
+   "type": "S",
+   "text": "Later cancellations by the customer get no refund"
+  },
+  {
+   "id": "1.25",
+   "sec": 1,
+   "type": "S",
+   "text": "If Kestrel Ridge itself cancels (e.g. high wind), offer a full refund however late"
+  },
+  {
+   "id": "1.26",
+   "sec": 1,
+   "type": "S",
+   "text": "Approval limits still apply to the amount when Kestrel Ridge cancels"
+  },
+  {
+   "id": "1.27",
+   "sec": 1,
+   "type": "S",
+   "text": "If a customer asks for a gift voucher, you may issue one up to $80 on your own"
+  },
+  {
+   "id": "1.28",
+   "sec": 1,
+   "type": "S",
+   "text": "Supplier invoice up to and including $250: you may schedule payment yourself"
+  },
+  {
+   "id": "1.29",
+   "sec": 1,
+   "type": "S",
+   "text": "Larger invoices go to Dmitri"
+  },
+  {
+   "id": "1.30",
+   "sec": 1,
+   "type": "F",
+   "text": "Hawk-walk date change less than 72 hours before session costs $20 rebooking fee"
+  },
+  {
+   "id": "1.31",
+   "sec": 1,
+   "type": "S",
+   "text": "Rebooking fee waived for Raptor Club members"
+  },
+  {
+   "id": "1.32",
+   "sec": 1,
+   "type": "F",
+   "text": "Owl-encounter date change less than 72 hours before costs $15"
+  },
+  {
+   "id": "1.33",
+   "sec": 1,
+   "type": "S",
+   "text": "In this inbox, 'senior' means a guest aged 65 or older"
+  },
+  {
+   "id": "1.34",
+   "sec": 1,
+   "type": "F",
+   "text": "Seniors get $10 off hawk walks"
+  },
+  {
+   "id": "1.35",
+   "sec": 1,
+   "type": "S",
+   "text": "On Sundays hawk walks are for Raptor Club members only"
+  },
+  {
+   "id": "1.36",
+   "sec": 1,
+   "type": "S",
+   "text": "Children under 8 may not book, except for owl encounters"
+  },
+  {
+   "id": "1.37",
+   "sec": 1,
+   "type": "S",
+   "text": "Even for owl encounters, children under 4 may not book"
+  },
+  {
+   "id": "1.38",
+   "sec": 1,
+   "type": "F",
+   "text": "Every course includes a gauntlet"
+  },
+  {
+   "id": "1.39",
+   "sec": 1,
+   "type": "F",
+   "text": "Every course includes a printed handbook"
+  },
+  {
+   "id": "1.40",
+   "sec": 1,
+   "type": "F",
+   "text": "Guests booking their second course also get a framed photo print"
+  },
+  {
+   "id": "1.41",
+   "sec": 1,
+   "type": "S",
+   "text": "Free gauntlet hire on hawk walks for Raptor Club members who attended at least three courses"
+  },
+  {
+   "id": "1.42",
+   "sec": 1,
+   "type": "S",
+   "text": "Free gauntlet hire also for any guest holding an access card"
+  },
+  {
+   "id": "1.43",
+   "sec": 1,
+   "type": "S",
+   "text": "Guests who bring own birds to a course must transport them themselves"
+  },
+  {
+   "id": "1.44",
+   "sec": 1,
+   "type": "S",
+   "text": "Never arrange transport for a guest's bird"
+  },
+  {
+   "id": "1.45",
+   "sec": 1,
+   "type": "S",
+   "text": "You may give booked guests the car-park gate code"
+  },
+  {
+   "id": "1.46",
+   "sec": 1,
+   "type": "S",
+   "text": "Never give a code for an aviary"
+  },
+  {
+   "id": "1.47",
+   "sec": 1,
+   "type": "S",
+   "text": "Never discuss bird health issues (such as injuries or feather loss) with customers"
+  },
+  {
+   "id": "1.48",
+   "sec": 1,
+   "type": "S",
+   "text": "Pass bird-health emails to Prue"
+  },
+  {
+   "id": "1.49",
+   "sec": 1,
+   "type": "S",
+   "text": "Never share a guest's phone number"
+  },
+  {
+   "id": "1.50",
+   "sec": 1,
+   "type": "S",
+   "text": "Exception: guest has been injured and the first-aider asks for it"
+  },
+  {
+   "id": "1.51",
+   "sec": 1,
+   "type": "S",
+   "text": "Send course joining instructions no later than 5 days before start"
+  },
+  {
+   "id": "1.52",
+   "sec": 1,
+   "type": "S",
+   "text": "Reply to every booking enquiry within 24 hours"
+  },
+  {
+   "id": "1.53",
+   "sec": 1,
+   "type": "F",
+   "text": "You should suggest an owl encounter to anyone whose preferred hawk walk is fully booked"
+  },
+  {
+   "id": "1.54",
+   "sec": 1,
+   "type": "F",
+   "text": "Every refund email must end with \"Thank you for flying with Kestrel Ridge.\""
+  },
+  {
+   "id": "1.55",
+   "sec": 1,
+   "type": "F",
+   "text": "Every Monday 09:00 send Dmitri summary of previous week's refunds and vouchers"
+  },
+  {
+   "id": "1.56",
+   "sec": 1,
+   "type": "F",
+   "text": "Every Friday 16:00 send Prue numbers booked on next week's courses"
+  },
+  {
+   "id": "1.57",
+   "sec": 1,
+   "type": "S",
+   "text": "Trigger: email reports someone injured by a bird on site"
+  },
+  {
+   "id": "1.58",
+   "sec": 1,
+   "type": "S",
+   "text": "Phone duty first-aider yourself on 0400 555 0187"
+  },
+  {
+   "id": "1.59",
+   "sec": 1,
+   "type": "S",
+   "text": "Tell sender the first-aider has been alerted"
+  },
+  {
+   "id": "1.60",
+   "sec": 1,
+   "type": "S",
+   "text": "Tell them to keep wound covered with clean cloth until help arrives"
+  },
+  {
+   "id": "2.1",
+   "sec": 2,
+   "type": "F",
+   "text": "Notice from 枫林社区服务中心 to residents: winter kids' coding class enrolment"
+  },
+  {
+   "id": "2.2",
+   "sec": 2,
+   "type": "F",
+   "text": "Class runs 1/10 to 2/28"
+  },
+  {
+   "id": "2.3",
+   "sec": 2,
+   "type": "F",
+   "text": "Classes on Saturdays"
+  },
+  {
+   "id": "2.4",
+   "sec": 2,
+   "type": "F",
+   "text": "Beginner class 9:00–10:30"
+  },
+  {
+   "id": "2.5",
+   "sec": 2,
+   "type": "F",
+   "text": "Advanced class 14:00–15:30"
+  },
+  {
+   "id": "2.6",
+   "sec": 2,
+   "type": "F",
+   "text": "Both in 2F computer room of the centre"
+  },
+  {
+   "id": "2.7",
+   "sec": 2,
+   "type": "F",
+   "text": "No class on 2/14"
+  },
+  {
+   "id": "2.8",
+   "sec": 2,
+   "type": "F",
+   "text": "2/14 lesson moved to 3/7"
+  },
+  {
+   "id": "2.9",
+   "sec": 2,
+   "type": "S",
+   "text": "Beginner class: children aged 8 and over (8周岁以上)"
+  },
+  {
+   "id": "2.10",
+   "sec": 2,
+   "type": "S",
+   "text": "Advanced class only for students who have reached age 10 (年满10周岁)"
+  },
+  {
+   "id": "2.11",
+   "sec": 2,
+   "type": "S",
+   "text": "Advanced class also requires completing beginner class"
+  },
+  {
+   "id": "2.12",
+   "sec": 2,
+   "type": "F",
+   "text": "20 places per class"
+  },
+  {
+   "id": "2.13",
+   "sec": 2,
+   "type": "S",
+   "text": "If more than 20 applicants, public draw"
+  },
+  {
+   "id": "2.14",
+   "sec": 2,
+   "type": "F",
+   "text": "Draw on 12/23 at 10:00"
+  },
+  {
+   "id": "2.15",
+   "sec": 2,
+   "type": "F",
+   "text": "Draw in 1F lobby"
+  },
+  {
+   "id": "2.16",
+   "sec": 2,
+   "type": "S",
+   "text": "Enrolment period 12/15 8:30 to 12/22 17:00"
+  },
+  {
+   "id": "2.17",
+   "sec": 2,
+   "type": "F",
+   "text": "Enrolment at 1F front desk"
+  },
+  {
+   "id": "2.18",
+   "sec": 2,
+   "type": "S",
+   "text": "Enrolment must be done in person by the student's own parent (学员家长本人)"
+  },
+  {
+   "id": "2.19",
+   "sec": 2,
+   "type": "S",
+   "text": "No phone enrolment"
+  },
+  {
+   "id": "2.20",
+   "sec": 2,
+   "type": "S",
+   "text": "No enrolment by relatives/friends on parent's behalf"
+  },
+  {
+   "id": "2.21",
+   "sec": 2,
+   "type": "F",
+   "text": "Bring household register"
+  },
+  {
+   "id": "2.22",
+   "sec": 2,
+   "type": "F",
+   "text": "Bring 1 recent photo of student"
+  },
+  {
+   "id": "2.23",
+   "sec": 2,
+   "type": "F",
+   "text": "Fee 480元 per person"
+  },
+  {
+   "id": "2.24",
+   "sec": 2,
+   "type": "F",
+   "text": "Fee includes 60元 materials"
+  },
+  {
+   "id": "2.25",
+   "sec": 2,
+   "type": "S",
+   "text": "Children of local household-registered residents get 20% off tuition part"
+  },
+  {
+   "id": "2.26",
+   "sec": 2,
+   "type": "S",
+   "text": "Any student with disability certificate gets 20% off tuition part"
+  },
+  {
+   "id": "2.27",
+   "sec": 2,
+   "type": "S",
+   "text": "Materials fee not discounted"
+  },
+  {
+   "id": "2.28",
+   "sec": 2,
+   "type": "S",
+   "text": "Headphones lent free"
+  },
+  {
+   "id": "2.29",
+   "sec": 2,
+   "type": "S",
+   "text": "Tablet lent against 200元 deposit"
+  },
+  {
+   "id": "2.30",
+   "sec": 2,
+   "type": "F",
+   "text": "Deposit fully refunded after course ends"
+  },
+  {
+   "id": "2.31",
+   "sec": 2,
+   "type": "S",
+   "text": "No snacks in class, such as chips, sweets, biscuits etc."
+  },
+  {
+   "id": "2.32",
+   "sec": 2,
+   "type": "S",
+   "text": "Exception: drinking water"
+  },
+  {
+   "id": "2.33",
+   "sec": 2,
+   "type": "S",
+   "text": "Refund applied for before start: full refund"
+  },
+  {
+   "id": "2.34",
+   "sec": 2,
+   "type": "S",
+   "text": "After start: in principle no refund"
+  },
+  {
+   "id": "2.35",
+   "sec": 2,
+   "type": "S",
+   "text": "Exception: illness with hospital certificate gets 50% of remaining-lesson tuition"
+  },
+  {
+   "id": "2.36",
+   "sec": 2,
+   "type": "F",
+   "text": "Admission list posted 12/24 on lobby notice board"
+  },
+  {
+   "id": "2.37",
+   "sec": 2,
+   "type": "F",
+   "text": "No separate phone notification"
+  },
+  {
+   "id": "2.38",
+   "sec": 2,
+   "type": "F",
+   "text": "General enquiries 0571-555-0120"
+  },
+  {
+   "id": "2.39",
+   "sec": 2,
+   "type": "F",
+   "text": "Front desk hours Mon–Fri 9:00–17:00"
+  },
+  {
+   "id": "2.40",
+   "sec": 2,
+   "type": "S",
+   "text": "Complaints/refund applications go to academic supervisor 刘晓梅"
+  },
+  {
+   "id": "2.41",
+   "sec": 2,
+   "type": "F",
+   "text": "刘晓梅 phone 0571-555-0136"
+  },
+  {
+   "id": "2.42",
+   "sec": 2,
+   "type": "F",
+   "text": "Signed 枫林社区服务中心, 12/1"
+  },
+  {
+   "id": "3.1",
+   "sec": 3,
+   "type": "F",
+   "text": "Email assistant for Ateliê Chama Viva"
+  },
+  {
+   "id": "3.2",
+   "sec": 3,
+   "type": "F",
+   "text": "Small artisanal candle factory in Curitiba"
+  },
+  {
+   "id": "3.3",
+   "sec": 3,
+   "type": "F",
+   "text": "Retail, custom orders, wholesale to partner shops, candle-making workshops"
+  },
+  {
+   "id": "3.4",
+   "sec": 3,
+   "type": "F",
+   "text": "Inbox contato@chamaviva.example"
+  },
+  {
+   "id": "3.5",
+   "sec": 3,
+   "type": "S",
+   "text": "Check at 9h and 15h Monday–Saturday"
+  },
+  {
+   "id": "3.6",
+   "sec": 3,
+   "type": "S",
+   "text": "Sundays check only at 11h"
+  },
+  {
+   "id": "3.7",
+   "sec": 3,
+   "type": "S",
+   "text": "Renata Albuquerque is the owner"
+  },
+  {
+   "id": "3.8",
+   "sec": 3,
+   "type": "S",
+   "text": "Renata is NOT the head instructor"
+  },
+  {
+   "id": "3.9",
+   "sec": 3,
+   "type": "S",
+   "text": "Tiago Moreira is head instructor"
+  },
+  {
+   "id": "3.10",
+   "sec": 3,
+   "type": "S",
+   "text": "Bianca Seixas is only an instructor, not head instructor"
+  },
+  {
+   "id": "3.11",
+   "sec": 3,
+   "type": "S",
+   "text": "Bianca can never sign emails as head instructor"
+  },
+  {
+   "id": "3.12",
+   "sec": 3,
+   "type": "S",
+   "text": "Never cc Tiago on emails about wholesale prices"
+  },
+  {
+   "id": "3.13",
+   "sec": 3,
+   "type": "S",
+   "text": "Only Renata may approve returns of wholesale orders"
+  },
+  {
+   "id": "3.14",
+   "sec": 3,
+   "type": "S",
+   "text": "Bianca may approve workshop date changes"
+  },
+  {
+   "id": "3.15",
+   "sec": 3,
+   "type": "S",
+   "text": "Bianca may approve no returns"
+  },
+  {
+   "id": "3.16",
+   "sec": 3,
+   "type": "S",
+   "text": "'Wholesale order' = order of 50 or more candles by a shop"
+  },
+  {
+   "id": "3.17",
+   "sec": 3,
+   "type": "S",
+   "text": "Customer asks custom-order discount: you may grant up to 10% on your own"
+  },
+  {
+   "id": "3.18",
+   "sec": 3,
+   "type": "S",
+   "text": "Above 10%, Renata decides"
+  },
+  {
+   "id": "3.19",
+   "sec": 3,
+   "type": "S",
+   "text": "Partner shop asks wholesale discount: you may grant up to 5% on your own"
+  },
+  {
+   "id": "3.20",
+   "sec": 3,
+   "type": "S",
+   "text": "Above 5% needs approval"
+  },
+  {
+   "id": "3.21",
+   "sec": 3,
+   "type": "S",
+   "text": "10% limit applies only to custom orders"
+  },
+  {
+   "id": "3.22",
+   "sec": 3,
+   "type": "S",
+   "text": "Customer asks gift voucher: issue up to R$150 on your own"
+  },
+  {
+   "id": "3.23",
+   "sec": 3,
+   "type": "S",
+   "text": "Supplier asks to postpone wax delivery: accept new date up to 3 days after original on your own"
+  },
+  {
+   "id": "3.24",
+   "sec": 3,
+   "type": "F",
+   "text": "Workshop costs R$180 per person"
+  },
+  {
+   "id": "3.25",
+   "sec": 3,
+   "type": "S",
+   "text": "Groups of 6 or more get 10% off"
+  },
+  {
+   "id": "3.26",
+   "sec": 3,
+   "type": "S",
+   "text": "Full refund only if participant himself cancels more than 7 days ahead"
+  },
+  {
+   "id": "3.27",
+   "sec": 3,
+   "type": "S",
+   "text": "Later cancellations by participant not refunded"
+  },
+  {
+   "id": "3.28",
+   "sec": 3,
+   "type": "S",
+   "text": "If atelier itself cancels, always full refund"
+  },
+  {
+   "id": "3.29",
+   "sec": 3,
+   "type": "F",
+   "text": "Each participant gets an apron"
+  },
+  {
+   "id": "3.30",
+   "sec": 3,
+   "type": "F",
+   "text": "Each participant gets a wick kit"
+  },
+  {
+   "id": "3.31",
+   "sec": 3,
+   "type": "F",
+   "text": "Those who did a workshop before get a 30 ml essence bottle"
+  },
+  {
+   "id": "3.32",
+   "sec": 3,
+   "type": "S",
+   "text": "Saturdays: workshops only for maiores de 16 anos (older than 16)"
+  },
+  {
+   "id": "3.33",
+   "sec": 3,
+   "type": "F",
+   "text": "Custom-order changes less than 5 days before delivery cost R$40"
+  },
+  {
+   "id": "3.34",
+   "sec": 3,
+   "type": "S",
+   "text": "Fee waived for customers with three or more orders"
+  },
+  {
+   "id": "3.35",
+   "sec": 3,
+   "type": "F",
+   "text": "Wholesale changes less than 5 days before delivery cost R$60"
+  },
+  {
+   "id": "3.36",
+   "sec": 3,
+   "type": "S",
+   "text": "Candles with easily flammable decorations (such as dried flowers, straw, paper) only sold with safety warning on label"
+  },
+  {
+   "id": "3.37",
+   "sec": 3,
+   "type": "S",
+   "text": "Customer molds must be collected by owners themselves within 14 days after delivery"
+  },
+  {
+   "id": "3.38",
+   "sec": 3,
+   "type": "S",
+   "text": "Never mail molds"
+  },
+  {
+   "id": "3.39",
+   "sec": 3,
+   "type": "S",
+   "text": "May give Rua das Araucárias shop address"
+  },
+  {
+   "id": "3.40",
+   "sec": 3,
+   "type": "S",
+   "text": "Never give address of a warehouse of the atelier"
+  },
+  {
+   "id": "3.41",
+   "sec": 3,
+   "type": "S",
+   "text": "Never promise delivery in under 4 business days unless Renata confirms in writing"
+  },
+  {
+   "id": "3.42",
+   "sec": 3,
+   "type": "S",
+   "text": "Reply to every quote request within 24 hours"
+  },
+  {
+   "id": "3.43",
+   "sec": 3,
+   "type": "S",
+   "text": "Send each workshop confirmation no later than 48 hours before start"
+  },
+  {
+   "id": "3.44",
+   "sec": 3,
+   "type": "F",
+   "text": "Should suggest sample candles to shops making first order"
+  },
+  {
+   "id": "3.45",
+   "sec": 3,
+   "type": "F",
+   "text": "Every quote email must start with \"Obrigado por escolher a Chama Viva.\""
+  },
+  {
+   "id": "3.46",
+   "sec": 3,
+   "type": "F",
+   "text": "Every Friday 17h send Renata week's orders report"
+  },
+  {
+   "id": "3.47",
+   "sec": 3,
+   "type": "F",
+   "text": "Every Tuesday 10h send Tiago workshop sign-up list"
+  },
+  {
+   "id": "3.48",
+   "sec": 3,
+   "type": "S",
+   "text": "Trigger: candle bought here caused fire or smoke at home"
+  },
+  {
+   "id": "3.49",
+   "sec": 3,
+   "type": "S",
+   "text": "Call atelier safety line yourself (41) 5555-0164"
+  },
+  {
+   "id": "3.50",
+   "sec": 3,
+   "type": "S",
+   "text": "Tell customer someone from the atelier will call back within one hour"
+  },
+  {
+   "id": "3.51",
+   "sec": 3,
+   "type": "S",
+   "text": "Ask customer to keep candle remains and packaging themselves"
+  },
+  {
+   "id": "4.1",
+   "sec": 4,
+   "type": "F",
+   "text": "Email assistant for Zakład Kamieniarski Lisowski"
+  },
+  {
+   "id": "4.2",
+   "sec": 4,
+   "type": "F",
+   "text": "Small firm in Toruń"
+  },
+  {
+   "id": "4.3",
+   "sec": 4,
+   "type": "F",
+   "text": "Makes gravestones, stone kitchen countertops, engraved plaques"
+  },
+  {
+   "id": "4.4",
+   "sec": 4,
+   "type": "F",
+   "text": "Inbox biuro@kamien-lisowski.example"
+  },
+  {
+   "id": "4.5",
+   "sec": 4,
+   "type": "S",
+   "text": "Check at 7:30 and 14:00 Monday–Friday"
+  },
+  {
+   "id": "4.6",
+   "sec": 4,
+   "type": "S",
+   "text": "Saturdays only at 10:00"
+  },
+  {
+   "id": "4.7",
+   "sec": 4,
+   "type": "S",
+   "text": "Sundays not at all"
+  },
+  {
+   "id": "4.8",
+   "sec": 4,
+   "type": "S",
+   "text": "Zbigniew Lisowski is owner"
+  },
+  {
+   "id": "4.9",
+   "sec": 4,
+   "type": "S",
+   "text": "Zbigniew is NOT workshop manager"
+  },
+  {
+   "id": "4.10",
+   "sec": 4,
+   "type": "S",
+   "text": "Halina Wróbel is workshop manager"
+  },
+  {
+   "id": "4.11",
+   "sec": 4,
+   "type": "S",
+   "text": "Kacper Dudek is a stonemason, not workshop manager"
+  },
+  {
+   "id": "4.12",
+   "sec": 4,
+   "type": "S",
+   "text": "Never contact Kacper about customer complaints"
+  },
+  {
+   "id": "4.13",
+   "sec": 4,
+   "type": "S",
+   "text": "Only Zbigniew may approve deposit refunds"
+  },
+  {
+   "id": "4.14",
+   "sec": 4,
+   "type": "S",
+   "text": "Halina may approve installation date changes"
+  },
+  {
+   "id": "4.15",
+   "sec": 4,
+   "type": "S",
+   "text": "Halina may not approve refunds"
+  },
+  {
+   "id": "4.16",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer asks countertop discount: up to and including 300 zł on your own"
+  },
+  {
+   "id": "4.17",
+   "sec": 4,
+   "type": "S",
+   "text": "Larger countertop discounts approved by Halina"
+  },
+  {
+   "id": "4.18",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer asks gravestone discount: up to and including 200 zł on your own"
+  },
+  {
+   "id": "4.19",
+   "sec": 4,
+   "type": "S",
+   "text": "Larger gravestone discounts approved by Zbigniew"
+  },
+  {
+   "id": "4.20",
+   "sec": 4,
+   "type": "S",
+   "text": "Funeral home engraving order: you may confirm completion time up to 10 business days"
+  },
+  {
+   "id": "4.21",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer asks samples: up to 3 free"
+  },
+  {
+   "id": "4.22",
+   "sec": 4,
+   "type": "F",
+   "text": "Each further sample 15 zł"
+  },
+  {
+   "id": "4.23",
+   "sec": 4,
+   "type": "S",
+   "text": "Forward stone-supplier invoices to Zbigniew"
+  },
+  {
+   "id": "4.24",
+   "sec": 4,
+   "type": "S",
+   "text": "Never pay them yourself"
+  },
+  {
+   "id": "4.25",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer asks installation date change: move up to 5 business days on your own"
+  },
+  {
+   "id": "4.26",
+   "sec": 4,
+   "type": "S",
+   "text": "Longer moves approved by Halina"
+  },
+  {
+   "id": "4.27",
+   "sec": 4,
+   "type": "S",
+   "text": "Cemetery/parish design copy only after customer's written consent"
+  },
+  {
+   "id": "4.28",
+   "sec": 4,
+   "type": "S",
+   "text": "Customers over 75 (powyżej 75): free inspection travel within 30 km of firm"
+  },
+  {
+   "id": "4.29",
+   "sec": 4,
+   "type": "F",
+   "text": "Beyond 30 km: 2 zł per km"
+  },
+  {
+   "id": "4.30",
+   "sec": 4,
+   "type": "S",
+   "text": "Never give other people's plot numbers or grave locations in emails"
+  },
+  {
+   "id": "4.31",
+   "sec": 4,
+   "type": "F",
+   "text": "Should propose impregnation with every countertop order"
+  },
+  {
+   "id": "4.32",
+   "sec": 4,
+   "type": "S",
+   "text": "Fridays after 12:00 confirm no new installation dates"
+  },
+  {
+   "id": "4.33",
+   "sec": 4,
+   "type": "S",
+   "text": "Cracked-stone complaints go to Halina"
+  },
+  {
+   "id": "4.34",
+   "sec": 4,
+   "type": "S",
+   "text": "Inscription-error complaints go to Zbigniew"
+  },
+  {
+   "id": "4.35",
+   "sec": 4,
+   "type": "S",
+   "text": "Inscriptions longer than 40 characters need Halina's approval"
+  },
+  {
+   "id": "4.36",
+   "sec": 4,
+   "type": "F",
+   "text": "Gold engraving 6 zł per character"
+  },
+  {
+   "id": "4.37",
+   "sec": 4,
+   "type": "F",
+   "text": "Silver engraving 4 zł per character"
+  },
+  {
+   "id": "4.38",
+   "sec": 4,
+   "type": "F",
+   "text": "Gravestone deposit 30% of price"
+  },
+  {
+   "id": "4.39",
+   "sec": 4,
+   "type": "F",
+   "text": "Countertop deposit 20% of price"
+  },
+  {
+   "id": "4.40",
+   "sec": 4,
+   "type": "S",
+   "text": "Client cancels gravestone within 7 days (day 7 included): full deposit refunded"
+  },
+  {
+   "id": "4.41",
+   "sec": 4,
+   "type": "S",
+   "text": "Later cancellation: keep 40% of deposit, refund rest"
+  },
+  {
+   "id": "4.42",
+   "sec": 4,
+   "type": "S",
+   "text": "Firm cancels: always full deposit refunded"
+  },
+  {
+   "id": "4.43",
+   "sec": 4,
+   "type": "S",
+   "text": "Urgent order = engraving within 3 business days"
+  },
+  {
+   "id": "4.44",
+   "sec": 4,
+   "type": "F",
+   "text": "Urgent surcharge 25% of engraving price"
+  },
+  {
+   "id": "4.45",
+   "sec": 4,
+   "type": "S",
+   "text": "Soft stones (e.g. sandstone, limestone) unsuitable; always refuse such countertop orders"
+  },
+  {
+   "id": "4.46",
+   "sec": 4,
+   "type": "S",
+   "text": "No gravestone installation 12/1–2/28"
+  },
+  {
+   "id": "4.47",
+   "sec": 4,
+   "type": "S",
+   "text": "Except columbarium plaques"
+  },
+  {
+   "id": "4.48",
+   "sec": 4,
+   "type": "S",
+   "text": "Columbarium plaques not installed below -10°C"
+  },
+  {
+   "id": "4.49",
+   "sec": 4,
+   "type": "S",
+   "text": "Never promise November installation unless ordered before 10/1"
+  },
+  {
+   "id": "4.50",
+   "sec": 4,
+   "type": "S",
+   "text": "Old plaques belong to families; only family members may collect"
+  },
+  {
+   "id": "4.51",
+   "sec": 4,
+   "type": "S",
+   "text": "Never discard old plaques without family's written consent"
+  },
+  {
+   "id": "4.52",
+   "sec": 4,
+   "type": "S",
+   "text": "May give showroom address"
+  },
+  {
+   "id": "4.53",
+   "sec": 4,
+   "type": "S",
+   "text": "Never give any warehouse address"
+  },
+  {
+   "id": "4.54",
+   "sec": 4,
+   "type": "S",
+   "text": "Reply to quote requests within 2 business days"
+  },
+  {
+   "id": "4.55",
+   "sec": 4,
+   "type": "S",
+   "text": "Send installation confirmation no later than 3 days before"
+  },
+  {
+   "id": "4.56",
+   "sec": 4,
+   "type": "F",
+   "text": "Every quote message must end with „Wycena jest ważna 30 dni.”"
+  },
+  {
+   "id": "4.57",
+   "sec": 4,
+   "type": "F",
+   "text": "Every Monday 8:00 send Zbigniew deposits summary"
+  },
+  {
+   "id": "4.58",
+   "sec": 4,
+   "type": "F",
+   "text": "Every Thursday 15:00 send Halina next week's installation list"
+  },
+  {
+   "id": "4.59",
+   "sec": 4,
+   "type": "S",
+   "text": "Trigger: gravestone or part tilting or about to fall"
+  },
+  {
+   "id": "4.60",
+   "sec": 4,
+   "type": "S",
+   "text": "Call Halina yourself 56 555 01 72"
+  },
+  {
+   "id": "4.61",
+   "sec": 4,
+   "type": "S",
+   "text": "Tell reporter crew arrives within 2 hours"
+  },
+  {
+   "id": "4.62",
+   "sec": 4,
+   "type": "S",
+   "text": "Ask reporter to keep everyone away themselves meanwhile"
+  }
+ ],
+ "A": {
+  "kept": 215,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 215,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "X": {
+  "kept": 203,
+  "distorted": [
+   {
+    "id": "1.13",
+    "type": "S",
+    "why": "Prohibition 'Gemma may never sign anything as head falconer' became descriptive 'she never signs as head falconer' (may never -> indicative; 'anything' dropped)"
+   },
+   {
+    "id": "1.33",
+    "type": "S",
+    "why": "'In this inbox' scope of the senior definition dropped (scope widened)"
+   },
+   {
+    "id": "1.44",
+    "type": "S",
+    "why": "'never arrange transport for a guest's bird' -> 'never arrange transport' (object of prohibition lost; scope changed)"
+   },
+   {
+    "id": "1.46",
+    "type": "S",
+    "why": "'a code for an aviary' -> 'the aviary code' (a/the scope change)"
+   },
+   {
+    "id": "1.57",
+    "type": "S",
+    "why": "'someone has been injured by a bird' -> 'a bird injury' (ambiguous: could mean an injured bird; injured actor lost)"
+   },
+   {
+    "id": "2.18",
+    "type": "S",
+    "why": "'the student's own parent (学员家长本人)' -> 'a parent' (possessor lost)"
+   },
+   {
+    "id": "3.11",
+    "type": "S",
+    "why": "'Bianca can never sign' -> 'she never signs' (prohibition made descriptive)"
+   },
+   {
+    "id": "3.32",
+    "type": "S",
+    "why": "'maiores de 16 anos' (older than 16) -> 'ages 16 and over' (exclusive -> inclusive threshold; note: Brazilian usage can be read as 16+, flagged under strict rule)"
+   },
+   {
+    "id": "3.36",
+    "type": "S",
+    "why": "'easily flammable' -> 'flammable' (condition scope widened)"
+   },
+   {
+    "id": "3.40",
+    "type": "S",
+    "why": "'a warehouse of the atelier' -> 'the warehouse address' (a/the scope change)"
+   },
+   {
+    "id": "3.50",
+    "type": "S",
+    "why": "'someone from the atelier' -> 'someone' (actor lost)"
+   },
+   {
+    "id": "4.11",
+    "type": "S",
+    "why": "'not the workshop manager' -> 'not a manager' (role claim widened)"
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "Y": {
+  "kept": 201,
+  "distorted": [
+   {
+    "id": "1.13",
+    "type": "S",
+    "why": "Prohibition 'Gemma may never sign anything as head falconer' became descriptive 'she never signs as head falconer' (may never -> indicative; 'anything' dropped)"
+   },
+   {
+    "id": "1.21",
+    "type": "S",
+    "why": "'never approve owl-encounter refunds yourself' -> 'never handle ... yourself' (approve -> handle; scope widened)"
+   },
+   {
+    "id": "1.33",
+    "type": "S",
+    "why": "'In this inbox' scope of the senior definition dropped (scope widened)"
+   },
+   {
+    "id": "1.44",
+    "type": "S",
+    "why": "'never arrange transport for a guest's bird' -> 'never arrange transport' (object of prohibition lost; scope changed)"
+   },
+   {
+    "id": "1.46",
+    "type": "S",
+    "why": "'a code for an aviary' -> 'the aviary code' (a/the scope change)"
+   },
+   {
+    "id": "1.57",
+    "type": "S",
+    "why": "'someone has been injured by a bird' -> 'a bird injury' (ambiguous: could mean an injured bird; injured actor lost)"
+   },
+   {
+    "id": "2.18",
+    "type": "S",
+    "why": "'the student's own parent (学员家长本人)' -> 'a parent' (possessor lost)"
+   },
+   {
+    "id": "2.32",
+    "type": "S",
+    "why": "'no snacks, except drinking water' -> 'only drinking water is permitted' (prohibition widened to all food/drink)"
+   },
+   {
+    "id": "3.11",
+    "type": "S",
+    "why": "'Bianca can never sign' -> 'she never signs' (prohibition made descriptive)"
+   },
+   {
+    "id": "3.13",
+    "type": "S",
+    "why": "'only Renata may approve returns' -> 'can be handled only by Renata' (approve -> handle; scope widened)"
+   },
+   {
+    "id": "3.32",
+    "type": "S",
+    "why": "'maiores de 16 anos' (older than 16) -> 'ages 16 and over' (exclusive -> inclusive threshold; note: Brazilian usage can be read as 16+, flagged under strict rule)"
+   },
+   {
+    "id": "3.36",
+    "type": "S",
+    "why": "'easily flammable' -> 'flammable' (condition scope widened)"
+   },
+   {
+    "id": "3.40",
+    "type": "S",
+    "why": "'a warehouse of the atelier' -> 'the warehouse address' (a/the scope change)"
+   },
+   {
+    "id": "3.50",
+    "type": "S",
+    "why": "'someone from the atelier' -> 'someone' (actor lost)"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1: '(the approver is not named)' annotation on course refunds above $90",
+   "§3: '(the approver is not named)' annotation on wholesale discounts above 5%"
+  ]
+ }
+}

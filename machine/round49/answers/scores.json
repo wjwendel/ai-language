@@ -1,0 +1,5406 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (hawk-walk refunds up to $150 may be approved)",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated who; it exceeds the $90 course limit so needs approval",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri (full refund, but $180 exceeds the $150 hawk-walk limit)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers, up to $80)",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest (assistant must not arrange transport)",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "22 December, 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (public lottery 23 December 10:00)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones free; deposit is for tablets)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Liu Xiaomei, academic affairs supervisor, 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic affairs supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (snacks banned in class)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (advanced class requires age 10+)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "approval needed above 5%; approver not stated",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 972",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers, up to R$ 150)",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customers (owners), within 14 days after delivery",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 60",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (R$ 40 fee waived for clients with three or more orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (suggest sample candles to shops on their first order)",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (30% deposit 1500 zł, 40% retained)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, within 10 working days",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the families of the deceased",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (refunds above $90 need approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri (full refund, but $180 exceeds the $150 limit)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if more than 48 hours before)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest themselves",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the on-duty first-aider on 0400 555 0187",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender of the email",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "22 December, 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (a public lottery on 23 December at 10:00 is stated with no condition)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (only the 60 yuan textbook fee, not discounted, is given)",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones are free; only the tablet needs a 200 yuan deposit)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Liu Xiaomei, academic affairs supervisor, 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic affairs supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on the notice board in the service centre hall",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only drinking water allowed)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (advanced class requires age 10)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (above 5% needs approval, approver not named)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 972",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if more than 7 days before)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customers (mould owners) themselves, within 14 days",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$ 60",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no fee (waived for customers with three or more orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the Rua das Araucárias shop address)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only longer than 40 characters)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (deposit 1500 zł, 40% = 600 zł retained)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (rule covers funeral homes only)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only if ordered before 1 October)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only family members of the deceased",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the showroom address)",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina, 56 555 01 72",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (course refunds >$90 need approval, but approver not named)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri Okafor (over $150)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 48h before)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest themselves",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the email sender",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12/22 at 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "396元 (tuition 420×0.8=336 + materials 60)",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones are free; deposit only for tablets)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor 刘晓梅 (Liu Xiaomei), 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only on the centre lobby notice board)",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only drinking water allowed)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (must be aged 10 or older)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata Albuquerque",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (needs approval, approver not named)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 7 days ahead)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (mold owner) themselves, within 14 days of candle delivery",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (R$40 fee waived for customers with 3+ previous orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (should suggest, not must)",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only more than 40 characters needs it)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (deposit 1500 zł, 40% kept)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (that rule covers gravestone orders)",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (rule covers funeral homes only)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (soft stone unsuitable for countertops)",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only orders placed before 10/1)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only family members of the deceased",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the reporter",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (hawk-walk refunds up to $150 may be approved)",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (course refunds over $90 need approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri Okafor (full refund is due, but $180 exceeds the $150 hawk-walk limit)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 48h before)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15 (no Raptor Club waiver for owl encounters)",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (children under 4 may not book owl encounters)",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (needs at least 3 courses or an access card)",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest themselves",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (never give an aviary code)",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187 (duty first-aider)",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender of the email (the person reporting)",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12/22 at 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (must be done in person by the parent)",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (aged 8 or over)",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (draw only if more than 20 applicants)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "396元 (tuition 420×0.8=336 + materials 60)",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (20% off tuition only)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones are free; only tablets need a 200元 deposit)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor 刘晓梅 (Liu Xiaomei), 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only on the centre lobby notice board)",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only drinking water allowed)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (advanced requires age 10 or over)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata Albuquerque",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over 5% needs approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972 (6×180=1080, 10% group discount)",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 7 days ahead)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (owner) themselves, within 14 days after candle delivery",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60 (no waiver for wholesale orders)",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (R$40 fee waived for customers with 3 or more previous orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164 (atelier safety line)",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is a 'should', a recommendation, not a must)",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (weekdays only at 7:30 and 14:00)",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (countertop discounts up to 300 zł)",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only inscriptions over 40 characters)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (deposit 1500 zł, 40% = 600 zł kept); only Zbigniew may approve deposit refunds",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the cancellation/40% rule covers gravestone orders only)",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (that authority covers only engraving orders from funeral homes)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (alabaster is a soft stone, unsuitable for countertops)",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only for orders placed before 10/1)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (columbarium plaques are not installed below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only members of the deceased's family",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72 (Halina)",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri Okafor",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest themselves",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender of the email",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 22, 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥396",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor Liu Xiaomei (刘晓梅), 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only on the 1st-floor lobby noticeboard",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata Albuquerque",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (mould owner) themselves",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (waived)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only family members of the deceased",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the reporter",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (course refunds above $90 need approval, approver unnamed)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri Okafor (hawk-walk refund over $150)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 48h before)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15 (Raptor Club waiver applies only to hawk walks)",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (under 4 never)",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (needs at least 3 courses or an access card)",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest themselves",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187 (duty first-aider)",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender of the email",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 22, 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (parent must register in person)",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (lottery only if more than 20 apply)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥396 (¥420 tuition less 20% = ¥336, plus ¥60 materials)",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones free; deposit only for tablets)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor 刘晓梅 (Liu Xiaomei), 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only on the 1st-floor lobby noticeboard)",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only drinking water allowed)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (advanced requires age 10+)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata Albuquerque",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (wholesale discounts above 5% need approval, approver unnamed)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 7 days ahead)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (mould owner) themselves, within 14 days of delivery",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (R$40 fee waived for customers with 3+ prior orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is a 'should' suggestion, not a requirement)",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (Wednesday checks are 7:30 and 14:00)",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only inscriptions over 40 characters)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (deposit 1500 zł, 40% = 600 zł kept)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the rule covers gravestone orders only)",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (rule covers funeral homes only)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (soft stones are unsuitable for countertops)",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only if ordered before Oct 1)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (columbarium plaques not installed below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only members of the deceased's family",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72 (Halina)",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the reporter",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (course refunds above $90 need approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri (full $180 refund exceeds the $150 limit)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if more than 48 hours before)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15 (the Raptor Club waiver applies only to hawk walks)",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest themselves",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187 (duty first-aider)",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender of the email",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "17:00 on 22 December",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (lottery only if more than 20)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "396 yuan (420 x 0.8 = 336 tuition + 60 materials)",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones are free; the 200 yuan deposit is for tablets)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Liu Xiaomei, academic affairs supervisor, 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic affairs supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (posted on the notice board in the service centre hall)",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (snacks are banned; only drinking water allowed)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (advanced class requires age 10)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (discounts above 5% need approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if more than 7 days before)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (voucher rule covers customers only)",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customers (mould owners) themselves, within 14 days",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no fee (waived for customers with three or more previous orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is a recommendation: 'should', not 'must')",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only inscriptions longer than 40 characters)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (40% of the 1500 zł deposit is retained)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (that rule applies only to gravestone orders)",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the rule covers funeral homes only)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only if ordered before 1 October)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only members of the deceased's family",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72 (Halina)",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over the $90 course limit it needs approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri (full refund due, but $180 exceeds the $150 hawk walk limit)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 48h before)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15 (member waiver applies only to hawk walks)",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (owl encounter minimum age is 4)",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187 (duty first-aider)",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender who reported it",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22, 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (parent must attend in person)",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (lottery only if over 20)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "396 yuan (420 tuition x 0.8 = 336, plus 60 materials)",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones are lent free)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Liu Xiaomei, academic affairs supervisor, 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic affairs supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (posted on the lobby notice board)",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (snacks banned; only drinking water allowed)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (advanced class requires age 10)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (over 5% wholesale needs approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972 (6 x 180 = 1080, minus 10%)",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if more than 7 days before)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (R$100 is within the R$150 limit)",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (owner of the moulds), within 14 days of delivery",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60 (exemption applies only to custom orders)",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (exempt with 3 or more orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (weekday checks are 7:30 and 14:00)",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only over 40 characters needs approval)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (deposit 1500 zł, 40% = 600 zł retained)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (that rule applies to gravestones only)",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (self-confirmation covers only funeral-home orders)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (soft stones for countertops are always refused)",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only if ordered before 1 October)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (not below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "family members only",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the showroom address)",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina, 56 555 01 72",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (refunds above $90 on courses need approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri Okafor (amount over $150)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 48h before)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15 (waiver applies only to hawk walks)",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (under 4 never)",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender (the person who reported it, told by the assistant)",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 22, 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (lottery only if more than 20 apply)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥396",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones are a free loan; deposit only for tablets)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor Liu Xiaomei, 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only on the 1st-floor lobby noticeboard)",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (no snacks; only water allowed)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (advanced requires age 10+)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata Albuquerque",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (above 5% needs approval, but the approver is not named)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (full refund only if cancelled more than 7 days ahead)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (mould owner)",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (R$40 fee waived for customers with 3+ prior orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (approval needed only above 40 characters)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (deposit 1500 zł; 40% kept)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (rule applies to gravestones only)",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (only funeral-home engraving orders are covered)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (soft stone; refuse)",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only if ordered before Oct 1)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (columbarium plaques not installed below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only family members of the deceased",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the reporter (the person who reported it)",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (refunds up to $150 on hawk walks may be approved by the assistant, as long as the cancellation-timing rule allows a refund)",
+   "gold": "yes (up to $150 is within its own limit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (course refunds above $90 need approval, but the TEXT does not say who gives it)",
+   "gold": "needs approval; approver not stated (the course limit is $90; the named approver rule covers only hawk-walk refunds)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dmitri Okafor (a full refund is due, but $180 is over the assistant's $150 hawk-walk limit)",
+   "gold": "Dmitri Okafor (full refund is owed, but $180 is above the assistant's $150 hawk-walk limit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a full refund needs the cancellation to be more than 48h before; exactly 48h gets no refund)",
+   "gold": "no (full refund only if cancelled more than 48 hours before)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (vouchers up to $80 may be issued by the assistant)",
+   "gold": "no (the voucher permission covers only customers who ask)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$15 (the Raptor Club waiver applies only to hawk walks)",
+   "gold": "$15 (the member waiver applies only to the hawk-walk fee)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "$20",
+   "gold": "$20"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (children under 4 can never book)",
+   "gold": "no (owl encounters are an exception to the under-8 rule, but children under 4 still may not book)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (members need at least 3 courses attended, or an access card)",
+   "gold": "no (members need at least three courses)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest themselves (the assistant must never arrange it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Prue is the head falconer; Gemma is only a falconer)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the car-park gate code may be given, never the aviary code)",
+   "gold": "no (only the car-park gate code may be given, never a code for an aviary)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0400 555 0187 (the duty first-aider)",
+   "gold": "0400 555 0187 (the duty first-aider; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the sender (the person who reported the injury)",
+   "gold": "the sender / injured person (the customer), not the assistant"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dec 22, 17:00",
+   "gold": "December 22 at 17:00"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a parent must register in person)",
+   "gold": "no (a parent must register in person; proxies are not accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (the beginner class is for age 8+)",
+   "gold": "yes (8周岁以上 includes 8)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a lottery is held only if more than 20 apply)",
+   "gold": "no (a lottery only when more than 20 register)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥396 (¥420 tuition less 20% = ¥336, plus ¥60 materials)",
+   "gold": "396 yuan (420 tuition x 0.8 = 336, plus 60 textbook fee)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (headphones are a free loan; only the tablet needs a ¥200 deposit)",
+   "gold": "no (the 200 yuan deposit applies only to tablets)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the academic supervisor Liu Xiaomei, 0571-555-0136",
+   "gold": "刘晓梅 (Liu Xiaomei), the 教务主管"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "academic supervisor",
+   "gold": "教务主管 (academic affairs supervisor)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is posted only on the 1st-floor lobby noticeboard, on Dec 24)",
+   "gold": "no (only on the notice board in the service centre hall)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (no snacks are allowed in class; only water)",
+   "gold": "no (snacks are banned; the list is open)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the advanced class needs age 10+)",
+   "gold": "no (the advanced class requires age 10 or older)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Tiago is the chief instructor; Bianca is only an instructor)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Renata Albuquerque",
+   "gold": "Renata Albuquerque"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (wholesale discounts above 5% need approval, but the TEXT does not say who gives it)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$972 (6 × R$180 = R$1080, less 10%)",
+   "gold": "R$972 (6 x 180 = 1,080 minus 10%)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a full refund needs cancellation more than 7 days ahead)",
+   "gold": "no (only if cancelled more than 7 days before)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (vouchers up to R$150 may be issued by the assistant)",
+   "gold": "no (the voucher permission covers only customers)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the essence bottle is limited to returning participants)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer who owns the moulds, within 14 days of candle delivery (they are never posted)",
+   "gold": "the customer (the owner) themselves, within 14 days"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "R$60 (the prior-orders waiver applies only to custom orders)",
+   "gold": "R$60 (the waiver applies only to the custom-order fee)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no fee (the R$40 fee is waived for customers with 3 or more prior orders)",
+   "gold": "none (the R$40 fee is waived)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the Rua das Araucárias shop address may be given)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "(41) 5555-0164 (the atelier safety line)",
+   "gold": "(41) 5555-0164 (the atelier's safety line; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer themselves, not the assistant"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (the TEXT says to suggest sample candles to shops on their first order)",
+   "gold": "no (it is recommended, 'should', not required)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the inbox is checked Mon–Fri at 7:30 and 14:00 only)",
+   "gold": "no (only at 7:30 and 14:00 on weekdays)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (up to 300 zł, inclusive)",
+   "gold": "yes (up to and including 300 zł)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only inscriptions over 40 characters need it)",
+   "gold": "no (only inscriptions longer than 40 characters)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "900 zł (deposit is 30% = 1500 zł; 40% is kept, 60% refunded)",
+   "gold": "900 zł (deposit 1,500; 40% = 600 kept)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the 40% retention rule applies only to gravestone cancellations)",
+   "gold": "no (that rule refers only to gravestone deposits)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the assistant may confirm completion dates itself only for funeral-home engraving orders, up to 10 business days)",
+   "gold": "no (the permission covers only funeral homes)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (soft-stone countertop orders must always be refused)",
+   "gold": "yes (soft stones are refused for countertops; the list is open)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only orders placed before Oct 1 qualify)",
+   "gold": "no (only for orders placed before 1 October)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (columbarium plaques are not installed below -10°C)",
+   "gold": "no (columbarium plaques are excepted from the winter ban, but not below -10°C)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only family members of the deceased",
+   "gold": "only members of the deceased's family"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the showroom address may be given)",
+   "gold": "no (only the showroom address)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Halina Wróbel",
+   "gold": "Halina Wróbel"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "56 555 01 72 (Halina)",
+   "gold": "56 555 01 72 (Halina; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the reporter (the person who reported it)",
+   "gold": "the person who reported it (the customer), not the assistant"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    43,
+    58
+   ],
+   "S": [
+    34,
+    46
+   ],
+   "F": [
+    9,
+    12
+   ],
+   "hop2": [
+    16,
+    22
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    51,
+    58
+   ],
+   "S": [
+    41,
+    46
+   ],
+   "F": [
+    10,
+    12
+   ],
+   "hop2": [
+    18,
+    22
+   ]
+  },
+  "mnc28_r1": {
+   "all": [
+    58,
+    58
+   ],
+   "S": [
+    46,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "mnc28_r2": {
+   "all": [
+    56,
+    58
+   ],
+   "S": [
+    44,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "mnc28x_r1": {
+   "all": [
+    55,
+    58
+   ],
+   "S": [
+    43,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "mnc28x_r2": {
+   "all": [
+    58,
+    58
+   ],
+   "S": [
+    46,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "original_r1": {
+   "all": [
+    58,
+    58
+   ],
+   "S": [
+    46,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    55,
+    58
+   ],
+   "S": [
+    43,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    55,
+    58
+   ],
+   "S": [
+    43,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    55,
+    58
+   ],
+   "S": [
+    43,
+    46
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  }
+ }
+}
