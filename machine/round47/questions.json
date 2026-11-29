@@ -1,0 +1,813 @@
+{
+ "written": "2026-11-29 03:59 CT by independent author (r47)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer's grow-kit order was worth exactly 45 dollars and they sent a photo of the dead kit. May the assistant approve a free replacement on its own?",
+   "gold": "yes (up to and including 45 dollars)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A restaurant should receive a credit note of exactly 30 dollars. May the assistant issue it on its own?",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Who must approve a free replacement for a grow-kit order worth 46 dollars?",
+   "gold": "Dana Whitlock, the farm manager",
+   "accept": [
+    "Dana|Whitlock"
+   ],
+   "reject": [
+    "Gerald|Okafor|Marisol|Venn|Theo|Brandt"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Who must approve a 35-dollar credit note for a restaurant?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Dana|Whitlock|Gerald|Okafor|Marisol|Venn|Theo|Brandt"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A restaurant asks for a 40-dollar credit note. Since the assistant may approve things up to 45 dollars, may it issue this credit note on its own?",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A grow-kit order worth 42 dollars arrived in a parcel the courier had already marked as damaged; the customer sent no photo. May the assistant approve a free replacement on its own?",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A restaurant with a standing order asks the assistant to confirm its usual Thursday delivery, but the head grower has announced a harvest hold. May the assistant confirm it?",
+   "gold": "no (never during a harvest hold, even for standing orders)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "ツアー参加者が、ツアー開始のちょうど48時間前に日程変更を頼みました。無料で日程を変更できますか？",
+   "gold": "yes (at least 48 hours before)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Ein Gast storniert seine Tour genau 72 Stunden vor Beginn. Bekommt er den vollen Betrag zurück?",
+   "gold": "no (full refund only if more than 72 hours before)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A supplier emails asking for a copy of an invoice. May the assistant send the copy itself?",
+   "gold": "no (forward the request to Theo Brandt)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A tour guest reports a gas smell at the farm. What phone number must the assistant call?",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself",
+   "accept": [
+    "0145\\W*555\\W*0172"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "In that gas-smell emergency, what is the second thing the assistant tells the person, which the person must do themselves?",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)",
+   "accept": [
+    "leave|exit|get out",
+    "gate"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?assistant\\s+(must|should|will)\\s+(leave|go|wait)"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A restaurant asks the farm's delivery driver to take away the empty crates that the restaurant itself owns. Who must take those crates back?",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)",
+   "accept": [
+    "restaurant"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(delivery\\s+)?driver\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A tour group asks to see every growing room on the farm during its tour. Is that allowed?",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "May Dana Whitlock sign a supply contract with a restaurant?",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "高さがちょうど2メートルのツリーは、無料で出せますか？",
+   "gold": "yes (2 meters or less is free)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "幹の直径がちょうど15センチのツリーは回収してもらえますか？",
+   "gold": "no (only trunks under 15 cm)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A household puts out a 2.5-meter tree with a 10 cm trunk (applied correctly) and later buys 2 bags of chips. How much do they pay in total?",
+   "gold": "700 yen (500 for the tree + 200 for chips)",
+   "accept": [
+    "(?<!\\d)700(?!\\d)"
+   ],
+   "reject": [
+    "^\\D*(?<!\\d)(500|200|800|1\\W?000)(?!\\d)\\D*$"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "ちょうど75歳の方が一人で暮らしている世帯です。玄関先まで取りに来てもらえますか？",
+   "gold": "yes (75 or older)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 40-year-old who lives alone has a broken leg and cannot carry the tree. Can a staff member collect it from the front door?",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "2メートルを超えるツリーの申し込みを、隣の人が代理で窓口に行ってすることはできますか？",
+   "gold": "no (the household member must apply in person)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A resident bought a wooden tree stand on December 10. May it be put out together with the tree?",
+   "gold": "no (only wooden stands bought on or after December 15)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月1日に買った植木鉢は、ツリーと一緒に出せますか？",
+   "gold": "yes (the date limit applies only to wooden stands)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月27日に、自分の棟の前にツリーを出してもいいですか？",
+   "gold": "no (only at the collection point in front of the community hall)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is 石田 美咲's job title?",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)",
+   "accept": [
+    "環境係長|environment",
+    "環境係長|chief|head|leader|manager"
+   ],
+   "reject": [
+    "会長|president|chair"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "By what date must a doorstep-collection request be phoned in?",
+   "gold": "December 22 (12月22日)",
+   "accept": [
+    "12月22日|(December|Dec)\\W*22(?!\\d)|(?<!\\d)22\\W*(December|Dec)|12/22"
+   ],
+   "reject": [
+    "12月20日|(December|Dec)\\W*20(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "1月5日の午前8時45分に町内会館前へツリーを出しました。回収に間に合いますか？",
+   "gold": "no (must be out by 8:30)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A resident goes to the community hall window on December 21 to apply for collection of a 2.3-meter tree. Is the application accepted?",
+   "gold": "no (deadline is December 20)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Ein Privatkunde bittet um einen Preisnachlass von genau 40 Euro auf seine Brennholzbestellung. Darf der Assistent ihn selbst gewähren?",
+   "gold": "yes (up to and including 40 euros)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer's travel flat fee (Anfahrtspauschale) is exactly 25 euros. May the assistant waive it on its own?",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Who must approve a 41-euro discount on a private customer's firewood order?",
+   "gold": "Sabine Kröger, the dispatcher",
+   "accept": [
+    "Sabine|Kr(ö|o|oe)ger"
+   ],
+   "reject": [
+    "J(ü|u|ue)rgen|Haas|Dieter|Lang\\b"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Wer muss den Erlass einer Anfahrtspauschale von 30 Euro freigeben?",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)",
+   "accept": [
+    "J(ü|u|ue)rgen|Haas"
+   ],
+   "reject": [
+    "Sabine|Kr(ö|o|oe)ger|Dieter"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Must every order confirmation remind the customer to store the wood dry?",
+   "gold": "no, it is recommended (should), not required",
+   "accept": [
+    "^\\W*no\\b|recommend|not\\s+(strictly\\s+)?required|optional"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Ein Kunde misst eine Restfeuchte von genau 20 Prozent. Ist seine Reklamation berechtigt?",
+   "gold": "no (only over 20 percent)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer who has ordered in each of the last 4 consecutive winters measures 23 percent moisture but sends no photo of the meter. May the assistant promise a free re-delivery of 1 cubic meter (Raummeter) on its own?",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Eine Bestellung über 2 Raummeter geht um 7:45 Uhr ein, aber der Wetterdienst hat Glatteis gemeldet. Darf der Assistent eine Lieferung am selben Tag zusagen?",
+   "gold": "no (never when black ice is reported)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer who ordered in 2 consecutive winters asks for a Saturday delivery. May it be offered?",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "The sawmill emails asking for a delivery slot. May the assistant offer it one of the free calendar slots itself?",
+   "gold": "no (forward to Sabine Kröger)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone reports that the firm's delivery van is leaking diesel on their property. What number does the assistant call?",
+   "gold": "07621 555 0193 (workshop emergency number)",
+   "accept": [
+    "07621\\W*555\\W*0193"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Wer muss in diesem Diesel-Notfall Kinder und Haustiere vom Fahrzeug fernhalten?",
+   "gold": "the person who reported it (the customer), not the assistant",
+   "accept": [
+    "person|customer|kunde|caller|reporter|reporting|they|melde|owner|resident"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|assistent|mechanic|mechaniker|driver|fahrer)\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Who must put back a mesh crate (Gitterbox) that belongs to the customer?",
+   "gold": "the customer",
+   "accept": [
+    "customer|kunde"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(driver|fahrer)\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "May Sabine Kröger sign a framework contract with a property management company?",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "F",
+   "hop": 1,
+   "q": "A customer orders 4 Raummeter. Does the delivery include a bag of kindling?",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Клиент просит скидку на аренду ровно 1500 рублей. Может ли ассистент дать её сам?",
+   "gold": "yes (up to and including 1500 rubles)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer is owed compensation of exactly 1000 rubles for a bad sharpening. May the assistant pay it on its own?",
+   "gold": "no (only under 1000 rubles)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Who must approve a rental discount of 1600 rubles?",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager",
+   "accept": [
+    "Olga|Ольга|Vetrov|Ветров"
+   ],
+   "reject": [
+    "Arkad|Аркад|Belov|Белов|Igor|Игор|Savin|Савин|Viktor|Виктор|Za[iy]t?sev|Зайцев"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Кто должен одобрить компенсацию за плохую заточку в размере 1200 рублей?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Olga|Ольга|Vetrov|Ветров|Arkad|Аркад|Belov|Белов|Igor|Игор|Savin|Савин|Viktor|Виктор|Za[iy]t?sev|Зайцев"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "F",
+   "hop": 1,
+   "q": "Is the inbox checked at 13:00?",
+   "gold": "no (only at 9:00 and 17:00)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Клиент отменяет бронь ровно за 24 часа до начала аренды. Вернут ли ему всю сумму?",
+   "gold": "yes (24 hours or more gives a full refund)",
+   "accept": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer booked one kit (комплект) for 3 days and cancels 10 hours before the start. How many rubles are refunded?",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)",
+   "accept": [
+    "4\\W?050"
+   ],
+   "reject": [
+    "^\\D*(?<!\\d)(1\\W?350|5\\W?400)(?!\\d)\\D*$"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May Olga Vetrova change prices in the price list?",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer has made a prepayment and asks the assistant to promise a specific ski model from the test fleet. May the assistant promise it?",
+   "gold": "no (never test-fleet models, even after prepayment)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Инструктор лыжной школы просит копию договора аренды. Может ли ассистент сам отправить её?",
+   "gold": "no (forward to Olga Vetrova)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports someone injured on the slope near the shop. What number must the assistant call?",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself",
+   "accept": [
+    "495\\W*555\\W*0117"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "In that injury emergency, what must the customer do themselves?",
+   "gold": "stay with the injured person and not move them",
+   "accept": [
+    "stay|remain"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?assistant\\s+(must|should|will)\\s+(stay|remain)"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer's own skis are ready after service. Who brings them back from the shop?",
+   "gold": "the customer collects them; the shop does not deliver",
+   "accept": [
+    "customer|client|owner|themsel"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(courier|shop|staff|we|assistant)\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "F",
+   "hop": 1,
+   "q": "Группа бронирует 3 пары лыж. Входит ли бесплатная заточка для каждой пары?",
+   "gold": "no (free sharpening for only one pair per booking)",
+   "accept": [
+    "^\\W*(no|nein|нет|いいえ)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|да|はい)\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "On a Wednesday, a member of the Gorny Lis club rents one kit (комплект) for 2 days and a helmet for both days. What is the total in rubles?",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)",
+   "accept": [
+    "4\\W?240"
+   ],
+   "reject": [
+    "^\\D*(?<!\\d)(3\\W?240|4\\W?140|4\\W?600)(?!\\d)\\D*$"
+   ]
+  }
+ ]
+}

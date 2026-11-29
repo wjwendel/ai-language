@@ -1,0 +1,8 @@
+# NOTE MNC28 round47
+1. Payload: payload_mnc28.txt, 4 sections, o200k_base = 2263 tokens (originals.txt 3300; -31.4%).
+2. Thresholds per checklist: up to and including/以下/bis einschließlich/bis zu/höchstens/до…включительно/и младше → ≤; at least/or more/or older/以上/mindestens/ab/от…и выше/или более/и больше → ≥; over/more than/超える/über/больше/более → >; under/fewer/less/未満/unter/меньше/менее/младше → <. 12月15日以降 written "on/after Dec 15" (inclusive); "vor 8:00" kept as "before 8:00".
+3. R20/R22: unnamed approvers (§1 credit note ≥$30, §4 compensation ≥1000 rub) written "need approval, approver not named" on their own lines; named approvers kept with role; each limit type on its own line; limit-scope lines kept ("only for grow-kit replacements" etc.).
+4. R23: no year/weekday/unit/approver added; currencies kept as in source ($, ¥, €, rub, Raummeter untranslated).
+5. R24: all must/only/should/mandatory words kept; listed nouns kept (prices or contract; CO2 alarm or gas smell; ornaments, lights, metal stands; questions or opinions; children + pets; discounts + compensations; replacements + credit notes).
+6. Aggressive form: one 'never:' line per section for unconditional prohibitions; exception-bearing prohibitions (delivery promises, same-day, ski model) on own 'never X, except Y' lines; no 'yourself' on may lines; kept 'yourself'/'himself' where the original marks who acts (call yourself, send nothing yourself, customer returns himself).
+7. Kept a/the scope: "a growing room chosen by guide" plus never-every-room; "a driveway of the property"; "one pair per booking, not each pair". Quoted sentences kept verbatim in source language.

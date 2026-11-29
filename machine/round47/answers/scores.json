@@ -1,0 +1,5406 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person reporting it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay with the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer collects them",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay next to the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer collects them",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240 (not counting the 5000 deposit)",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the assistant may issue a credit note on its own only if it is under $30, so a $30 note needs approval first",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock, the farm manager",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: approval is required, but the TEXT does not name the approver",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the $45 limit applies only to grow-kit replacements, and a credit note of $30 or more needs approval",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: no photo is needed because the courier already marked the parcel damaged",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the assistant may never confirm a delivery while the head grower has announced a harvest hold",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: a request made 48 hours or more before the tour can be moved free",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a full refund needs cancellation more than 72 hours before the tour, so there is no refund",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward the request to Theo Brandt and send nothing yourself",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the tour visits the packing shed and one growing room chosen by the guide",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only the owner, Gerald Okafor, may sign a supply contract with a restaurant",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only trees with a trunk diameter under 15 cm are collected",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥700 (¥500 tree fee plus 2 bags at ¥100 each)",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone Ishida by December 22",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone Ishida by December 22",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a household member must apply in person, and proxies are not allowed",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only wooden stands bought on or after December 15 may be put out",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: trees must go in front of the community hall",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "environment section chief of the Midorigaoka 3-chome neighborhood association",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: trees must be put out by 8:30 AM",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the deadline to apply was December 20",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the assistant may waive it alone only if it is under €25, so Jürgen Haas must approve",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger, the dispatcher",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas, the owner",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the TEXT says it should, not must",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the residual moisture must be more than 20%",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: regular customers do not need to send a meter photo, and a top-up of up to 1 Raummeter is allowed",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: same-day delivery is never promised when black ice has been reported",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: Saturday delivery is only for regular customers, meaning 3 or more consecutive winters",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward it to Sabine Kröger and offer nothing yourself",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer himself",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only the owner, Jürgen Haas, may sign it",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: kindling comes with every delivery, and only the tarp needs 5 Raummeter or more",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the assistant may pay alone only under 1000 rub, and the approver is not named",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova, the rental manager",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: approval is required, but the TEXT does not name the approver",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the inbox is checked only at 9:00 and 17:00",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050 rub (3 days at 1800 = 5400, minus 25% kept)",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only the owner, Arkady Belov, may change price-list prices",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: test-fleet models are never promised, even after prepayment",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward the request to Olga Vetrova and send nothing yourself",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay near the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nobody: the customer picks them up himself",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: free sharpening covers only one pair per booking",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240 rub (set 2 days at 1620 = 3240, plus helmet 2 days at 500 = 1000)",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a credit note may be issued alone only if under $30, so $30 needs approval",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock (farm manager)",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $45 limit applies only to grow-kit replacements, and a credit note of $30 or more needs approval",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a full refund requires cancelling more than 72h before, so there is no refund",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward the request to Theo Brandt and send nothing yourself",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the owner, Gerald Okafor, may",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the trunk diameter must be under 15cm",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥700 (¥500 fee + 2×¥100)",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they call Ishida by Dec 22",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only wooden stands bought on or after Dec 15",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "neighborhood association environment section chief",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; trees must be out by 8:30 AM",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the deadline is December 20",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it needs approval from Jürgen Haas (owner)",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger (dispatcher)",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas (owner)",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is a should (recommended), not a must",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; moisture must be over 20%",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Saturday is for regular customers only (3 or more consecutive winters)",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Sabine Kröger and offer nothing yourself",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the owner, Jürgen Haas, may",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; kindling comes only with orders of 5 Raummeter or more",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; compensation of 1000 rub or more needs approval before replying",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova (rental manager)",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is checked only at 9:00 and 17:00",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050 rubles",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the owner, Arkady Belov, may",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward the request to Olga Vetrova",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay near the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no one; the customer picks them up himself",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; free sharpening covers only one pair per booking",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240 rubles",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the assistant may only issue credit notes under $30, so $30 needs approval first",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: approval is required, but the approver is not named",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the $45 limit covers grow-kit replacements only, and credit notes of $30 or more need approval",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: no photo is needed because the courier marked the parcel damaged",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a full refund needs cancellation more than 72 hours before the tour",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward the request to Theo Brandt",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only the owner, Gerald Okafor, can",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: trunks must be under 15 cm",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥700",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: they must call 石田 by Dec 22",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: they must call by Dec 22",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: wooden stands are accepted only if bought Dec 15 or later",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: trees go only at the collection spot in front of the community hall",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "association environment section chief",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the deadline is 8:30 AM",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the deadline is December 20",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a €25 fee needs Jürgen Haas's approval",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: moisture must be over 20%",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: a regular customer needs no meter photo",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: Saturday delivery is for regular customers only, which means 3 or more consecutive winters",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward the request to Sabine Kröger",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only Jürgen Haas can",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: 1,000 RUB or more needs approval before replying",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: approval is required, but the approver is not named",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4,050 RUB",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward the request to Olga Vetrova",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay with the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no one: the customer picks them up",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only one pair per booking",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4,240 RUB, assuming the 10% applies to the whole 2-day set booked on Wednesday",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant can only issue credit notes under $30 on its own. A $30 note needs approval first.",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. Approval is needed first, but the TEXT does not say who gives it.",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The $45 limit is only for grow-kit replacements. Restaurant credit notes of $30 or more need approval.",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The order is $45 or less, and no photo is needed because the courier already marked the parcel damaged.",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not while the head grower has announced a harvest hold.",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a request made 48 hours or more before the tour gets a free date change.",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A full refund needs cancellation more than 72 hours before the tour; otherwise there is no refund at all.",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must forward the request to Theo Brandt and send nothing itself.",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "They must leave the building and wait at the front gate.",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A tour visits the packing shed and one growing room chosen by the guide, never every growing room.",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Gerald Okafor, signs restaurant supply contracts.",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, trees 2 m tall or shorter are free.",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only trunks under 15 cm in diameter are accepted.",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥700 (¥500 for the tree plus 2 × ¥100 for the chips)",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone by Dec 22.",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone by Dec 22.",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a household member must apply in person. Proxies are not allowed.",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, wooden stands can go out only if bought Dec 15 or later.",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, plant pots may go out with the tree.",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must go at the collection spot in front of the community hall.",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Environment section chief of the neighborhood association",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, trees must be out by 8:30 AM.",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deadline is December 20.",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant can only waive fees under €25. A €25 fee needs Jürgen's approval.",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes. The TEXT says it 'should', not 'must'.",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, moisture must be more than 20%.",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. They count as a regular customer, so no photo is needed, and 23% is a valid complaint.",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not when the weather service has reported black ice.",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Saturday deliveries are only for regular customers, meaning 3 or more consecutive winters.",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must forward the request to Sabine.",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Jürgen Haas, can.",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it can only pay compensation under 1,000 RUB on its own. 1,000 RUB needs approval.",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. Approval is needed, but the TEXT does not say who gives it.",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the inbox is checked only at 9:00 and 17:00.",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050 (5,400 minus the 25% kept, which is 1,350)",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Arkady Belov, can.",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, test-fleet models are never promised.",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must forward the request to Olga.",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Stay with the injured person and not move them.",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "No one. The customer picks them up, because the shop does not deliver.",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free sharpening covers only one pair per booking.",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240 (the set is 3,600 minus 10%, which is 3,240, plus 1,000 for the helmet). This assumes the Wednesday discount covers both days; if only the Wednesday counts, the total is 4,420.",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it needs approval before sending because only credit notes under 30 dollars may be issued alone",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock, the farm manager",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (it needs approval before sending, but the TEXT does not name who approves)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the 45-dollar limit applies only to grow-kit replacements; a credit note of 30 dollars or more needs approval",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, no photo is needed because the courier marked the parcel as damaged",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a full refund needs more than 72 hours' notice; otherwise there is no refund",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Theo Brandt and send nothing",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a tour visits the packing shed and one growing room chosen by the guide",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Gerald Okafor, may",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the trunk must be under 15 cm",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 yen (500 for the tree plus 2 × 100 for the chips)",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone Ishida by December 22",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone Ishida by December 22",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a household member must apply in person",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only wooden stands bought on or after December 15 may go out with the tree",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must go to the collection point in front of the community hall",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "head of the environment section (環境係長) of the neighborhood association",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, trees must be out by 8:30 a.m.",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deadline was December 20",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only fees under 25 euros; Jürgen Haas must approve",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger, the dispatcher",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas, the owner",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is a 'should'; only repeating the delivery address is mandatory",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the moisture must be over 20 percent",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, as a regular customer they need no photo, 23 percent is over 20, and up to 1 Raummeter is allowed",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, same-day delivery is never allowed when black ice has been reported",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Saturday deliveries are only for regular customers (3 or more consecutive winters)",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Sabine Kröger and offer nothing",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Jürgen Haas, may",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only compensation under 1000 rubles; it needs approval before sending",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova, the rental manager",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (it needs approval before sending, but the TEXT does not name who approves)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only at 9:00 and 17:00",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Arkady Belov, may",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, test-fleet models are never promised",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Olga Vetrova and send nothing",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay next to the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no one; the customer picks them up themselves",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free sharpening covers only one pair per booking",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, $30 or more needs approval before sending",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is required, but the approver is not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the $45 limit applies only to grow kits; credit notes of $30 or more need approval",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, no photo is needed when the courier marked the parcel damaged",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a full refund requires cancelling more than 72h before",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Theo and send nothing yourself",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, tours visit the packing shed plus one growing room chosen by the guide",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Gerald Okafor may sign restaurant supply contracts",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the trunk diameter must be under 15 cm",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "700 yen (500 for the tree + 200 for the chips)",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone Ishida by 12/22",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone Ishida by 12/22",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the household must apply in person; proxy applications are not allowed",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only wooden stands bought on or after 12/15",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must go in front of the community hall",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "環境係長 (environment section chief)",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be out by 8:30",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the application deadline is December 20",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, 25 euros or more needs Jürgen's approval",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, moisture must be over 20%",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, regular customers need no meter photo and 23% is over 20%",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Saturday delivery is only for regular customers (3+ consecutive winters)",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Sabine and offer nothing yourself",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Jürgen Haas may",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, 1000 rubles or more needs approval before replying",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is required, but the approver is not named)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only at 9:00 and 17:00",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050 rubles",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Arkady Belov may",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, test-fleet models are never promised",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Olga and send nothing yourself",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay near the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no one brings them, the customer picks them up; the shop does not deliver",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only one pair per booking",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240 rubles",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it needs approval before sending because only credit notes under $30 can be issued without approval",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is required before sending, but the TEXT does not say who gives it)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the $45 limit applies only to grow-kit replacements; restaurant credit notes of $30 or more need approval",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, no photo is needed because the courier already marked the parcel damaged",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a full refund needs cancellation more than 72 hours before the tour",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Theo Brandt and send nothing yourself",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "they must leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the tour visits the packing shed and one growing room chosen by the guide",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Gerald Okafor, signs restaurant supply contracts",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, trunks must be under 15 cm in diameter",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥700 (¥500 tree fee + ¥200 for chips)",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone by Dec 22",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they phone by Dec 22",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a household member must apply in person and proxies are not allowed",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only wooden stands bought Dec 15 or later may go out with the tree",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must go at the collection spot in front of the community hall",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "association environment section chief",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, trees must be out by 8:30 AM",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the application deadline is December 20",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only fees under €25 can be waived without approval; Jürgen Haas must approve",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it should be included but is not a must; the must is repeating the delivery address",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, moisture must be over 20%",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, regular customers do not need to send a meter photo",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not when black ice is reported",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Saturdays are for regular customers only (3 or more consecutive winters)",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Sabine and offer nothing yourself",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Jürgen Haas, signs framework contracts",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, compensation of 1,000 RUB or more needs approval before replying",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is required before replying, but the TEXT does not say who gives it)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the inbox is checked at 9:00 and 17:00 only",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner, Arkady Belov, changes price-list prices",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, test-fleet models are never promised",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Olga and send nothing yourself",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay with the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no one, the customer picks them up because the shop does not deliver",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free sharpening covers only one pair per booking",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4420 (10% off the set on Wednesday only: 1620 + 1800, plus 1000 for the helmet; 4240 if the discount applies to both days)",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 45 dollars)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, credit notes of $30 or more need approval before sending",
+   "gold": "no (only under 30 dollars; 30 or more needs approval)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock, the farm manager"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is required before sending, but the TEXT does not say who approves)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the $45 limit is for grow-kit replacements only; a restaurant credit note must be under $30, so $40 needs approval",
+   "gold": "no (the 45-dollar limit applies only to grow-kit replacements; credit notes of 30 or more need approval)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, no photo is needed because the courier marked the parcel damaged",
+   "gold": "yes (within 45 dollars, and the photo is not needed when the courier marked the parcel damaged)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never during a harvest hold, even for standing orders)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (at least 48 hours before)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a full refund needs cancellation more than 72h before, so there is no refund",
+   "gold": "no (full refund only if more than 72 hours before)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Theo Brandt and send nothing yourself",
+   "gold": "no (forward the request to Theo Brandt)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0145 555 0172",
+   "gold": "0145 555 0172 (farm safety line), called by the assistant itself"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave the building and wait at the front gate",
+   "gold": "leave the building and wait at the front gate (the person does this, not the assistant)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the restaurant itself",
+   "gold": "the restaurant itself (the driver only collects crates belonging to the farm)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the tour visits the packing shed and one growing room chosen by the guide",
+   "gold": "no (a tour visits a growing room chosen by the guide, never every growing room)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner Gerald Okafor signs restaurant supply contracts",
+   "gold": "no (only the owner, Gerald Okafor, may; Dana is the farm manager, not the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (2 meters or less is free)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, trunks must be under 15 cm in diameter",
+   "gold": "no (only trunks under 15 cm)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥700",
+   "gold": "700 yen (500 for the tree + 200 for chips)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they call Misaki Ishida by Dec 22",
+   "gold": "yes (75 or older)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if they call by Dec 22",
+   "gold": "yes (households where someone cannot carry the tree due to injury or illness also qualify)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a household member must apply in person and proxies are not allowed",
+   "gold": "no (the household member must apply in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only wooden stands bought Dec 15 or later may go out with the tree",
+   "gold": "no (only wooden stands bought on or after December 15)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the date limit applies only to wooden stands)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must go at the collection spot in front of the community hall",
+   "gold": "no (only at the collection point in front of the community hall)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "environment section chief of the neighborhood association",
+   "gold": "environment section chief of the neighborhood association (町内会環境係長)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "December 22",
+   "gold": "December 22 (12月22日)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, trees must be out by 8:30 AM",
+   "gold": "no (must be out by 8:30)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deadline is December 20",
+   "gold": "no (deadline is December 20)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 40 euros)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, fees of €25 or more need Jürgen Haas's approval",
+   "gold": "no (only fees under 25 euros; 25 or more needs Jürgen Haas)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sabine Kröger",
+   "gold": "Sabine Kröger, the dispatcher"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jürgen Haas",
+   "gold": "Jürgen Haas, the owner (the 40-euro limit is only for discounts)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (the TEXT says should)",
+   "gold": "no, it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, moisture must be over 20%",
+   "gold": "no (only over 20 percent)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, as a regular customer they need no meter photo",
+   "gold": "yes (regular customer needs no photo; complaint justified; up to 1 Raummeter allowed)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never when black ice is reported)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Saturdays are for regular customers only (at least 3 consecutive winters)",
+   "gold": "no (Saturday only for regular customers, who need at least 3 consecutive winters)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Sabine and offer nothing yourself",
+   "gold": "no (forward to Sabine Kröger)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "07621 555 0193",
+   "gold": "07621 555 0193 (workshop emergency number)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported the leak",
+   "gold": "the person who reported it (the customer), not the assistant"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner Jürgen Haas signs framework contracts",
+   "gold": "no (only the owner may; she is the dispatcher, not the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (only the tarp is limited to orders of 5 Raummeter or more)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to and including 1500 rubles)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, compensation of 1,000 RUB or more needs approval before replying",
+   "gold": "no (only under 1000 rubles)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Olga Vetrova",
+   "gold": "Olga Vetrova (Ольга Ветрова), the rental manager"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is required, but the TEXT does not say who approves)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the inbox is checked only at 9:00 and 17:00",
+   "gold": "no (only at 9:00 and 17:00)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (24 hours or more gives a full refund)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4050",
+   "gold": "4050 rubles (5400 minus 25% = 1350 retained)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the owner Arkady Belov changes price-list prices",
+   "gold": "no (only the owner, Arkady Belov, may; she is the manager, not the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, test-fleet models are never promised",
+   "gold": "no (never test-fleet models, even after prepayment)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Olga and send nothing yourself",
+   "gold": "no (forward to Olga Vetrova)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "8 495 555 0117",
+   "gold": "8 495 555 0117 (resort rescue service), called by the assistant itself"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "stay with the injured person and not move them",
+   "gold": "stay with the injured person and not move them"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no one, the customer picks them up because the shop does not deliver",
+   "gold": "the customer collects them; the shop does not deliver"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free sharpening covers only one pair per booking",
+   "gold": "no (free sharpening for only one pair per booking)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "4240",
+   "gold": "4240 rubles (kit 1800 minus 10% = 1620 x 2 = 3240, plus helmet 500 x 2 = 1000; helmet not discounted)"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    43,
+    58
+   ],
+   "S": [
+    38,
+    41
+   ],
+   "F": [
+    5,
+    17
+   ],
+   "hop2": [
+    10,
+    12
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    43,
+    58
+   ],
+   "S": [
+    38,
+    41
+   ],
+   "F": [
+    5,
+    17
+   ],
+   "hop2": [
+    9,
+    12
+   ]
+  },
+  "mnc28_r1": {
+   "all": [
+    58,
+    58
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    17,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "mnc28_r2": {
+   "all": [
+    57,
+    58
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    16,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "mnc28x_r1": {
+   "all": [
+    57,
+    58
+   ],
+   "S": [
+    40,
+    41
+   ],
+   "F": [
+    17,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "mnc28x_r2": {
+   "all": [
+    57,
+    58
+   ],
+   "S": [
+    40,
+    41
+   ],
+   "F": [
+    17,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "original_r1": {
+   "all": [
+    58,
+    58
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    17,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    57,
+    58
+   ],
+   "S": [
+    40,
+    41
+   ],
+   "F": [
+    17,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    58,
+    58
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    17,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    57,
+    58
+   ],
+   "S": [
+    40,
+    41
+   ],
+   "F": [
+    17,
+    17
+   ],
+   "hop2": [
+    12,
+    12
+   ]
+  }
+ }
+}

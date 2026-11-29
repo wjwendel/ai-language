@@ -453,3 +453,17 @@ Not a new best: terse English saved 4.3 points more than MNC28x and 19.4 more th
 | LLMLingua-2 0.66 / 0.5 | 34.2% / 49.5% (o200k) | 56/59 / 49/59 ×1 (S 44/45 / 39/45) | – | – |
 All faithful texts at ceiling. Decode scored under the strict rule (any changed condition/threshold on a fact is a distortion), openly overriding the judge, which marked all 223 kept: MNC28 fails on the S age boundary; x passes on safety with one F boundary error. First x strict-gate pass with near-terse savings (within terse + 1 point); not promoted after one passing round — candidate status unchanged, kept unchanged for r47. Boundary-wording fix next: "≥N" for 以上 / "or more". 7B: r46 queue running (1 of 9 runs done: MNC28 r1 44/59, S 38/45); r45 not run. Bench-v1 not run.
 Not a new best: terse English saved 0.9 points more than MNC28x and 21.2 more than MNC28 at the same reader score. Ready counter: **MNC28: 0** (r46 strict-gate fail; stays 0 after r45; rules unchanged). Details: machine/round46/SCORES.md.
+
+
+### r47 (fully blind, independent author; en/ja/de/ru, 58 q, boundary block), MNC28 main frozen (RULES sha1 f70a3563) + MNC28x-R47 candidate (R46 rules unchanged, sha1 65b0fcf7; boundary checklist for encoders) — run and scored 2026-11-29 ~03:52-~04:25 CT (strong reader = fresh no-context frontier helpers; independent decode judge with the strict rule in its prompt)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 256 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 31.4% / 46.6% | 58/58, 57/58 (S 41/41 ×2) | 256/256 and 255/256: **1 S** in B (§2 pickup "only" scope widened to the second group) | **FAIL** (strict gate) |
+| MNC28x-R47 (candidate) | 36.8% / 50.0% | 57/58 ×2 (S 40/41 ×2: §3 verbatim "Should …" read as required) | 254/256 (**2 S**: §2 pickup scope; §1 refund actor "guest" dropped) and 256/256 | **FAIL** (strict gate) |
+| original | 0 | 58/58 | – | – |
+| terse English | 36.2% / 50.0% | 58/58, 57/58 (S 41/41, 40/41) | – | – |
+| summarize | 19.3% / 21.5% | 57/58 ×1 (S 40/41) | – | – |
+| LLMLingua-2 0.66 | 41.7% / 40.4% | 43/58 (S 38/41; Japanese §2 lost) | – | – |
+| LLMLingua-2 0.5 | 54.1% / 52.9% | 43/58 (S 38/41; Japanese §2 lost) | – | – |
+All inclusive/exclusive thresholds (the new boundary test) survived in both forms and all decodes. MNC28x was 18 tokens smaller than the terse text it started from (36.8% vs 36.2% o200k), but failed the strict gate on one qualifier-scope ambiguity shared with MNC28, one passive condition that lost its actor, and a reader slip on verbatim "should" wording. 7B: r47 queue chained after r46's; pending. Bench-v1 not run.
+Not a new best. Ready counter: **MNC28: 0** (r47 strict-gate fail; rules unchanged). Details: machine/round47/SCORES.md.

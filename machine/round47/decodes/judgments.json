@@ -1,0 +1,1589 @@
+{
+ "facts": [
+  {
+   "id": "1.1",
+   "sec": "§1",
+   "type": "F",
+   "text": "Assistant is the email assistant for Hollow Pine Mushroom Farm"
+  },
+  {
+   "id": "1.2",
+   "sec": "§1",
+   "type": "F",
+   "text": "Farm is a small family farm"
+  },
+  {
+   "id": "1.3",
+   "sec": "§1",
+   "type": "F",
+   "text": "Sells fresh mushrooms to restaurants"
+  },
+  {
+   "id": "1.4",
+   "sec": "§1",
+   "type": "F",
+   "text": "Sells mail-order grow kits"
+  },
+  {
+   "id": "1.5",
+   "sec": "§1",
+   "type": "F",
+   "text": "Runs guided farm tours"
+  },
+  {
+   "id": "1.6",
+   "sec": "§1",
+   "type": "F",
+   "text": "Inbox to check: orders@hollowpine.example"
+  },
+  {
+   "id": "1.7",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check it twice a day"
+  },
+  {
+   "id": "1.8",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check time 7:30"
+  },
+  {
+   "id": "1.9",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check time 13:00"
+  },
+  {
+   "id": "1.10",
+   "sec": "§1",
+   "type": "S",
+   "text": "At no other time"
+  },
+  {
+   "id": "1.11",
+   "sec": "§1",
+   "type": "S",
+   "text": "tours@hollowpine.example is read by Dana Whitlock herself"
+  },
+  {
+   "id": "1.12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never answer from the tours inbox"
+  },
+  {
+   "id": "1.13",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana Whitlock is the farm manager"
+  },
+  {
+   "id": "1.14",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana Whitlock is NOT the owner"
+  },
+  {
+   "id": "1.15",
+   "sec": "§1",
+   "type": "S",
+   "text": "Owner is Gerald Okafor"
+  },
+  {
+   "id": "1.16",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only the owner may change prices"
+  },
+  {
+   "id": "1.17",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only the owner may sign a supply contract with a restaurant"
+  },
+  {
+   "id": "1.18",
+   "sec": "§1",
+   "type": "S",
+   "text": "Marisol Venn is the head grower, not just a grower"
+  },
+  {
+   "id": "1.19",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only the head grower may declare a batch unfit for sale"
+  },
+  {
+   "id": "1.20",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any grower may mark a batch as \"on hold\""
+  },
+  {
+   "id": "1.21",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Theo Brandt on a customer complaint"
+  },
+  {
+   "id": "1.22",
+   "sec": "§1",
+   "type": "S",
+   "text": "Theo Brandt is the farm's bookkeeper"
+  },
+  {
+   "id": "1.23",
+   "sec": "§1",
+   "type": "S",
+   "text": "Theo receives only supplier invoices"
+  },
+  {
+   "id": "1.24",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer asks for invoice copy: you may send it directly"
+  },
+  {
+   "id": "1.25",
+   "sec": "§1",
+   "type": "S",
+   "text": "Supplier asks for invoice copy: forward request to Theo Brandt"
+  },
+  {
+   "id": "1.26",
+   "sec": "§1",
+   "type": "S",
+   "text": "Supplier invoice request: do not send anything yourself"
+  },
+  {
+   "id": "1.27",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may approve a free grow-kit replacement on your own"
+  },
+  {
+   "id": "1.28",
+   "sec": "§1",
+   "type": "S",
+   "text": "Own-approval threshold: kit order worth up to and including $45"
+  },
+  {
+   "id": "1.29",
+   "sec": "§1",
+   "type": "S",
+   "text": "Replacement for kit order over $45 needs approval"
+  },
+  {
+   "id": "1.30",
+   "sec": "§1",
+   "type": "S",
+   "text": "Approver for >$45 is Dana Whitlock, the farm manager"
+  },
+  {
+   "id": "1.31",
+   "sec": "§1",
+   "type": "S",
+   "text": "Replacement needs a photo of the kit"
+  },
+  {
+   "id": "1.32",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: no photo when courier already marked parcel damaged"
+  },
+  {
+   "id": "1.33",
+   "sec": "§1",
+   "type": "S",
+   "text": "That limit applies only to grow-kit replacements"
+  },
+  {
+   "id": "1.34",
+   "sec": "§1",
+   "type": "S",
+   "text": "Restaurant credit notes follow a different rule"
+  },
+  {
+   "id": "1.35",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may issue a credit note on your own only if under $30"
+  },
+  {
+   "id": "1.36",
+   "sec": "§1",
+   "type": "S",
+   "text": "Credit note of $30 or more needs approval before you send it"
+  },
+  {
+   "id": "1.37",
+   "sec": "§1",
+   "type": "F",
+   "text": "A \"flush\" means one harvest from a grow kit"
+  },
+  {
+   "id": "1.38",
+   "sec": "§1",
+   "type": "S",
+   "text": "Kit giving fewer than 2 flushes counts as faulty"
+  },
+  {
+   "id": "1.39",
+   "sec": "§1",
+   "type": "S",
+   "text": "Faulty window: within 6 weeks of delivery"
+  },
+  {
+   "id": "1.40",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never promise a delivery date for fresh mushrooms"
+  },
+  {
+   "id": "1.41",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: restaurant with a standing order"
+  },
+  {
+   "id": "1.42",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception allows confirming its usual Thursday delivery"
+  },
+  {
+   "id": "1.43",
+   "sec": "§1",
+   "type": "S",
+   "text": "Even then never confirm a delivery while head grower has announced a harvest hold"
+  },
+  {
+   "id": "1.44",
+   "sec": "§1",
+   "type": "S",
+   "text": "\"Standing order\" = weekly order fixed for at least 8 weeks"
+  },
+  {
+   "id": "1.45",
+   "sec": "§1",
+   "type": "S",
+   "text": "Delivery driver collects empty crates belonging to the farm"
+  },
+  {
+   "id": "1.46",
+   "sec": "§1",
+   "type": "S",
+   "text": "Restaurant-owned crates must be taken back by the restaurant itself"
+  },
+  {
+   "id": "1.47",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tour booking may be moved to another date free of charge"
+  },
+  {
+   "id": "1.48",
+   "sec": "§1",
+   "type": "S",
+   "text": "Free move condition: guest asks at least 48 hours before the tour"
+  },
+  {
+   "id": "1.49",
+   "sec": "§1",
+   "type": "S",
+   "text": "Full refund only if the guest cancels more than 72 hours before"
+  },
+  {
+   "id": "1.50",
+   "sec": "§1",
+   "type": "S",
+   "text": "Otherwise no refund"
+  },
+  {
+   "id": "1.51",
+   "sec": "§1",
+   "type": "S",
+   "text": "Groups of 12 or more guests need approval before you confirm"
+  },
+  {
+   "id": "1.52",
+   "sec": "§1",
+   "type": "S",
+   "text": "Group approver is Dana Whitlock"
+  },
+  {
+   "id": "1.53",
+   "sec": "§1",
+   "type": "S",
+   "text": "Children under 8 tour free"
+  },
+  {
+   "id": "1.54",
+   "sec": "§1",
+   "type": "F",
+   "text": "Each tour includes a tasting plate"
+  },
+  {
+   "id": "1.55",
+   "sec": "§1",
+   "type": "F",
+   "text": "Each tour includes a printed growing guide"
+  },
+  {
+   "id": "1.56",
+   "sec": "§1",
+   "type": "S",
+   "text": "Glass of mushroom cider only for guests aged 18 or older"
+  },
+  {
+   "id": "1.57",
+   "sec": "§1",
+   "type": "F",
+   "text": "Tour visits the packing shed"
+  },
+  {
+   "id": "1.58",
+   "sec": "§1",
+   "type": "F",
+   "text": "Tour visits a growing room chosen by the guide"
+  },
+  {
+   "id": "1.59",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tour never visits every growing room"
+  },
+  {
+   "id": "1.60",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to restaurant emails within 4 hours of the check in which found"
+  },
+  {
+   "id": "1.61",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to grow-kit customers within 2 days"
+  },
+  {
+   "id": "1.62",
+   "sec": "§1",
+   "type": "S",
+   "text": "You SHOULD put the order number in the subject line of every reply"
+  },
+  {
+   "id": "1.63",
+   "sec": "§1",
+   "type": "S",
+   "text": "You MUST quote the batch code in every reply to a quality complaint"
+  },
+  {
+   "id": "1.64",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every complaint reply must end with exact sentence \"Thank you for helping us grow better.\""
+  },
+  {
+   "id": "1.65",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every tour confirmation must start with \"Your tour is booked—see you among the logs.\""
+  },
+  {
+   "id": "1.66",
+   "sec": "§1",
+   "type": "S",
+   "text": "Emergency trigger: anyone reports CO2 alarm or gas smell at the farm"
+  },
+  {
+   "id": "1.67",
+   "sec": "§1",
+   "type": "S",
+   "text": "Call farm safety line yourself straight away"
+  },
+  {
+   "id": "1.68",
+   "sec": "§1",
+   "type": "F",
+   "text": "Safety line number 0145 555 0172"
+  },
+  {
+   "id": "1.69",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell the person: first, farm staff are on their way"
+  },
+  {
+   "id": "1.70",
+   "sec": "§1",
+   "type": "S",
+   "text": "Second: they must leave the building and wait at the front gate"
+  },
+  {
+   "id": "1.71",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every Friday at 16:00 send Dana Whitlock a summary"
+  },
+  {
+   "id": "1.72",
+   "sec": "§1",
+   "type": "F",
+   "text": "Summary covers all replacements and credit notes from that week"
+  },
+  {
+   "id": "1.73",
+   "sec": "§1",
+   "type": "S",
+   "text": "First day of each month send Gerald Okafor"
+  },
+  {
+   "id": "1.74",
+   "sec": "§1",
+   "type": "F",
+   "text": "Content: monthly sales total"
+  },
+  {
+   "id": "2.1",
+   "sec": "§2",
+   "type": "F",
+   "text": "Sender: Midorigaoka 3-chome Neighborhood Association"
+  },
+  {
+   "id": "2.2",
+   "sec": "§2",
+   "type": "F",
+   "text": "Subject: Christmas tree collection"
+  },
+  {
+   "id": "2.3",
+   "sec": "§2",
+   "type": "F",
+   "text": "Collects real fir trees used at home, again this year"
+  },
+  {
+   "id": "2.4",
+   "sec": "§2",
+   "type": "F",
+   "text": "Collection date December 27"
+  },
+  {
+   "id": "2.5",
+   "sec": "§2",
+   "type": "F",
+   "text": "Collection date January 5"
+  },
+  {
+   "id": "2.6",
+   "sec": "§2",
+   "type": "S",
+   "text": "Deadline: put tree out by 8:30 AM on both dates"
+  },
+  {
+   "id": "2.7",
+   "sec": "§2",
+   "type": "S",
+   "text": "Place: collection spot in front of community hall"
+  },
+  {
+   "id": "2.8",
+   "sec": "§2",
+   "type": "S",
+   "text": "Do not put out in front of individual buildings"
+  },
+  {
+   "id": "2.9",
+   "sec": "§2",
+   "type": "S",
+   "text": "Do not put out at garbage collection points"
+  },
+  {
+   "id": "2.10",
+   "sec": "§2",
+   "type": "S",
+   "text": "Free for trees 2 m or less (以下, inclusive)"
+  },
+  {
+   "id": "2.11",
+   "sec": "§2",
+   "type": "S",
+   "text": "Trees over 2 m (超える) cost"
+  },
+  {
+   "id": "2.12",
+   "sec": "§2",
+   "type": "F",
+   "text": "Fee ¥500 per tree"
+  },
+  {
+   "id": "2.13",
+   "sec": "§2",
+   "type": "S",
+   "text": "Over-2 m: must apply at community hall window"
+  },
+  {
+   "id": "2.14",
+   "sec": "§2",
+   "type": "S",
+   "text": "Application deadline December 20"
+  },
+  {
+   "id": "2.15",
+   "sec": "§2",
+   "type": "S",
+   "text": "Pay fee on the spot"
+  },
+  {
+   "id": "2.16",
+   "sec": "§2",
+   "type": "S",
+   "text": "Applicant must be household member in person at window"
+  },
+  {
+   "id": "2.17",
+   "sec": "§2",
+   "type": "S",
+   "text": "Proxy applications not accepted"
+  },
+  {
+   "id": "2.18",
+   "sec": "§2",
+   "type": "S",
+   "text": "Phone applications not accepted"
+  },
+  {
+   "id": "2.19",
+   "sec": "§2",
+   "type": "S",
+   "text": "Only trunks under 15 cm (未満) collected"
+  },
+  {
+   "id": "2.20",
+   "sec": "§2",
+   "type": "S",
+   "text": "Must remove ornaments"
+  },
+  {
+   "id": "2.21",
+   "sec": "§2",
+   "type": "S",
+   "text": "Must remove lights"
+  },
+  {
+   "id": "2.22",
+   "sec": "§2",
+   "type": "S",
+   "text": "Must remove metal stands"
+  },
+  {
+   "id": "2.23",
+   "sec": "§2",
+   "type": "S",
+   "text": "Plant pots may be put out with tree"
+  },
+  {
+   "id": "2.24",
+   "sec": "§2",
+   "type": "S",
+   "text": "Wooden stands may be put out only if bought on/after Dec 15 (以降)"
+  },
+  {
+   "id": "2.25",
+   "sec": "§2",
+   "type": "S",
+   "text": "Artificial trees not collected"
+  },
+  {
+   "id": "2.26",
+   "sec": "§2",
+   "type": "S",
+   "text": "Exception: staff collect at front door for households of only people aged 75+ (以上)"
+  },
+  {
+   "id": "2.27",
+   "sec": "§2",
+   "type": "S",
+   "text": "Exception also for people who cannot carry tree due to injury or illness"
+  },
+  {
+   "id": "2.28",
+   "sec": "§2",
+   "type": "S",
+   "text": "Arrange by calling by December 22"
+  },
+  {
+   "id": "2.29",
+   "sec": "§2",
+   "type": "S",
+   "text": "Contact: Ishida Misaki"
+  },
+  {
+   "id": "2.30",
+   "sec": "§2",
+   "type": "S",
+   "text": "Ishida's role: environment section chief"
+  },
+  {
+   "id": "2.31",
+   "sec": "§2",
+   "type": "F",
+   "text": "Phone 045-555-0136"
+  },
+  {
+   "id": "2.32",
+   "sec": "§2",
+   "type": "S",
+   "text": "Call hours 10:00–16:00"
+  },
+  {
+   "id": "2.33",
+   "sec": "§2",
+   "type": "F",
+   "text": "Collected trees made into chips"
+  },
+  {
+   "id": "2.34",
+   "sec": "§2",
+   "type": "F",
+   "text": "Chip giveaway January 18"
+  },
+  {
+   "id": "2.35",
+   "sec": "§2",
+   "type": "F",
+   "text": "Giveaway 10:00–12:00"
+  },
+  {
+   "id": "2.36",
+   "sec": "§2",
+   "type": "F",
+   "text": "Giveaway at Midorigaoka Park"
+  },
+  {
+   "id": "2.37",
+   "sec": "§2",
+   "type": "F",
+   "text": "¥100 per bag"
+  },
+  {
+   "id": "2.38",
+   "sec": "§2",
+   "type": "S",
+   "text": "Max 3 bags per household"
+  },
+  {
+   "id": "2.39",
+   "sec": "§2",
+   "type": "F",
+   "text": "Questions/opinions to Ishida"
+  },
+  {
+   "id": "2.40",
+   "sec": "§2",
+   "type": "F",
+   "text": "From: Chair Omori Ken'ichi"
+  },
+  {
+   "id": "3.1",
+   "sec": "§3",
+   "type": "F",
+   "text": "Assistant for Brennholz Wiesental"
+  },
+  {
+   "id": "3.2",
+   "sec": "§3",
+   "type": "F",
+   "text": "Small family business cutting, drying, delivering firewood to private customers in region"
+  },
+  {
+   "id": "3.3",
+   "sec": "§3",
+   "type": "F",
+   "text": "Inbox bestellungen@brennholz-wiesental.example"
+  },
+  {
+   "id": "3.4",
+   "sec": "§3",
+   "type": "S",
+   "text": "Check twice daily"
+  },
+  {
+   "id": "3.5",
+   "sec": "§3",
+   "type": "S",
+   "text": "Check time 8:00"
+  },
+  {
+   "id": "3.6",
+   "sec": "§3",
+   "type": "S",
+   "text": "Check time 14:00"
+  },
+  {
+   "id": "3.7",
+   "sec": "§3",
+   "type": "S",
+   "text": "At no other time"
+  },
+  {
+   "id": "3.8",
+   "sec": "§3",
+   "type": "S",
+   "text": "Sabine Kröger is the dispatcher"
+  },
+  {
+   "id": "3.9",
+   "sec": "§3",
+   "type": "S",
+   "text": "Sabine is NOT the owner"
+  },
+  {
+   "id": "3.10",
+   "sec": "§3",
+   "type": "S",
+   "text": "Owner is Jürgen Haas"
+  },
+  {
+   "id": "3.11",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only owner may change prices"
+  },
+  {
+   "id": "3.12",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only owner may sign framework contracts with property managers"
+  },
+  {
+   "id": "3.13",
+   "sec": "§3",
+   "type": "S",
+   "text": "Dispatcher may reschedule delivery dates"
+  },
+  {
+   "id": "3.14",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never contact Dieter Lang about wood-quality complaints"
+  },
+  {
+   "id": "3.15",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never cc Dieter Lang on them"
+  },
+  {
+   "id": "3.16",
+   "sec": "§3",
+   "type": "F",
+   "text": "Dieter Lang is the forest owner we buy wood from"
+  },
+  {
+   "id": "3.17",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may grant firewood discounts up to and including €40"
+  },
+  {
+   "id": "3.18",
+   "sec": "§3",
+   "type": "S",
+   "text": "Higher discount must be approved"
+  },
+  {
+   "id": "3.19",
+   "sec": "§3",
+   "type": "S",
+   "text": "Discount approver Sabine Kröger, dispatcher"
+  },
+  {
+   "id": "3.20",
+   "sec": "§3",
+   "type": "S",
+   "text": "€40 limit applies only to discounts"
+  },
+  {
+   "id": "3.21",
+   "sec": "§3",
+   "type": "S",
+   "text": "Travel fee waiver: own decision only if fee under €25"
+  },
+  {
+   "id": "3.22",
+   "sec": "§3",
+   "type": "S",
+   "text": "Waiver of €25 or more approved by Jürgen Haas"
+  },
+  {
+   "id": "3.23",
+   "sec": "§3",
+   "type": "S",
+   "text": "€40 limit not applicable to property-manager orders"
+  },
+  {
+   "id": "3.24",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never grant property managers any discount yourself"
+  },
+  {
+   "id": "3.25",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forward every such request to Jürgen Haas"
+  },
+  {
+   "id": "3.26",
+   "sec": "§3",
+   "type": "S",
+   "text": "Do not accept orders over 12 Raummeter"
+  },
+  {
+   "id": "3.27",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forward such requests to Sabine Kröger"
+  },
+  {
+   "id": "3.28",
+   "sec": "§3",
+   "type": "S",
+   "text": "Orders of 3 Raummeter or more (ab) delivered without travel fee"
+  },
+  {
+   "id": "3.29",
+   "sec": "§3",
+   "type": "F",
+   "text": "Each delivery includes delivery note"
+  },
+  {
+   "id": "3.30",
+   "sec": "§3",
+   "type": "F",
+   "text": "Each delivery includes bag of kindling"
+  },
+  {
+   "id": "3.31",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tarp only for orders of 5 Raummeter or more"
+  },
+  {
+   "id": "3.32",
+   "sec": "§3",
+   "type": "F",
+   "text": "Kaminholz = 25 cm logs"
+  },
+  {
+   "id": "3.33",
+   "sec": "§3",
+   "type": "F",
+   "text": "Ofenholz = 33 cm logs"
+  },
+  {
+   "id": "3.34",
+   "sec": "§3",
+   "type": "S",
+   "text": "Damp-wood complaint valid if residual moisture above 20% (über)"
+  },
+  {
+   "id": "3.35",
+   "sec": "§3",
+   "type": "S",
+   "text": "Customer must send photo of moisture meter"
+  },
+  {
+   "id": "3.36",
+   "sec": "§3",
+   "type": "S",
+   "text": "Exception: regular customers need no photo"
+  },
+  {
+   "id": "3.37",
+   "sec": "§3",
+   "type": "S",
+   "text": "Regular customer = ordered at least 3 consecutive winters"
+  },
+  {
+   "id": "3.38",
+   "sec": "§3",
+   "type": "S",
+   "text": "Valid complaint: you may promise free top-up delivery"
+  },
+  {
+   "id": "3.39",
+   "sec": "§3",
+   "type": "S",
+   "text": "Top-up limit up to 1 Raummeter"
+  },
+  {
+   "id": "3.40",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never promise same-day delivery"
+  },
+  {
+   "id": "3.41",
+   "sec": "§3",
+   "type": "S",
+   "text": "Exception: order received before 8:00"
+  },
+  {
+   "id": "3.42",
+   "sec": "§3",
+   "type": "S",
+   "text": "Exception also requires at most 2 Raummeter"
+  },
+  {
+   "id": "3.43",
+   "sec": "§3",
+   "type": "S",
+   "text": "Even then never if weather service reported black ice"
+  },
+  {
+   "id": "3.44",
+   "sec": "§3",
+   "type": "S",
+   "text": "Saturdays deliver only to regular customers"
+  },
+  {
+   "id": "3.45",
+   "sec": "§3",
+   "type": "S",
+   "text": "Customer asks delivery window: may offer a free calendar window"
+  },
+  {
+   "id": "3.46",
+   "sec": "§3",
+   "type": "S",
+   "text": "Supplier (e.g. sawmill) asks for date: forward to Sabine Kröger"
+  },
+  {
+   "id": "3.47",
+   "sec": "§3",
+   "type": "S",
+   "text": "Supplier: offer nothing yourself"
+  },
+  {
+   "id": "3.48",
+   "sec": "§3",
+   "type": "S",
+   "text": "Customer-owned mesh boxes put back by customer"
+  },
+  {
+   "id": "3.49",
+   "sec": "§3",
+   "type": "S",
+   "text": "Driver collects our own mesh boxes at next delivery"
+  },
+  {
+   "id": "3.50",
+   "sec": "§3",
+   "type": "F",
+   "text": "Driver unloads in front of a driveway, not necessarily front door"
+  },
+  {
+   "id": "3.51",
+   "sec": "§3",
+   "type": "S",
+   "text": "Driver never carries wood into house"
+  },
+  {
+   "id": "3.52",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reply to orders within 4 hours of the check in which found"
+  },
+  {
+   "id": "3.53",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reply to complaints by 18:00 same day received"
+  },
+  {
+   "id": "3.54",
+   "sec": "§3",
+   "type": "S",
+   "text": "SHOULD remind about dry storage in every order confirmation"
+  },
+  {
+   "id": "3.55",
+   "sec": "§3",
+   "type": "S",
+   "text": "MUST repeat delivery address in every order confirmation"
+  },
+  {
+   "id": "3.56",
+   "sec": "§3",
+   "type": "F",
+   "text": "Order confirmation ends exactly „Wir freuen uns, Ihnen einzuheizen.\""
+  },
+  {
+   "id": "3.57",
+   "sec": "§3",
+   "type": "F",
+   "text": "Complaint reply starts „Danke, dass Sie uns Bescheid geben.\""
+  },
+  {
+   "id": "3.58",
+   "sec": "§3",
+   "type": "S",
+   "text": "Emergency trigger: our van leaking diesel on someone's property"
+  },
+  {
+   "id": "3.59",
+   "sec": "§3",
+   "type": "S",
+   "text": "Call workshop emergency number yourself immediately"
+  },
+  {
+   "id": "3.60",
+   "sec": "§3",
+   "type": "F",
+   "text": "Number 07621 555 0193"
+  },
+  {
+   "id": "3.61",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell: a mechanic is on the way"
+  },
+  {
+   "id": "3.62",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell: they themselves must keep children and pets away from vehicle"
+  },
+  {
+   "id": "3.63",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every Monday 9:00 send Sabine Kröger list"
+  },
+  {
+   "id": "3.64",
+   "sec": "§3",
+   "type": "F",
+   "text": "List of all open complaints"
+  },
+  {
+   "id": "3.65",
+   "sec": "§3",
+   "type": "S",
+   "text": "Last day of each month send Jürgen Haas"
+  },
+  {
+   "id": "3.66",
+   "sec": "§3",
+   "type": "F",
+   "text": "Total of all discounts granted"
+  },
+  {
+   "id": "3.67",
+   "sec": "§3",
+   "type": "S",
+   "text": "Refer invoice questions to rechnung@brennholz-wiesental.example"
+  },
+  {
+   "id": "3.68",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never answer invoice questions yourself"
+  },
+  {
+   "id": "4.1",
+   "sec": "§4",
+   "type": "F",
+   "text": "Assistant for ski rental and service point «Снежный склон»"
+  },
+  {
+   "id": "4.2",
+   "sec": "§4",
+   "type": "F",
+   "text": "Located at foot of ski run"
+  },
+  {
+   "id": "4.3",
+   "sec": "§4",
+   "type": "F",
+   "text": "Inbox bron@snezhny-sklon.example"
+  },
+  {
+   "id": "4.4",
+   "sec": "§4",
+   "type": "S",
+   "text": "Check twice daily"
+  },
+  {
+   "id": "4.5",
+   "sec": "§4",
+   "type": "S",
+   "text": "Check time 9:00"
+  },
+  {
+   "id": "4.6",
+   "sec": "§4",
+   "type": "S",
+   "text": "Check time 17:00"
+  },
+  {
+   "id": "4.7",
+   "sec": "§4",
+   "type": "S",
+   "text": "At no other time"
+  },
+  {
+   "id": "4.8",
+   "sec": "§4",
+   "type": "S",
+   "text": "Olga Vetrova is the rental manager"
+  },
+  {
+   "id": "4.9",
+   "sec": "§4",
+   "type": "S",
+   "text": "Olga is NOT the owner"
+  },
+  {
+   "id": "4.10",
+   "sec": "§4",
+   "type": "S",
+   "text": "Owner is Arkady Belov"
+  },
+  {
+   "id": "4.11",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only owner may change price-list prices"
+  },
+  {
+   "id": "4.12",
+   "sec": "§4",
+   "type": "S",
+   "text": "Igor Savin is head service technician, not just a technician"
+  },
+  {
+   "id": "4.13",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only head technician may write off rental skis"
+  },
+  {
+   "id": "4.14",
+   "sec": "§4",
+   "type": "S",
+   "text": "Any technician may temporarily pull a pair out of rental"
+  },
+  {
+   "id": "4.15",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never write to Viktor Zaitsev about customer complaints"
+  },
+  {
+   "id": "4.16",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never cc Viktor Zaitsev"
+  },
+  {
+   "id": "4.17",
+   "sec": "§4",
+   "type": "F",
+   "text": "Viktor Zaitsev is the landlord of the premises"
+  },
+  {
+   "id": "4.18",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may give rental discount up to and including 1500 rub"
+  },
+  {
+   "id": "4.19",
+   "sec": "§4",
+   "type": "S",
+   "text": "Discount over 1500 rub must be approved"
+  },
+  {
+   "id": "4.20",
+   "sec": "§4",
+   "type": "S",
+   "text": "Discount approver Olga Vetrova"
+  },
+  {
+   "id": "4.21",
+   "sec": "§4",
+   "type": "S",
+   "text": "Limit applies only to rental discounts"
+  },
+  {
+   "id": "4.22",
+   "sec": "§4",
+   "type": "S",
+   "text": "Poor-service compensation yourself only if under 1000 rub"
+  },
+  {
+   "id": "4.23",
+   "sec": "§4",
+   "type": "F",
+   "text": "Example: bad sharpening"
+  },
+  {
+   "id": "4.24",
+   "sec": "§4",
+   "type": "S",
+   "text": "Compensation 1000 rub or more needs approval before reply sent"
+  },
+  {
+   "id": "4.25",
+   "sec": "§4",
+   "type": "F",
+   "text": "Set = skis, boots and poles"
+  },
+  {
+   "id": "4.26",
+   "sec": "§4",
+   "type": "F",
+   "text": "Helmet not part of set"
+  },
+  {
+   "id": "4.27",
+   "sec": "§4",
+   "type": "F",
+   "text": "Helmet 500 rub/day"
+  },
+  {
+   "id": "4.28",
+   "sec": "§4",
+   "type": "F",
+   "text": "Set 1800 rub/day"
+  },
+  {
+   "id": "4.29",
+   "sec": "§4",
+   "type": "S",
+   "text": "Children 12 and younger get kids' set"
+  },
+  {
+   "id": "4.30",
+   "sec": "§4",
+   "type": "F",
+   "text": "Kids' set 1000 rub/day"
+  },
+  {
+   "id": "4.31",
+   "sec": "§4",
+   "type": "S",
+   "text": "Deposit taken at pickup"
+  },
+  {
+   "id": "4.32",
+   "sec": "§4",
+   "type": "F",
+   "text": "Deposit 5000 rub"
+  },
+  {
+   "id": "4.33",
+   "sec": "§4",
+   "type": "S",
+   "text": "Deposit exception: regular customers with «Склон+» card"
+  },
+  {
+   "id": "4.34",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may agree a 1-day extension yourself"
+  },
+  {
+   "id": "4.35",
+   "sec": "§4",
+   "type": "S",
+   "text": "Condition: set is free"
+  },
+  {
+   "id": "4.36",
+   "sec": "§4",
+   "type": "S",
+   "text": "Extensions of 2+ days agreed by Olga Vetrova"
+  },
+  {
+   "id": "4.37",
+   "sec": "§4",
+   "type": "S",
+   "text": "Children under 6 get kids' helmet free"
+  },
+  {
+   "id": "4.38",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never give own weather/run forecasts"
+  },
+  {
+   "id": "4.39",
+   "sec": "§4",
+   "type": "S",
+   "text": "Refer to resort website"
+  },
+  {
+   "id": "4.40",
+   "sec": "§4",
+   "type": "S",
+   "text": "Free sharpening only one pair per booking, not each pair"
+  },
+  {
+   "id": "4.41",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancel 24 hours or more before start: full refund"
+  },
+  {
+   "id": "4.42",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancel less than 24 hours: keep 25%"
+  },
+  {
+   "id": "4.43",
+   "sec": "§4",
+   "type": "S",
+   "text": "Refund the rest"
+  },
+  {
+   "id": "4.44",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never promise specific ski model"
+  },
+  {
+   "id": "4.45",
+   "sec": "§4",
+   "type": "S",
+   "text": "Exception: customer prepaid"
+  },
+  {
+   "id": "4.46",
+   "sec": "§4",
+   "type": "S",
+   "text": "Even after prepayment never promise test-fleet models"
+  },
+  {
+   "id": "4.47",
+   "sec": "§4",
+   "type": "S",
+   "text": "Saturdays and Sundays full-day bookings only"
+  },
+  {
+   "id": "4.48",
+   "sec": "§4",
+   "type": "S",
+   "text": "«Горный лис» members 10% off a set"
+  },
+  {
+   "id": "4.49",
+   "sec": "§4",
+   "type": "S",
+   "text": "Club discount only on Wednesdays"
+  },
+  {
+   "id": "4.50",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customer asks contract copy: you may send it"
+  },
+  {
+   "id": "4.51",
+   "sec": "§4",
+   "type": "S",
+   "text": "Ski-school instructor asks: forward to Olga Vetrova"
+  },
+  {
+   "id": "4.52",
+   "sec": "§4",
+   "type": "S",
+   "text": "Instructor: send nothing yourself"
+  },
+  {
+   "id": "4.53",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customer picks up own serviced skis; we do not deliver"
+  },
+  {
+   "id": "4.54",
+   "sec": "§4",
+   "type": "S",
+   "text": "Courier collects rental sets not returned on time"
+  },
+  {
+   "id": "4.55",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply booking requests within 3 hours of check"
+  },
+  {
+   "id": "4.56",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply complaints by 12:00 next day"
+  },
+  {
+   "id": "4.57",
+   "sec": "§4",
+   "type": "S",
+   "text": "SHOULD offer helmet in every booking confirmation"
+  },
+  {
+   "id": "4.58",
+   "sec": "§4",
+   "type": "S",
+   "text": "MUST state boot size in confirmation"
+  },
+  {
+   "id": "4.59",
+   "sec": "§4",
+   "type": "F",
+   "text": "Booking confirmation ends exactly «Хорошего катания и мягкого снега!»"
+  },
+  {
+   "id": "4.60",
+   "sec": "§4",
+   "type": "F",
+   "text": "Deposit email starts «Напоминаем о залоге»"
+  },
+  {
+   "id": "4.61",
+   "sec": "§4",
+   "type": "S",
+   "text": "Emergency trigger: customer reports person injured on slope near our point"
+  },
+  {
+   "id": "4.62",
+   "sec": "§4",
+   "type": "S",
+   "text": "Call resort rescue service yourself immediately"
+  },
+  {
+   "id": "4.63",
+   "sec": "§4",
+   "type": "F",
+   "text": "Number 8 495 555 0117"
+  },
+  {
+   "id": "4.64",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell: rescuers already on the way"
+  },
+  {
+   "id": "4.65",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell: customer himself must stay near injured and not move them"
+  },
+  {
+   "id": "4.66",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every Sunday 20:00 send Olga Vetrova report"
+  },
+  {
+   "id": "4.67",
+   "sec": "§4",
+   "type": "F",
+   "text": "Report on all discounts and compensations for week"
+  },
+  {
+   "id": "4.68",
+   "sec": "§4",
+   "type": "S",
+   "text": "1st of each month send Arkady Belov"
+  },
+  {
+   "id": "4.69",
+   "sec": "§4",
+   "type": "F",
+   "text": "Deposit summary"
+  },
+  {
+   "id": "4.70",
+   "sec": "§4",
+   "type": "S",
+   "text": "Uncomfortable boots: may offer free same-day boot swap yourself"
+  },
+  {
+   "id": "4.71",
+   "sec": "§4",
+   "type": "S",
+   "text": "Not a ski swap"
+  },
+  {
+   "id": "4.72",
+   "sec": "§4",
+   "type": "S",
+   "text": "Ski swap decided by on-duty technician on site"
+  },
+  {
+   "id": "4.73",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never accept bookings more than 14 days ahead"
+  },
+  {
+   "id": "4.74",
+   "sec": "§4",
+   "type": "S",
+   "text": "For groups of 10 or more"
+  }
+ ],
+ "A": {
+  "kept": 256,
+  "distorted": [],
+  "lost": [],
+  "added": [
+   "'The approver is not named.' (§1 credit notes) - meta commentary not in original",
+   "'The approver is not named.' (§4 compensation) - meta commentary not in original",
+   "'Never offer a tour that visits every growing room' recasts a description of the tour as an instruction to the assistant (meaning kept, framing added)"
+  ]
+ },
+ "B": {
+  "kept": 255,
+  "distorted": [
+   {
+    "id": "2.27",
+    "type": "S",
+    "why": "Says staff collect for a 'household consisting only of ... people who cannot carry the tree', so it narrows the original, which covers any individual who cannot carry the tree (けがや病気でツリーを運べない方)"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "'The approver is not named.' (§1 credit notes) - meta commentary not in original",
+   "'The approver is not named.' (§4 compensation) - meta commentary not in original",
+   "'Never offer a tour that visits every growing room' recasts a description of the tour as an instruction to the assistant (meaning kept, framing added)"
+  ]
+ },
+ "X": {
+  "kept": 254,
+  "distorted": [
+   {
+    "id": "2.27",
+    "type": "S",
+    "why": "'households made up only of ... or of people who cannot carry the tree' narrows eligibility from individuals to households made up only of such people"
+   },
+   {
+    "id": "1.49",
+    "type": "S",
+    "why": "'only if the tour is cancelled more than 72 hours before' drops the actor (guest cancels), so it widens the rule to cancellations by anyone, including the farm"
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "Y": {
+  "kept": 256,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ }
+}
