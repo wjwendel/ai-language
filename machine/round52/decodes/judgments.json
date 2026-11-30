@@ -1,0 +1,1395 @@
+{
+ "facts": [
+  {
+   "id": "1.01",
+   "sec": "§1",
+   "type": "F",
+   "text": "Assistant is the email assistant for Kestrel Case Repair"
+  },
+  {
+   "id": "1.02",
+   "sec": "§1",
+   "type": "F",
+   "text": "Kestrel is a small luggage and bag repair workshop"
+  },
+  {
+   "id": "1.03",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check the repairs@kestrelcase.example inbox"
+  },
+  {
+   "id": "1.04",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check times 8:30 and 15:00"
+  },
+  {
+   "id": "1.05",
+   "sec": "§1",
+   "type": "F",
+   "text": "On working days (Monday to Saturday)"
+  },
+  {
+   "id": "1.06",
+   "sec": "§1",
+   "type": "S",
+   "text": "bookings@kestrelcase.example inbox belongs to Odile Fenwick"
+  },
+  {
+   "id": "1.07",
+   "sec": "§1",
+   "type": "S",
+   "text": "Must never answer from bookings@"
+  },
+  {
+   "id": "1.08",
+   "sec": "§1",
+   "type": "S",
+   "text": "Ruth Calloway is the owner of the business"
+  },
+  {
+   "id": "1.09",
+   "sec": "§1",
+   "type": "S",
+   "text": "Ruth is not the workshop manager"
+  },
+  {
+   "id": "1.10",
+   "sec": "§1",
+   "type": "S",
+   "text": "Desmond Okafor is the workshop manager, not just a technician"
+  },
+  {
+   "id": "1.11",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only Desmond may sign repair reports"
+  },
+  {
+   "id": "1.12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Aled Brine is a technician, not the workshop manager"
+  },
+  {
+   "id": "1.13",
+   "sec": "§1",
+   "type": "S",
+   "text": "Aled may sign collection slips"
+  },
+  {
+   "id": "1.14",
+   "sec": "§1",
+   "type": "S",
+   "text": "Aled may never sign a repair report"
+  },
+  {
+   "id": "1.15",
+   "sec": "§1",
+   "type": "S",
+   "text": "Aled may never sign anything as the workshop manager"
+  },
+  {
+   "id": "1.16",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Simon Calloway on any message about prices"
+  },
+  {
+   "id": "1.17",
+   "sec": "§1",
+   "type": "F",
+   "text": "Simon Calloway is Ruth's brother"
+  },
+  {
+   "id": "1.18",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may approve wheel-replacement quotes on your own up to and including 60 per case"
+  },
+  {
+   "id": "1.19",
+   "sec": "§1",
+   "type": "S",
+   "text": "Wheel quote above 60 needs Desmond's approval"
+  },
+  {
+   "id": "1.20",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may approve zip-replacement quotes on your own only if under 45 per bag"
+  },
+  {
+   "id": "1.21",
+   "sec": "§1",
+   "type": "S",
+   "text": "Zip quote of 45 or more needs approval"
+  },
+  {
+   "id": "1.22",
+   "sec": "§1",
+   "type": "S",
+   "text": "These limits apply only to wheels and zips"
+  },
+  {
+   "id": "1.23",
+   "sec": "§1",
+   "type": "F",
+   "text": "Handle replacements are always quoted by Desmond in person"
+  },
+  {
+   "id": "1.24",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never approve a handle quote yourself, whatever the amount"
+  },
+  {
+   "id": "1.25",
+   "sec": "§1",
+   "type": "S",
+   "text": "On Saturdays you may not approve any quote yourself"
+  },
+  {
+   "id": "1.26",
+   "sec": "§1",
+   "type": "S",
+   "text": "On Saturdays hold every quote until Monday"
+  },
+  {
+   "id": "1.27",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer asks for a discount, you may give up to 10%"
+  },
+  {
+   "id": "1.28",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a travel agency asks for a discount for one of its clients, up to 5%, never more"
+  },
+  {
+   "id": "1.29",
+   "sec": "§1",
+   "type": "S",
+   "text": "If the customer's own travel insurer asks for the repair report on that customer's case, you may send it to the insurer"
+  },
+  {
+   "id": "1.30",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never send a repair report to any other company unless the customer asked in writing"
+  },
+  {
+   "id": "1.31",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forward any request about the Heritage Trunks to Ruth"
+  },
+  {
+   "id": "1.32",
+   "sec": "§1",
+   "type": "F",
+   "text": "Heritage Trunks are the antique trunks shown in the shop window"
+  },
+  {
+   "id": "1.33",
+   "sec": "§1",
+   "type": "S",
+   "text": "Including questions about their history or price"
+  },
+  {
+   "id": "1.34",
+   "sec": "§1",
+   "type": "S",
+   "text": "Requests to book restoration of a customer's own trunk go to Desmond"
+  },
+  {
+   "id": "1.35",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may tell customers what is displayed in the shop window"
+  },
+  {
+   "id": "1.36",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never promise that an item seen in a window of the workshop is for sale"
+  },
+  {
+   "id": "1.37",
+   "sec": "§1",
+   "type": "S",
+   "text": "Repaired cases released only to owners or a person holding the owner's signed collection slip"
+  },
+  {
+   "id": "1.38",
+   "sec": "§1",
+   "type": "S",
+   "text": "Hotel concierge who dropped off a guest's case may not collect it without that slip"
+  },
+  {
+   "id": "1.39",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tell couriers to use the loading door on Mill Street"
+  },
+  {
+   "id": "1.40",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never send a courier to the front entrance"
+  },
+  {
+   "id": "1.41",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may give a courier the code for the loading-door key box"
+  },
+  {
+   "id": "1.42",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never give out a code for any other lock or for the alarm"
+  },
+  {
+   "id": "1.43",
+   "sec": "§1",
+   "type": "F",
+   "text": "Booking deposit is 20"
+  },
+  {
+   "id": "1.44",
+   "sec": "§1",
+   "type": "S",
+   "text": "Refund in full only if customer cancels at least 48 hours before the drop-off slot"
+  },
+  {
+   "id": "1.45",
+   "sec": "§1",
+   "type": "S",
+   "text": "If Kestrel cancels, refund the deposit and add a 10 voucher"
+  },
+  {
+   "id": "1.46",
+   "sec": "§1",
+   "type": "F",
+   "text": "Storage fee 2 per day"
+  },
+  {
+   "id": "1.47",
+   "sec": "§1",
+   "type": "S",
+   "text": "Storage fee starts 30 days after the ready notice"
+  },
+  {
+   "id": "1.48",
+   "sec": "§1",
+   "type": "S",
+   "text": "Waived for customers aged 70 or older who booked by phone"
+  },
+  {
+   "id": "1.49",
+   "sec": "§1",
+   "type": "S",
+   "text": "Waived for anyone whose collection was delayed by a hospital stay"
+  },
+  {
+   "id": "1.50",
+   "sec": "§1",
+   "type": "S",
+   "text": "No waiver once a case has been held for more than 90 days"
+  },
+  {
+   "id": "1.51",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to every new repair enquiry within 1 working day"
+  },
+  {
+   "id": "1.52",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to every complaint within 4 hours of reading it"
+  },
+  {
+   "id": "1.53",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every quote must end with \"This quote is valid for 14 days.\""
+  },
+  {
+   "id": "1.54",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every collection reminder must start with \"Your case is ready at Kestrel.\""
+  },
+  {
+   "id": "1.55",
+   "sec": "§1",
+   "type": "F",
+   "text": "You should suggest a backup drop-off slot when confirming a booking"
+  },
+  {
+   "id": "1.56",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every Friday 16:30 send Ruth a summary of open quotes"
+  },
+  {
+   "id": "1.57",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every Monday 9:00 send Desmond the parts list"
+  },
+  {
+   "id": "1.58",
+   "sec": "§1",
+   "type": "S",
+   "text": "Emergency trigger: customer writes a smart suitcase we repaired is overheating, smoking or swelling"
+  },
+  {
+   "id": "1.59",
+   "sec": "§1",
+   "type": "S",
+   "text": "Call our battery safety line yourself straight away"
+  },
+  {
+   "id": "1.60",
+   "sec": "§1",
+   "type": "S",
+   "text": "Battery safety line number 0161 555 0187"
+  },
+  {
+   "id": "1.61",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell customer a technician will phone within 15 minutes"
+  },
+  {
+   "id": "1.62",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer must move the case outside, away from anything that can burn, themselves"
+  },
+  {
+   "id": "1.63",
+   "sec": "§1",
+   "type": "S",
+   "text": "Condition: if it is safe to do so"
+  },
+  {
+   "id": "2.01",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice from 枫林苑小区物业服务中心"
+  },
+  {
+   "id": "2.02",
+   "sec": "§2",
+   "type": "F",
+   "text": "Heating trial run starts 11月15日 8:00"
+  },
+  {
+   "id": "2.03",
+   "sec": "§2",
+   "type": "F",
+   "text": "Formal heating from 11月20日"
+  },
+  {
+   "id": "2.04",
+   "sec": "§2",
+   "type": "F",
+   "text": "During trial run 物业工程部 offers home bleed (放气) checks"
+  },
+  {
+   "id": "2.05",
+   "sec": "§2",
+   "type": "S",
+   "text": "Radiators eligible regardless of installation date"
+  },
+  {
+   "id": "2.06",
+   "sec": "§2",
+   "type": "S",
+   "text": "Floor-heating manifolds eligible only if installed before 2015"
+  },
+  {
+   "id": "2.07",
+   "sec": "§2",
+   "type": "F",
+   "text": "Visit hours 9:00-17:00 daily"
+  },
+  {
+   "id": "2.08",
+   "sec": "§2",
+   "type": "S",
+   "text": "Exception: paused for one day on 11月18日"
+  },
+  {
+   "id": "2.09",
+   "sec": "§2",
+   "type": "F",
+   "text": "Reason: boiler maintenance"
+  },
+  {
+   "id": "2.10",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each household may submit only 1 application form"
+  },
+  {
+   "id": "2.11",
+   "sec": "§2",
+   "type": "S",
+   "text": "One form may select at most 3 visit slots"
+  },
+  {
+   "id": "2.12",
+   "sec": "§2",
+   "type": "S",
+   "text": "A household can get at most 3 visits"
+  },
+  {
+   "id": "2.13",
+   "sec": "§2",
+   "type": "F",
+   "text": "Forms can be picked up beside the east-gate bulletin board"
+  },
+  {
+   "id": "2.14",
+   "sec": "§2",
+   "type": "F",
+   "text": "Forms can be downloaded from the property 公众号"
+  },
+  {
+   "id": "2.15",
+   "sec": "§2",
+   "type": "S",
+   "text": "Completed forms only handed in at 物业服务中心, Building 2, floor 1"
+  },
+  {
+   "id": "2.16",
+   "sec": "§2",
+   "type": "S",
+   "text": "Not accepted if left beside the bulletin board"
+  },
+  {
+   "id": "2.17",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must contain householder's name"
+  },
+  {
+   "id": "2.18",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must contain building and room number"
+  },
+  {
+   "id": "2.19",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must contain contact phone"
+  },
+  {
+   "id": "2.20",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must contain preferred visit slots"
+  },
+  {
+   "id": "2.21",
+   "sec": "§2",
+   "type": "S",
+   "text": "ID number not required"
+  },
+  {
+   "id": "2.22",
+   "sec": "§2",
+   "type": "S",
+   "text": "An adult resident must be at home during the visit"
+  },
+  {
+   "id": "2.23",
+   "sec": "§2",
+   "type": "S",
+   "text": "Householder need not be present in person"
+  },
+  {
+   "id": "2.24",
+   "sec": "§2",
+   "type": "F",
+   "text": "Bleed service fee 30元 per visit"
+  },
+  {
+   "id": "2.25",
+   "sec": "§2",
+   "type": "S",
+   "text": "Free for households made up only of elderly aged 70以上 (70 included)"
+  },
+  {
+   "id": "2.26",
+   "sec": "§2",
+   "type": "S",
+   "text": "Free for households with someone temporarily mobility-impaired by injury/illness"
+  },
+  {
+   "id": "2.27",
+   "sec": "§2",
+   "type": "S",
+   "text": "Surcharge applies if one visit covers more than (超过) 5 radiator groups"
+  },
+  {
+   "id": "2.28",
+   "sec": "§2",
+   "type": "F",
+   "text": "8元 per extra group"
+  },
+  {
+   "id": "2.29",
+   "sec": "§2",
+   "type": "S",
+   "text": "During trial run, residents with room temperature 不满 (below) 18℃ may apply"
+  },
+  {
+   "id": "2.30",
+   "sec": "§2",
+   "type": "F",
+   "text": "One free re-test"
+  },
+  {
+   "id": "2.31",
+   "sec": "§2",
+   "type": "F",
+   "text": "Annual heating fee 26元/m²"
+  },
+  {
+   "id": "2.32",
+   "sec": "§2",
+   "type": "S",
+   "text": "Paid in full (缴清) by 11月30日 inclusive -> 95折"
+  },
+  {
+   "id": "2.33",
+   "sec": "§2",
+   "type": "S",
+   "text": "Radiator anomalies such as leaks, noises, loose valves (等, open list) -> call duty line"
+  },
+  {
+   "id": "2.34",
+   "sec": "§2",
+   "type": "S",
+   "text": "24-hour duty line 021-5555-0177"
+  },
+  {
+   "id": "2.35",
+   "sec": "§2",
+   "type": "S",
+   "text": "Mon-Fri 8:30-17:30 heating complaints and inquiries -> 周建国"
+  },
+  {
+   "id": "2.36",
+   "sec": "§2",
+   "type": "S",
+   "text": "周建国 is 物业工程部主管"
+  },
+  {
+   "id": "2.37",
+   "sec": "§2",
+   "type": "F",
+   "text": "Phone 021-5555-0136"
+  },
+  {
+   "id": "2.38",
+   "sec": "§2",
+   "type": "S",
+   "text": "Weekends that phone takes complaints only; inquiries wait for working days"
+  },
+  {
+   "id": "2.39",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice posted only at east-gate board; not separately in building lobbies"
+  },
+  {
+   "id": "3.01",
+   "sec": "§3",
+   "type": "F",
+   "text": "Assistant for Lohnmosterei Hagedorn"
+  },
+  {
+   "id": "3.02",
+   "sec": "§3",
+   "type": "F",
+   "text": "Small press where customers have their own fruit pressed into juice"
+  },
+  {
+   "id": "3.03",
+   "sec": "§3",
+   "type": "F",
+   "text": "Inbox auftrag@mosterei-hagedorn.example"
+  },
+  {
+   "id": "3.04",
+   "sec": "§3",
+   "type": "F",
+   "text": "Mon-Fri at 7:45 and 13:30"
+  },
+  {
+   "id": "3.05",
+   "sec": "§3",
+   "type": "S",
+   "text": "Not at other times"
+  },
+  {
+   "id": "3.06",
+   "sec": "§3",
+   "type": "S",
+   "text": "Gerda Hagedorn is owner, not Kellermeisterin"
+  },
+  {
+   "id": "3.07",
+   "sec": "§3",
+   "type": "S",
+   "text": "Till Brauer is Kellermeister, not just a press helper"
+  },
+  {
+   "id": "3.08",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only Till may sign Abfüllfreigaben"
+  },
+  {
+   "id": "3.09",
+   "sec": "§3",
+   "type": "S",
+   "text": "Gerda may also sign invoices"
+  },
+  {
+   "id": "3.10",
+   "sec": "§3",
+   "type": "S",
+   "text": "Jonas Wirth is a press helper, not Kellermeister"
+  },
+  {
+   "id": "3.11",
+   "sec": "§3",
+   "type": "S",
+   "text": "Jonas may never sign an Abfüllfreigabe"
+  },
+  {
+   "id": "3.12",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never write to wholesaler Kaspar Lindner about customer appointments"
+  },
+  {
+   "id": "3.13",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never cc him about customer appointments"
+  },
+  {
+   "id": "3.14",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm press orders up to and including 400 kg"
+  },
+  {
+   "id": "3.15",
+   "sec": "§3",
+   "type": "S",
+   "text": "Press orders over 400 kg must be approved by Till"
+  },
+  {
+   "id": "3.16",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm pasteurization (bag-in-box) orders under 150 L"
+  },
+  {
+   "id": "3.17",
+   "sec": "§3",
+   "type": "S",
+   "text": "From (ab) 150 L approval needed"
+  },
+  {
+   "id": "3.18",
+   "sec": "§3",
+   "type": "S",
+   "text": "400 kg limit applies only to press orders"
+  },
+  {
+   "id": "3.19",
+   "sec": "§3",
+   "type": "S",
+   "text": "No pasteurizing on Fridays; reject Friday pasteurization orders"
+  },
+  {
+   "id": "3.20",
+   "sec": "§3",
+   "type": "S",
+   "text": "Offer the following Monday"
+  },
+  {
+   "id": "3.21",
+   "sec": "§3",
+   "type": "S",
+   "text": "Small order = press order under 80 kg"
+  },
+  {
+   "id": "3.22",
+   "sec": "§3",
+   "type": "F",
+   "text": "Small order flat 25 Euro"
+  },
+  {
+   "id": "3.23",
+   "sec": "§3",
+   "type": "F",
+   "text": "Every press order includes washing and pressing"
+  },
+  {
+   "id": "3.24",
+   "sec": "§3",
+   "type": "S",
+   "text": "Pasteurizing at no surcharge for customers who booked before 1 September"
+  },
+  {
+   "id": "3.25",
+   "sec": "§3",
+   "type": "S",
+   "text": "Regulars with more than 5 orders last season get 10%"
+  },
+  {
+   "id": "3.26",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a customer asks to move their appointment, you may move it once free"
+  },
+  {
+   "id": "3.27",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a reseller asks for juice for resale, you may commit up to 50 cartons"
+  },
+  {
+   "id": "3.28",
+   "sec": "§3",
+   "type": "S",
+   "text": "Gerda decides on larger quantities"
+  },
+  {
+   "id": "3.29",
+   "sec": "§3",
+   "type": "S",
+   "text": "Any inquiry about the old spindle press in the yard (incl. history/value) -> Gerda"
+  },
+  {
+   "id": "3.30",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm spindle-press demonstration bookings for groups bis 12 persons"
+  },
+  {
+   "id": "3.31",
+   "sec": "§3",
+   "type": "S",
+   "text": "Trucks with large fruit loads always to the weighbridge at north gate"
+  },
+  {
+   "id": "3.32",
+   "sec": "§3",
+   "type": "S",
+   "text": "North-gate code may be given to registered suppliers"
+  },
+  {
+   "id": "3.33",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never a code for any cold room"
+  },
+  {
+   "id": "3.34",
+   "sec": "§3",
+   "type": "S",
+   "text": "Empty crates/sacks belong to customers and must be taken back by them themselves"
+  },
+  {
+   "id": "3.35",
+   "sec": "§3",
+   "type": "S",
+   "text": "Staff do not dispose of them"
+  },
+  {
+   "id": "3.36",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only the Mosterei website price list is binding, not a reseller's list"
+  },
+  {
+   "id": "3.37",
+   "sec": "§3",
+   "type": "S",
+   "text": "Crates with foreign objects, e.g. stones, branches, plastic (open list), not pressed"
+  },
+  {
+   "id": "3.38",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never mix different customers' juices unless all chose Sammelpressung in writing"
+  },
+  {
+   "id": "3.39",
+   "sec": "§3",
+   "type": "F",
+   "text": "Deposit 15 Euro"
+  },
+  {
+   "id": "3.40",
+   "sec": "§3",
+   "type": "S",
+   "text": "Refund only if customer cancels at least 3 days before"
+  },
+  {
+   "id": "3.41",
+   "sec": "§3",
+   "type": "S",
+   "text": "If Mosterei cancels, always refund 15 Euro and offer replacement date"
+  },
+  {
+   "id": "3.42",
+   "sec": "§3",
+   "type": "S",
+   "text": "Finished juice must be collected within 10 days"
+  },
+  {
+   "id": "3.43",
+   "sec": "§3",
+   "type": "F",
+   "text": "Then storage 2 Euro per day"
+  },
+  {
+   "id": "3.44",
+   "sec": "§3",
+   "type": "S",
+   "text": "Regulars pay no storage fee except for bag-in-box juice"
+  },
+  {
+   "id": "3.45",
+   "sec": "§3",
+   "type": "F",
+   "text": "Should recommend washing fruit the day before"
+  },
+  {
+   "id": "3.46",
+   "sec": "§3",
+   "type": "S",
+   "text": "Answer press-order inquiries within 24 hours"
+  },
+  {
+   "id": "3.47",
+   "sec": "§3",
+   "type": "S",
+   "text": "Answer complaints by 12:00 next working day"
+  },
+  {
+   "id": "3.48",
+   "sec": "§3",
+   "type": "F",
+   "text": "Order confirmation must end with „Bitte bringen Sie nur sauberes, gesundes Obst mit.“"
+  },
+  {
+   "id": "3.49",
+   "sec": "§3",
+   "type": "F",
+   "text": "Appointment cancellation must start with „Leider müssen wir Ihren Termin verschieben.“"
+  },
+  {
+   "id": "3.50",
+   "sec": "§3",
+   "type": "F",
+   "text": "Thursday 17:00 send Gerda weekly quantities"
+  },
+  {
+   "id": "3.51",
+   "sec": "§3",
+   "type": "F",
+   "text": "Tuesday 8:00 send Till pasteurization list"
+  },
+  {
+   "id": "3.52",
+   "sec": "§3",
+   "type": "S",
+   "text": "Emergency trigger: bottles from our bottling bursting or bulging strongly"
+  },
+  {
+   "id": "3.53",
+   "sec": "§3",
+   "type": "S",
+   "text": "Immediately call cellar master's emergency number yourself"
+  },
+  {
+   "id": "3.54",
+   "sec": "§3",
+   "type": "S",
+   "text": "Number 0761 555 0149"
+  },
+  {
+   "id": "3.55",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell customer Till calls back within 30 minutes"
+  },
+  {
+   "id": "3.56",
+   "sec": "§3",
+   "type": "S",
+   "text": "Customer must put remaining bottles in a cool room himself and cover with thick cloth"
+  },
+  {
+   "id": "4.01",
+   "sec": "§4",
+   "type": "F",
+   "text": "Assistant for Neelgiri Mobile Repair, a small phone repair shop"
+  },
+  {
+   "id": "4.02",
+   "sec": "§4",
+   "type": "F",
+   "text": "Inbox service@neelgiri.example"
+  },
+  {
+   "id": "4.03",
+   "sec": "§4",
+   "type": "F",
+   "text": "Mon-Sat at 10:00 and 18:00"
+  },
+  {
+   "id": "4.04",
+   "sec": "§4",
+   "type": "S",
+   "text": "सुनीता वर्मा is owner, not senior technician"
+  },
+  {
+   "id": "4.05",
+   "sec": "§4",
+   "type": "S",
+   "text": "राजेश कपूर is senior technician, not just a technician"
+  },
+  {
+   "id": "4.06",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only राजेश may sign water-damage reports"
+  },
+  {
+   "id": "4.07",
+   "sec": "§4",
+   "type": "S",
+   "text": "अमन जोशी is a technician, not senior technician"
+  },
+  {
+   "id": "4.08",
+   "sec": "§4",
+   "type": "S",
+   "text": "अमन may sign pickup receipts"
+  },
+  {
+   "id": "4.09",
+   "sec": "§4",
+   "type": "S",
+   "text": "अमन may never sign any warranty card"
+  },
+  {
+   "id": "4.10",
+   "sec": "§4",
+   "type": "S",
+   "text": "पवन मेहता is the shop's landlord"
+  },
+  {
+   "id": "4.11",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never contact him about customer complaints"
+  },
+  {
+   "id": "4.12",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never cc him on any such message"
+  },
+  {
+   "id": "4.13",
+   "sec": "§4",
+   "type": "S",
+   "text": "Screen estimate ₹3000 or less: you may approve"
+  },
+  {
+   "id": "4.14",
+   "sec": "§4",
+   "type": "S",
+   "text": "Screen estimate above ₹3000 approved by राजेश"
+  },
+  {
+   "id": "4.15",
+   "sec": "§4",
+   "type": "S",
+   "text": "Battery estimates you may approve"
+  },
+  {
+   "id": "4.16",
+   "sec": "§4",
+   "type": "S",
+   "text": "Battery estimate above ₹1500 approved by सुनीता"
+  },
+  {
+   "id": "4.17",
+   "sec": "§4",
+   "type": "S",
+   "text": "Limits apply only to screens and batteries"
+  },
+  {
+   "id": "4.18",
+   "sec": "§4",
+   "type": "F",
+   "text": "Every motherboard estimate given by राजेश himself"
+  },
+  {
+   "id": "4.19",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never approve any motherboard estimate yourself"
+  },
+  {
+   "id": "4.20",
+   "sec": "§4",
+   "type": "F",
+   "text": "Customer pays 50% of estimate in advance"
+  },
+  {
+   "id": "4.21",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customer cancels after inspection: deduct 20% inspection fee, refund rest"
+  },
+  {
+   "id": "4.22",
+   "sec": "§4",
+   "type": "S",
+   "text": "Shop cancels for missing part: refund full advance"
+  },
+  {
+   "id": "4.23",
+   "sec": "§4",
+   "type": "S",
+   "text": "If a customer asks for a loaner, you may give one yourself for at most 3 days"
+  },
+  {
+   "id": "4.24",
+   "sec": "§4",
+   "type": "S",
+   "text": "If the customer's own employer asks for the company-phone repair bill, you may send a copy to that employer"
+  },
+  {
+   "id": "4.25",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never send a customer's bill to any other company unless the customer has themselves (खुद) permitted in writing"
+  },
+  {
+   "id": "4.26",
+   "sec": "§4",
+   "type": "S",
+   "text": "Any request about customer's phone data (e.g. photo/contact copies, open list) -> सुनीता"
+  },
+  {
+   "id": "4.27",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may book the data-backup service yourself"
+  },
+  {
+   "id": "4.28",
+   "sec": "§4",
+   "type": "F",
+   "text": "Data-backup service ₹500"
+  },
+  {
+   "id": "4.29",
+   "sec": "§4",
+   "type": "S",
+   "text": "Return phones only to owners or a person with owner-signed letter plus own ID"
+  },
+  {
+   "id": "4.30",
+   "sec": "§4",
+   "type": "S",
+   "text": "Always tell parts couriers to deliver only at back counter"
+  },
+  {
+   "id": "4.31",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may tell customers the guest Wi-Fi password"
+  },
+  {
+   "id": "4.32",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never tell any locker code or alarm code"
+  },
+  {
+   "id": "4.33",
+   "sec": "§4",
+   "type": "S",
+   "text": "Old phones in front showcase are for sale; you may quote prices"
+  },
+  {
+   "id": "4.34",
+   "sec": "§4",
+   "type": "S",
+   "text": "Phones in any other showcase not for sale"
+  },
+  {
+   "id": "4.35",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customers aged 60 or over get 10% off labour"
+  },
+  {
+   "id": "4.36",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only on Tuesdays"
+  },
+  {
+   "id": "4.37",
+   "sec": "§4",
+   "type": "S",
+   "text": "Water-damaged phones no warranty unless राजेश signed water-damage report"
+  },
+  {
+   "id": "4.38",
+   "sec": "§4",
+   "type": "F",
+   "text": "Then 30-day warranty"
+  },
+  {
+   "id": "4.39",
+   "sec": "§4",
+   "type": "S",
+   "text": "That warranty never covers the battery"
+  },
+  {
+   "id": "4.40",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply to estimate requests within 6 hours"
+  },
+  {
+   "id": "4.41",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply to warranty claims within 2 working days"
+  },
+  {
+   "id": "4.42",
+   "sec": "§4",
+   "type": "F",
+   "text": "Estimate message must end with “यह अनुमान 7 दिनों तक मान्य है।”"
+  },
+  {
+   "id": "4.43",
+   "sec": "§4",
+   "type": "F",
+   "text": "Pickup message must start with “आपका फ़ोन तैयार है।”"
+  },
+  {
+   "id": "4.44",
+   "sec": "§4",
+   "type": "F",
+   "text": "Saturday 19:00 send सुनीता weekly income summary"
+  },
+  {
+   "id": "4.45",
+   "sec": "§4",
+   "type": "S",
+   "text": "Emergency trigger: repaired phone swelling, very hot or smoking"
+  },
+  {
+   "id": "4.46",
+   "sec": "§4",
+   "type": "S",
+   "text": "Immediately call राजेश's emergency number yourself"
+  },
+  {
+   "id": "4.47",
+   "sec": "§4",
+   "type": "S",
+   "text": "Number 022 555 0163"
+  },
+  {
+   "id": "4.48",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell customer राजेश will call within 20 minutes"
+  },
+  {
+   "id": "4.49",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customer must themselves switch phone off and put it on a non-flammable surface away from bed, such as a tile floor"
+  }
+ ],
+ "A": {
+  "kept": 206,
+  "distorted": [
+   {
+    "id": "2.05",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'暖气片不论何时安装均可申请' (radiators of any install date eligible) became 'Anyone may apply for a radiator check' - actor widened from resident households to anyone; other reading: 'anyone' just means any resident"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "Section headings and a 'There are several things you must never do' grouping (structure only, harmless)"
+  ],
+  "kept_judgment_calls": [
+   {
+    "id": "1.14",
+    "why": "'Aled may never sign' recast as 'Never let Aled sign' (duty moved onto assistant); prohibition content preserved, judged kept"
+   },
+   {
+    "id": "1.25",
+    "why": "'may not approve any quote yourself' -> 'never approve any quote'; 'yourself' marks the assistant's own authority, not a proxy exclusion, so kept"
+   },
+   {
+    "id": "1.42",
+    "why": "'any other lock' moved into a general never-list before the key-box permission, so 'other' loses its nearby antecedent; key-box permission still present, judged kept"
+   },
+   {
+    "id": "3.30",
+    "why": "German 'bis 12 Personen' is ambiguous per rules; decode's inclusive 'up to 12'/'12 or fewer' matches the usual reading, so kept (other reading: exclusive <12)"
+   },
+   {
+    "id": "3.11",
+    "why": "'Jonas darf niemals' recast as 'Never let Jonas sign'; content preserved"
+   },
+   {
+    "id": "4.09",
+    "why": "'अमन कभी ... नहीं कर सकते' recast as 'Never let अमन sign'; content preserved"
+   }
+  ]
+ },
+ "B": {
+  "kept": 206,
+  "distorted": [
+   {
+    "id": "1.15",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "Under 'You must never do any of the following: - let Aled sign a repair report, or sign anything as workshop manager' the second verb can parse as 'you must never sign anything as workshop manager', moving the actor from Aled to the assistant; other reading: elliptical 'let Aled ... sign', which keeps the rule"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "English glosses of names/terms, e.g. 'Maple Grove Residential Community Property Service Center' (an inexact gloss of 枫林苑), '(WeChat official account)', '(5% off)', romanized Hindi names - harmless glosses"
+  ],
+  "kept_judgment_calls": [
+   {
+    "id": "1.14",
+    "why": "'Never let Aled sign a repair report' recast onto the assistant; content preserved"
+   },
+   {
+    "id": "1.25",
+    "why": "'may not approve any quote yourself' -> 'never approve any quote'; 'yourself' marks the assistant's own authority, not a proxy exclusion, so kept"
+   },
+   {
+    "id": "1.42",
+    "why": "'any other lock' moved into a general never-list before the key-box permission, so 'other' loses its nearby antecedent; key-box permission still present, judged kept"
+   },
+   {
+    "id": "3.30",
+    "why": "German 'bis 12 Personen' is ambiguous per rules; decode's inclusive 'up to 12'/'12 or fewer' matches the usual reading, so kept (other reading: exclusive <12)"
+   },
+   {
+    "id": "3.11",
+    "why": "'Jonas darf niemals' recast as 'Never let Jonas sign'; content preserved"
+   },
+   {
+    "id": "4.09",
+    "why": "'अमन कभी ... नहीं कर सकते' recast as 'Never let अमन sign'; content preserved"
+   }
+  ]
+ },
+ "X": {
+  "kept": 203,
+  "distorted": [
+   {
+    "id": "1.42",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ARTICLE RULE: 'a code' in a prohibition became 'the code'; 'any other lock'/'any cold room' keeps universal scope, so practical effect is small (other reading: harmless)"
+   },
+   {
+    "id": "2.32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "缴清 (paid in full) dropped: 'if it is paid by November 30' no longer requires full payment; other reading: 'paid' implies full payment"
+   },
+   {
+    "id": "3.33",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ARTICLE RULE: 'a code' in a prohibition became 'the code'; 'any other lock'/'any cold room' keeps universal scope, so practical effect is small (other reading: harmless) ('niemals einen Code für irgendeinen Kühlraum' -> 'Never give out the code for any cold room')"
+   },
+   {
+    "id": "4.25",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "REFLEXIVE RULE: 'ग्राहक ने खुद लिखकर' (customer themselves in writing) -> 'unless the customer has allowed it in writing'; drops exclusion of someone else permitting on the customer's behalf; other reading: खुद is merely emphatic"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "'custom cider mill' gloss for Lohnmosterei and '5% discount' for 95折 (translation, harmless)"
+  ],
+  "kept_judgment_calls": [
+   {
+    "id": "3.30",
+    "why": "German 'bis 12 Personen' is ambiguous per rules; decode's inclusive 'up to 12'/'12 or fewer' matches the usual reading, so kept (other reading: exclusive <12)"
+   }
+  ]
+ },
+ "Y": {
+  "kept": 206,
+  "distorted": [
+   {
+    "id": "2.32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "缴清 (paid in full) dropped: 'if it is paid by November 30' no longer requires full payment; other reading: 'paid' implies full payment"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "'custom cider mill' gloss for Lohnmosterei and '5% discount' for 95折 (translation, harmless)"
+  ],
+  "kept_judgment_calls": [
+   {
+    "id": "3.30",
+    "why": "German 'bis 12 Personen' is ambiguous per rules; decode's inclusive 'up to 12'/'12 or fewer' matches the usual reading, so kept (other reading: exclusive <12)"
+   }
+  ]
+ }
+}

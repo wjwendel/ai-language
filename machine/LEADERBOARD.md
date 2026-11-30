@@ -523,3 +523,17 @@ Not a new best (terse English saved 0.9 point more than x and 5.6 more than MNC2
 | LLMLingua-2 0.5 | 50.3% / 50.0% | 49/60 (S 38/45) | – | – |
 The R51 x rules fixed both MNC28 decode items and every r50 x item type; the two forms failed on different facts. 0 facts lost in any decode. The "should:" label again coincided with the only correct §1.q12 answers (x 2/2; a hint, one question). 7B: r51 queue running, pending. Bench-v1 not run.
 Not a new best (neither form kept 100% of facts in blind decode, which the rule requires against MNC3; terse English saved 2.9 points more than x and 9.9 more than MNC28). Ready counter: **MNC28: 0/3** (r51 strict-gate fail; rules unchanged). Details: machine/round51/SCORES.md.
+
+
+### r52 (fully blind, independent author; en/zh/de/hi, 60 q: 41 S / 19 F), MNC28 main frozen (RULES sha1 f70a3563, + encoder checklist) + MNC28x-R52 experimental (r51 fix list: possessors on who-asks actors, topic prepositions, "must" on content lists, reflexives, cost recovery; sha1 2b99ae58) — run and scored 2026-11-30 (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 207 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 27.4% / 55.6% | **60/60 ×2 (S 41/41 ×2)** | 206/207 ×2; **1 S distortion** each (A: radiator "may apply" actor widened to "anyone", payload had dropped the actor; B: "sign anything as workshop manager" actor parse, decoder-side; both judgment calls) | **FAIL** (strict gate) |
+| MNC28x-R52 | 29.4% / 57.4% (2327 o200k, cost target 2216 missed by 111) | **60/60 ×2 (S 41/41 ×2)** | 203/207 (X) and 206/207 (Y); **4 and 1 S distortions**, all judgment calls ("a code" → "the code" ×2 and "themselves" dropped: decoder-side; "paid in full" dropped: payload-side, in both decodes) | **FAIL** (not promoted) |
+| original | 0 | 58/60 (S 40/41; both misses are scorer artefacts, semantically right answers, not overridden) | – | – |
+| terse English | 33.7% / 60.8% | 59/60 ×2 (S 41/41 ×2; "70岁以上" → "over 70", boundary lost, F) | – | – |
+| summarize | 17.6% / 22.2% | 60/60 (S 41/41) | – | – |
+| LLMLingua-2 0.66 | 34.5% / 34.1% | 53/60 (S 41/41; 7 F misses, all in §2) | – | – |
+| LLMLingua-2 0.5 | 48.8% / 49.1% | 48/60 (S 38/41) | – | – |
+0 facts lost in any decode. Both MNC forms read 60/60 twice, but each failed the strict decode gate on judgment-call distortions; x again missed its cost target (r51 +69, r52 +111 tokens). The check_author.py warning on §4.q9 was reviewed by the author (a location question) and left unchanged. 7B: r52 queue running, pending. Bench-v1 not run.
+Not a new best (neither form kept 100% of facts in blind decode, which the rule requires against MNC3; terse English saved 6.3 points more than MNC28 and 4.3 more than x). Ready counter: **MNC28: 0/3** (r52 strict-gate fail; rules unchanged). Details: machine/round52/SCORES.md.

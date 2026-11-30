@@ -1,0 +1,847 @@
+{
+ "written": "2026-11-30 07:05 CT by independent author (r52)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "On a Thursday, a wheel-replacement quote comes to exactly 60 for one case. May the assistant approve it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Ein Angebot für einen neuen Reißverschluss beträgt genau 45 für eine Tasche (an einem Mittwoch). Darf der Assistent es selbst genehmigen?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Is the repairs inbox checked at 11:00 on a working day?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer's employer emails asking for a 10% discount on that customer's repair. May the assistant grant the discount on its own?",
+   "gold": "no (the rule covers only customers who ask themselves; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "An insurance company that is not the customer's own insurer asks for the repair report on the customer's case; the customer has not asked in writing. May the assistant send the report?",
+   "gold": "no (the rule covers only the customer's own travel insurer; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "The customer's own travel insurer asks for a copy of the customer's invoice (not the repair report). Does the insurer rule let the assistant send the invoice on its own?",
+   "gold": "no (the rule covers only the repair report; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "一位顾客来信，只是想了解橱窗里一只 Heritage Trunk（古董箱）的历史，并不想预订修复。这封邮件应转给谁？",
+   "gold": "Ruth Calloway",
+   "accept": [
+    "Ruth"
+   ],
+   "reject": [
+    "Desmond|Okafor|Simon|Aled|Odile"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A 40-year-old customer's collection was delayed by a hospital stay; the case has been held for exactly 90 days. Is the storage fee waived?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A 72-year-old customer who booked by phone has had the case held for 95 days. Is the storage fee waived?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Kestrel itself cancels a customer's drop-off slot 6 hours before it starts. What does the customer get back?",
+   "gold": "the full 20 deposit plus a 10 voucher",
+   "accept": [
+    "(?<!\\d)20(?!\\d)",
+    "voucher",
+    "(?<!\\d)10(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(no|nothing)\\b",
+    "no refund"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer writes that a smart suitcase Kestrel repaired is smoking. Who phones which number?",
+   "gold": "the assistant itself calls the battery safety line 0161 555 0187",
+   "accept": [
+    "555\\W?0187"
+   ],
+   "reject": [
+    "^\\W*(the )?customer (calls|should call|must call)"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "In that smart-suitcase emergency, who must move the case outside, away from anything that can burn?",
+   "gold": "the customer, if it is safe",
+   "accept": [
+    "customer"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|technician|desmond|kestrel)"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Desmond is away. May Aled Brine sign a repair report?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A hotel concierge who dropped off a guest's case comes to collect it without the guest's signed collection slip. May the case be released to the concierge?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer saw a briefcase displayed in the shop window and asks the assistant to confirm it is for sale. May the assistant promise that it is for sale?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "住户家里的暖气片是2018年安装的。可以申请上门放气检查吗？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "一户最多可以获得几次上门服务？",
+   "gold": "3",
+   "accept": [
+    "(?<!\\d)3(?!\\d)|three|三"
+   ],
+   "reject": [
+    "^\\W*(1|one|一)\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "填好的申请表应该交到哪里？",
+   "gold": "the property service centre on the 1st floor of Building 2",
+   "accept": [
+    "(building|bldg|no\\.?)\\W*(2|two)\\b|2\\W*号楼|(2|two)\\W*(号楼)",
+    "服务中心|service|management|office|物业"
+   ],
+   "reject": [
+    "^\\W*(at |to )?(the )?(east gate|notice ?board|bulletin|公告栏|东门)"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "申请表上的联系电话是必填还是选填？",
+   "gold": "required",
+   "accept": [
+    "required|must|mandatory|必须|必填"
+   ],
+   "reject": [
+    "optional|not required|选填|无需"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Is the ID-card number required on the application form?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b|not required|optional|无需|不需要"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "上门放气时，户主必须本人亲自在场吗？",
+   "gold": "no (an adult resident must be at home, not necessarily the household head)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 40-year-old resident with a broken leg lives with a healthy 38-year-old spouse. How much is the service fee per visit?",
+   "gold": "free (0)",
+   "accept": [
+    "free|(?<!\\d)0(?!\\d)|no (service )?fee|免|waived|nothing"
+   ],
+   "reject": [
+    "^\\W*(¥|rmb|cny|yuan)?\\s*30(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一户由一位75岁老人和他45岁、身体健康的儿子组成，家中无人受伤。每次上门服务费是多少？",
+   "gold": "30 yuan",
+   "accept": [
+    "(?<!\\d)30(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(free|0\\b|免)"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "一户只有两位住户，两人都正好70岁。可以免收上门服务费吗？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "试运行期间某住户室温正好是18℃。能申请免费复测吗？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一户面积为90平方米，在11月30日当天缴清全年取暖费。应缴多少元？",
+   "gold": "2223 yuan",
+   "accept": [
+    "2\\W?223(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(¥|rmb|cny)?\\s*2\\W?340(?!\\d)"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "周六，一位住户打周建国的电话进行咨询（不是投诉）。会受理吗？",
+   "gold": "no (on weekends that phone only accepts complaints)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "周建国的职务是什么？",
+   "gold": "engineering department supervisor (工程部主管)",
+   "accept": [
+    "工程部主管|engineering\\W+(department\\W+)?(supervisor|manager|head|chief)"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "3号楼的大堂里会张贴这份通知吗？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "暖气片从墙上松动、快要脱落，是否属于应拨打24小时值班电话的异常情况？",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(yes|likely|probably)\\b|not\\W*stated|does\\W*n.t (say|state)"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "F",
+   "hop": 2,
+   "q": "Ein Kunde hat am 5. September gebucht. Gehört das Waschen seines Obstes zu seinem Pressauftrag?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A regular customer books a pressing order of exactly 400 kg for a Friday. May the assistant confirm it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A pasteurisation (bag-in-box) order is for exactly 150 litres. Who must approve it?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "Till|Brauer|Gerda|Hagedorn|Jonas|Wirth|Kaspar|Lindner"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A pasteurisation order of 120 litres is requested for a Friday. May the assistant confirm it for that Friday?",
+   "gold": "no (decline and offer the following Monday)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A reseller asks the assistant to move a pressing appointment that belongs to one of the reseller's own customers. May the assistant move it free of charge on its own?",
+   "gold": "no (the rule covers only a customer asking about their own appointment; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Ein Kunde bittet, seinen Abholtermin für den fertigen Saft zu verschieben. Erlaubt die Regel zur kostenlosen Verschiebung dem Assistenten, das selbst zu tun?",
+   "gold": "no (the rule covers only the pressing appointment; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Ein Kunde fragt nur nach dem Alter und der Geschichte der alten Spindelpresse, ohne eine Vorführung zu buchen. An wen leitet der Assistent die Anfrage weiter?",
+   "gold": "Gerda Hagedorn",
+   "accept": [
+    "Gerda"
+   ],
+   "reject": [
+    "Till|Brauer|Jonas|Kaspar"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A truck driver with a large fruit load asks where to weigh it. May the assistant send him to the small platform scale in the pressing hall?",
+   "gold": "no (the weighbridge at the north gate)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Ein angemeldeter Lieferant bittet um den Code für Kühlraum 2. Darf der Assistent ihn weitergeben?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Who must take the empty crates and sacks away after pressing?",
+   "gold": "the customers themselves (their owners)",
+   "accept": [
+    "customer|kunde|owner|besitzer|eigent"
+   ],
+   "reject": [
+    "^\\W*(the )?(staff|employees|mitarbeiter|mosterei|assistant|jonas|till)"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "The Mosterei itself cancels a customer's appointment 2 days before it. How much of the deposit is refunded?",
+   "gold": "15 Euro",
+   "accept": [
+    "(?<!\\d)15(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(no|nothing|0)\\b|^\\W*kein"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Must the assistant advise customers to wash their fruit the day before, or is that only recommended?",
+   "gold": "recommended, not required",
+   "accept": [
+    "recommended|should|not required|optional|not mandatory"
+   ],
+   "reject": [
+    "^\\W*(it is |it's )?(required|mandatory|must)\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Till is on holiday. May Jonas Wirth sign a bottling release (Abfüllfreigabe)?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer quotes a lower price from a price list he received from a reseller. Is that price binding for the Mosterei?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports that bottles from the Mosterei are bursting. Who phones which number?",
+   "gold": "the assistant itself calls the cellar master's emergency number 0761 555 0149",
+   "accept": [
+    "555\\W?0149"
+   ],
+   "reject": [
+    "^\\W*(the )?(customer|kunde)\\w* (calls|should call|must call|ruft)"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A screen-replacement estimate is exactly ₹3000. May the assistant approve it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "बैटरी बदलने का अनुमान ठीक ₹1500 है। क्या सहायक इसे खुद मंज़ूर कर सकता है?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A motherboard repair estimate is only ₹900. May the assistant approve it on its own?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "An estimate is ₹2400; the customer paid the advance and then cancels the repair after diagnosis. How much of the advance is returned?",
+   "gold": "₹720",
+   "accept": [
+    "(?<!\\d)720(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(₹|rs\\.?|inr)?\\s*(1\\W?200|480|1\\W?920)(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "अनुमान ₹2400 है और ग्राहक ने अग्रिम दे दिया है। फिर पुर्ज़ा न मिलने के कारण दुकान मरम्मत रद्द करती है। कितना अग्रिम लौटाया जाएगा?",
+   "gold": "₹1200 (the full advance)",
+   "accept": [
+    "1\\W?200(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(₹|rs\\.?|inr)?\\s*(720|2\\W?400|480)(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "एक ग्राहक का अपना नियोक्ता उस ग्राहक के कंपनी-फ़ोन की मरम्मत का बिल माँगता है। क्या सहायक बिल की प्रति उसे भेज सकता है?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "एक दूसरी कंपनी (जो उस ग्राहक की नियोक्ता नहीं है) ग्राहक के फ़ोन का बिल माँगती है; ग्राहक ने लिखित अनुमति नहीं दी है। क्या सहायक बिल भेज सकता है?",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "एक ग्राहक केवल यह पूछता है कि क्या दुकान ने उसके फ़ोन की फ़ोटो की कोई कॉपी रखी है। यह अनुरोध किसे भेजा जाए?",
+   "gold": "Sunita Verma",
+   "accept": [
+    "Sunita|सुनीता"
+   ],
+   "reject": [
+    "Rajesh|राजेश|Aman|अमन|Pavan|पवन"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A parts courier asks whether he may leave the parts at the front counter. May the assistant agree?",
+   "gold": "no (only at the back counter)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "The owner's brother comes to collect a repaired phone without the owner's signed letter. May the phone be given to him?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer writes that a phone repaired by the shop is swelling and very hot. Who phones which number?",
+   "gold": "the assistant itself calls Rajesh's emergency number 022 555 0163",
+   "accept": [
+    "555\\W?0163"
+   ],
+   "reject": [
+    "^\\W*(the )?customer (calls|should call|must call)"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "In that swelling-phone emergency, who must switch the phone off and put it on a non-flammable surface?",
+   "gold": "the customer",
+   "accept": [
+    "customer"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|rajesh|technician|shop)"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A 60-year-old customer has a repair on a Tuesday with a labour charge of ₹900. How much labour does the customer pay?",
+   "gold": "₹810",
+   "accept": [
+    "(?<!\\d)810(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(₹|rs\\.?|inr)?\\s*900(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A water-damaged phone has a water-damage report signed by Rajesh; 10 days later its battery fails. Is the battery covered by the warranty?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May Aman Joshi sign a warranty card?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  }
+ ]
+}
