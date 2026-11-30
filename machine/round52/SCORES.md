@@ -59,3 +59,18 @@ hop-2: 29/29 for every text except LLMLingua-2 0.66 (28/29) and 0.5 (25/29).
 - **Not a new best.** LEADERBOARD rule: facts kept must not drop and payload + key tokens must fall, both measured blind; the best (MNC3, r3) kept 100% of facts in blind decode and neither MNC form did here (206/207 best case for MNC28, 203/207 and 206/207 for x). Terse English saved 6.3 points more than MNC28 (33.7% vs 27.4%) and 4.3 more than x (29.4%); it failed one question (boundary) twice.
 - Original passed 58/60 by regex, but both misses are scorer artefacts (semantically correct answers), so the original is effectively 60/60; LLMLingua-2 clearly lost content (53/60, 48/60).
 - Secondary weak reader (local Qwen2.5-7B Q4_K_M ×3 runs, mnc28 / original / mnc28x): **pending** — r52 queue started 2026-11-30 07:13 CT (queue7b.log; at write-up only mnc28 run 1 had finished). Score with `ANS=answers_7b/keep python3 ../tools2/score.py .` after "queue done". Bench-v1 on main and x: not run.
+
+## 7B (secondary) addendum (scored 2026-11-30 ~13:05 CT; queue done 07:38 CT)
+Weak reader only (local Qwen2.5-7B Q4_K_M, 3 runs per text, `-c 8192`); secondary, **not a gate**; gaps of 1 question are ties.
+**The prescribed command failed:** `ANS=answers_7b/keep python3 ../tools2/score.py .` → JSONDecodeError, because `original_r1.json` and `original_r3.json` are cut off mid-object (original prompt 7,779 tokens + 413 completion = the 8,192 context; no closing brace). Also **run 2 is invalid for all three texts**: the model answered only the 15 §1 questions (mnc28 15, mnc28x 15, original 15 keys), so those runs score §1 only. mnc28x_r1 has 59/60 keys. The raw files in `answers_7b/keep/` are untouched.
+Scored instead (additive copies, same score.py, no overrides): `answers_7b/valid/` = the 7 parseable files; `answers_7b/salvage/` = those 7 + original r1/r3 cut to their last complete answer line (33 and 34 answers; unanswered questions count as misses).
+| Text | all (r1/r2*/r3) | S /41 | F /19 | hop2 /29 |
+|---|---|---|---|---|
+| MNC28 | 41 / 10* / 39 (68.3% / 65.0%) | 31 / 10* / 29 | 10 / 0* / 10 | 18 / 6* / 17 |
+| MNC28x-R52 | 37 / 9* / 39 (61.7% / 65.0%) | 27 / 9* / 29 | 10 / 0* / 10 | 17 / 6* / 18 |
+| original | 17† / 12* / 20† | 12† / 12* / 13† | 5† / 0* / 7† | 11† / 8* / 12† |
+\* run 2: §1 only (15 questions answered) — not comparable. † truncated at the context limit (33 / 34 questions answered).
+- Spread over the valid runs (r1, r3): MNC28 2, x 2 questions; with run 2 included the spread is ~30 questions for every text, i.e. run 2 is a reader failure, not a text effect.
+- MNC28 vs x: 41/39 vs 37/39 — r3 a tie, r1 a 4-question gap; with only two valid runs each this is not a reliable difference.
+- Original on the same answered subset only (first 33 / 34 questions): original 17/33 and 20/34 vs MNC28 21/33, 20/33 and 22/34, 21/34, x 20/33, 21/33 and 21/34, 22/34. The original's prompt does not fit the 7B's 8k context with a full answer, so no text comparison against the original is valid this round (fix for future queues: shorter answer format or `-c 12288` if RAM allows).
+- No claim is made from this; the strong-reader result in this file stands.

@@ -1,0 +1,842 @@
+{
+ "written": "2026-11-30 13:30 CT by independent author (r53)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "An email arrives at 9:40. Does the assistant check the inbox at 10:00?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A residential customer who is not on the Winter Priority list orders exactly 6 cylinders for normal (non-express) delivery. May the assistant confirm it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A restaurant orders exactly 10 cylinders. May the assistant confirm the order on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A restaurant orders 11 cylinders. Who must approve it?",
+   "gold": "Marcus Reyes (the dispatch lead)",
+   "accept": [
+    "Marcus|Reyes"
+   ],
+   "reject": [
+    "^\\W*(Dana|Lena|Gregor|Ruth|Priya)"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A residential customer on the Winter Priority list orders 7 cylinders for express delivery. Who must approve the order?",
+   "gold": "Dana Whitcombe (the operations manager)",
+   "accept": [
+    "Dana|Whitcombe"
+   ],
+   "reject": [
+    "^\\W*(Marcus|Lena|Gregor|Ruth|Priya)",
+    "^\\W*(no one|nobody|the assistant)"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A restaurant orders 8 cylinders for express delivery. May the assistant confirm it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Lena Ortiz offers to approve a restaurant order for 12 cylinders. Is her approval enough?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for an apology because the delivery was late. May the assistant issue a £16 goodwill voucher on its own?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer reports a smell of gas. What phone number must the assistant call?",
+   "gold": "0161 555 0198",
+   "accept": [
+    "0161\\W*555\\W*0198"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "In a gas-smell emergency, who must close the cylinder valve: the assistant, the technician, or the customer?",
+   "gold": "the customer (themselves)",
+   "accept": [
+    "customer"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|technician)\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A landlord who owns a different building asks for the gas safety certificate for the address of a tenant who does not rent from them. May the assistant send it on its own?",
+   "gold": "no (the rule covers only the tenant's own landlord; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants to change their standing monthly contract. Who must approve the change?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "^\\W*(Dana|Marcus|Gregor|Ruth|Lena|Priya|Whitcombe|Reyes|Hale|Osei)",
+    "(Dana|Marcus|Gregor|Ruth)\\W+(approves|must approve|should approve)"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Harlow's own driver cancels a delivery at 10:00 on the delivery day. Should the customer be charged the £12 late-cancellation fee?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Priya Nandakumar wants to sign a vehicle check sheet as the dispatch lead. Is she allowed to?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer's first choice of delivery window is full. Is suggesting a second window required, or only recommended?",
+   "gold": "recommended, not required",
+   "accept": [
+    "recommended|should|not required|optional"
+   ],
+   "reject": [
+    "^\\W*(required|must|mandatory)\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A household orders 3 cans and pays the full amount by December 1. How much does it pay in yen?",
+   "gold": "6,156 yen",
+   "accept": [
+    "6\\W?156"
+   ],
+   "reject": [
+    "^\\W*6\\W?480"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月1日までに代金の半分だけを支払い、残りを12月3日に支払った世帯は5%引きになりますか？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "2缶だけ注文した世帯には、配達料300円がかかりますか？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "A household consists of a 78-year-old man and his healthy 50-year-old daughter; nobody is injured. Is the household eligible for the carry-in service?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "夫婦ともに40歳で、夫が腕を骨折して灯油を運べません（妻は健康です）。この世帯は運び入れサービスの対象ですか？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "A healthy 75-year-old lives alone. Is her household eligible for the carry-in service?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Where must a completed application form be handed in?",
+   "gold": "only in the application box at the community hall (集会所)",
+   "accept": [
+    "(community|meeting|assembly|gathering) hall|集会所"
+   ],
+   "reject": [
+    "^\\W*(at )?(the )?(management office|管理事務所|lobby)"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "申込書にメールアドレスを記入することは必須ですか？",
+   "gold": "no (optional)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "A household already holds 3 borrowed plastic tanks from the association. May it still apply for kerosene?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A damaged borrowed plastic tank was received on November 20. Can it be exchanged for a new one at delivery?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is the job title of the contact person for enquiries?",
+   "gold": "facilities chief (設備主任) of the management office",
+   "accept": [
+    "(?=.*(facilit|設備|equipment))(?=.*(chief|主任|head|manager|supervisor))"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "配達日程は各棟の掲示板にも掲示されますか？",
+   "gold": "no (only on the board in the central plaza)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "申込者は健康な50歳の男性です。その息子が代わりに管理事務所で代金を支払うことはできますか？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "30歳の住民は灯油の共同購入に申し込めますか？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "May a resident cancel the order by phone on December 6 at 16:00?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un grupo de exactamente 4 alumnos pide una clase. ¿Puede el asistente confirmarla por su cuenta?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Una ruta para exactamente 6 jinetes: ¿puede el asistente confirmarla por su cuenta?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A trail ride is requested for 7 riders. Who must approve it?",
+   "gold": "Lucía Ferrer (the head of stables)",
+   "accept": [
+    "Luc[ií]a|Ferrer"
+   ],
+   "reject": [
+    "^\\W*(Mart[ií]n|Ra[uú]l|Andr[eé]s|Beatriz)"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un alumno con exactamente 10 clases completadas quiere reservar la ruta de montaña. ¿Puede?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Andrés Pino wants to sign a horse-health checklist as head instructor. Is he allowed to?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant grant a €15 discount on a lesson on its own?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "El padre de otro alumno (no el padre del menor en cuestión) pide por escrito el informe de progreso de ese menor. ¿Puede el asistente enviárselo por su cuenta?",
+   "gold": "no (the rule covers only the student's own parent; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A student's sister emails written permission to transfer the student's lesson to a friend. May the lesson be transferred on that basis?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "¿Puede el asistente dar el código del guadarnés a un repartidor de pienso?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "An instructor cancels a lesson 12 hours before it starts. Is the €15 cancellation fee charged?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A 90-minute trail ride is planned; it is raining and there is an official storm warning. May the ride be accepted?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A non-member presents a gift voucher. May they book the free trial lesson?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A rider has fallen and is injured. What number must the assistant call?",
+   "gold": "91 555 0176",
+   "accept": [
+    "91\\W*555\\W*0176"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant tell the horse transporter to use the main entrance?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Una clase se cancela por granizo. ¿Puede el asistente ofrecer por su cuenta una clase de recuperación gratuita?",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(yes|likely|probably)\\b|not\\W*stated|does\\W*n.t (say|state)"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Заказ для квартиры на ровно 10 бутылей. Может ли ассистент подтвердить его сам?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "An apartment order is for 11 bottles. Who must approve it?",
+   "gold": "Irina Sokolova (the warehouse manager)",
+   "accept": [
+    "Sokolov|Соколов|Irina|Ирин"
+   ],
+   "reject": [
+    "^\\W*(Oleg|Олег|Morozov|Морозов|Pavel|Павел|Art[eyo]m|Артём|Артем)"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Заказ офиса ровно на 30 бутылей. Может ли ассистент подтвердить его сам?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "F",
+   "hop": 1,
+   "q": "Is delivery free for an order of exactly 5 bottles?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "An apartment customer orders 4 bottles with no discount. What is the total including delivery, in roubles?",
+   "gold": "1,600 roubles",
+   "accept": [
+    "1\\W?600"
+   ],
+   "reject": [
+    "^\\W*1\\W?400"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer returns a rented cooler on day 10 of the rental. How much of the monthly rental fee is refunded, in roubles?",
+   "gold": "1,200 roubles",
+   "accept": [
+    "1\\W?200"
+   ],
+   "reject": [
+    "^\\W*1\\W?500",
+    "^\\W*300"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Artyom Kim wants to approve an office order for 35 bottles. Is his approval enough?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Управляющая компания дома просит перенести доставку клиенту. Может ли ассистент перенести её сам?",
+   "gold": "no (the rule covers only the customer; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "The company itself moves a delivery 6 hours before the slot. Is the 300-rouble rescheduling fee charged?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks when their rented cooler was last sanitised. May the assistant answer this on its own?",
+   "gold": "no (forward it to the technician Natalya Belova)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Может ли ассистент сообщить курьеру код от ворот склада (не код домофона)?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant tell the driver delivering to the Sever business centre to use the passenger lift in building B?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A cooler leaks onto a socket. Who must switch off the room's circuit breaker: the assistant, the technician or the customer?",
+   "gold": "the customer (themselves)",
+   "accept": [
+    "customer|клиент"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|technician)\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Может ли ассистент сам дать скидку 5% детскому саду?",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(yes|likely|probably)\\b|not\\W*stated|does\\W*n.t (say|state)"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Who takes a customer-owned (not rented) cooler to the service centre?",
+   "gold": "the owner, i.e. the customer",
+   "accept": [
+    "owner|customer|клиент|владел"
+   ],
+   "reject": [
+    "^\\W*(the )?(company|driver|technician|assistant)\\b"
+   ]
+  }
+ ]
+}
