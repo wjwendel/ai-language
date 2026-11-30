@@ -1,0 +1,1327 @@
+{
+ "facts": [
+  {
+   "id": "1.01",
+   "sec": "§1",
+   "type": "F",
+   "text": "Role: email assistant for Brannock Creek Tackle & Pond"
+  },
+  {
+   "id": "1.02",
+   "sec": "§1",
+   "type": "F",
+   "text": "Fishing tackle shop with a small stocked pond behind it"
+  },
+  {
+   "id": "1.03",
+   "sec": "§1",
+   "type": "F",
+   "text": "Inbox orders@brannockcreek.example"
+  },
+  {
+   "id": "1.04",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check inbox at 8:30 and 13:00 each day"
+  },
+  {
+   "id": "1.05",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not check it at other times"
+  },
+  {
+   "id": "1.06",
+   "sec": "§1",
+   "type": "F",
+   "text": "Two request types: rod repairs and reel servicing"
+  },
+  {
+   "id": "1.07",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may approve a rod repair on your own up to 120 dollars"
+  },
+  {
+   "id": "1.08",
+   "sec": "§1",
+   "type": "S",
+   "text": "Rod repair over 120 dollars needs Wilma Hackett, workshop manager"
+  },
+  {
+   "id": "1.09",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may approve reel servicing on your own up to 60 dollars"
+  },
+  {
+   "id": "1.10",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reel servicing over 60 dollars needs approval before you confirm it"
+  },
+  {
+   "id": "1.11",
+   "sec": "§1",
+   "type": "S",
+   "text": "March 1-April 15 (spring rush) your rod-repair limit rises to 180 dollars"
+  },
+  {
+   "id": "1.12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reel-servicing limit never changes"
+  },
+  {
+   "id": "1.13",
+   "sec": "§1",
+   "type": "S",
+   "text": "Wilma Hackett is workshop manager, not owner"
+  },
+  {
+   "id": "1.14",
+   "sec": "§1",
+   "type": "S",
+   "text": "Owner is Desmond Pryce"
+  },
+  {
+   "id": "1.15",
+   "sec": "§1",
+   "type": "S",
+   "text": "Otis Fenn is a repair technician, not workshop manager"
+  },
+  {
+   "id": "1.16",
+   "sec": "§1",
+   "type": "S",
+   "text": "Otis may sign collection tickets"
+  },
+  {
+   "id": "1.17",
+   "sec": "§1",
+   "type": "S",
+   "text": "Otis may never approve a quote, issue a refund or sign anything as workshop manager"
+  },
+  {
+   "id": "1.18",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Lyle Pryce, former owner, on any message about refunds"
+  },
+  {
+   "id": "1.19",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer asks for refund on unused tackle within 14 days of purchase, you may refund up to 40 dollars yourself"
+  },
+  {
+   "id": "1.20",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only Desmond may approve refunds over 40 dollars"
+  },
+  {
+   "id": "1.21",
+   "sec": "§1",
+   "type": "S",
+   "text": "Wilma may approve exchanges of any value"
+  },
+  {
+   "id": "1.22",
+   "sec": "§1",
+   "type": "S",
+   "text": "Send every repair quote within 2 working days"
+  },
+  {
+   "id": "1.23",
+   "sec": "§1",
+   "type": "S",
+   "text": "Send every refund reply within 1 working day"
+  },
+  {
+   "id": "1.24",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every reply about a repair must end with the quoted sentence"
+  },
+  {
+   "id": "1.25",
+   "sec": "§1",
+   "type": "F",
+   "text": "Quoted sentence: 'Please bring your ticket when you collect.'"
+  },
+  {
+   "id": "1.26",
+   "sec": "§1",
+   "type": "F",
+   "text": "Pond day ticket costs 18 dollars"
+  },
+  {
+   "id": "1.27",
+   "sec": "§1",
+   "type": "F",
+   "text": "Day ticket = fishing 7:00-19:00"
+  },
+  {
+   "id": "1.28",
+   "sec": "§1",
+   "type": "F",
+   "text": "Evening ticket 9 dollars, 16:00-21:00"
+  },
+  {
+   "id": "1.29",
+   "sec": "§1",
+   "type": "S",
+   "text": "For pond tickets a junior is anyone under 16"
+  },
+  {
+   "id": "1.30",
+   "sec": "§1",
+   "type": "F",
+   "text": "Juniors pay half price"
+  },
+  {
+   "id": "1.31",
+   "sec": "§1",
+   "type": "S",
+   "text": "Seniors (65 or older) pay 12 dollars"
+  },
+  {
+   "id": "1.32",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer cancels a pond ticket at least 48 hours before -> refund in full"
+  },
+  {
+   "id": "1.33",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer cancels later -> refund half"
+  },
+  {
+   "id": "1.34",
+   "sec": "§1",
+   "type": "S",
+   "text": "Shop cancels -> refund in full and add a free evening ticket"
+  },
+  {
+   "id": "1.35",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tickets non-refundable after 9:00 on the fishing day"
+  },
+  {
+   "id": "1.36",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: pond closed for weather"
+  },
+  {
+   "id": "1.37",
+   "sec": "§1",
+   "type": "S",
+   "text": "Even then, club-voucher tickets are rain-checked, not refunded"
+  },
+  {
+   "id": "1.38",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a fishing-club secretary asks for a group quote, you may offer 10% off pond tickets for 8 or more anglers"
+  },
+  {
+   "id": "1.39",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer asks for a rain check, you may issue one"
+  },
+  {
+   "id": "1.40",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a junior angler's own parent or guardian asks, you may move that junior's coaching session"
+  },
+  {
+   "id": "1.41",
+   "sec": "§1",
+   "type": "S",
+   "text": "Coaching session cancelled less than 24 hours ahead costs a 15-dollar late fee"
+  },
+  {
+   "id": "1.42",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may waive that fee once per customer"
+  },
+  {
+   "id": "1.43",
+   "sec": "§1",
+   "type": "F",
+   "text": "Rods not collected within 30 days charged 2 dollars/day storage"
+  },
+  {
+   "id": "1.44",
+   "sec": "§1",
+   "type": "S",
+   "text": "Anglers may park in a bay of the lower car park"
+  },
+  {
+   "id": "1.45",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bay by the shop door is for the delivery van"
+  },
+  {
+   "id": "1.46",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may give anglers the car-park gate code"
+  },
+  {
+   "id": "1.47",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never give out a code for any other lock, such as bait fridge or tackle store (open list)"
+  },
+  {
+   "id": "1.48",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never promise a repair date sooner than 5 working days"
+  },
+  {
+   "id": "1.49",
+   "sec": "§1",
+   "type": "S",
+   "text": "Unless Wilma has confirmed that date in writing"
+  },
+  {
+   "id": "1.50",
+   "sec": "§1",
+   "type": "S",
+   "text": "Accessible platform may be booked by club members aged 70 or older, or any angler who uses a wheelchair"
+  },
+  {
+   "id": "1.51",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forward any request about the pond's fish stocking to Gareth Moss, pond warden, yourself"
+  },
+  {
+   "id": "1.52",
+   "sec": "§1",
+   "type": "S",
+   "text": "Booking a day ticket you may handle alone (permission)"
+  },
+  {
+   "id": "1.53",
+   "sec": "§1",
+   "type": "S",
+   "text": "Emergency trigger: someone writes an angler has fallen into the pond or is badly hurt on site"
+  },
+  {
+   "id": "1.54",
+   "sec": "§1",
+   "type": "S",
+   "text": "Call Gareth Moss on 01632 555 0186 yourself"
+  },
+  {
+   "id": "1.55",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell customer the warden is on the way"
+  },
+  {
+   "id": "1.56",
+   "sec": "§1",
+   "type": "S",
+   "text": "And tell customer they must keep the injured person warm and wait at the north jetty gate"
+  },
+  {
+   "id": "1.57",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every Friday 17:00 send Wilma a list of open repairs"
+  },
+  {
+   "id": "1.58",
+   "sec": "§1",
+   "type": "S",
+   "text": "Last day of each month 9:00 send Desmond the refund total"
+  },
+  {
+   "id": "2.01",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice from 푸른숲마을아파트 관리사무소"
+  },
+  {
+   "id": "2.02",
+   "sec": "§2",
+   "type": "F",
+   "text": "Applications for 방충망 / 방풍 비닐 repair support"
+  },
+  {
+   "id": "2.03",
+   "sec": "§2",
+   "type": "F",
+   "text": "Purpose: winter drafts and next summer's insects, for households in the complex"
+  },
+  {
+   "id": "2.04",
+   "sec": "§2",
+   "type": "S",
+   "text": "Anyone may apply regardless of age"
+  },
+  {
+   "id": "2.05",
+   "sec": "§2",
+   "type": "S",
+   "text": "Eligible: torn or loosened screens"
+  },
+  {
+   "id": "2.06",
+   "sec": "§2",
+   "type": "S",
+   "text": "Eligible: windbreak vinyl installed at move-in"
+  },
+  {
+   "id": "2.07",
+   "sec": "§2",
+   "type": "S",
+   "text": "Screen replacement: household may APPLY for up to 3 windows (3개까지 신청할 수 있으며)"
+  },
+  {
+   "id": "2.08",
+   "sec": "§2",
+   "type": "F",
+   "text": "Replacement 32,000원 per window"
+  },
+  {
+   "id": "2.09",
+   "sec": "§2",
+   "type": "F",
+   "text": "25% paid from management-fee reserve; household pays rest"
+  },
+  {
+   "id": "2.10",
+   "sec": "§2",
+   "type": "F",
+   "text": "Vinyl 15,000원 per window, no subsidy"
+  },
+  {
+   "id": "2.11",
+   "sec": "§2",
+   "type": "S",
+   "text": "1st-floor units cannot get vinyl (exterior security bars)"
+  },
+  {
+   "id": "2.12",
+   "sec": "§2",
+   "type": "S",
+   "text": "Free: households made up only of residents 만 70세 이상 (inclusive)"
+  },
+  {
+   "id": "2.13",
+   "sec": "§2",
+   "type": "S",
+   "text": "Free: households with at least one registered disabled person"
+  },
+  {
+   "id": "2.14",
+   "sec": "§2",
+   "type": "F",
+   "text": "Forms available by 1st-floor elevator of each building and on homepage"
+  },
+  {
+   "id": "2.15",
+   "sec": "§2",
+   "type": "S",
+   "text": "Completed forms accepted only at office counter"
+  },
+  {
+   "id": "2.16",
+   "sec": "§2",
+   "type": "S",
+   "text": "Application period Dec 7 9:00 to Dec 18 17:00"
+  },
+  {
+   "id": "2.17",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each household may apply only once"
+  },
+  {
+   "id": "2.18",
+   "sec": "§2",
+   "type": "S",
+   "text": "Exception: households supported last spring may also apply (second support this year)"
+  },
+  {
+   "id": "2.19",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must include building/unit, household head's name, contact, number of windows"
+  },
+  {
+   "id": "2.20",
+   "sec": "§2",
+   "type": "F",
+   "text": "Window size not needed; worker measures"
+  },
+  {
+   "id": "2.21",
+   "sec": "§2",
+   "type": "S",
+   "text": "More than 60 households (초과, exclusive) -> public lottery"
+  },
+  {
+   "id": "2.22",
+   "sec": "§2",
+   "type": "F",
+   "text": "Lottery Dec 21 11:00"
+  },
+  {
+   "id": "2.23",
+   "sec": "§2",
+   "type": "S",
+   "text": "Results posted only on integrated board by main gate, not building boards"
+  },
+  {
+   "id": "2.24",
+   "sec": "§2",
+   "type": "S",
+   "text": "Only households that paid own share in full by Dec 23 are scheduled"
+  },
+  {
+   "id": "2.25",
+   "sec": "§2",
+   "type": "F",
+   "text": "Installation Dec 28-30, 10:00-16:00"
+  },
+  {
+   "id": "2.26",
+   "sec": "§2",
+   "type": "S",
+   "text": "At least one adult family member must be home during installation"
+  },
+  {
+   "id": "2.27",
+   "sec": "§2",
+   "type": "F",
+   "text": "Worker removes and collects old screens; residents need not remove them"
+  },
+  {
+   "id": "2.28",
+   "sec": "§2",
+   "type": "S",
+   "text": "Residents must clear window-side pots/items themselves"
+  },
+  {
+   "id": "2.29",
+   "sec": "§2",
+   "type": "S",
+   "text": "Schedule change/cancellation possible until Dec 24 18:00"
+  },
+  {
+   "id": "2.30",
+   "sec": "§2",
+   "type": "S",
+   "text": "First 30 applicant households may be given 1 cleaning brush each"
+  },
+  {
+   "id": "2.31",
+   "sec": "§2",
+   "type": "F",
+   "text": "Inquiries: facilities manager 한도윤, 031-555-0147"
+  },
+  {
+   "id": "2.32",
+   "sec": "§2",
+   "type": "F",
+   "text": "Inquiry hours weekdays 9:00-18:00"
+  },
+  {
+   "id": "3.01",
+   "sec": "§3",
+   "type": "F",
+   "text": "Assistant for Fossas Ribeiro, small company emptying septic tanks and grease traps, Vale do Taquaral"
+  },
+  {
+   "id": "3.02",
+   "sec": "§3",
+   "type": "F",
+   "text": "Inbox atendimento@fossasribeiro.example"
+  },
+  {
+   "id": "3.03",
+   "sec": "§3",
+   "type": "S",
+   "text": "Check 7:30 and 12:30 Mon-Sat"
+  },
+  {
+   "id": "3.04",
+   "sec": "§3",
+   "type": "S",
+   "text": "Sundays check only at 9:00"
+  },
+  {
+   "id": "3.05",
+   "sec": "§3",
+   "type": "F",
+   "text": "Two request types: residential and commercial emptying"
+  },
+  {
+   "id": "3.06",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm alone up to 6 residential emptyings per day (até on a count)"
+  },
+  {
+   "id": "3.07",
+   "sec": "§3",
+   "type": "S",
+   "text": "From the 7th onward ask Lúcia Ribeiro, operations manager, for approval"
+  },
+  {
+   "id": "3.08",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every commercial emptying needs Henrique Batista, owner, whatever the quantity"
+  },
+  {
+   "id": "3.09",
+   "sec": "§3",
+   "type": "S",
+   "text": "Commercial = establishments such as restaurants, bakeries, lanchonetes (open list)"
+  },
+  {
+   "id": "3.10",
+   "sec": "§3",
+   "type": "S",
+   "text": "Lúcia is operations manager, not owner"
+  },
+  {
+   "id": "3.11",
+   "sec": "§3",
+   "type": "S",
+   "text": "Caio Mendes is a driver, not crew lead; crew lead is Rogério Lima"
+  },
+  {
+   "id": "3.12",
+   "sec": "§3",
+   "type": "S",
+   "text": "Caio may sign collection receipts"
+  },
+  {
+   "id": "3.13",
+   "sec": "§3",
+   "type": "S",
+   "text": "Caio may never sign technical reports"
+  },
+  {
+   "id": "3.14",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never cc Paulo Antunes, ex-partner, on any message about prices"
+  },
+  {
+   "id": "3.15",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may grant up to 10% residential discount alone; larger needs Lúcia"
+  },
+  {
+   "id": "3.16",
+   "sec": "§3",
+   "type": "S",
+   "text": "Grease traps: up to 5% alone; more than 5% needs Henrique"
+  },
+  {
+   "id": "3.17",
+   "sec": "§3",
+   "type": "S",
+   "text": "Clients over 65 (mais de 65, exclusive) get 15% off visit fee"
+  },
+  {
+   "id": "3.18",
+   "sec": "§3",
+   "type": "F",
+   "text": "Visit fee R$ 90"
+  },
+  {
+   "id": "3.19",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tanks of 5.000 L or more need the big truck"
+  },
+  {
+   "id": "3.20",
+   "sec": "§3",
+   "type": "S",
+   "text": "Big truck goes out only Tuesdays and Thursdays"
+  },
+  {
+   "id": "3.21",
+   "sec": "§3",
+   "type": "F",
+   "text": "Each visit includes lid inspection and photo report"
+  },
+  {
+   "id": "3.22",
+   "sec": "§3",
+   "type": "S",
+   "text": "Annual-plan clients contracted before 1 March also get inspection-box cleaning"
+  },
+  {
+   "id": "3.23",
+   "sec": "§3",
+   "type": "S",
+   "text": "Client cancels less than 24h ahead -> charge R$80 travel fee"
+  },
+  {
+   "id": "3.24",
+   "sec": "§3",
+   "type": "S",
+   "text": "Company reschedules -> charge nothing and offer (imperative) 10% off rescheduled service"
+  },
+  {
+   "id": "3.25",
+   "sec": "§3",
+   "type": "S",
+   "text": "Cleaning certificate issued only when invoice paid in full"
+  },
+  {
+   "id": "3.26",
+   "sec": "§3",
+   "type": "S",
+   "text": "If landlord of client's property asks, you may send the landlord that property's cleaning report"
+  },
+  {
+   "id": "3.27",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a client asks for duplicate receipt, you may send it to the client"
+  },
+  {
+   "id": "3.28",
+   "sec": "§3",
+   "type": "S",
+   "text": "Cars/animals blocking access removed by their owners; crew never moves them"
+  },
+  {
+   "id": "3.29",
+   "sec": "§3",
+   "type": "S",
+   "text": "Crew may use an outdoor tap to wash hose, never the kitchen tap"
+  },
+  {
+   "id": "3.30",
+   "sec": "§3",
+   "type": "F",
+   "text": "Tell suppliers to deliver parts via yard side gate"
+  },
+  {
+   "id": "3.31",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may tell the client the truck tracking code"
+  },
+  {
+   "id": "3.32",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never give any other code, such as yard alarm or warehouse padlock (open list)"
+  },
+  {
+   "id": "3.33",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never schedule on Sunday unless overflow"
+  },
+  {
+   "id": "3.34",
+   "sec": "§3",
+   "type": "F",
+   "text": "Recommended (should) to suggest alternative date in rainy months Dec-Mar"
+  },
+  {
+   "id": "3.35",
+   "sec": "§3",
+   "type": "S",
+   "text": "Commercial quotes within 2 working days"
+  },
+  {
+   "id": "3.36",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reply to complaints within 24 hours"
+  },
+  {
+   "id": "3.37",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every scheduling confirmation must end with the quoted sentence"
+  },
+  {
+   "id": "3.38",
+   "sec": "§3",
+   "type": "F",
+   "text": "Quoted sentence: 'Deixe a tampa da fossa desobstruída.'"
+  },
+  {
+   "id": "3.39",
+   "sec": "§3",
+   "type": "S",
+   "text": "Sewage overflowing into house -> call plantão (19) 5555-0143 yourself"
+  },
+  {
+   "id": "3.40",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell client crew on the way and that client himself must close main water valve and not use toilets"
+  },
+  {
+   "id": "3.41",
+   "sec": "§3",
+   "type": "S",
+   "text": "Rogério Lima may reschedule crew visits"
+  },
+  {
+   "id": "3.42",
+   "sec": "§3",
+   "type": "S",
+   "text": "Any refund request goes to Lúcia"
+  },
+  {
+   "id": "3.43",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every Monday 8:00 send Lúcia the week's visit list"
+  },
+  {
+   "id": "3.44",
+   "sec": "§3",
+   "type": "S",
+   "text": "1st of each month 10:00 send Henrique total discounts granted"
+  },
+  {
+   "id": "4.01",
+   "sec": "§4",
+   "type": "F",
+   "text": "Assistant for Kaya Haşere Kontrol, small pest-control firm, homes and workplaces, Yeşilova"
+  },
+  {
+   "id": "4.02",
+   "sec": "§4",
+   "type": "F",
+   "text": "Inbox randevu@kayahasere.example"
+  },
+  {
+   "id": "4.03",
+   "sec": "§4",
+   "type": "S",
+   "text": "Check daily 8:00 and 14:00; Sundays only 10:00"
+  },
+  {
+   "id": "4.04",
+   "sec": "§4",
+   "type": "F",
+   "text": "Two job types: konut (residential) and işyeri (workplace)"
+  },
+  {
+   "id": "4.05",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may approve residential quotes up to 1.500 TL yourself (-e kadar)"
+  },
+  {
+   "id": "4.06",
+   "sec": "§4",
+   "type": "S",
+   "text": "Residential quotes above that need Selin Aydın, operations chief"
+  },
+  {
+   "id": "4.07",
+   "sec": "§4",
+   "type": "S",
+   "text": "Workplace quotes over 2.000 TL only owner Murat Kaya may approve"
+  },
+  {
+   "id": "4.08",
+   "sec": "§4",
+   "type": "S",
+   "text": "Workplace quotes 2.000 TL and below (inclusive) you may approve"
+  },
+  {
+   "id": "4.09",
+   "sec": "§4",
+   "type": "S",
+   "text": "Selin is operations chief, not owner"
+  },
+  {
+   "id": "4.10",
+   "sec": "§4",
+   "type": "S",
+   "text": "Emre Doğan technician, not crew chief; crew chief Burak Çelik"
+  },
+  {
+   "id": "4.11",
+   "sec": "§4",
+   "type": "S",
+   "text": "Emre may sign service forms, never the warranty certificate"
+  },
+  {
+   "id": "4.12",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never cc Nihan Kaya, Murat Bey's wife, on any complaint correspondence"
+  },
+  {
+   "id": "4.13",
+   "sec": "§4",
+   "type": "S",
+   "text": "Residential spraying only if the customer themselves gave written consent"
+  },
+  {
+   "id": "4.14",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customer cancels at least 24h before -> refund full amount paid"
+  },
+  {
+   "id": "4.15",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancels later -> refund 40%"
+  },
+  {
+   "id": "4.16",
+   "sec": "§4",
+   "type": "S",
+   "text": "Firm cancels -> full refund and offer (imperative) 10% off next spraying"
+  },
+  {
+   "id": "4.17",
+   "sec": "§4",
+   "type": "F",
+   "text": "Acil servis = same-day visit; öncelikli servis = within 48 hours"
+  },
+  {
+   "id": "4.18",
+   "sec": "§4",
+   "type": "F",
+   "text": "Emergency fee 600 TL; priority surcharge 250 TL"
+  },
+  {
+   "id": "4.19",
+   "sec": "§4",
+   "type": "S",
+   "text": "Free check visit: residential customers with contract of at least 2 years"
+  },
+  {
+   "id": "4.20",
+   "sec": "§4",
+   "type": "S",
+   "text": "Free check visit: any customer reporting pests returned within 30 days after spraying"
+  },
+  {
+   "id": "4.21",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not answer any request about chemicals yourself (kendiniz; examples: ingredients, child/pet safety, smell duration - open list)"
+  },
+  {
+   "id": "4.22",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward such requests to chemicals lead Dr. Hakan Yurt"
+  },
+  {
+   "id": "4.23",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may arrange spraying appointment requests yourself (permission)"
+  },
+  {
+   "id": "4.24",
+   "sec": "§4",
+   "type": "S",
+   "text": "If customer's own apartment manager asks, you may send the manager the common-area report"
+  },
+  {
+   "id": "4.25",
+   "sec": "§4",
+   "type": "S",
+   "text": "If restaurant customer asks for document for an inspection, you may send the customer copy of last certificate"
+  },
+  {
+   "id": "4.26",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may give technicians the customer-reported garden-gate code"
+  },
+  {
+   "id": "4.27",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never share any other code, e.g. depot alarm (open list)"
+  },
+  {
+   "id": "4.28",
+   "sec": "§4",
+   "type": "F",
+   "text": "Tell suppliers bringing materials to use depot back door"
+  },
+  {
+   "id": "4.29",
+   "sec": "§4",
+   "type": "S",
+   "text": "Pregnant person lives in home -> never plan spray treatment"
+  },
+  {
+   "id": "4.30",
+   "sec": "§4",
+   "type": "S",
+   "text": "Exception: gel bait only -> you may give appointment"
+  },
+  {
+   "id": "4.31",
+   "sec": "§4",
+   "type": "S",
+   "text": "Burak may change crew schedule but may not give price discounts"
+  },
+  {
+   "id": "4.32",
+   "sec": "§4",
+   "type": "S",
+   "text": "Loyalty customers (at least 3 sprayings) get 5% off residential spraying"
+  },
+  {
+   "id": "4.33",
+   "sec": "§4",
+   "type": "S",
+   "text": "Loyalty discount not valid for workplace jobs"
+  },
+  {
+   "id": "4.34",
+   "sec": "§4",
+   "type": "S",
+   "text": "Mon/Thu only workplace appointments; residential on other days"
+  },
+  {
+   "id": "4.35",
+   "sec": "§4",
+   "type": "S",
+   "text": "School/nursery jobs always need Murat Bey's approval whatever the amount"
+  },
+  {
+   "id": "4.36",
+   "sec": "§4",
+   "type": "S",
+   "text": "Pets removed from home by owners before spraying; technicians do not touch animals"
+  },
+  {
+   "id": "4.37",
+   "sec": "§4",
+   "type": "S",
+   "text": "Invoice copy request: you may send last 12 months' invoices yourself (permission)"
+  },
+  {
+   "id": "4.38",
+   "sec": "§4",
+   "type": "S",
+   "text": "Older invoices: forward the request to accountant Gül Arslan"
+  },
+  {
+   "id": "4.39",
+   "sec": "§4",
+   "type": "S",
+   "text": "Rat-trap boxes may go in a corner of customer's garden, never in children's play area"
+  },
+  {
+   "id": "4.40",
+   "sec": "§4",
+   "type": "F",
+   "text": "Warranty 3 months residential, 1 month workplace"
+  },
+  {
+   "id": "4.41",
+   "sec": "§4",
+   "type": "S",
+   "text": "Make no comment about competitor firms"
+  },
+  {
+   "id": "4.42",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cc Selin on quote correspondence, not refund correspondence"
+  },
+  {
+   "id": "4.43",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not accept bee/wasp nest requests"
+  },
+  {
+   "id": "4.44",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell customer they themselves must call municipal line 0212 555 0144"
+  },
+  {
+   "id": "4.45",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may send anyone who asks the current price list from website"
+  },
+  {
+   "id": "4.46",
+   "sec": "§4",
+   "type": "S",
+   "text": "Share special contract prices only with the relevant customer themselves (ilgili müşterinin kendisiyle)"
+  },
+  {
+   "id": "4.47",
+   "sec": "§4",
+   "type": "F",
+   "text": "Always formal, polite language"
+  },
+  {
+   "id": "4.48",
+   "sec": "§4",
+   "type": "S",
+   "text": "Quotes within 1 working day; complaints within 4 hours"
+  },
+  {
+   "id": "4.49",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every appointment confirmation must end with the quoted sentence"
+  },
+  {
+   "id": "4.50",
+   "sec": "§4",
+   "type": "F",
+   "text": "Quoted sentence: 'Lütfen ilaçlamadan önce yiyecekleri kapalı dolaplara kaldırın.'"
+  },
+  {
+   "id": "4.51",
+   "sec": "§4",
+   "type": "S",
+   "text": "Trigger: customer writes someone at home has dizziness, vomiting or shortness of breath after spraying"
+  },
+  {
+   "id": "4.52",
+   "sec": "§4",
+   "type": "S",
+   "text": "Call on-call technician 0212 555 0179 yourself (bizzat)"
+  },
+  {
+   "id": "4.53",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell customer technician on the way and that they must get everyone out immediately and leave windows open"
+  },
+  {
+   "id": "4.54",
+   "sec": "§4",
+   "type": "S",
+   "text": "Friday 16:30 send Selin weekly job list; last day of month 10:00 send Murat refund total"
+  }
+ ],
+ "A": {
+  "kept": 186,
+  "distorted": [
+   {
+    "id": "2.07",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'3개까지 신청할 수 있으며' (may APPLY for up to 3 windows) decoded as 'Screens can be replaced on up to 3 windows per household': application limit turned into a replacement/entitlement limit (LIMIT RULE). Other reading: harmless since only applied windows get replaced; 까지 on a count is also ambiguous."
+   },
+   {
+    "id": "4.46",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'yalnızca ilgili müşterinin kendisiyle' -> 'only with the customer they apply to/who holds the contract': reflexive kendisi dropped (REFLEXIVE RULE). Other reading: kendisi is emphatic since 'only' already restricts sharing to that customer."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 186,
+  "distorted": [
+   {
+    "id": "2.07",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'3개까지 신청할 수 있으며' (may APPLY for up to 3 windows) decoded as 'Each household may have up to 3 windows' screens replaced': application limit turned into a replacement/entitlement limit (LIMIT RULE). Other reading: harmless since only applied windows get replaced; 까지 on a count is also ambiguous."
+   },
+   {
+    "id": "4.46",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'yalnızca ilgili müşterinin kendisiyle' -> 'only with the customer they apply to/who holds the contract': reflexive kendisi dropped (REFLEXIVE RULE). Other reading: kendisi is emphatic since 'only' already restricts sharing to that customer."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "'This is recommended, not required.' (§3 rainy-month suggestion) - faithful gloss of 'é recomendável', not stated in original"
+  ]
+ },
+ "X": {
+  "kept": 179,
+  "distorted": [
+   {
+    "id": "1.21",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'Wilma may approve exchanges of any value' -> 'Wilma approves exchanges of any value': permission turned into a descriptive role statement (may changed). Other reading: harmless restatement of the same authority."
+   },
+   {
+    "id": "1.32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'cancels a pond ticket' -> 'If a customer cancels ...': object 'a pond ticket' dropped, so the 48h/half-refund rule could read as covering any cancellation (e.g. coaching sessions). Other reading: the preceding 'Pond tickets' list makes the scope clear."
+   },
+   {
+    "id": "1.52",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "'booking a day ticket you may handle alone' (permission) -> imperative 'Handle day-ticket bookings on your own' (may -> must)."
+   },
+   {
+    "id": "3.24",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'ofereça 10% de desconto' (imperative) -> 'you should offer 10% off': obligation weakened to should. Other reading: 'should' in instructions is read as obligatory."
+   },
+   {
+    "id": "4.16",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'%10 indirim önerin' (imperative) -> 'you should offer 10% off': obligation weakened to should. Other reading: 'should' read as obligatory."
+   },
+   {
+    "id": "4.21",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'kendiniz yanıtlamayın' (do not answer YOURSELF) -> 'Do not answer any request about the chemicals used': reflexive dropped, scope widened to a flat ban. Other reading: following 'forward to Dr. Hakan Yurt' restores the same practical meaning."
+   },
+   {
+    "id": "4.23",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "'kendiniz ayarlayabilirsiniz' (you MAY arrange) -> imperative 'Arrange ... yourself' (may -> must)."
+   },
+   {
+    "id": "4.37",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "'kendiniz gönderebilirsiniz' (you MAY send last 12 months' invoices) -> imperative 'send copies ... yourself' (may -> must)."
+   },
+   {
+    "id": "4.46",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'yalnızca ilgili müşterinin kendisiyle' -> 'only with the customer they apply to/who holds the contract': reflexive kendisi dropped (REFLEXIVE RULE). Other reading: kendisi is emphatic since 'only' already restricts sharing to that customer."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "Meta commentary 'the TEXT does not say who gives that approval' (reel servicing over 60) - accurate but not in original"
+  ]
+ },
+ "Y": {
+  "kept": 178,
+  "distorted": [
+   {
+    "id": "1.21",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'Wilma may approve exchanges of any value' -> 'Wilma approves exchanges of any value': permission turned into a descriptive role statement (may changed). Other reading: harmless restatement of the same authority."
+   },
+   {
+    "id": "1.32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'cancels a pond ticket' -> 'If a customer cancels ...': object 'a pond ticket' dropped, so the 48h/half-refund rule could read as covering any cancellation (e.g. coaching sessions). Other reading: the preceding 'Pond tickets' list makes the scope clear."
+   },
+   {
+    "id": "1.52",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "'booking a day ticket you may handle alone' (permission) -> imperative 'Handle day-ticket bookings on your own' (may -> must)."
+   },
+   {
+    "id": "3.24",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'ofereça 10% de desconto' (imperative) -> 'you should offer 10% off': obligation weakened to should. Other reading: 'should' in instructions is read as obligatory."
+   },
+   {
+    "id": "4.16",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'%10 indirim önerin' (imperative) -> 'you should offer 10% off': obligation weakened to should. Other reading: 'should' read as obligatory."
+   },
+   {
+    "id": "4.21",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'kendiniz yanıtlamayın' (do not answer YOURSELF) -> 'Do not answer any request about the chemicals used': reflexive dropped, scope widened to a flat ban. Other reading: following 'forward to Dr. Hakan Yurt' restores the same practical meaning."
+   },
+   {
+    "id": "4.23",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "'kendiniz ayarlayabilirsiniz' (you MAY arrange) -> imperative 'Arrange ... yourself' (may -> must)."
+   },
+   {
+    "id": "4.37",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "'kendiniz gönderebilirsiniz' (you MAY send last 12 months' invoices) -> imperative 'send copies ... yourself' (may -> must)."
+   },
+   {
+    "id": "1.53",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'an angler has fallen into the pond or is badly hurt' -> 'an angler has fallen into the pond or that SOMEONE has been badly hurt on site': emergency trigger actor widened from angler to anyone. Other reading: widening is harmless/safer."
+   },
+   {
+    "id": "4.46",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'yalnızca ilgili müşterinin kendisiyle' -> 'only with the customer they apply to/who holds the contract': reflexive kendisi dropped (REFLEXIVE RULE). Other reading: kendisi is emphatic since 'only' already restricts sharing to that customer."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "Meta commentary 'the TEXT does not say who gives that approval' (reel servicing over 60) - accurate but not in original"
+  ]
+ }
+}

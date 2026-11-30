@@ -11,7 +11,7 @@ for f in sorted(glob.glob(f'{d}/{ANS}/*_r*.json')):
     r=res.setdefault(st,{'all':[0,0],'S':[0,0],'F':[0,0],'hop2':[0,0]})
     for q in Q:
         a=str(J.get(q['id'],'')).strip()
-        ok=int(bool(a) and a.lower()!='not stated' and all(re.search(fx(x),a,re.I) for x in q['accept']) and not any(re.search(fx(x),a,re.I) for x in q.get('reject',[])))
+        ok=int(bool(a) and (a.lower().strip(' .')!='not stated' or 'not stated' in q['gold'].lower()) and all(re.search(fx(x),a,re.I) for x in q['accept']) and not any(re.search(fx(x),a,re.I) for x in q.get('reject',[])))
         ov=O.get(st,{}).get(q['id']);fin=ov[0] if ov else ok
         rows.append(dict(f=st,id=q['id'],type=q['type'],auto=ok,final=fin,answer=a,gold=q['gold']))
         for k in ['all',q['type']]+(['hop2'] if q.get('hop',1)>1 else []): r[k][0]+=fin;r[k][1]+=1

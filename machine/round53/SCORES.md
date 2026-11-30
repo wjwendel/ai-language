@@ -63,3 +63,13 @@ hop-2: 7/7 for every text except LLMLingua-2 0.66 (6/7) and 0.5 (5/7).
 - **Not a new best.** LEADERBOARD rule: facts kept must not drop and payload + key tokens must fall, both measured blind; the best (MNC3, r3) kept 100% of facts in blind decode and neither MNC form did here (178/180 ×2 for MNC28; 169/180 and 173/180 for x). x and terse are tied on o200k (35.6% vs 35.5%); terse saved 1.0 point more on cl100k and 9.1 points more than MNC28 on o200k.
 - Original 59/60 (one reader slip on "should"); summarize 59/60 at 11.4%; LLMLingua-2 clearly lost content (47/60, 45/60), mostly the Japanese §2.
 - Secondary weak reader (local Qwen2.5-7B Q4_K_M ×3 runs, mnc28 / original / mnc28x; `-c 12288` this round): **pending** — r53 queue started 2026-11-30 13:22 CT (queue7b.log; at write-up ~13:50 CT two of nine runs had finished: mnc28 run 1 with 58/60 keys, marked INCOMPLETE, and original run 1 with 60/60 keys). Score with `ANS=answers_7b/keep python3 ../tools2/score.py .` after "queue done". Bench-v1 on main and x: not run.
+
+## 7B (secondary) addendum (scored 2026-11-30 ~15:58 CT; queue done 14:14 CT)
+Weak reader only (local Qwen2.5-7B Q4_K_M, 3 runs per text, `-c 12288`); secondary, **not a gate**; differences inside the run spread are ties. Command: `ANS=answers_7b/keep python3 ../tools2/score.py .` (strict, no overrides). All 9 files parsed with 60/60 keys.
+| Text | all r1 / r2 / r3 (spread) | S /48 | F /12 | hop2 /7 |
+|---|---|---|---|---|
+| MNC28 | 40 / 36 / 40 (4) | 34 / 30 / 34 | 6 / 6 / 6 | 2 / 2 / 3 |
+| MNC28x-R53 | 40 / 41 / 45 (5) | 36 / 37 / 41 | 4 / 4 / 4 | 3 / 3 / 3 |
+| original | 40 / 40 / 39 (1) | 33 / 33 / 32 | 7 / 7 / 7 | 2 / 2 / 2 |
+- First round since the context fix where the original fits: MNC28 (mean 38.7) and original (39.7) are a tie inside the spread. x mean 42.0 is ~2-3 above both, at the edge of the spread (x r1 = 40 overlaps); treat as a weak, non-gating hint only. x is lower on F (4 vs 6-7) and higher on S.
+- The strong-reader verdict above stands (not a new best; MNC28 0/3; x not promoted).

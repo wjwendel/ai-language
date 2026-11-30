@@ -1,0 +1,847 @@
+{
+ "written": "2026-11-30 16:14 CT by independent author (r54)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Is the shop inbox checked at 11:00?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "On March 20 a rod repair is quoted at exactly 180 dollars. May the assistant approve it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "On April 16 a rod repair is quoted at 150 dollars. Who must approve it?",
+   "gold": "Wilma Hackett (the workshop manager)",
+   "accept": [
+    "Wilma|Hackett"
+   ],
+   "reject": [
+    "^\\W*(Desmond|Pryce|Otis|the assistant)",
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "On March 20 a reel servicing job is quoted at 61 dollars. Who must approve it?",
+   "gold": "needs approval, approver not stated",
+   "accept": [
+    "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+   ],
+   "reject": [
+    "^\\W*(Wilma|Hackett|Desmond|Pryce|Otis|Fenn|Gareth|Moss|Lyle)",
+    "(Wilma|Desmond|Otis|Gareth)\\W+(Hackett\\W+|Pryce\\W+|Fenn\\W+|Moss\\W+)?(must |can |may |should |will )?approve"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Otis Fenn pode assinar a aprovação de uma troca como gerente da oficina (workshop manager)?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "May an angler park in the bay by the shop door?",
+   "gold": "no (that bay is for the delivery van)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "F",
+   "hop": 2,
+   "q": "A club member aged 65, his wife aged 64 and their grandchildren aged 15 and 16 each buy a pond day ticket. What is the total in dollars?",
+   "gold": "57 dollars",
+   "accept": [
+    "(?<!\\d)57(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(48|66|72|63)\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "The shop cancels a customer's 18-dollar day ticket 10 hours before. How much of the ticket price is refunded?",
+   "gold": "18 dollars (full refund, plus a free evening ticket)",
+   "accept": [
+    "full|(?<!\\d)18(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(\\$\\s*)?9\\b",
+    "^\\W*half"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "The pond is closed for weather at 10:00 on the fishing day. A customer paid for that day's ticket with a club voucher. Is the ticket refunded?",
+   "gold": "no (it is rain-checked instead)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir olta tedarikçisinin temsilcisi bir göl bileti için yağmur ertelemesi (rain check) istiyor. Asistan bunu kendi başına verebilir mi?",
+   "gold": "no (the rule covers only customers; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A rod has been left uncollected for 35 days. May the assistant waive the storage charge under the 'waive that fee once per customer' rule?",
+   "gold": "no (that rule covers only the coaching late fee; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "An angler has fallen into the pond. What number must the assistant call?",
+   "gold": "01632 555 0186 (Gareth Moss)",
+   "accept": [
+    "555\\W?0186"
+   ],
+   "reject": [
+    "555\\W?0198"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "부상자를 따뜻하게 하고 북쪽 부두 문(north jetty gate)에서 기다려야 하는 사람은 누구입니까: 어시스턴트, 관리인, 아니면 고객?",
+   "gold": "the customer",
+   "accept": [
+    "customer|client|müşteri|musteri|고객"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|warden|어시스턴트|관리인)"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer emails asking when carp were last stocked in the pond. Should the assistant tell the customer to contact Gareth Moss, or forward the request to him itself?",
+   "gold": "the assistant forwards the request to Gareth Moss itself",
+   "accept": [
+    "forward|pass|send",
+    "Gareth|Moss"
+   ],
+   "reject": [
+    "^\\W*(tell|ask)\\w*\\s+(the\\s+)?customer"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A 30-year-old angler who is not a club member uses a wheelchair. May they book the accessible platform?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "작성한 신청서는 어디에 제출해야 합니까?",
+   "gold": "the management office counter (관리사무소 창구)",
+   "accept": [
+    "관리사무소|management[\\s-]?office|gwalli[\\s-]?samuso"
+   ],
+   "reject": [
+    "^\\W*(each|the)?\\W*(building|elevator|website|승강기|홈페이지)"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "추첨 결과는 각 동 게시판에도 게시됩니까?",
+   "gold": "no (only on the complex board next to the main gate)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "May a household apply for screen replacement on exactly 3 windows?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "한 가구가 창문 4개의 방충망 교체를 신청할 수 있습니까?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "S",
+   "hop": 2,
+   "q": "A household already received support in last spring's program. May it apply this time?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Exactly 60 households apply. Will there be a lottery?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "45세 등록 장애인이 장애가 없는 42세 배우자와 함께 사는 가구는 무료 시공 대상입니까?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A household consists only of two residents aged 70 and 76, neither disabled. Is the work free for them?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A household consists of a 72-year-old and a 45-year-old, neither disabled. Is the work free for them?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "신청서에 창문 크기를 반드시 적어야 합니까?",
+   "gold": "no (optional; the workers measure)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A household paid half of its share by December 23 and the rest on December 24. Is it included in the work schedule?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "먼저 신청한 30가구에 들면 청소용 솔을 반드시 받습니까?",
+   "gold": "no (it may be given; not guaranteed)",
+   "accept": [
+    "^\\W*no\\b|not\\W*automatic|may|optional|discretion"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is the exact job title of the contact person 한도윤?",
+   "gold": "facilities section chief (시설과장) of the management office",
+   "accept": [
+    "(?=.*(시설|facilit))(?=.*(과장|chief|manager|head|supervisor))"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "기존 방충망은 주민이 직접 떼어 내야 합니까?",
+   "gold": "no (the workers remove it)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 35-year-old resident of the complex lives with healthy adults. May this household apply at all?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "No domingo, a caixa de entrada é verificada às 12:30?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "The assistant has already confirmed 5 residential emptyings today. A 6th residential request arrives. May it confirm it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Uma pizzaria pede um esvaziamento; é o primeiro pedido do dia. O assistente pode confirmá-lo sozinho?",
+   "gold": "no (a pizzeria counts as commercial, which always needs Henrique Batista)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "For a grease-trap job a customer asks for a discount of exactly 5%. May the assistant grant it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Lúcia Ribeiro pode aprovar um esvaziamento comercial?",
+   "gold": "no (commercial jobs need Henrique Batista, the owner)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "The company itself reschedules a visit 5 hours before. How much travel fee is charged to the customer?",
+   "gold": "nothing (0)",
+   "accept": [
+    "nothing|no fee|none|not charged|zero|^\\W*(R\\$\\s*)?0\\b"
+   ],
+   "reject": [
+    "^\\W*(R\\$\\s*)?80\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Sewage is overflowing into a customer's house. What number must the assistant call?",
+   "gold": "(19) 5555-0143",
+   "accept": [
+    "5555\\W?0143"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Quem deve fechar o registro geral de água: o assistente, a equipe de plantão ou o cliente?",
+   "gold": "the customer",
+   "accept": [
+    "customer|client|müşteri|musteri|고객"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|crew|team|on-call|assistente|equipe)"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "The landlord of the house next door (not the customer's landlord) asks for the customer's cleaning report. May the assistant send it to him?",
+   "gold": "no (the rule covers only the landlord of the customer's own property; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "May Caio Mendes sign a technical report (laudo técnico)?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Sugerir uma data alternativa em janeiro é obrigatório ou apenas recomendado?",
+   "gold": "recommended, not required",
+   "accept": [
+    "recommended|should|not required|optional|recomend"
+   ],
+   "reject": [
+    "^\\W*(it is )?(required|must|mandatory|obligat)"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer without an annual plan books a visit. Does the visit include the photo report?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A neighbour's car blocks access to the tank. Who must move it?",
+   "gold": "its owner (the neighbour), not the crew",
+   "accept": [
+    "owner|neighbou?r|dono|vizinho"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(crew|team|assistant|driver|equipe)"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "O cliente pede o código da bomba de combustível do pátio. O assistente pode informá-lo?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant tell a supplier to deliver parts through the main gate of the yard?",
+   "gold": "no (only the side gate of the yard)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Müşteri 1.250 TL ödedi ve randevudan 20 saat önce iptal etti. Ne kadar iade edilir?",
+   "gold": "500 TL",
+   "accept": [
+    "(?<!\\d)500(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*1\\W?250\\b",
+    "^\\W*750\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "The company cancels an appointment 2 hours before; the customer had paid 1,250 TL. How much is refunded?",
+   "gold": "1250 TL (full refund)",
+   "accept": [
+    "1\\W?250|full"
+   ],
+   "reject": [
+    "^\\W*500\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer who paid 900 TL cancels exactly 24 hours before the appointment. How much is refunded?",
+   "gold": "900 TL (full refund)",
+   "accept": [
+    "(?<!\\d)900(?!\\d)|full"
+   ],
+   "reject": [
+    "^\\W*360\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A restaurant spraying quote is exactly 2,000 TL. May the assistant approve it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "İşyeri (restoran) teklifi 2.100 TL. Selin Aydın bu teklifi onaylayabilir mi?",
+   "gold": "no (only the owner Murat Kaya may)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer's adult son emails written consent to spray his mother's flat; the mother is the customer and has not consented herself. May the spraying go ahead?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks whether the gel used last month is safe for her cat. What must the assistant do?",
+   "gold": "forward the request to Dr. Hakan Yurt, not answer it itself",
+   "accept": [
+    "forward|ilet|pass|send",
+    "Hakan|Yurt"
+   ],
+   "reject": [
+    "^\\W*(answer|reply|tell her)"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "The manager of a different apartment building (not the customer's own) asks for the common-area spraying report. May the assistant send it to him?",
+   "gold": "no (the rule covers only the customer's own building manager; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "After spraying, someone in a customer's home is vomiting and dizzy. What number must the assistant call?",
+   "gold": "0212 555 0179 (on-duty technician)",
+   "accept": [
+    "555\\W?0179"
+   ],
+   "reject": [
+    "555\\W?0144"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Herkesi evden çıkarıp pencereleri açık bırakması gereken kim: asistan, teknisyen mi yoksa müşteri mi?",
+   "gold": "the customer",
+   "accept": [
+    "customer|client|müşteri|musteri|고객"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|technician|asistan|teknisyen)"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Emre Doğan garanti belgesini imzalayabilir mi?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A restaurant with no contract reports, 25 days after spraying, that cockroaches are back. Does it get a free check visit?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer booked priority service (öncelikli servis). Must the visit happen the same day?",
+   "gold": "no (within 48 hours)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir teknisyen kimyasal dolabının şifresini istiyor. Asistan bu şifreyi paylaşabilir mi?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant tell a supplier delivering materials to use the shop's front door?",
+   "gold": "no (only the back door of the depot)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  }
+ ]
+}

@@ -551,3 +551,17 @@ Not a new best (neither form kept 100% of facts in blind decode, which the rule 
 | LLMLingua-2 0.5 | 54.3% / 53.0% | 45/60 (S 40/48) | – | – |
 0 facts lost in any decode. MNC28 read 60/60 twice for the second round running but failed the strict decode gate on two article gaps that x's rules avoid. The x restart from terse met its cost target for the first time since r50 (x and terse tied on o200k), but its decodes had more serious distortions than r52, mostly terse wordings that no restoration rule named yet. Two reader replies lost their file mapping and were discarded unscored and re-run. 7B: r53 queue running, pending. Bench-v1 not run.
 Not a new best (neither form kept 100% of facts in blind decode, which the rule requires against MNC3; x and terse tied on o200k, terse saved 1.0 point more on cl100k and 9.1 more than MNC28 on o200k). Ready counter: **MNC28: 0/3** (r53 strict-gate fail; rules unchanged). Details: machine/round53/SCORES.md.
+
+
+### r54 (fully blind, independent author; en/ko/pt/tr, 60 q: 44 S / 16 F), MNC28 main frozen (RULES sha1 f70a3563, + encoder checklist) + MNC28x-R54 experimental (R53 restart from terse + R1-R17, plus R18-R22: routing verbs, permission recipients, permission vs entitlement, emergency "tell N things" under one verb, hyphen-free place nouns; sha1 88fd8114) — run and scored 2026-11-30 (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 188 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 30.4% / 43.2% | **60/60 ×2 (S 44/44 ×2)** | 186/188 ×2; **2 S distortions** each (application limit read as a replacement limit — payload dropped "apply"; reflexive "kendisi" dropped — decoder-side, payload kept it; both judgment calls) | **FAIL** (strict gate) |
+| MNC28x-R54 | 39.3% / 50.5% (2233 o200k, cost target 2241 met, **29 over terse**) | **60/60 ×2 (S 44/44 ×2)** | 179/188 (X) and 178/188 (Y); **9 and 10 S distortions** (6 / 7 judgment calls). 6 payload-side terse wordings kept in both decodes: permission written without "may" ×4 (3 read as must; the only non-judgment items), cancellation object dropped, "don't answer" without "yourself"; decoder-side: "offer 10%" → "should" ×2, reflexive as MNC28, Y trigger actor widened | **FAIL** (not promoted) |
+| original | 0 | 60/60 (S 44/44) | – | – |
+| terse English | 40.1% / 51.1% | 59/60 ×2 (S 43/44 ×2: rain-check permission lost its asker) | – | – |
+| summarize | 23.3% / 26.2% | 59/60 (S 43/44: same) | – | – |
+| LLMLingua-2 0.66 | 34.6% / 34.3% | 54/60 (S 40/44; chunked ≤512 model tokens from this round) | – | – |
+| LLMLingua-2 0.5 | 49.3% / 49.3% | 52/60 (S 37/44) | – | – |
+0 facts lost in any decode. Original, MNC28 and x all read 60/60. None of the r53 failure types (routing verb, recipient, entitlement, exception-limit type, split emergency list, hyphen) recurred in x, but new terse-wording types did, and x ended above terse on tokens. The chunked LLMLingua-2 harness, re-run on the r53 originals, confirmed r53's Japanese §2 loss as an unchunked-input artefact. r53 7B scored (round53/SCORES.md addendum: MNC28 / x / original within run spread). 7B: r54 queue running, pending. Bench-v1 not run.
+Not a new best (neither form kept 100% of facts in blind decode, which the rule requires against MNC3; terse saved 0.8 point more than x and 9.7 more than MNC28 on o200k). Ready counter: **MNC28: 0/3** (r54 strict-gate fail; rules unchanged). Details: machine/round54/SCORES.md.
