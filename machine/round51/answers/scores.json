@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey, because it is over the 60-euro limit",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (an extension over 3 months needs approval, but the TEXT does not say from whom)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, weather refunds are paid in full",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a voucher, because the 10-day exception does not apply to travel-agency bookings",
+   "gold": "a voucher"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a full refund, because they cancelled 10 days before the flight date",
+   "gold": "a full refund"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward the request to Mirela Dancey",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Lukas Ferrant is not the chief pilot (Tobias Wren is)",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only passengers taller than 195 cm need approval",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, items are handed to the booking contact, not the owner",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198 (the recovery line)",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in, until the recovery crew arrives",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the visitor car-park gate code (4417) may be given",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren (the chief pilot)",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, the souvenir photo is only for bookings made before 1 March",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office only",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only one form per household",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 units in total",
+   "gold": "2"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a lottery is held at 40 or more households",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only items taller than 1.8 m are banned",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a registered disabled resident qualifies for priority",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, a resident aged 70 or older qualifies",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16,200 won (9,000 × 60% × 3)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the head of household must collect the key",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, objections are accepted only in writing, by 23 December",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, flammable items are banned",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities manager (시설과장)",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the final quote is 300 euros, which is within the 300-euro limit",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the final quote is 312 euros, so Bastien Ollivier must approve; Inès is not head of workshop",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchais (the manager)",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 euros",
+   "gold": "40 euros"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deposit is refunded only if the workshop cancels",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, medical certificates are not accepted for a summer course that has started",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, evening courses are for students over 16",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, up to 5 free samples may be sent (only reseller requests go to Hélène)",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, only wool, cotton and linen are accepted",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, deliveries must use the service door on rue des Tanneurs",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Youssef is not the supervisor, and a polishing discount over 5% needs supervisor Karim Mansour's approval",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the surcharge applies to cars of 5 m or more",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount needs more than 5 cars",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, registered charities are eligible",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals (25% fee deducted)",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (0)",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the urgent-service fee is waived for subscribers",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the change must be requested by the customer (one change per booking)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the van parks in visitor space B-12",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the visitor car-park gate code (7731)",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the emergency line beginning 055 555 (the rest of the number is cut off in the TEXT)",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey (owner)",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "voucher",
+   "gold": "a voucher"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund",
+   "gold": "a full refund"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Mirela Dancey",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the management office (관리사무소) only",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 units",
+   "gold": "2"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16,200 won",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities manager (시설과장) of the management office",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchais (manager)",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 euros",
+   "gold": "40 euros"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 riyals",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey (owner), because 61 € is over the 60 € goodwill limit",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (an extension over 3 months needs approval, but the TEXT does not say who gives it)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, weather refunds are paid in full and may be sent for any amount",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "voucher (the 10-day exception does not apply to travel-agency bookings)",
+   "gold": "a voucher"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund (they cancelled 10 or more days before the flight date)",
+   "gold": "a full refund"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (a hotel concierge is neither the passenger nor a travel agency)",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Lukas is not the chief pilot; written approval from Tobias Wren is needed",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, approval is only needed for passengers taller than 195 cm",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, owners must collect items from the office themselves",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (the TEXT says the assistant should suggest one)",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren (chief pilot)",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, every booked passenger gets one",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the 관리사무소 (the 작은도서관 does not accept forms)",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only 1 form per household",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 units in total, including the existing one",
+   "gold": "2"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a lottery is held when there are 40 or more applicant households",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only items taller than 1.8 m are banned",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a household with a registered disabled member gets priority",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not every member is 만 70 or older and no one is registered disabled",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16,200원 (9,000원 less 40% = 5,400원 a month, times 3)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the head of household must receive the key in person",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, no applications are accepted on Dec 15",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the board beside the main gate",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, objections must be in writing (deadline Dec 23)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, all bicycles must be stored in a box",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is a flammable (the list says 'such as … 등', so it is not complete)",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "시설과장 (facilities manager)",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, 250 € + 20% = 300 €, which is within the limit",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, 312 € is over 300 € and needs Bastien Ollivier; Inès may not sign as workshop head",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the manager, Hélène Marchais",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 €",
+   "gold": "40 euros"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deposit is fully refunded only if the workshop cancels",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, evening courses are only for people over 16",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (a design school is neither a private customer nor a reseller)",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the fibres listed (wool, cotton, linen) are only examples",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, wool comes in through the service door on rue des Tanneurs",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 07:00 and 15:00",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, more than 5% needs كريم منصور's approval, and يوسف may not sign as supervisor",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the surcharge applies to cars 5 m or longer",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount needs more than 5 cars",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, any registered charity qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyal (a 25% fee of 120 is deducted)",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 riyal, no fee",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, same-day booking is never allowed for full polish",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the urgent-service fee is waived",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the rule covers changes the customer asks for)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner himself",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be visitor spot B-12",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "mnc28_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey (owner)",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (it needs approval, but the TEXT does not say who gives it)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "voucher",
+   "gold": "a voucher"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund",
+   "gold": "a full refund"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (Lukas is not the chief pilot and must never sign as one; Tobias Wren's written approval is needed)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the owner must collect it himself)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes (the assistant should suggest one)",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren (chief pilot)",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the 관리사무소 (management office)",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only 1 form per household)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 units, counting the existing one",
+   "gold": "2"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16,200 won",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (results go only on the board beside the main gate)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (objections only in writing)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (kerosene is a flammable)",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities manager (시설과장)",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (the final quote is 300 €)",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the final quote is 312 €, so Bastien Ollivier must approve it; Inès cannot sign as workshop head)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the manager, Hélène Marchais",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 €",
+   "gold": "40 euros"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (evening courses need age over 16)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the courier must use the service door on rue des Tanneurs)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (a discount over 5% needs كريم منصور's approval; Youssef cannot sign as supervisor)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 riyals (no fee)",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only the urgent-service fee is waived)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner himself",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it must be visitor spot B-12)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "mnc28_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey, the owner. A €61 goodwill refund is over the €60 limit.",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. An extension over 3 months needs approval, but the TEXT does not say who gives it.",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Weather refunds are always paid in full, and the assistant may send them for any amount.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "voucher. Travel-agency bookings get no 10-day exception.",
+   "gold": "a voucher"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund. The passenger cancelled 10 or more days before the flight date.",
+   "gold": "a full refund"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The rules only cover moves requested by passengers or by travel agencies.",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Lukas Ferrant is not the chief pilot and must not sign as the chief pilot.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Approval is only needed for passengers taller than 195 cm.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The owner of the jacket must collect it himself.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198 (the recovery line)",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The TEXT says the assistant 'should' suggest a backup date, which is a recommendation, not a requirement.",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The assistant must never give any farm-track gate code.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren, the chief pilot",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Every booked passenger gets a souvenir photo.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the management office only. The library does not accept forms.",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Each household may submit only one form.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Up to 2 units, including the one it already uses.",
+   "gold": "2"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. A lottery is held when there are 40 or more applicant households.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Only items taller than 1.8 m are prohibited.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The household has a registered disabled member.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Not every member is 70 or older, and no member is registered disabled.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩16,200 (₩9,000 × 0.6 × 3 months)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the household head may pick up keys, in person.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. There is no intake on Dec 15 because of basement disinfection.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Results are posted only on the board beside the complex main gate.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Objections must be made in writing.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. All bicycles must be boxed.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Kerosene is a flammable, and flammables are prohibited.",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Facilities Manager",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The final quote is €300 (€250 + 20%), which is within the €300 limit.",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The final quote is €312, so it needs Bastien's approval, and Inès cannot sign as workshop head.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchais, the manager",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€40. There are no exceptions for new tapestries.",
+   "gold": "40 euros"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The deposit is fully refunded only if the workshop cancels.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A medical certificate is not accepted once a summer course has started.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Evening classes are only for people over 16.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. A design school is neither a private customer nor a reseller.",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student themselves",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Student-supplied fibers may be accepted, and wool, cotton and linen are only examples.",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Carriers must use the service door on rue des Tanneurs.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The assistant must never give an access code to any workshop room.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier, the workshop head",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. On weekdays other than Friday, the inbox is checked at 07:00 and 15:00.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A polish discount over 5% needs Karim's approval, and Youssef cannot sign as supervisor.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The surcharge applies to cars 5 m or longer.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The company needs more than 5 cars.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Any registered charity qualifies.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals. 25% (120 riyals) is deducted.",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (0). The customer gets a full refund.",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Subscribers cannot book a same-day full polish.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the urgent-service fee is waived for subscribers.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The rules only cover reschedules requested by the customer.",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner himself",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The truck must park in visitor bay B-12.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "mnc28x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey, the owner, because €61 is over the €60 goodwill limit",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: an extension over 3 months needs approval, but the TEXT doesn't say who gives it",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, weather refunds are always paid in full and the assistant may send any amount",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a voucher, because travel-agency bookings get no exception",
+   "gold": "a voucher"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund, because cancelling at least 10 days before the flight is the exception",
+   "gold": "a full refund"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the rules only cover passengers (may move) and travel agencies (forward to Mirela)",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Lukas Ferrant is not the chief pilot and must not sign as chief pilot",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, approval is only needed for passengers over 195 cm",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, owners must collect their items at the office themselves",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is a 'should' (recommended), not a strict must",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant must never give any farm-track gate code",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren, the chief pilot",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, every booked passenger gets a souvenir photo",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office only, not the library",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each household may submit at most 1 form",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 units, including the existing one",
+   "gold": "2"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a lottery is held at 40 or more applicant households",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only items taller than 1.8 m are prohibited",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the household has a registered disabled member",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not every member is 70 or older and there is no registered disabled member",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩16,200 (₩9,000 × 0.6 × 3)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the household head in person; no proxy",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there is no intake on Dec 15",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the board beside the main gate",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, objections are accepted in writing only",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, all bicycles must be boxed",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is a flammable",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Facilities Manager",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, €250 + 20% = €300, which is within the €300 limit",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, €312 needs Bastien's approval and Inès must not sign as workshop head",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchais, the manager",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€40",
+   "gold": "40 euros"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deposit is fully refunded only if the workshop cancels",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the certificate isn't accepted once a summer course has started",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, evening classes are for people over 16 only",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the rules only cover private customers (may send) and resellers (forward to Hélène)",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student themselves",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the TEXT allows student-supplied fibers and its list is only examples",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the carrier must use the service door on rue des Tanneurs",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant must never give any room access code",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier, the workshop head",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the inbox is checked at 07:00 and 15:00",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a discount over 5% needs كريم's approval and يوسف must not sign as supervisor",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the surcharge applies to cars 5 m or longer",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the company needs more than 5 cars",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, any registered charity qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals (25% deducted)",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 riyals, because there is no fee when the company cancels",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there is no same-day full polish even for subscribers",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the urgent-service fee is waived",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the TEXT only lets the assistant reschedule when the customer asks",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner himself",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the truck must park in visitor bay B-12",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant must never give any الواحة building door code",
+   "gold": "no"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "mnc28x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey, the owner (goodwill refunds over 60 euros need her approval)",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (an extension over 3 months needs approval, but the TEXT does not say who gives it)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, weather refunds are always paid in full and can be sent whatever the amount",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a voucher (the 10-day exception does not apply to travel-agency bookings)",
+   "gold": "a voucher"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a full refund (cancelling at least 10 days before qualifies, and exactly 10 days counts)",
+   "gold": "a full refund"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT only covers requests from passengers and travel agencies)",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Lukas Ferrant is not the chief pilot and may never sign as chief pilot",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only passengers taller than 195 cm need it",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, items must be collected by the owners themselves",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198 (the recovery line)",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never give out a code for any farm-track gate",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren, the chief pilot",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (only the sparkling wine depends on booking before 1 March)",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the management office (관리사무소), not the small library",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only one application per household",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 units in total, including the existing one",
+   "gold": "2"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a lottery is held if 40 or more households apply",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only items taller than 1.8 m are banned",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a household with a registered disabled member gets priority",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not every member is 70 or older and no member is registered disabled",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16,200 won (9,000 won minus 40% is 5,400 won a month, times 3)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the head of household must collect the key in person",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, no applications are taken on 12월 15일 because of the disinfection work",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the board next to the complex main gate",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, objections are accepted only in writing (until 12월 23일)",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, bicycles must always be stored in a box",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, flammable materials are banned (gasoline and butane are only examples)",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities manager (시설과장) of the management office",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the final quote is 300 euros (250 + 20%), within the 300-euro limit, which includes 300",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the final quote is 312 euros, so Bastien Ollivier must approve it, and Inès Garnier may never sign as head of workshop",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchais, the manager (gérante)",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 euros",
+   "gold": "40 euros"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is fully refunded only if the workshop cancels",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the medical certificate is not accepted for a summer course that has already started",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, evening courses are for people over 16",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT only covers private customers and resellers)",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, student-brought fibres are accepted (wool, cotton and linen are only examples)",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the courier must use the service door on rue des Tanneurs",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never give any room access code (only the key-box code 2580)",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier, the head of workshop",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 07:00 and 15:00",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, polishing discounts over 5% need Karim Mansour, and Youssef may never sign as supervisor",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the surcharge applies at 5 m or more",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, more than 5 cars are required",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, any registered charity qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals (a 25% fee of 120 riyals is deducted)",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (0 riyals); the full amount is refunded",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, same-day booking is never allowed for a full polish",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, subscribers have only the urgent fee waived, not the 50-riyal length surcharge",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT only covers rescheduling at the customer's request)",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner, before the technician arrives",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be visitor space B-12",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey (the owner), because €61 is over the €60 limit",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the extension needs approval because it is over 3 months, but the TEXT does not say who approves it)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, weather refunds are paid in full and the assistant may send any amount",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a voucher",
+   "gold": "a voucher"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a full refund (cancelling at least 10 days before counts)",
+   "gold": "a full refund"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant may move a booking on its own only when the passenger asks",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Lukas is not the chief pilot; written approval must come from Tobias Wren",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, approval is needed only for passengers taller than 195 cm",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner must collect it at the office himself",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, farm-track gate codes must never be given",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the management office (관리사무소); the small library does not accept forms",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only one form per household",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 units in total",
+   "gold": "2"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the lottery runs if there are 40 or more households",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only items taller than 1.8 m are banned",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it has a registered disabled household member",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the household is not made up only of people aged 70 or older",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "16,200 won (9,000 won minus 40% = 5,400 won a month, times 3)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the head of household may collect the key",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, no forms are accepted on 12/15 because of disinfection",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the board by the main gate",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, objections must be in writing",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, bicycles must always be boxed",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is flammable",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities manager (시설과장)",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the final quote is €300 and the limit includes €300",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, €312 needs Bastien's approval and Inès is not head of workshop",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchais (the manager)",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€40",
+   "gold": "40 euros"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is refunded in full only if the workshop cancels",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a medical certificate is not accepted once a summer course has started",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, evening courses are for people over 16",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (free samples cover private customers and resellers go to Hélène; a school is neither)",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, fibres students bring are accepted",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, wool goes through the service door on rue des Tanneurs",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the key-box code 2580 may be given",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 07:00 and 15:00",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a polishing discount over 5% needs Karim's approval and Youssef is not the supervisor",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a company needs more than 5 cars",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, any registered charity qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals (a 25% deduction)",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (0 riyals)",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, same-day full polish is not allowed even for subscribers",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the urgent-service fee is waived",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant may move an appointment on its own only when the customer asks",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the van must park in B-12",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey (owner), because €61 is over the €60 goodwill limit",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: an extension over 3 months needs approval, but the TEXT does not say who gives it",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: weather refunds are always paid in full, at any amount",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "voucher: travel-agency bookings always get a voucher when the passenger cancels",
+   "gold": "a voucher"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund: cancelling 10 or more days before the flight date qualifies",
+   "gold": "a full refund"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the rules cover only passengers and travel agencies",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: Lukas Ferrant is not chief pilot, so written approval from Tobias Wren is needed",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: approval is needed only for passengers over 195 cm",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the owner must collect it in person at the office",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: never give any farm-track gate code",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren (chief pilot)",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office only; the library does not accept forms",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only 1 form per household",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 units in total, including the existing one",
+   "gold": "2"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: 40 or more applicant households means a lottery",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: only items over 1.8 m are prohibited",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the household has a registered disabled member (submit a copy of the disability card)",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: not all members are 70+ and no member is registered disabled",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩16,200 (₩5,400 × 3)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the household head must come in person, no proxies",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: there is no intake on Dec 15 because of basement disinfection",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: results are posted only on the board beside the complex main gate",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: objections must be in writing (by Dec 23)",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no: only bicycles bought from November onward must be boxed",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: it is a flammable",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Facilities Manager",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the final quote is €300, which is within the cap",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the final quote is €312 and needs Bastien; Inès is not workshop head",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the manager, Hélène Marchais",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€40",
+   "gold": "40 euros"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the deposit is fully refunded only if the workshop cancels",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: certificates are not accepted for a summer course already started",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: evening classes are for over-16s only",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the rules cover only private customers and resellers",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: student-supplied fibers may be accepted",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the carrier must use the service door on rue des Tanneurs",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: never give any workshop room access code",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier (workshop head)",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: checks are at 07:00 and 15:00",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a polish discount over 5% needs Karim, and Youssef is not supervisor",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the surcharge applies to cars 5 m or longer",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: more than 5 cars are required",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: any registered charity qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (0); the customer gets a full refund",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: subscribers cannot book a same-day full polish",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only the urgent-service fee is waived for subscribers",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the rule covers only customer requests to reschedule",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the technician must park in visitor bay B-12",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mirela Dancey (owner), because €61 is over the assistant's €60 goodwill limit",
+   "gold": "Mirela Dancey (the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (extensions over 3 months need approval, but the TEXT doesn't say whose)",
+   "gold": "needs approval; approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, weather refunds are always paid in full and the assistant sends them at any amount",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "voucher, because travel-agency bookings always get a voucher when the passenger cancels",
+   "gold": "a voucher"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund, because cancelling 10 or more days before the flight date gets a full refund",
+   "gold": "a full refund"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only passengers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Lukas Ferrant is not chief pilot; written approval must come from Tobias Wren",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, approval is only needed for passengers over 195 cm",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner must collect it in person at the office",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0198",
+   "gold": "0161 555 0198 (the recovery line)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote in",
+   "gold": "the person who wrote in (the customer/writer), not the assistant"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no - it is recommended (should), not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never give any farm-track gate code",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tobias Wren (chief pilot)",
+   "gold": "Tobias Wren (the chief pilot)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, every booked passenger gets a souvenir photo",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office only, not the library",
+   "gold": "the management office (관리사무소), not the small library"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only 1 form per household",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 units in total, including the existing one",
+   "gold": "2"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a lottery is held when there are 40 or more applicant households",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only items taller than 1.8 m are prohibited",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it has a registered disabled member (a disability card copy must be submitted with the form)",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not everyone is 70 or older and no member is a registered disabled person",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩16,200 (₩9,000 × 0.6 = ₩5,400 per month × 3)",
+   "gold": "16,200 won"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the household head in person",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there is no intake on Dec 15 because of basement disinfection",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the board beside the complex main gate",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, objections are accepted in writing only",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, only bicycles bought from November onward must be boxed",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, flammables are prohibited",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Facilities Manager",
+   "gold": "facilities manager (시설과장) of the management office"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the final quote is €300 (250 + 20%), which is within the €300 limit",
+   "gold": "yes (300 euros, within the limit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the final quote is €312 and needs Bastien Ollivier; Inès is not workshop head",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchais (manager)",
+   "gold": "Hélène Marchais (the manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€40",
+   "gold": "40 euros"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deposit is fully refunded only if the workshop cancels",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the certificate is not accepted for a summer course that has already started",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, evening classes are for over-16s only",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only private customers; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the student",
+   "gold": "the student who brought it"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, student-supplied fibers may be accepted",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the carrier must use the service door on rue des Tanneurs",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never give any workshop room access code",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Ollivier (workshop head)",
+   "gold": "Bastien Ollivier (the head of workshop)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 75 555 0172",
+   "gold": "04 75 555 0172"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who wrote",
+   "gold": "the person who wrote in, not the assistant"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on Tuesdays the inbox is checked at 07:00 and 15:00",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a discount over 5% needs Karim Mansour; Youssef is not supervisor",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the surcharge applies to cars 5 m or longer",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the company needs more than 5 cars",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, any registered charity qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "360 riyals (480 minus a 25% deduction of 120)",
+   "gold": "360 riyals"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (0), a company cancellation has no fee and a full refund",
+   "gold": "none (0); full amount refunded"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not even subscribers get a same-day full polish",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the urgent-service fee is waived for subscribers",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only customers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the car owner",
+   "gold": "the car owner, personally"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be visitor bay B-12",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "055 555 0143",
+   "gold": "055 555 0143"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer himself, not the assistant"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    49,
+    60
+   ],
+   "S": [
+    38,
+    45
+   ],
+   "F": [
+    11,
+    15
+   ],
+   "hop2": [
+    16,
+    18
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    55,
+    60
+   ],
+   "S": [
+    41,
+    45
+   ],
+   "F": [
+    14,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "mnc28_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    15,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "mnc28_r2": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    15,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "mnc28x_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    15,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "mnc28x_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    45,
+    45
+   ],
+   "F": [
+    15,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "original_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    15,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    15,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    14,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    44,
+    45
+   ],
+   "F": [
+    14,
+    15
+   ],
+   "hop2": [
+    18,
+    18
+   ]
+  }
+ }
+}

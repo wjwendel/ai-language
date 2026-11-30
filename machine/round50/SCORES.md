@@ -52,3 +52,14 @@ No key is sent with either MNC form (no-key decode), so key tokens = 0 and break
 - **MNC28x-R50: FAIL, not promoted** — reading S 45/45 ×2 (100% both runs) and payload 2182 ≤ target 2184 both met, but decodes had 3 and 1 S distortions (all judgment calls; 0 S losses). Under the strict gate any S distortion fails, judgment call or not. Closest an x form has come so far: the only remaining items are the shared "the outside door" article, "per household" application vs holding limit, and one line-scope (">limit" on the ingredient line).
 - **Not a new best.** Terse English saves 0.9 point more than x (41.2% vs 40.3% o200k) and 5.6 more than MNC28, but lost a who-asks actor and an open-list marker (S 43/45 ×2). x matched or beat every other text on the strong reader (58/59 ×2; the one miss is the questionable §2.q12 gold, missed by the original too).
 - Secondary weak reader (local Qwen2.5-7B Q4_K_M ×3 runs, mnc28 / original / mnc28x): **pending** — r50 queue started 2026-11-29 13:12 CT (queue7b.sh; run 1 of 3 done for all three texts at write-up, 13:25 CT). Bench-v1 on main and x: still pending.
+
+## 7B (secondary) addendum
+Scored 2026-11-30 ~01:00 CT with `ANS=answers_7b/keep python3 ../tools2/score.py .` (strict regexes, no overrides) after `queue7b.log` "queue done Sun Nov 29 13:37:25 CST 2026" (local Qwen2.5-7B Q4_K_M, 3 runs × 3 texts, all 9 calls completed, no timeouts).
+| Text | run 1 | run 2 | run 3 | spread (all) | S per run |
+|---|---|---|---|---|---|
+| MNC28 | 38/59 (64.4%) | 37/59 (62.7%) | 38/59 (64.4%) | 37–38 (mean 37.7) | 32/45 ×3 (71.1%) |
+| original | 39/59 (66.1%) | 39/59 (66.1%) | 41/59 (69.5%) | 39–41 (mean 39.7) | 33/45 ×3 (73.3%) |
+| MNC28x-R50 | 42/59 (71.2%) | 43/59 (72.9%) | 41/59 (69.5%) | 41–43 (mean 42.0) | 34, 35, 33 /45 (75.6/77.8/73.3%) |
+- F: MNC28 6/5/6 of 14; original 6/6/8; x 8/8/8. hop2: MNC28 8/7/7 of 12; original 7/7/7; x 7/7/6.
+- Run validity: all 9 replies parse as JSON (the three x replies are wrapped in a ```json fence; the scorer extracts the object). 8 of 9 replies omitted one key (§3.q15; only mnc28x_r1 answered all 59); the missing answer is scored as a miss, not dropped. No malformed or unusable run.
+- Reading: weak reader only, **not a gate**; 1-question gaps are ties. By mean x > original > MNC28 (x − original ≈ +2.3, original − MNC28 ≈ +2.0 questions), but the ranges touch (original r3 = x r3 = 41), so the ordering is suggestive only. The 7B reader scores 62.7–72.9% on every text including the original; misses were not classified per question for 7B.

@@ -509,3 +509,17 @@ Not a new best (terse English saved 1.0 point more than x and 11.1 more than MNC
 | LLMLingua-2 0.5 | 51.9% / 52.5% | 44/59 (S 35/45) | – | – |
 Every text that kept the Japanese ID list with 等 ("etc.") answered "not stated" to the passport question (§2.q12, gold "yes"), including the original; reported as a questionable gold, not overridden. Who-asks actors and open-list markers survived in both MNC forms; terse and the summary lost some. Two reader replies lost their id mapping and were discarded unscored and re-run. 7B: r50 queue running, pending. Bench-v1 not run.
 Not a new best (terse English saved 0.9 point more than x and 5.6 more than MNC28). Ready counter: **MNC28: 0/3** (r50 strict-gate fail; rules unchanged). Details: machine/round50/SCORES.md.
+
+
+### r51 (fully blind, independent author; en/ko/fr/ar, 60 q), MNC28 main frozen (RULES sha1 f70a3563, + encoder checklist) + MNC28x-R51 experimental (rules changed: "the" on uniquely identified action objects + a/the diff, application vs holding limit, noun repeated on threshold-exceeded clauses, schedules as imperatives; sha1 d89bce09) — run and scored 2026-11-30 ~01:00-~01:30 CT (strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 196 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC28 (main, no key) | 30.8% / 51.5% | 59/60 ×2 (S 44/45 ×2: §1.q12 intact "should" read as required; the original's reader did the same) | 194/196 ×2; **2 S distortions** each ("the address of a launch site" → "the launch-site address"; "lui-même" dropped, judgment call) | **FAIL** (strict gate) |
+| MNC28x-R51 | 37.8% / 56.9% (2192 o200k, cost target 2123 missed) | **60/60 ×2 (S 45/45 ×2)** | 193/196 ×2; **3 S distortions** each, all judgment calls (possessor "son employeur" loosened, "concernant" → "for", "must write" → "the form asks for" = descriptive_not_prohibitive) | **FAIL** (not promoted) |
+| original | 0 | 59/60 (S 44/45) | – | – |
+| terse English | 40.7% / 59.6% | 58/60 ×2 (S 44/45 ×2: "should" dropped; bicycle date scope lost, F) | – | – |
+| summarize | 9.1% / 12.0% | 59/60 (S 44/45: "should" → "must") | – | – |
+| LLMLingua-2 0.66 | 34.8% / 34.1% | 55/60 (S 41/45) | – | – |
+| LLMLingua-2 0.5 | 50.3% / 50.0% | 49/60 (S 38/45) | – | – |
+The R51 x rules fixed both MNC28 decode items and every r50 x item type; the two forms failed on different facts. 0 facts lost in any decode. The "should:" label again coincided with the only correct §1.q12 answers (x 2/2; a hint, one question). 7B: r51 queue running, pending. Bench-v1 not run.
+Not a new best (neither form kept 100% of facts in blind decode, which the rule requires against MNC3; terse English saved 2.9 points more than x and 9.9 more than MNC28). Ready counter: **MNC28: 0/3** (r51 strict-gate fail; rules unchanged). Details: machine/round51/SCORES.md.
