@@ -1,0 +1,1453 @@
+{
+ "facts": [
+  {
+   "id": "1.01",
+   "sec": "§1",
+   "type": "F",
+   "text": "Assistant is the email assistant for Hollin Lane Mower Works"
+  },
+  {
+   "id": "1.02",
+   "sec": "§1",
+   "type": "F",
+   "text": "Business is a lawn-mower repair workshop"
+  },
+  {
+   "id": "1.03",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check the bookings@hollinlanemowers.example inbox"
+  },
+  {
+   "id": "1.04",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check at 8:15"
+  },
+  {
+   "id": "1.05",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check at 15:45"
+  },
+  {
+   "id": "1.06",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bev Okonkwo is the workshop manager, not the owner"
+  },
+  {
+   "id": "1.07",
+   "sec": "§1",
+   "type": "S",
+   "text": "The owner is Ralph Penhale"
+  },
+  {
+   "id": "1.08",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only Ralph may approve refunds"
+  },
+  {
+   "id": "1.09",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bev may approve extra walk-behind bookings"
+  },
+  {
+   "id": "1.10",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bev may approve repair quotes"
+  },
+  {
+   "id": "1.11",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bev may never sign off a refund"
+  },
+  {
+   "id": "1.12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bev may never approve anything as the owner"
+  },
+  {
+   "id": "1.13",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dmitri Hale is a mechanic, not the head mechanic"
+  },
+  {
+   "id": "1.14",
+   "sec": "§1",
+   "type": "S",
+   "text": "The head mechanic is Sunita Rao"
+  },
+  {
+   "id": "1.15",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may accept walk-behind bookings on your own up to 6 per day"
+  },
+  {
+   "id": "1.16",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any further walk-behind booking that day needs Bev"
+  },
+  {
+   "id": "1.17",
+   "sec": "§1",
+   "type": "S",
+   "text": "From 1 March to 31 May you may accept up to 9 walk-behind bookings per day yourself"
+  },
+  {
+   "id": "1.18",
+   "sec": "§1",
+   "type": "S",
+   "text": "The spring limit applies only to walk-behind mowers"
+  },
+  {
+   "id": "1.19",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may accept up to 2 ride-on bookings per day"
+  },
+  {
+   "id": "1.20",
+   "sec": "§1",
+   "type": "S",
+   "text": "More than 2 ride-on bookings in one day need approval"
+  },
+  {
+   "id": "1.21",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may send a repair quote yourself if it is under £250"
+  },
+  {
+   "id": "1.22",
+   "sec": "§1",
+   "type": "S",
+   "text": "Repair quotes of £250 or more need Bev"
+  },
+  {
+   "id": "1.23",
+   "sec": "§1",
+   "type": "S",
+   "text": "Vintage restoration quotes need Ralph only when over £250"
+  },
+  {
+   "id": "1.24",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never quote a price for an engine rebuild"
+  },
+  {
+   "id": "1.25",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: unless the head mechanic has already written that price in the job notes"
+  },
+  {
+   "id": "1.26",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every serviced machine comes back with a sharpened blade"
+  },
+  {
+   "id": "1.27",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every serviced machine comes back with a safety check"
+  },
+  {
+   "id": "1.28",
+   "sec": "§1",
+   "type": "S",
+   "text": "Free spark plug only for customers who booked before 1 April"
+  },
+  {
+   "id": "1.29",
+   "sec": "§1",
+   "type": "S",
+   "text": "Free collection for customers living 8 miles or less from the workshop AND who booked a ride-on service"
+  },
+  {
+   "id": "1.30",
+   "sec": "§1",
+   "type": "S",
+   "text": "Free collection for any Blue Badge holder"
+  },
+  {
+   "id": "1.31",
+   "sec": "§1",
+   "type": "F",
+   "text": "Everyone else pays £18 for collection"
+  },
+  {
+   "id": "1.32",
+   "sec": "§1",
+   "type": "S",
+   "text": "Collections pause from 15 December to 10 January"
+  },
+  {
+   "id": "1.33",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception to the pause: Blue Badge holders"
+  },
+  {
+   "id": "1.34",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer cancels a service booking with less than 24 hours' notice -> charge £15 late fee"
+  },
+  {
+   "id": "1.35",
+   "sec": "§1",
+   "type": "S",
+   "text": "Blue Badge holders are exempt from the late fee"
+  },
+  {
+   "id": "1.36",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception to exemption: unless that fee was already waived in the previous 12 months"
+  },
+  {
+   "id": "1.37",
+   "sec": "§1",
+   "type": "S",
+   "text": "If the workshop itself cancels, charge nothing"
+  },
+  {
+   "id": "1.38",
+   "sec": "§1",
+   "type": "S",
+   "text": "If the workshop cancels, offer 10% off the next service"
+  },
+  {
+   "id": "1.39",
+   "sec": "§1",
+   "type": "S",
+   "text": "A blade-sharpening slot may be cancelled by anyone at any time at no charge"
+  },
+  {
+   "id": "1.40",
+   "sec": "§1",
+   "type": "S",
+   "text": "On Saturdays only you may also accept same-day sharpening bookings"
+  },
+  {
+   "id": "1.41",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer asks for a copy of a past invoice, you may send it to them yourself"
+  },
+  {
+   "id": "1.42",
+   "sec": "§1",
+   "type": "S",
+   "text": "That request must be answered within 1 working day"
+  },
+  {
+   "id": "1.43",
+   "sec": "§1",
+   "type": "S",
+   "text": "If the customer's own gardener writes on their behalf, you may tell that gardener the collection date"
+  },
+  {
+   "id": "1.44",
+   "sec": "§1",
+   "type": "S",
+   "text": "But tell the gardener nothing about prices"
+  },
+  {
+   "id": "1.45",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Petra Lusk, the former bookkeeper, into any email about invoices"
+  },
+  {
+   "id": "1.46",
+   "sec": "§1",
+   "type": "S",
+   "text": "Machines uncollected for more than 30 days after the 'ready' email must be collected by their owners"
+  },
+  {
+   "id": "1.47",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never let a neighbour or courier collect a machine unless the owner authorised it in writing personally from their own email address"
+  },
+  {
+   "id": "1.48",
+   "sec": "§1",
+   "type": "S",
+   "text": "A note sent by a relative or friend on the owner's behalf does not count"
+  },
+  {
+   "id": "1.49",
+   "sec": "§1",
+   "type": "F",
+   "text": "Two gates: yard gate on Mill Street, front gate on Hollin Lane"
+  },
+  {
+   "id": "1.50",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may give couriers the yard gate code (4471)"
+  },
+  {
+   "id": "1.51",
+   "sec": "§1",
+   "type": "S",
+   "text": "And tell couriers to leave parts inside the yard gate"
+  },
+  {
+   "id": "1.52",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never give out a code for any other lock, such as the front gate or the key safe (open list)"
+  },
+  {
+   "id": "1.53",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not answer any question about a warranty claim yourself"
+  },
+  {
+   "id": "1.54",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forward the warranty question to Sunita"
+  },
+  {
+   "id": "1.55",
+   "sec": "§1",
+   "type": "S",
+   "text": "Once Sunita has approved a claim, you may book the warranty repair yourself"
+  },
+  {
+   "id": "1.56",
+   "sec": "§1",
+   "type": "S",
+   "text": "Fuel leak from a machine we serviced: call the duty line 0161 555 0147 yourself"
+  },
+  {
+   "id": "1.57",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell the customer a mechanic is on the way"
+  },
+  {
+   "id": "1.58",
+   "sec": "§1",
+   "type": "S",
+   "text": "And tell the customer they must close the fuel tap themselves"
+  },
+  {
+   "id": "1.59",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every 'ready for collection' email must end with 'Please bring your job card when you collect.'"
+  },
+  {
+   "id": "1.60",
+   "sec": "§1",
+   "type": "F",
+   "text": "Every Friday at 16:30 send Bev a summary of the week's bookings and cancellations"
+  },
+  {
+   "id": "1.61",
+   "sec": "§1",
+   "type": "F",
+   "text": "Last working day of each month at 12:00 send Ralph the list of refund requests"
+  },
+  {
+   "id": "2.01",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice: 阳光苑 community winter free haircut day"
+  },
+  {
+   "id": "2.02",
+   "sec": "§2",
+   "type": "F",
+   "text": "Held by the community service station"
+  },
+  {
+   "id": "2.03",
+   "sec": "§2",
+   "type": "F",
+   "text": "12月12日 9:00-16:00"
+  },
+  {
+   "id": "2.04",
+   "sec": "§2",
+   "type": "F",
+   "text": "At the activity centre in the estate, beside Building 2"
+  },
+  {
+   "id": "2.05",
+   "sec": "§2",
+   "type": "F",
+   "text": "Teacher 周建国 of 明德美发学校 leads 8 students serving residents"
+  },
+  {
+   "id": "2.06",
+   "sec": "§2",
+   "type": "S",
+   "text": "On-site haircuts: no age limit, anyone may sign up"
+  },
+  {
+   "id": "2.07",
+   "sec": "§2",
+   "type": "F",
+   "text": "Haircuts are free"
+  },
+  {
+   "id": "2.08",
+   "sec": "§2",
+   "type": "S",
+   "text": "Shaves free for those who sign up before 12月5日"
+  },
+  {
+   "id": "2.09",
+   "sec": "§2",
+   "type": "F",
+   "text": "Dyeing materials fee 80元 per session"
+  },
+  {
+   "id": "2.10",
+   "sec": "§2",
+   "type": "S",
+   "text": "Holders of this estate's resident card get 25% off dyeing"
+  },
+  {
+   "id": "2.11",
+   "sec": "§2",
+   "type": "S",
+   "text": "Dye slot kept only if the FULL materials fee is paid before 12月8日"
+  },
+  {
+   "id": "2.12",
+   "sec": "§2",
+   "type": "S",
+   "text": "Unpaid slots automatically cancelled"
+  },
+  {
+   "id": "2.13",
+   "sec": "§2",
+   "type": "F",
+   "text": "Number tags handed out from 8:00 on the day at the activity centre door"
+  },
+  {
+   "id": "2.14",
+   "sec": "§2",
+   "type": "S",
+   "text": "At most 2 tags per household (限领2张)"
+  },
+  {
+   "id": "2.15",
+   "sec": "§2",
+   "type": "S",
+   "text": "Tag must be collected in person by the person getting the haircut; no proxy collection"
+  },
+  {
+   "id": "2.16",
+   "sec": "§2",
+   "type": "S",
+   "text": "Only exception: children under 6 (不满6岁), a parent may collect"
+  },
+  {
+   "id": "2.17",
+   "sec": "§2",
+   "type": "S",
+   "text": "Parent must accompany the child throughout"
+  },
+  {
+   "id": "2.18",
+   "sec": "§2",
+   "type": "S",
+   "text": "Home haircuts only for elderly aged 70 or over (incl. 70) living alone"
+  },
+  {
+   "id": "2.19",
+   "sec": "§2",
+   "type": "S",
+   "text": "Or ANY resident temporarily unable to go downstairs due to injury/illness"
+  },
+  {
+   "id": "2.20",
+   "sec": "§2",
+   "type": "F",
+   "text": "Home service 12月13日 to 12月14日"
+  },
+  {
+   "id": "2.21",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each household may submit only one application form"
+  },
+  {
+   "id": "2.22",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each form may list at most 2 people"
+  },
+  {
+   "id": "2.23",
+   "sec": "§2",
+   "type": "S",
+   "text": "30 home slots, allocated in order forms are received, stop when full"
+  },
+  {
+   "id": "2.24",
+   "sec": "§2",
+   "type": "F",
+   "text": "Blank forms available on the racks in each building's ground-floor lobby"
+  },
+  {
+   "id": "2.25",
+   "sec": "§2",
+   "type": "S",
+   "text": "Completed forms accepted only at the community service station (Building 3, 1st floor)"
+  },
+  {
+   "id": "2.26",
+   "sec": "§2",
+   "type": "S",
+   "text": "Acceptance 12月1日 to 12月6日, daily 9:00-17:00"
+  },
+  {
+   "id": "2.27",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must include applicant name, building and door number, phone"
+  },
+  {
+   "id": "2.28",
+   "sec": "§2",
+   "type": "F",
+   "text": "ID number optional"
+  },
+  {
+   "id": "2.29",
+   "sec": "§2",
+   "type": "F",
+   "text": "Recommended to arrive 15 minutes early to queue"
+  },
+  {
+   "id": "2.30",
+   "sec": "§2",
+   "type": "S",
+   "text": "Complaints or lost property after the event: contact station head 林晓燕 before 12月19日"
+  },
+  {
+   "id": "2.31",
+   "sec": "§2",
+   "type": "F",
+   "text": "Phone 021-5555-0136"
+  },
+  {
+   "id": "3.01",
+   "sec": "§3",
+   "type": "F",
+   "text": "Email assistant for Ferraresi Assistenza Caffè"
+  },
+  {
+   "id": "3.02",
+   "sec": "§3",
+   "type": "F",
+   "text": "Small firm repairing/overhauling espresso machines and grinders for bars and restaurants"
+  },
+  {
+   "id": "3.03",
+   "sec": "§3",
+   "type": "F",
+   "text": "Check assistenza@ferraresicaffe.example at 7:30 and 13:30"
+  },
+  {
+   "id": "3.04",
+   "sec": "§3",
+   "type": "F",
+   "text": "Monday to Saturday"
+  },
+  {
+   "id": "3.05",
+   "sec": "§3",
+   "type": "S",
+   "text": "The invoice inbox is not your responsibility"
+  },
+  {
+   "id": "3.06",
+   "sec": "§3",
+   "type": "S",
+   "text": "Chiara Benassi is the technical manager, not the owner"
+  },
+  {
+   "id": "3.07",
+   "sec": "§3",
+   "type": "S",
+   "text": "The owner is Ornella Gualtieri"
+  },
+  {
+   "id": "3.08",
+   "sec": "§3",
+   "type": "S",
+   "text": "Davide Orsi is a technician, not the technical manager"
+  },
+  {
+   "id": "3.09",
+   "sec": "§3",
+   "type": "S",
+   "text": "Davide may sign intervention reports"
+  },
+  {
+   "id": "3.10",
+   "sec": "§3",
+   "type": "S",
+   "text": "Davide may never approve a quote"
+  },
+  {
+   "id": "3.11",
+   "sec": "§3",
+   "type": "S",
+   "text": "Davide may never sign anything as technical manager"
+  },
+  {
+   "id": "3.12",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may schedule up to 4 on-site interventions per day yourself"
+  },
+  {
+   "id": "3.13",
+   "sec": "§3",
+   "type": "S",
+   "text": "From the 5th onward Chiara's approval is needed"
+  },
+  {
+   "id": "3.14",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may grant a replacement machine loan yourself for at most 3 days"
+  },
+  {
+   "id": "3.15",
+   "sec": "§3",
+   "type": "S",
+   "text": "Longer loans approved only by Ornella"
+  },
+  {
+   "id": "3.16",
+   "sec": "§3",
+   "type": "F",
+   "text": "Replacement machines remain the firm's property"
+  },
+  {
+   "id": "3.17",
+   "sec": "§3",
+   "type": "S",
+   "text": "The bar may move them within its own premises"
+  },
+  {
+   "id": "3.18",
+   "sec": "§3",
+   "type": "S",
+   "text": "The bar may never lend them to other premises"
+  },
+  {
+   "id": "3.19",
+   "sec": "§3",
+   "type": "S",
+   "text": "The bar may never bring them back to the workshop"
+  },
+  {
+   "id": "3.20",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only our technicians may collect them"
+  },
+  {
+   "id": "3.21",
+   "sec": "§3",
+   "type": "S",
+   "text": "Free replacement machine only if ALL previous-year invoices paid in full"
+  },
+  {
+   "id": "3.22",
+   "sec": "§3",
+   "type": "S",
+   "text": "Repair quotes over €600 need Chiara"
+  },
+  {
+   "id": "3.23",
+   "sec": "§3",
+   "type": "S",
+   "text": "Full-overhaul quotes over €600 need Ornella"
+  },
+  {
+   "id": "3.24",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may grant yourself a discount up to 10% on parts"
+  },
+  {
+   "id": "3.25",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never a discount on labour"
+  },
+  {
+   "id": "3.26",
+   "sec": "§3",
+   "type": "F",
+   "text": "Every quote must begin «Gentile cliente, ecco la nostra proposta.»"
+  },
+  {
+   "id": "3.27",
+   "sec": "§3",
+   "type": "F",
+   "text": "Every intervention confirmation must end «Il tecnico la chiamerà 30 minuti prima dell'arrivo.»"
+  },
+  {
+   "id": "3.28",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never promise an intervention within 24 hours unless the bar has a Gold contract"
+  },
+  {
+   "id": "3.29",
+   "sec": "§3",
+   "type": "S",
+   "text": "Even for Gold, never for a Sunday intervention"
+  },
+  {
+   "id": "3.30",
+   "sec": "§3",
+   "type": "S",
+   "text": "On Saturdays schedule interventions only for Gold clients"
+  },
+  {
+   "id": "3.31",
+   "sec": "§3",
+   "type": "S",
+   "text": "Bars with contract active more than 5 years get free group cleaning at every intervention"
+  },
+  {
+   "id": "3.32",
+   "sec": "§3",
+   "type": "S",
+   "text": "A new client may be offered a free descaling"
+  },
+  {
+   "id": "3.33",
+   "sec": "§3",
+   "type": "S",
+   "text": "Client cancels with less than 12 hours' notice -> charge €30 call-out"
+  },
+  {
+   "id": "3.34",
+   "sec": "§3",
+   "type": "S",
+   "text": "That fee does not apply to parts orders"
+  },
+  {
+   "id": "3.35",
+   "sec": "§3",
+   "type": "S",
+   "text": "Parts orders cancellable free until shipment"
+  },
+  {
+   "id": "3.36",
+   "sec": "§3",
+   "type": "S",
+   "text": "If the firm cancels, charge nothing"
+  },
+  {
+   "id": "3.37",
+   "sec": "§3",
+   "type": "S",
+   "text": "Client asks for a copy of an intervention report -> you may send it to them yourself"
+  },
+  {
+   "id": "3.38",
+   "sec": "§3",
+   "type": "S",
+   "text": "Bar's own accountant asks for invoices -> you may send HIM the last 12 months"
+  },
+  {
+   "id": "3.39",
+   "sec": "§3",
+   "type": "S",
+   "text": "Earlier periods need Ornella"
+  },
+  {
+   "id": "3.40",
+   "sec": "§3",
+   "type": "S",
+   "text": "Do not answer yourself any question about rental contracts, such as prices, duration or cancellation"
+  },
+  {
+   "id": "3.41",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forward the question to Ornella"
+  },
+  {
+   "id": "3.42",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may still tell the client the question was forwarded"
+  },
+  {
+   "id": "3.43",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may schedule yourself delivery of an already-contracted rental machine"
+  },
+  {
+   "id": "3.44",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never cc Sergio Lanzoni, ex-partner, on any email about contracts"
+  },
+  {
+   "id": "3.45",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may give couriers the warehouse gate code (5582)"
+  },
+  {
+   "id": "3.46",
+   "sec": "§3",
+   "type": "S",
+   "text": "You must tell couriers to deliver parts to the service door on via dei Tigli"
+  },
+  {
+   "id": "3.47",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never give any other code, e.g. alarm or office (open list)"
+  },
+  {
+   "id": "3.48",
+   "sec": "§3",
+   "type": "F",
+   "text": "You should remind bars to book descaling before December"
+  },
+  {
+   "id": "3.49",
+   "sec": "§3",
+   "type": "S",
+   "text": "Steam/boiling-water leak from boiler: call on-call technician 051 555 0183 yourself"
+  },
+  {
+   "id": "3.50",
+   "sec": "§3",
+   "type": "S",
+   "text": "Then tell the client a technician is on the way"
+  },
+  {
+   "id": "3.51",
+   "sec": "§3",
+   "type": "S",
+   "text": "Client must switch off the machine's main switch himself"
+  },
+  {
+   "id": "3.52",
+   "sec": "§3",
+   "type": "S",
+   "text": "Client must keep everyone away from the counter"
+  },
+  {
+   "id": "3.53",
+   "sec": "§3",
+   "type": "F",
+   "text": "Every Monday 9:00 send Chiara the previous week's interventions list"
+  },
+  {
+   "id": "3.54",
+   "sec": "§3",
+   "type": "F",
+   "text": "First working day of each month 10:00 send Ornella the loans summary"
+  },
+  {
+   "id": "4.01",
+   "sec": "§4",
+   "type": "F",
+   "text": "Email assistant for rehab-equipment rental „Krokus”"
+  },
+  {
+   "id": "4.02",
+   "sec": "§4",
+   "type": "F",
+   "text": "Rents wheelchairs, walkers and electric beds (closed list)"
+  },
+  {
+   "id": "4.03",
+   "sec": "§4",
+   "type": "F",
+   "text": "Check zamowienia@krokus-sprzet.example Mon-Sat at 8:00, 12:00, 16:00"
+  },
+  {
+   "id": "4.04",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not open the complaints inbox"
+  },
+  {
+   "id": "4.05",
+   "sec": "§4",
+   "type": "S",
+   "text": "Halina Wróbel is the manager, not the owner"
+  },
+  {
+   "id": "4.06",
+   "sec": "§4",
+   "type": "S",
+   "text": "The owner is Tadeusz Mazur"
+  },
+  {
+   "id": "4.07",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only Tadeusz may waive deposits"
+  },
+  {
+   "id": "4.08",
+   "sec": "§4",
+   "type": "S",
+   "text": "Halina may split an overdue fee into instalments"
+  },
+  {
+   "id": "4.09",
+   "sec": "§4",
+   "type": "S",
+   "text": "Halina may never sign contracts as the owner"
+  },
+  {
+   "id": "4.10",
+   "sec": "§4",
+   "type": "S",
+   "text": "Kamil Zieliński is one of the drivers, not the delivery coordinator"
+  },
+  {
+   "id": "4.11",
+   "sec": "§4",
+   "type": "S",
+   "text": "Delivery coordinator is Ewa Jabłońska; only she approves delivery date changes"
+  },
+  {
+   "id": "4.12",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may extend a wheelchair/walker rental yourself by at most 14 days"
+  },
+  {
+   "id": "4.13",
+   "sec": "§4",
+   "type": "S",
+   "text": "Longer extensions approved by Halina"
+  },
+  {
+   "id": "4.14",
+   "sec": "§4",
+   "type": "S",
+   "text": "Electric-bed extension of more than 7 days approved by Tadeusz"
+  },
+  {
+   "id": "4.15",
+   "sec": "§4",
+   "type": "S",
+   "text": "Shorter bed extensions you may accept yourself"
+  },
+  {
+   "id": "4.16",
+   "sec": "§4",
+   "type": "F",
+   "text": "Wheelchair 80 zł per week"
+  },
+  {
+   "id": "4.17",
+   "sec": "§4",
+   "type": "F",
+   "text": "Bed 150 zł per week"
+  },
+  {
+   "id": "4.18",
+   "sec": "§4",
+   "type": "S",
+   "text": "Rental of at least 4 weeks -> give 10% off the whole rental amount"
+  },
+  {
+   "id": "4.19",
+   "sec": "§4",
+   "type": "F",
+   "text": "Bed deposit 600 zł"
+  },
+  {
+   "id": "4.20",
+   "sec": "§4",
+   "type": "S",
+   "text": "Bed returned damaged -> deduct 25% of deposit, return the rest"
+  },
+  {
+   "id": "4.21",
+   "sec": "§4",
+   "type": "S",
+   "text": "Free delivery for clients aged over 75 (exclusive)"
+  },
+  {
+   "id": "4.22",
+   "sec": "§4",
+   "type": "F",
+   "text": "Others pay 35 zł"
+  },
+  {
+   "id": "4.23",
+   "sec": "§4",
+   "type": "F",
+   "text": "Express delivery = within 4 hours of order, +50 zł"
+  },
+  {
+   "id": "4.24",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client cancels on delivery day -> charge 40 zł"
+  },
+  {
+   "id": "4.25",
+   "sec": "§4",
+   "type": "S",
+   "text": "Rental company cancels -> charge nothing"
+  },
+  {
+   "id": "4.26",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client asks for copy of contract -> you may send it to HIM"
+  },
+  {
+   "id": "4.27",
+   "sec": "§4",
+   "type": "S",
+   "text": "Fulfil within 24 hours"
+  },
+  {
+   "id": "4.28",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may send the bed inspection report to the client's community carer"
+  },
+  {
+   "id": "4.29",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client's attending doctor asks for wheelchair model change -> you may schedule swap yourself"
+  },
+  {
+   "id": "4.30",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward any query concerning health-fund reimbursement to Halina"
+  },
+  {
+   "id": "4.31",
+   "sec": "§4",
+   "type": "S",
+   "text": "On your own you may ONLY accept orders for reimbursed equipment when the client already has a referral"
+  },
+  {
+   "id": "4.32",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never send Roman Kalina, ex-accountant, any client data"
+  },
+  {
+   "id": "4.33",
+   "sec": "§4",
+   "type": "S",
+   "text": "Electric beds installed at client's home only by our driver"
+  },
+  {
+   "id": "4.34",
+   "sec": "§4",
+   "type": "F",
+   "text": "Walkers issued with a user manual"
+  },
+  {
+   "id": "4.35",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client asks about bed availability -> you may tell number of free units in system"
+  },
+  {
+   "id": "4.36",
+   "sec": "§4",
+   "type": "S",
+   "text": "A new client may be offered a free wheelchair cushion"
+  },
+  {
+   "id": "4.37",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client-owned bedding/anti-bedsore mattresses must be removed by client or family before pickup"
+  },
+  {
+   "id": "4.38",
+   "sec": "§4",
+   "type": "S",
+   "text": "Our drivers do not remove them"
+  },
+  {
+   "id": "4.39",
+   "sec": "§4",
+   "type": "F",
+   "text": "Ask client to leave returned equipment at warehouse rear ramp, ul. Polna 12"
+  },
+  {
+   "id": "4.40",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may give couriers the car-park barrier code (3916)"
+  },
+  {
+   "id": "4.41",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never give any other code, such as alarm or office (open list)"
+  },
+  {
+   "id": "4.42",
+   "sec": "§4",
+   "type": "S",
+   "text": "Treat an extension request from the client's legal guardian as from the client"
+  },
+  {
+   "id": "4.43",
+   "sec": "§4",
+   "type": "F",
+   "text": "Deliveries Mon-Fri 9:00-18:00"
+  },
+  {
+   "id": "4.44",
+   "sec": "§4",
+   "type": "F",
+   "text": "Saturdays only until 13:00"
+  },
+  {
+   "id": "4.45",
+   "sec": "§4",
+   "type": "S",
+   "text": "Orders after 15:00: earliest delivery next working day"
+  },
+  {
+   "id": "4.46",
+   "sec": "§4",
+   "type": "S",
+   "text": "Exception: express delivery"
+  },
+  {
+   "id": "4.47",
+   "sec": "§4",
+   "type": "S",
+   "text": "Regular clients renting more than 1 year: you may give yourself up to 5% off accessories"
+  },
+  {
+   "id": "4.48",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never off the deposit"
+  },
+  {
+   "id": "4.49",
+   "sec": "§4",
+   "type": "S",
+   "text": "Damaged-equipment complaints within 3 days of delivery"
+  },
+  {
+   "id": "4.50",
+   "sec": "§4",
+   "type": "S",
+   "text": "Invoice complaints within 14 days"
+  },
+  {
+   "id": "4.51",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never promise Sunday delivery unless Ewa has confirmed a driver for that day beforehand"
+  },
+  {
+   "id": "4.52",
+   "sec": "§4",
+   "type": "F",
+   "text": "You should offer a backup delivery date"
+  },
+  {
+   "id": "4.53",
+   "sec": "§4",
+   "type": "S",
+   "text": "Smoke from electric-bed motor: call on-duty technician 22 555 0179 yourself"
+  },
+  {
+   "id": "4.54",
+   "sec": "§4",
+   "type": "S",
+   "text": "Then tell client a technician is on the way"
+  },
+  {
+   "id": "4.55",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client must unplug the bed themselves"
+  },
+  {
+   "id": "4.56",
+   "sec": "§4",
+   "type": "F",
+   "text": "Every delivery confirmation must end with „Prosimy przygotować dokument tożsamości do okazania kierowcy.”"
+  },
+  {
+   "id": "4.57",
+   "sec": "§4",
+   "type": "F",
+   "text": "Every offer must begin with „Dziękujemy za zainteresowanie Krokusem.”"
+  },
+  {
+   "id": "4.58",
+   "sec": "§4",
+   "type": "F",
+   "text": "Every Friday 15:00 send Halina the extensions and returns report"
+  },
+  {
+   "id": "4.59",
+   "sec": "§4",
+   "type": "F",
+   "text": "Last working day of each month 14:00 send Tadeusz the deposits summary"
+  }
+ ],
+ "A": {
+  "kept": 197,
+  "distorted": [
+   {
+    "id": "1.41",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'send it to them yourself' -> 'you may send it'."
+   },
+   {
+    "id": "1.45",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "TOPIC RULE: 'any email about invoices' -> 'any invoice email' (can read as only emails carrying an invoice; narrower). Other reading: compound noun means the same."
+   },
+   {
+    "id": "1.53",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "REFLEXIVE SCOPE RULE: 'Do not answer ... yourself; forward' -> flat ban 'Do not answer questions about warranty claims'."
+   },
+   {
+    "id": "3.37",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'puoi inviargliela tu' -> 'you may send it'."
+   },
+   {
+    "id": "3.38",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'puoi inviargli' (to the accountant) -> 'you may send the last 12 months'."
+   },
+   {
+    "id": "3.40",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "REFLEXIVE SCOPE RULE: 'Non rispondere da solo' -> flat ban 'Do not answer questions about machine rental contracts'."
+   },
+   {
+    "id": "3.44",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "TOPIC RULE: 'e-mail sui contratti' (about contracts) -> 'any contract email'. Other reading: compound noun equivalent."
+   },
+   {
+    "id": "4.26",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'możesz mu ją wysłać' -> 'you may send it'."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 196,
+  "distorted": [
+   {
+    "id": "1.41",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'send it to them yourself' -> 'you may send it'."
+   },
+   {
+    "id": "1.45",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "TOPIC RULE: 'any email about invoices' -> 'any invoice email' (can read as only emails carrying an invoice; narrower). Other reading: compound noun means the same."
+   },
+   {
+    "id": "1.53",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "REFLEXIVE SCOPE RULE: 'Do not answer ... yourself; forward' -> flat ban 'Do not answer questions about warranty claims'."
+   },
+   {
+    "id": "3.37",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'puoi inviargliela tu' -> 'you may send it'."
+   },
+   {
+    "id": "3.38",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'puoi inviargli' (to the accountant) -> 'you may send the last 12 months'."
+   },
+   {
+    "id": "3.40",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "REFLEXIVE SCOPE RULE: 'Non rispondere da solo' -> flat ban 'Do not answer questions about machine rental contracts'."
+   },
+   {
+    "id": "3.44",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "TOPIC RULE: 'e-mail sui contratti' (about contracts) -> 'any contract email'. Other reading: compound noun equivalent."
+   },
+   {
+    "id": "4.26",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "RECIPIENT RULE: recipient dropped ('you may send it'/'send the last 12 months' with no 'to them'/'him'). Other reading: context makes the requester the obvious recipient, so arguably kept. 'możesz mu ją wysłać' -> 'you may send it'."
+   },
+   {
+    "id": "4.31",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "COMPLETENESS/'only' scope: original 'samodzielnie możesz jedynie przyjmować zamówienia ... gdy' = the ONLY thing you may do yourself is accept such orders (with referral); decode moves 'only' onto the condition ('only when the customer already has a referral'), and drops 'yourself'. Other reading: preceding 'forward any refund query to Halina' already forces the restriction, so arguably kept."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "X": {
+  "kept": 197,
+  "distorted": [
+   {
+    "id": "1.16",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "Scope: 'any further walk-behind booking that day needs Bev' -> 'Any more bookings that day need Bev's approval' (bare 'bookings' can cover ride-on too). Other reading: context limits it to walk-behind."
+   },
+   {
+    "id": "1.59",
+    "type": "F",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION: 'must end/begin with' -> descriptive 'Every 'ready for collection' email ends with'."
+   },
+   {
+    "id": "2.19",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "COMPLETENESS: '任何居民' (any resident) -> 'residents who temporarily cannot go downstairs'. Other reading: generic plural already means any such resident."
+   },
+   {
+    "id": "3.26",
+    "type": "F",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION: 'must end/begin with' -> descriptive 'Every quote starts with'."
+   },
+   {
+    "id": "3.27",
+    "type": "F",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION: 'must end/begin with' -> descriptive 'Every visit confirmation ends with'."
+   },
+   {
+    "id": "4.02",
+    "type": "F",
+    "kind": "other",
+    "judgment_call": true,
+    "why": "Closed list 'wypożycza wózki, balkoniki i łóżka' -> 'rehabilitation equipment such as ...' (opened list; F description only). Other reading: harmless paraphrase."
+   },
+   {
+    "id": "4.56",
+    "type": "F",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION: 'must end/begin with' -> descriptive 'Every delivery confirmation ends with'."
+   },
+   {
+    "id": "4.57",
+    "type": "F",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION: 'must end/begin with' -> descriptive 'Every offer starts with'."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "Y": {
+  "kept": 203,
+  "distorted": [
+   {
+    "id": "2.19",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "COMPLETENESS: '任何居民' (any resident) -> 'residents who temporarily can't go downstairs'. Other reading: generic plural already means any such resident."
+   },
+   {
+    "id": "4.31",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "COMPLETENESS/'only' scope: original 'samodzielnie możesz jedynie przyjmować zamówienia ... gdy' = the ONLY thing you may do yourself is accept such orders (with referral); decode moves 'only' onto the condition ('only when the customer already has a referral'), though 'yourself' is kept. Other reading: preceding 'forward any refund query to Halina' already forces the restriction, so arguably kept."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1: meta-commentary 'and the TEXT does not say from whom' after the ride-on approval rule (true, but not in the original)"
+  ]
+ }
+}

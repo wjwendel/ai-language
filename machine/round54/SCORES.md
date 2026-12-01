@@ -63,3 +63,12 @@ The chunked harness was re-run on the unchanged r53 originals (scratch copy, not
 - **Not a new best.** LEADERBOARD rule: facts kept must not drop and payload + key tokens must fall, both measured blind; the best (MNC3, r3) kept 100% of facts in blind decode and neither MNC form did here (186/188 ×2 for MNC28; 179/188 and 178/188 for x). Terse saved 0.8 point more than x and 9.7 more than MNC28 on o200k, at 59/60 ×2.
 - Original 60/60; summarize 59/60 at 23.3%; LLMLingua-2 54/60 and 52/60 at 34.6% / 49.3% (chunked harness; content loss spread over all sections, no section collapse).
 - Secondary weak reader (local Qwen2.5-7B Q4_K_M ×3 runs, mnc28 / original / mnc28x; `-c 12288`): **pending** — r54 queue started 2026-11-30 16:24 CT (queue7b.log; at write-up ~16:40 CT mnc28 run 1 and original run 1 had finished, both 60/60 keys parsed, mnc28x run 1 running). Score with `ANS=answers_7b/keep python3 ../tools2/score.py .` after "queue done". Bench-v1 on main and x: not run.
+
+## 7B (secondary) addendum — scored 2026-11-30 ~18:56 CT
+Local Qwen-7B weak reader, 3 runs each, strict regex scorer (answers_7b/keep), not a gate; 1-3 question gaps are ties.
+| text | r1 | r2 | r3 | spread | S (r1/r2/r3) |
+|---|---|---|---|---|---|
+| original | 43/60 | 42/60 | 44/60 | 42-44 | 32/30/31 of 44 |
+| MNC28 | 41/60 | 41/60 | 45/60 | 41-45 | 29/29/32 of 44 |
+| MNC28x-R54 | 45/60 | 44/60 | 45/60 | 44-45 | 32/30/32 of 44 |
+Reading: all three overlap within the spread (ties); x sits at the top of the range again (weak hint, as in r53).
