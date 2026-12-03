@@ -1,0 +1,7 @@
+The payload is 2056 o200k tokens. That meets the target of 2057 by 1 token, but it is 36 over terse (2020), so it did not get below terse. Original: 3660. Path: terse 2020 → STEP 2 +105 → STEP 3 −22 → STEP 5 undo −16 → STEP 5 extra cuts −31.
+Net STEP 2 cost per R-item (count of STEP 2 rows in brackets): R23 +36 (11), R6 +15 (4), R19 +8 (4), R3 +7 (6, one undone), R25 +7 (3), R28 +7 (5), R10 +4 (3), R29 +3 (2 own rows; most item nouns sit inside R23 rows), R31 +3 (3; the §2 "at all" trial at +2 was undone), R15 +2, R21 +2, R11 +1, R20 +1, R18 0, R26 0, R4 0 (+3 then undone), R24 0 (no rows; cancel triggers already name tour/workshop through R3 rows), R27 is the budget rule (no rows), R22 −1, R30 −1 (the "may only send client damage-report form yourself…" form is 18 tokens, the same as the terse line), R16 −2 (+8 then −10 undone), R7 −3. Name-script changes cost 0. Cuts saved 53 tokens: 22 in STEP 3 and 31 more of the same no-risk kinds in STEP 5. Every check (a)–(r) passes.
+Uncertain: some cuts are judgment calls: "rental 8–12" and "weekdays 18–20" with ":00" dropped, "Reply group requests", and "she MUST NOT sign" for Iryna. STEP 5 also undid some R16 and R4 verb/object additions as not required: "No Monday workshops", "never any other code", "no other agency", "no other lock codes", "No animals". The RULES' Keep line turned the §4 names into Cyrillic and the §2 name into kanji. §2 keeps "Oct 1–Jan 31" without the ambiguous までに wording.
+
+Files are in /workspace/jordan-context/ailang/machine/round56:
+- payload_mnc28x.txt
+- NOTE-mnc28x.md
