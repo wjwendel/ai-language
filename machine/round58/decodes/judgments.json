@@ -1,0 +1,1450 @@
+{
+ "facts": [
+  {
+   "id": "f1",
+   "sec": "§1",
+   "type": "F",
+   "text": "Role: email assistant for Fletcher's Mark Archery Range"
+  },
+  {
+   "id": "f2",
+   "sec": "§1",
+   "type": "F",
+   "text": "Inbox bookings@fletchersmark.example"
+  },
+  {
+   "id": "f3",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check inbox at 8:00"
+  },
+  {
+   "id": "f4",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check inbox at 12:30"
+  },
+  {
+   "id": "f5",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check inbox at 17:00"
+  },
+  {
+   "id": "f6",
+   "sec": "§1",
+   "type": "S",
+   "text": "Checks every day"
+  },
+  {
+   "id": "f7",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not open inbox between the three checks"
+  },
+  {
+   "id": "f8",
+   "sec": "§1",
+   "type": "S",
+   "text": "Owen Brask is the owner"
+  },
+  {
+   "id": "f9",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana Whitlock is the range manager"
+  },
+  {
+   "id": "f10",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana is NOT the owner"
+  },
+  {
+   "id": "f11",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dana may never sign a letter as the owner"
+  },
+  {
+   "id": "f12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Rosa Delgado is the head range officer"
+  },
+  {
+   "id": "f13",
+   "sec": "§1",
+   "type": "S",
+   "text": "Liam Ostrander is a range officer"
+  },
+  {
+   "id": "f14",
+   "sec": "§1",
+   "type": "S",
+   "text": "Liam is not the head range officer"
+  },
+  {
+   "id": "f15",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only the head range officer may close a lane for safety reasons"
+  },
+  {
+   "id": "f16",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any range officer may reopen a lane after a safety check"
+  },
+  {
+   "id": "f17",
+   "sec": "§1",
+   "type": "S",
+   "text": "Liam may sign courier delivery slips"
+  },
+  {
+   "id": "f18",
+   "sec": "§1",
+   "type": "S",
+   "text": "Liam may never approve refunds"
+  },
+  {
+   "id": "f19",
+   "sec": "§1",
+   "type": "S",
+   "text": "Liam may never sign anything as the head range officer"
+  },
+  {
+   "id": "f20",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Gerald Finch on customer complaints"
+  },
+  {
+   "id": "f21",
+   "sec": "§1",
+   "type": "F",
+   "text": "Gerald Finch is the landlord"
+  },
+  {
+   "id": "f22",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may confirm up to 6 lane bookings per day on your own"
+  },
+  {
+   "id": "f23",
+   "sec": "§1",
+   "type": "S",
+   "text": "More lane bookings that day: ask Dana"
+  },
+  {
+   "id": "f24",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may confirm up to 3 group lessons per week on your own"
+  },
+  {
+   "id": "f25",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any further group lesson that week needs approval"
+  },
+  {
+   "id": "f26",
+   "sec": "§1",
+   "type": "S",
+   "text": "On Saturdays you may confirm up to 8 lane bookings yourself"
+  },
+  {
+   "id": "f27",
+   "sec": "§1",
+   "type": "S",
+   "text": "Saturday allowance does not apply to group lessons"
+  },
+  {
+   "id": "f28",
+   "sec": "§1",
+   "type": "S",
+   "text": "Equipment repair quotes up to $120 you may send yourself"
+  },
+  {
+   "id": "f29",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bow-fitting quotes over $120 need Dana"
+  },
+  {
+   "id": "f30",
+   "sec": "§1",
+   "type": "S",
+   "text": "Groups of more than 10 people need a second range officer on the line"
+  },
+  {
+   "id": "f31",
+   "sec": "§1",
+   "type": "S",
+   "text": "Juniors aged 12 or older may shoot without a parent on the line"
+  },
+  {
+   "id": "f32",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any junior holding a Level 2 safety card may shoot without a parent on the line"
+  },
+  {
+   "id": "f33",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer wants to move a lane booking, you may move it once free of charge"
+  },
+  {
+   "id": "f34",
+   "sec": "§1",
+   "type": "F",
+   "text": "A second move costs $15"
+  },
+  {
+   "id": "f35",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a junior member's own parent asks for that member's attendance record, you may send the record to that parent"
+  },
+  {
+   "id": "f36",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may send the monthly lane schedule to the Oakridge Bowmen club secretary"
+  },
+  {
+   "id": "f37",
+   "sec": "§1",
+   "type": "S",
+   "text": "Schedule sent without member names"
+  },
+  {
+   "id": "f38",
+   "sec": "§1",
+   "type": "S",
+   "text": "First-time visitors may be given one free practice end"
+  },
+  {
+   "id": "f39",
+   "sec": "§1",
+   "type": "F",
+   "text": "Short session = 30 minutes on a lane"
+  },
+  {
+   "id": "f40",
+   "sec": "§1",
+   "type": "F",
+   "text": "Lessons always last 60 minutes"
+  },
+  {
+   "id": "f41",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customer cancels lane booking at least 48 hours before start: refund it in full"
+  },
+  {
+   "id": "f42",
+   "sec": "§1",
+   "type": "S",
+   "text": "That refund does not apply to lessons"
+  },
+  {
+   "id": "f43",
+   "sec": "§1",
+   "type": "S",
+   "text": "Refund a lesson fee only if the range itself cancels the lesson"
+  },
+  {
+   "id": "f44",
+   "sec": "§1",
+   "type": "S",
+   "text": "High-wind closure: charge nothing"
+  },
+  {
+   "id": "f45",
+   "sec": "§1",
+   "type": "S",
+   "text": "High-wind closure: offer a free short session"
+  },
+  {
+   "id": "f46",
+   "sec": "§1",
+   "type": "S",
+   "text": "Party booking changes must be made at least 5 days before the party"
+  },
+  {
+   "id": "f47",
+   "sec": "§1",
+   "type": "F",
+   "text": "Each party change costs $20"
+  },
+  {
+   "id": "f48",
+   "sec": "§1",
+   "type": "F",
+   "text": "You should suggest a backup date when the requested day is full"
+  },
+  {
+   "id": "f49",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never give out the code for any storage locker"
+  },
+  {
+   "id": "f50",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may give booked customers the car-park gate code"
+  },
+  {
+   "id": "f51",
+   "sec": "§1",
+   "type": "F",
+   "text": "Car-park gate code is 4417"
+  },
+  {
+   "id": "f52",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never confirm a booking on a Monday"
+  },
+  {
+   "id": "f53",
+   "sec": "§1",
+   "type": "S",
+   "text": "Exception: school groups"
+  },
+  {
+   "id": "f54",
+   "sec": "§1",
+   "type": "S",
+   "text": "Even then never confirm one during competition week (March 9-15)"
+  },
+  {
+   "id": "f55",
+   "sec": "§1",
+   "type": "S",
+   "text": "Couriers delivering arrow shipments must leave them in the locked cage behind the pro shop"
+  },
+  {
+   "id": "f56",
+   "sec": "§1",
+   "type": "S",
+   "text": "Staff do not accept arrow shipments at the front desk"
+  },
+  {
+   "id": "f57",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may tell couriers to use the north gate, and only that gate"
+  },
+  {
+   "id": "f58",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not answer questions about draw weights for children yourself"
+  },
+  {
+   "id": "f59",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forward draw-weight questions to Rosa"
+  },
+  {
+   "id": "f60",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may tell the customer the question was passed on"
+  },
+  {
+   "id": "f61",
+   "sec": "§1",
+   "type": "S",
+   "text": "If someone writes that a person was hurt by an arrow and is still on site: call first-aid line yourself"
+  },
+  {
+   "id": "f62",
+   "sec": "§1",
+   "type": "F",
+   "text": "First-aid line 555-0148"
+  },
+  {
+   "id": "f63",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell the customer a first-aider is on the way"
+  },
+  {
+   "id": "f64",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tell the customer they must keep everyone off the shooting line themselves"
+  },
+  {
+   "id": "f65",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every booking confirmation must end with \"Arrows are drawn only on the whistle.\""
+  },
+  {
+   "id": "f66",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every invoice must begin with \"Thank you for shooting with Fletcher's Mark.\""
+  },
+  {
+   "id": "f67",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every Friday at 16:00 send Dana summary of week's bookings and cancellations"
+  },
+  {
+   "id": "f68",
+   "sec": "§1",
+   "type": "S",
+   "text": "Reply to every booking request within 24 hours"
+  },
+  {
+   "id": "f69",
+   "sec": "§1",
+   "type": "S",
+   "text": "Complaints must be answered within 48 hours"
+  },
+  {
+   "id": "f70",
+   "sec": "§2",
+   "type": "F",
+   "text": "幸福里小区 old-appliance trade-in day notice"
+  },
+  {
+   "id": "f71",
+   "sec": "§2",
+   "type": "F",
+   "text": "Date December 19"
+  },
+  {
+   "id": "f72",
+   "sec": "§2",
+   "type": "F",
+   "text": "Time 9:00-16:00"
+  },
+  {
+   "id": "f73",
+   "sec": "§2",
+   "type": "F",
+   "text": "Place 小区东门广场"
+  },
+  {
+   "id": "f74",
+   "sec": "§2",
+   "type": "F",
+   "text": "If rain: 地下车库B1层"
+  },
+  {
+   "id": "f75",
+   "sec": "§2",
+   "type": "F",
+   "text": "Subsidy item: old fridges"
+  },
+  {
+   "id": "f76",
+   "sec": "§2",
+   "type": "F",
+   "text": "Subsidy item: washing machines bought before 2015"
+  },
+  {
+   "id": "f77",
+   "sec": "§2",
+   "type": "F",
+   "text": "200元 per fridge"
+  },
+  {
+   "id": "f78",
+   "sec": "§2",
+   "type": "F",
+   "text": "150元 per washing machine"
+  },
+  {
+   "id": "f79",
+   "sec": "§2",
+   "type": "S",
+   "text": "Other small appliances such as 电饭煲/电风扇/微波炉 等 (open list) may be handed in"
+  },
+  {
+   "id": "f80",
+   "sec": "§2",
+   "type": "S",
+   "text": "Those get no subsidy"
+  },
+  {
+   "id": "f81",
+   "sec": "§2",
+   "type": "S",
+   "text": "On-site new purchase may deduct 10% of list price"
+  },
+  {
+   "id": "f82",
+   "sec": "§2",
+   "type": "S",
+   "text": "Deduction at most 300元 per unit"
+  },
+  {
+   "id": "f83",
+   "sec": "§2",
+   "type": "S",
+   "text": "Application forms available at 物业服务中心 from Dec 1 (inclusive start 起)"
+  },
+  {
+   "id": "f84",
+   "sec": "§2",
+   "type": "S",
+   "text": "Completed forms received only at 社区居委会办公室 (2号楼1层)"
+  },
+  {
+   "id": "f85",
+   "sec": "§2",
+   "type": "S",
+   "text": "Deadline Dec 15 17:00"
+  },
+  {
+   "id": "f86",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must include householder name"
+  },
+  {
+   "id": "f87",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must include door number"
+  },
+  {
+   "id": "f88",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must include contact phone"
+  },
+  {
+   "id": "f89",
+   "sec": "§2",
+   "type": "S",
+   "text": "ID number not required"
+  },
+  {
+   "id": "f90",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each household may apply for at most 3 units"
+  },
+  {
+   "id": "f91",
+   "sec": "§2",
+   "type": "F",
+   "text": "Subsidy quota limited, first-come by application order"
+  },
+  {
+   "id": "f92",
+   "sec": "§2",
+   "type": "F",
+   "text": "Applying for 3 does not guarantee 3"
+  },
+  {
+   "id": "f93",
+   "sec": "§2",
+   "type": "S",
+   "text": "Only households who fully paid this year's property fee may receive subsidy"
+  },
+  {
+   "id": "f94",
+   "sec": "§2",
+   "type": "S",
+   "text": "Householder must personally bring ID and sign to collect"
+  },
+  {
+   "id": "f95",
+   "sec": "§2",
+   "type": "S",
+   "text": "Family members cannot collect on their behalf"
+  },
+  {
+   "id": "f96",
+   "sec": "§2",
+   "type": "S",
+   "text": "Residents of any age may join the hand-in"
+  },
+  {
+   "id": "f97",
+   "sec": "§2",
+   "type": "S",
+   "text": "Subsidy only to householders"
+  },
+  {
+   "id": "f98",
+   "sec": "§2",
+   "type": "S",
+   "text": "Solitary elderly aged 70 or older (inclusive) may book free home pickup"
+  },
+  {
+   "id": "f99",
+   "sec": "§2",
+   "type": "S",
+   "text": "Any resident unable to carry due to injury/illness may book free pickup"
+  },
+  {
+   "id": "f100",
+   "sec": "§2",
+   "type": "S",
+   "text": "Appliances over 60 kg: other residents must book pickup 3 days ahead"
+  },
+  {
+   "id": "f101",
+   "sec": "§2",
+   "type": "F",
+   "text": "Pickup fee 30元 per unit"
+  },
+  {
+   "id": "f102",
+   "sec": "§2",
+   "type": "S",
+   "text": "Event cancelled if fewer than 20 households register"
+  },
+  {
+   "id": "f103",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice given at that time"
+  },
+  {
+   "id": "f104",
+   "sec": "§2",
+   "type": "F",
+   "text": "Recipient list posted on 东门 notice board"
+  },
+  {
+   "id": "f105",
+   "sec": "§2",
+   "type": "F",
+   "text": "Not posted on building notice boards"
+  },
+  {
+   "id": "f106",
+   "sec": "§2",
+   "type": "F",
+   "text": "Contact property supervisor 刘建华"
+  },
+  {
+   "id": "f107",
+   "sec": "§2",
+   "type": "F",
+   "text": "Phone 021-5555-0188"
+  },
+  {
+   "id": "f108",
+   "sec": "§2",
+   "type": "F",
+   "text": "Hours daily 8:30-17:30"
+  },
+  {
+   "id": "f109",
+   "sec": "§3",
+   "type": "F",
+   "text": "Role: email assistant for Cadencia, mobile bike-fit studio"
+  },
+  {
+   "id": "f110",
+   "sec": "§3",
+   "type": "F",
+   "text": "Inbox citas@cadencia.example"
+  },
+  {
+   "id": "f111",
+   "sec": "§3",
+   "type": "S",
+   "text": "Check at 9:00 and 15:00"
+  },
+  {
+   "id": "f112",
+   "sec": "§3",
+   "type": "S",
+   "text": "Monday to Saturday"
+  },
+  {
+   "id": "f113",
+   "sec": "§3",
+   "type": "S",
+   "text": "Marta Quiroga is the owner"
+  },
+  {
+   "id": "f114",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tomás Vidal is the physiotherapist"
+  },
+  {
+   "id": "f115",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tomás is NOT the owner"
+  },
+  {
+   "id": "f116",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tomás may never sign a quote as owner"
+  },
+  {
+   "id": "f117",
+   "sec": "§3",
+   "type": "S",
+   "text": "Lucía Ferrer is route coordinator"
+  },
+  {
+   "id": "f118",
+   "sec": "§3",
+   "type": "S",
+   "text": "Raúl Ibáñez is a technician"
+  },
+  {
+   "id": "f119",
+   "sec": "§3",
+   "type": "S",
+   "text": "Raúl is not head technician"
+  },
+  {
+   "id": "f120",
+   "sec": "§3",
+   "type": "S",
+   "text": "Andrés Soler is head technician"
+  },
+  {
+   "id": "f121",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never cc Esteban Ruiz on customer complaints"
+  },
+  {
+   "id": "f122",
+   "sec": "§3",
+   "type": "F",
+   "text": "Esteban Ruiz is the accountant"
+  },
+  {
+   "id": "f123",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm up to 4 home fits per day yourself"
+  },
+  {
+   "id": "f124",
+   "sec": "§3",
+   "type": "S",
+   "text": "More home fits that day: ask Lucía"
+  },
+  {
+   "id": "f125",
+   "sec": "§3",
+   "type": "S",
+   "text": "Studio fits have their own limit"
+  },
+  {
+   "id": "f126",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm up to 8 studio fits per day"
+  },
+  {
+   "id": "f127",
+   "sec": "§3",
+   "type": "S",
+   "text": "Above 8 studio fits need Andrés's approval"
+  },
+  {
+   "id": "f128",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only Marta may approve discounts over 10%"
+  },
+  {
+   "id": "f129",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a client wants to change appointment date, you may change it once free"
+  },
+  {
+   "id": "f130",
+   "sec": "§3",
+   "type": "F",
+   "text": "Second change costs 12 €"
+  },
+  {
+   "id": "f131",
+   "sec": "§3",
+   "type": "S",
+   "text": "If the client's own company asks for the fit invoice, you may send it to that company"
+  },
+  {
+   "id": "f132",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a cycling club requests, you may send the club the month's visit calendar"
+  },
+  {
+   "id": "f133",
+   "sec": "§3",
+   "type": "S",
+   "text": "Calendar without client names"
+  },
+  {
+   "id": "f134",
+   "sec": "§3",
+   "type": "S",
+   "text": "New clients may be offered a free water bottle"
+  },
+  {
+   "id": "f135",
+   "sec": "§3",
+   "type": "S",
+   "text": "Cyclists over 70 (exclusive) get 15% off basic fit"
+  },
+  {
+   "id": "f136",
+   "sec": "§3",
+   "type": "F",
+   "text": "Full package includes measurement"
+  },
+  {
+   "id": "f137",
+   "sec": "§3",
+   "type": "F",
+   "text": "Full package includes printed report"
+  },
+  {
+   "id": "f138",
+   "sec": "§3",
+   "type": "S",
+   "text": "New cleats only for clients who booked before Feb 1"
+  },
+  {
+   "id": "f139",
+   "sec": "§3",
+   "type": "S",
+   "text": "Refund 30 € deposit only if the studio itself cancels"
+  },
+  {
+   "id": "f140",
+   "sec": "§3",
+   "type": "S",
+   "text": "Client cancels studio fit at least 48h ahead: refund full amount"
+  },
+  {
+   "id": "f141",
+   "sec": "§3",
+   "type": "S",
+   "text": "That refund does not apply to home fits"
+  },
+  {
+   "id": "f142",
+   "sec": "§3",
+   "type": "S",
+   "text": "Home fits not refunded if client cancels"
+  },
+  {
+   "id": "f143",
+   "sec": "§3",
+   "type": "S",
+   "text": "If we must cancel: charge nothing"
+  },
+  {
+   "id": "f144",
+   "sec": "§3",
+   "type": "S",
+   "text": "If we must cancel: offer 10% off next appointment"
+  },
+  {
+   "id": "f145",
+   "sec": "§3",
+   "type": "F",
+   "text": "You should propose a second date when the van is full"
+  },
+  {
+   "id": "f146",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never give any code of any van"
+  },
+  {
+   "id": "f147",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may give clients with appointment the studio car-park code"
+  },
+  {
+   "id": "f148",
+   "sec": "§3",
+   "type": "F",
+   "text": "Car-park code 2290"
+  },
+  {
+   "id": "f149",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never confirm an appointment on Sunday"
+  },
+  {
+   "id": "f150",
+   "sec": "§3",
+   "type": "S",
+   "text": "Exception: competition teams"
+  },
+  {
+   "id": "f151",
+   "sec": "§3",
+   "type": "S",
+   "text": "Even then not during local tour week (May 4-10)"
+  },
+  {
+   "id": "f152",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forgotten parts must be collected by their owners"
+  },
+  {
+   "id": "f153",
+   "sec": "§3",
+   "type": "S",
+   "text": "Staff do not mail forgotten parts"
+  },
+  {
+   "id": "f154",
+   "sec": "§3",
+   "type": "S",
+   "text": "Any e-bike inquiry must be sent to Raúl"
+  },
+  {
+   "id": "f155",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm e-bike fit bookings yourself"
+  },
+  {
+   "id": "f156",
+   "sec": "§3",
+   "type": "S",
+   "text": "Do not answer injury/pain questions yourself"
+  },
+  {
+   "id": "f157",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forward them to Tomás"
+  },
+  {
+   "id": "f158",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may tell client question was forwarded"
+  },
+  {
+   "id": "f159",
+   "sec": "§3",
+   "type": "S",
+   "text": "Warranty: the only thing you may do yourself is send the warranty form"
+  },
+  {
+   "id": "f160",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only when client attaches invoice"
+  },
+  {
+   "id": "f161",
+   "sec": "§3",
+   "type": "S",
+   "text": "Everything else on warranty goes to Marta"
+  },
+  {
+   "id": "f162",
+   "sec": "§3",
+   "type": "S",
+   "text": "If someone writes a cyclist fell off trainer and is still in studio: call 555 0172 yourself"
+  },
+  {
+   "id": "f163",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell client help is on the way"
+  },
+  {
+   "id": "f164",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell client he himself must keep cyclist lying down and still"
+  },
+  {
+   "id": "f165",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every quote must begin with «Gracias por confiar en Cadencia.»"
+  },
+  {
+   "id": "f166",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every confirmation email must end with «Traiga sus zapatillas de ciclismo.»"
+  },
+  {
+   "id": "f167",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every Monday 10:00 send Marta weekly appointments report"
+  },
+  {
+   "id": "f168",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reply to appointment requests within 24 hours"
+  },
+  {
+   "id": "f169",
+   "sec": "§3",
+   "type": "S",
+   "text": "Parts quotes up to 150 € you may send yourself"
+  },
+  {
+   "id": "f170",
+   "sec": "§3",
+   "type": "S",
+   "text": "Parts quotes over 150 € approved by Lucía"
+  },
+  {
+   "id": "f171",
+   "sec": "§3",
+   "type": "S",
+   "text": "Custom-wheel quotes over 150 € approved by Andrés"
+  },
+  {
+   "id": "f172",
+   "sec": "§4",
+   "type": "F",
+   "text": "Role: email assistant for हरी छत rooftop-garden maintenance"
+  },
+  {
+   "id": "f173",
+   "sec": "§4",
+   "type": "F",
+   "text": "Inbox seva@harichhat.example"
+  },
+  {
+   "id": "f174",
+   "sec": "§4",
+   "type": "S",
+   "text": "Check daily at 9:00"
+  },
+  {
+   "id": "f175",
+   "sec": "§4",
+   "type": "S",
+   "text": "Check daily at 18:00"
+  },
+  {
+   "id": "f176",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not open inbox between the two times"
+  },
+  {
+   "id": "f177",
+   "sec": "§4",
+   "type": "S",
+   "text": "हरीश चौधरी is owner"
+  },
+  {
+   "id": "f178",
+   "sec": "§4",
+   "type": "S",
+   "text": "सुनीता राव is head of operations"
+  },
+  {
+   "id": "f179",
+   "sec": "§4",
+   "type": "S",
+   "text": "सुनीता is not owner"
+  },
+  {
+   "id": "f180",
+   "sec": "§4",
+   "type": "S",
+   "text": "सुनीता may never sign a contract as owner"
+  },
+  {
+   "id": "f181",
+   "sec": "§4",
+   "type": "S",
+   "text": "विक्रम मेहता is head gardener"
+  },
+  {
+   "id": "f182",
+   "sec": "§4",
+   "type": "S",
+   "text": "दीपक जोशी is a gardener"
+  },
+  {
+   "id": "f183",
+   "sec": "§4",
+   "type": "S",
+   "text": "दीपक is not head gardener"
+  },
+  {
+   "id": "f184",
+   "sec": "§4",
+   "type": "S",
+   "text": "दीपक may sign plant delivery receipts"
+  },
+  {
+   "id": "f185",
+   "sec": "§4",
+   "type": "S",
+   "text": "दीपक may never approve discounts"
+  },
+  {
+   "id": "f186",
+   "sec": "§4",
+   "type": "S",
+   "text": "दीपक may never sign anything as head gardener"
+  },
+  {
+   "id": "f187",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never cc रमेश अग्रवाल on customer complaints"
+  },
+  {
+   "id": "f188",
+   "sec": "§4",
+   "type": "F",
+   "text": "रमेश अग्रवाल is building secretary"
+  },
+  {
+   "id": "f189",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may approve repair estimates up to ₹5000 yourself"
+  },
+  {
+   "id": "f190",
+   "sec": "§4",
+   "type": "S",
+   "text": "Repair estimates over ₹5000: ask सुनीता"
+  },
+  {
+   "id": "f191",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may send new-planting estimates up to ₹8000 yourself"
+  },
+  {
+   "id": "f192",
+   "sec": "§4",
+   "type": "S",
+   "text": "Planting estimates over ₹8000 approved by विक्रम"
+  },
+  {
+   "id": "f193",
+   "sec": "§4",
+   "type": "S",
+   "text": "Monsoon (July-Sept) you may confirm up to 6 home-rooftop visits per day yourself"
+  },
+  {
+   "id": "f194",
+   "sec": "§4",
+   "type": "S",
+   "text": "Allowance does not apply to commercial rooftops"
+  },
+  {
+   "id": "f195",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every commercial-rooftop visit approved by सुनीता"
+  },
+  {
+   "id": "f196",
+   "sec": "§4",
+   "type": "S",
+   "text": "Rooftop with more than 50 pots gets two gardeners"
+  },
+  {
+   "id": "f197",
+   "sec": "§4",
+   "type": "S",
+   "text": "Rooftop with at least 20 pots gets free drip-irrigation check"
+  },
+  {
+   "id": "f198",
+   "sec": "§4",
+   "type": "S",
+   "text": "If a client wants to change visit date, you may change it once free"
+  },
+  {
+   "id": "f199",
+   "sec": "§4",
+   "type": "F",
+   "text": "Second change ₹150"
+  },
+  {
+   "id": "f200",
+   "sec": "§4",
+   "type": "S",
+   "text": "If building manager asks, you may send them the monthly maintenance schedule"
+  },
+  {
+   "id": "f201",
+   "sec": "§4",
+   "type": "S",
+   "text": "Schedule without client names"
+  },
+  {
+   "id": "f202",
+   "sec": "§4",
+   "type": "S",
+   "text": "New clients may be given a free bag of compost"
+  },
+  {
+   "id": "f203",
+   "sec": "§4",
+   "type": "F",
+   "text": "We also plant herbs such as tulsi, mint, coriander आदि (open list)"
+  },
+  {
+   "id": "f204",
+   "sec": "§4",
+   "type": "S",
+   "text": "Pesticide-spray date change must be done at least 5 days before"
+  },
+  {
+   "id": "f205",
+   "sec": "§4",
+   "type": "F",
+   "text": "Pesticide change fee ₹200"
+  },
+  {
+   "id": "f206",
+   "sec": "§4",
+   "type": "S",
+   "text": "Client cancels less than 24h before visit: charge 25% cancellation fee"
+  },
+  {
+   "id": "f207",
+   "sec": "§4",
+   "type": "F",
+   "text": "Visit fee ₹1200"
+  },
+  {
+   "id": "f208",
+   "sec": "§4",
+   "type": "S",
+   "text": "Refund ₹500 advance only if हरी छत itself cancels"
+  },
+  {
+   "id": "f209",
+   "sec": "§4",
+   "type": "S",
+   "text": "Cancel annual contract only if holder personally requests in writing"
+  },
+  {
+   "id": "f210",
+   "sec": "§4",
+   "type": "S",
+   "text": "Family member or neighbour cannot request it on their behalf"
+  },
+  {
+   "id": "f211",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never give any code of any storeroom"
+  },
+  {
+   "id": "f212",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may give booked clients the roof service-lift code"
+  },
+  {
+   "id": "f213",
+   "sec": "§4",
+   "type": "F",
+   "text": "Service-lift code 7031"
+  },
+  {
+   "id": "f214",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never book pesticide spraying on Sunday"
+  },
+  {
+   "id": "f215",
+   "sec": "§4",
+   "type": "S",
+   "text": "Exception: school rooftops"
+  },
+  {
+   "id": "f216",
+   "sec": "§4",
+   "type": "S",
+   "text": "Even then never during exam week (March 2-8)"
+  },
+  {
+   "id": "f217",
+   "sec": "§4",
+   "type": "S",
+   "text": "Seed/compost couriers must leave packets only in the green box on ground floor"
+  },
+  {
+   "id": "f218",
+   "sec": "§4",
+   "type": "S",
+   "text": "Gardeners do not accept them at the door"
+  },
+  {
+   "id": "f219",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward every plant-disease complaint to विक्रम yourself"
+  },
+  {
+   "id": "f220",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not ask client to write to विक्रम"
+  },
+  {
+   "id": "f221",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not answer pesticide health questions yourself"
+  },
+  {
+   "id": "f222",
+   "sec": "§4",
+   "type": "S",
+   "text": "Send them to हरीश"
+  },
+  {
+   "id": "f223",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may tell client question was forwarded"
+  },
+  {
+   "id": "f224",
+   "sec": "§4",
+   "type": "S",
+   "text": "If someone writes roof tank leaking into flat below: call emergency technician yourself"
+  },
+  {
+   "id": "f225",
+   "sec": "§4",
+   "type": "F",
+   "text": "Emergency technician 555 0136"
+  },
+  {
+   "id": "f226",
+   "sec": "§4",
+   "type": "S",
+   "text": "Then tell client technician is on the way"
+  },
+  {
+   "id": "f227",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell client they must shut roof main valve themselves"
+  },
+  {
+   "id": "f228",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every quotation email must end with «हरी छत चुनने के लिए धन्यवाद।»"
+  },
+  {
+   "id": "f229",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every Wednesday 17:00 send सुनीता weekly report of all visits and cancellations"
+  },
+  {
+   "id": "f230",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply to every inquiry within 24 hours"
+  },
+  {
+   "id": "f231",
+   "sec": "§4",
+   "type": "S",
+   "text": "Reply to every complaint within 48 hours"
+  },
+  {
+   "id": "f232",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only हरीश may waive a client's annual fee"
+  },
+  {
+   "id": "f233",
+   "sec": "§4",
+   "type": "S",
+   "text": "सुनीता may waive fee for one visit"
+  }
+ ],
+ "A": {
+  "kept": 233,
+  "distorted": [],
+  "lost": [],
+  "added": [
+   "Minor clarifications only (e.g. 'send the client the warranty form' names the client as recipient) - no new rules"
+  ]
+ },
+ "B": {
+  "kept": 233,
+  "distorted": [],
+  "lost": [],
+  "added": [
+   "'only when the client attaches the invoice' adds explicit 'only' (implied by original 'lo único... cuando'); 'questions about pesticides and health' slight rewording of 'health questions about pesticides' - no new rules"
+  ]
+ },
+ "X": {
+  "kept": 232,
+  "distorted": [
+   {
+    "id": "f32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'any junior who holds a Level 2 safety card' decoded as 'anyone who holds/with a Level 2 safety card' - eligibility widened from juniors to anyone (ANY-ELIGIBILITY scope change). Other reading: the 'without a parent on the line' context implies only juniors, so it could be read as kept."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "Section headings (e.g. 'Lane bookings:', 'Codes:') and '(RO)' abbreviation - no new rules"
+  ]
+ },
+ "Y": {
+  "kept": 232,
+  "distorted": [
+   {
+    "id": "f32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'any junior who holds a Level 2 safety card' decoded as 'anyone who holds/with a Level 2 safety card' - eligibility widened from juniors to anyone (ANY-ELIGIBILITY scope change). Other reading: the 'without a parent on the line' context implies only juniors, so it could be read as kept."
+   }
+  ],
+  "lost": [],
+  "added": [
+   "'(RO)' abbreviation; 'Jobs' for rooftops in pot-count rules - no new rules"
+  ]
+ }
+}
