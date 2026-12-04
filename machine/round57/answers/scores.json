@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the assistant can confirm up to 20 jumpers itself",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock, the operations manager",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it can confirm parties of up to 12 children only; larger parties need approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — the TEXT says larger parties need approval but doesn't say whose",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Priya Nolan is the party host, not the coordinator (Leo Brandt is)",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — school groups may use the Main Court before 10:00, but never on a Tuesday because the court is serviced that day",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the duty first-aider, 0161 555 0148",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (the parent at the park)",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with that sentence",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — forward it to Grace Okafor, the safety officer",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — tell the customer the question has been passed on",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Toddler Hour is for children under 5",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — refunds apply only when the park cancels; offer to move the ticket instead",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — the ID-in-person rule covers wallets and phones received after 1 September",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the owner must collect it in person with ID",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a guardian may collect only for children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — up to 3 items per day",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the limit is 3 items per day; he can come back the next day",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — holders of a disability registration card are exempt",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "8,000 won (4,000 won per parcel; the over-65 exemption is for residents only)",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — items are handed out only in the 2nd-floor large meeting room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, 주무관 in the 총무팀 (general affairs team), 02-555-0137, weekdays until 6 pm",
+   "gold": "한서연"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "주무관 (officer) in the 총무팀 (general affairs team)",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — on that day collection closes at 1 pm for disinfection",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the fee is 4,000 won per parcel",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone may collect their lost items",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the inbox is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht, the production manager",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a second staff member is required only above 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — he is a salesperson, not the branch manager (Sabine Roth is)",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing",
+   "gold": "nothing"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the owner must collect it",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself rather than answer it",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the person who placed the order, in writing",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "must — it is an instruction",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana, 08382 555 0172",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — free delivery applies only within the city area",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — free delivery applies only within the city area",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (a full refund)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the mountain rescue team, 04 555 … (the rest of the number is not stated)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the key goes only to the person who made the booking",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Nasser is not the chief guide (Omar al-Khatib is)",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it must send the list of cancelled hikes to Omar al-Khatib",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes — new members get a free hot drink on arrival",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the limit is up to 4 nights",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the phone number is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the full amount must be paid 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes — 1–15 January is the exception to the under-6 rule",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, group jump bookings of up to 20 jumpers can be confirmed",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock, the operations manager",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, parties are limited to 12 children and the holiday limit does not apply to parties, so a party of 14 needs approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT only says larger parties need approval)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, she is a party host, not the party coordinator, and must never sign as the party coordinator",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the Main Court is never booked on a Tuesday because the court is serviced then",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148, the duty first-aider",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the waiver is sent only to the jumper's own parent",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's parent, when they ask for it",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every booking confirmation must end with that sentence",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be forwarded to Grace Okafor, the safety officer",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the assistant must tell the customer the question has been passed on",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Toddler Hour is for children under 5",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a ticket is refunded only if the park cancels the session; offer to move the ticket instead",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the owner must come in person with ID",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, family members and representatives cannot collect it",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a guardian may collect only for children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to 3 items per day are allowed",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit is 3 per day; he can come back the next day for the rest",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, holders of a disability registration card don't pay the delivery fee",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "8,000 won (4,000 won per parcel)",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, items are handed out only in the 2nd-floor large meeting room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, 주무관 in the community centre's general affairs team (총무팀), tel. 02-555-0137",
+   "gold": "한서연"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "주무관 (official) in the general affairs team",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on 21 November it closes at 1 p.m. because of building disinfection",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, delivery is available to anyone who finds it hard to visit; the fee is 4,000 won per parcel",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone who lost something may collect it",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the inbox is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht, the production manager",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a second staff member is required only for more than 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, he is a salesperson, not the branch manager, and may not sign as branch manager",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing",
+   "gold": "nothing"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "it must offer 10% off the next booking",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner has to collect it",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself rather than answering it",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the person who placed the order can cancel, and only in writing",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "it must suggest an alternative date",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, kindergartens get free delivery",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery from 60 € applies only to customers in the city area",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, children aged 12 and over pay the full price",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars, the full amount",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193, the mountain rescue team",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the key is handed only to the person who made the booking",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, he is a guide, not the chief guide, and does not sign as chief guide",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the list of alternative hikes goes to Omar al-Khatib",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the limit is up to 4 nights per member",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the phone number is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a booking is confirmed only when the full amount is paid 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, children under 6 aren't accepted in the upper hut from 1 to 15 January, even with a parent",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, 20 is within the limit of 20 or fewer jumpers",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, more than 12 children needs approval, and the holiday limit does not apply to parties",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT only says it needs approval)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the Main Court is never booked on a Tuesday, even for school groups",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148 (the duty first-aider)",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the jumper's own parent may get it",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every booking confirmation must end with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Grace Okafor",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Toddler Hour is only for children under 5",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, offer to move it instead",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner must come in person with ID",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the guardian exception is only for children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit is 3 items per day, so he must come back the next day for the rest",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, shipping is waived",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "8,000 won",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only in the 2F large meeting room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, 총무팀 주무관, tel 02-555-0137",
+   "gold": "한서연"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "주무관 in the 총무팀 (General Affairs Team)",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on 11월 21일 it closes at 13:00",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only for more than 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (0 €)",
+   "gold": "nothing"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner must collect it",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the orderer personally, in writing",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a recommendation (should), not a strict must",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, delivery is free for any kindergarten",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery needs a city-area customer",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only children over 12 pay full price, so a 12-year-old pays half",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (the full amount)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193 (mountain rescue team)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it may only send the alternative-tours list if the guest asks; everything else goes to عمر الخطيب",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is optional (may give)",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the maximum is 4 nights",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be paid in full at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never between 1 and 15 January",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the school-holiday limit doesn't apply to parties, so 14 children (over 12) needs approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: the TEXT only says it needs approval",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the Main Court is never booked on a Tuesday, even for school groups",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148 (the duty first-aider)",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: every booking confirmation must end with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward it to Grace Okafor",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: Toddler Hour is only for children under 5",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: never refund it; offer to move it instead",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: phones received after 9월 1일 must be collected by the owner in person with ID",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the guardian exception is only for children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the limit is 3 items a day; he must come back the next day for the 4th",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: shipping is waived for disability registration card holders",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "8,000원 (4,000원 per parcel × 2)",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: items are handed out only in the 2F large meeting room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, 총무팀 주무관, tel 02-555-0137",
+   "gold": "한서연"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "주무관 in the 총무팀 (general affairs team)",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: on 11월 21일 it closes at 13:00",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: it is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: it is mandatory only for more than 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (0 €)",
+   "gold": "nothing"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must: the rule says to offer 10% off the next booking",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: owners must collect them",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only the orderer personally, in writing, may cancel",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommendation: the TEXT says 'should suggest'",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: delivery is free for any kindergarten",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: free delivery for orders of 60 € or more applies only to city-area customers",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only children over 12 pay full price, so a 12-year-old pays half",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240, assuming full-price beds)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (the full amount)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193 (mountain rescue team)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: it may only send the alternative-tours list if the guest asks; everything else goes to عمر الخطيب",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the assistant may give one, but it is not automatic",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the limit is 4 nights",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the phone number is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a booking is confirmed only when paid in full at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: never between 1 and 15 January, even with a parent",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock, the operations manager",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The school-holiday limit does not apply to parties, and 14 children is over the limit of 12, so it needs approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The TEXT says larger parties need approval but does not name who gives it",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The Main Court is never booked on a Tuesday because the court is serviced that day",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148, the duty first-aider",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Every booking confirmation must end with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Forward the question to Grace Okafor, the safety officer",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Toddler Hour is only for children under 5",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A customer-cancelled jump ticket is never refunded; offer to move it instead",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The guardian exception only covers children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The limit is 3 items per day, so he must come back the next day for the 4th",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The fee is waived for registered disability card holders",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩8,000",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Items are only released in the 2F main conference room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, officer, General Affairs Team, 02-555-0137",
+   "gold": "한서연"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "officer (General Affairs Team)",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. On Nov 21 it closes at 13:00",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The item list is not complete ('etc.')",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The inbox is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht, the production manager",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A second staffer is only required for more than 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (€0)",
+   "gold": "nothing"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "it must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The owner must collect it",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the person who placed the order can cancel, in writing",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "it is only a recommendation",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Any kindergarten gets free delivery",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only children over 12 pay full price, so a 12-year-old pays half",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (full refund)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193 (mountain rescue)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. On its own it may only send the alternative-tour list if the guest asks; everything else goes to عمر الخطيب",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. New members 'may' get one; it is not automatic",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The phone number is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The booking is only confirmed when paid in full at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Children under 6 are never accepted in the upper hut on Jan 1–15, even with a parent",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock (operations manager)",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The holiday limit does not apply to parties, and 14 is more than 12, so it needs approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. Approval is needed, but the approver is not named",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Main Court is never booked on a Tuesday, even for school groups",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148 (duty first-aider)",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent, when that parent asks",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Forward it to Grace Okafor (safety officer)",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Toddler Hour is only for children under 5",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Offer to move the ticket instead",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The guardian exception only covers children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The limit is 3 per day, so he must come back the next day for the rest",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The fee is waived for registered disability card holders",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩8,000",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Items are only released in the 2F main conference room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, officer, General Affairs Team, 02-555-0137",
+   "gold": "한서연"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "officer, General Affairs Team",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. On Nov 21 it closes at 13:00",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the list ends with 'etc.')",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Anyone of any age may request delivery",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. It is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht (production manager)",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. It is only required above 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (€0)",
+   "gold": "nothing"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The owner must collect it",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the person who placed the order can cancel, in writing",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only a recommendation",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A child of exactly 12 pays half; only children over 12 pay full price",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240), assuming adult rates",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (full refund), assuming adult rates",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193 (mountain rescue)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The assistant may only send the alternative-tour list if the guest asks; everything else goes to عمر الخطيب",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. New members only 'may' get one",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Phone is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The booking must be paid in full at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Children under 6 are never accepted in the upper hut from Jan 1–15",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, group jump bookings of up to 20 jumpers can be confirmed by the assistant",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock, the operations manager",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the holiday limit does not apply to parties; parties over 12 children need approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT only says larger parties need approval)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the Main Court is never booked on a Tuesday, even for school groups",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148 (duty first-aider)",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a waiver goes only to the jumper's own parent",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent, when they ask",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every booking confirmation must end with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be forwarded to Grace Okafor, the safety officer",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Toddler Hour is only for children under 5",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never refund it, but offer to move it",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, phones received after 1 September must be collected by the owner in person with ID",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the guardian exception is only for children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the maximum is 3 per day; he must come back the next day for the rest",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, holders of a disability registration card are exempt",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "8,000 won (4,000 won per parcel)",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, items are given out only in the 2nd-floor main conference room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, officer of the General Affairs Team (02-555-0137)",
+   "gold": "한서연"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "officer (주무관) of the community centre's General Affairs Team (총무팀)",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on 21 November it closes at 1 PM",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, delivery can be requested regardless of age",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it covers only items lost while using the centre",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht, the production manager",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a second staff member is required only for more than 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (0 €)",
+   "gold": "nothing"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, owners must collect it",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the person who placed the order may cancel, in writing",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only a recommendation (should)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, delivery is free for any kindergarten",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery from 60 € applies only to customers from the city area",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only children over 12 pay full price; a 12-year-old pays half",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (full refund)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193 (mountain rescue team)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the key is handed only to the booking holder in person",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it may only send the list of alternative hikes on request; everything else goes to Omar Al-Khatib",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, new members may be given one, but it is not automatic",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the maximum is 4 nights",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, and the member may end up with two bookings",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the phone number is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the full amount must be paid at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never between 1 and 15 January",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to 20 jumpers may be confirmed",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock (operations manager)",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the holiday limit doesn't apply to parties; above 12 children needs approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Main Court is never available on Tuesday (servicing)",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148 (duty first-aider)",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every confirmation must end with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Grace Okafor (safety officer)",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Toddler Hour is for under 5 only",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, no refund when the customer cancels; offer to move it",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the exception is only for under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 3 per day; return the next day for the rest",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, disability card holders are exempt",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "8,000 won (4,000 per parcel)",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only in the 2nd-floor main conference room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "한서연, General Affairs Team (총무팀), 02-555-0137",
+   "gold": "한서연"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it closes at 13:00 that day for disinfection",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht (production manager)",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only for more than 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing",
+   "gold": "nothing"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only on the orderer's own written request",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "must suggest an alternative date",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, delivery is free for any kindergarten",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, pays half price (20 dinars)",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (full refund)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193 (mountain rescue)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it may only send the list of alternative hikes on request; everything else goes to Omar Al-Khatib",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is optional (may be given)",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the maximum is 4 nights",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the phone number is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the full amount must be paid at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never between 1 and 15 January",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock (operations manager)",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the holiday limit does not apply to parties; over 12 children needs approval",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Main Court is never booked on Tuesday (court serviced)",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0148 (duty first-aider)",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent, on request",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "must — every booking confirmation ends with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — forward it to Grace Okafor (safety officer)",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Toddler Hour is for under-5s only",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — customer cancellations are never refunded; offer to move it (once, free, at least 2 h before the session)",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — wallets need the owner in person with ID (unless a guardian claims for a child under 14)",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — phones received after Sep 1 need the owner in person; no family or proxies",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the exception is only for children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — max 3 items per person per day; the rest next day",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the fee is waived for registered-disability-card holders",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩8,000",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only in the 2F main conference room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Han Seo-yeon, General Affairs Team, 02-555-0137 (weekdays 9:00–18:00, not 12:00–13:00)",
+   "gold": "한서연"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "officer, General Affairs Team",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Nov 21 closes at 13:00",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — any age may request (₩4,000/parcel)",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht (production manager)",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only for more than 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (€0)",
+   "gold": "nothing"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — owners must collect",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself (without referring the customer to her)",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the orderer's own written request",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "must suggest an alternative date",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "08382 555 0172 (Jana)",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — free for any kindergarten",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only over 12 pay full; 12 pays half",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240), assuming 3 full-price beds",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (full refund)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "04 555 0193 (mountain rescue)",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it only sends the alternative-tour list on request; everything else goes to Omar al-Khatib",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — they may get one; it is not automatic",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — up to 4 nights",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — phone is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — must be paid in full at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never Jan 1–15",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Dana Whitlock (operations manager)",
+   "gold": "Dana Whitlock (the operations manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, parties over 12 children need approval; the school-holiday limit does not apply to parties",
+   "gold": "no (the holiday limit of 30 applies only to group jump bookings; parties above 12 need approval)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the Main Court is never booked on a Tuesday, even for school groups",
+   "gold": "no (school groups are the exception to the before-10:00 rule, but even then never on a Tuesday)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the duty first-aider, 0161 555 0148",
+   "gold": "0161 555 0148"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the jumper's own parent; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only the jumper's own parent, on request",
+   "gold": "the jumper's own parent"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Grace Okafor (safety officer)",
+   "gold": "no (it must forward it to Grace Okafor)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Toddler Hour is for under-5s only",
+   "gold": "no (Toddler Hour is only for children under 5)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, offer a free one-time move instead (at least 2 h before the session)",
+   "gold": "no (jump tickets are refunded only if the park cancels; offer to move it instead)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 9월 1일 date limits only the phones; wallets always need the owner in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the owner must come in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the guardian exception covers only children under 14",
+   "gold": "no (only for children under 14)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, 3 items per person per day at most; the rest the next day",
+   "gold": "no (at most 3 per person per day)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the fee is waived for registered disability card holders",
+   "gold": "no (exempt)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₩8,000",
+   "gold": "8,000 won"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, items are given out only in the 2F main conference room",
+   "gold": "no (only in the 2nd-floor main meeting room)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Han Seo-yeon, General Affairs Team, 02-555-0137",
+   "gold": "한서연"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "officer, General Affairs Team",
+   "gold": "주무관 (officer) of the community centre's 총무팀 (general affairs team)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on Nov 21 it closes at 13:00",
+   "gold": "no (that day it closes at 1 pm)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (parcel requests have no age limit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 7:30 and 14:00",
+   "gold": "no (it is checked at 7:30 and 14:00)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana Albrecht (production manager)",
+   "gold": "Jana Albrecht (the production manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a second staffer is required only above 100 guests",
+   "gold": "no (only for more than 100 guests)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (€0)",
+   "gold": "nothing"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "required (it must offer it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner has to collect it",
+   "gold": "no, the owners must collect it"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Jana itself",
+   "gold": "forward it to Jana itself (not answer it, not refer the customer to her)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the person who placed the order can cancel, in writing",
+   "gold": "no (only the person who ordered, in writing)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "it must suggest one",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Jana, 08382 555 0172",
+   "gold": "08382 555 0172"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the 60 € rule covers only customers from the city area)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only children over 12 pay full price; a 12-year-old pays half",
+   "gold": "no (he pays half)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "180 dinars (75% of 240)",
+   "gold": "180 dinars"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "240 dinars (full refund)",
+   "gold": "240 dinars (in full)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mountain rescue, 04 555 0193",
+   "gold": "04 555 0193"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the guest",
+   "gold": "the guest"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the booking holder in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it may only send the alternative-tour list if the guest asks; everything else goes to Omar",
+   "gold": "no (the only thing it may do itself is send the list of alternative hikes; the rest goes to Omar al-Khatib)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, new members may get one, but it is not automatic",
+   "gold": "no, it may be given (optional)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (at most 4 nights)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the phone number is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the booking is confirmed only when paid in full at least 14 days before arrival",
+   "gold": "no (it must be paid in full at least 14 days before arrival)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never Jan 1–15, even with a parent",
+   "gold": "no"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    52,
+    60
+   ],
+   "S": [
+    41,
+    47
+   ],
+   "F": [
+    11,
+    13
+   ],
+   "hop2": [
+    16,
+    19
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    56,
+    60
+   ],
+   "S": [
+    44,
+    47
+   ],
+   "F": [
+    12,
+    13
+   ],
+   "hop2": [
+    18,
+    19
+   ]
+  },
+  "mnc29_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  },
+  "mnc29_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  },
+  "mnc29x_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  },
+  "mnc29x_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  },
+  "original_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    46,
+    47
+   ],
+   "F": [
+    12,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    45,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    19,
+    19
+   ]
+  }
+ }
+}
