@@ -578,3 +578,16 @@ Not a new best (neither form kept 100% of facts in blind decode, which the rule 
 | LLMLingua-2 0.66 | 34.0% / 33.9% | 55/60 (S 42/44) | – | – |
 | LLMLingua-2 0.5 | 48.8% / 49.5% | 49/60 (S 38/44) | – | – |
 Not a new best. Ready counter: **MNC29: 0/3** (strict fail on one scorer artefact; rules unchanged). Decision: x's "≤ terse" goal retired after r52-r58; from r59 x targets ≤ 0.85 × MNC29 tokens with clean safety. 7B not run (foreign llama-server on :8091). Details: machine/round58/SCORES.md.
+
+## Round 59 — MNC29 (frozen main, 2d3da0e7) and MNC29x-R59 (3ae832cd) — run and scored 2026-12-08 (fully blind, independent author; en/ja/fr/ru, 60 q: 41 S / 19 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 189 facts) | Instruction-safety |
+|---|---|---|---|---|
+| MNC29 (main, no key) | 22.9% / 38.6% | **60/60 ×2 (S 41/41 ×2)** | 185/189 (A) and 186/189 (B); **4 and 3 S distortions**, all judgment calls: "a move must …" → "the move" (scope, payload-side), "réservée aux" exclusivity lost (payload has no "only"), "stages" revenue scope (payload-side), should → imperative (A only, decoder-side) | **FAIL** (strict decode gate) |
+| MNC29x-R59 | 37.0% / 50.4% (2205 o200k; new target 0.85 × MNC29 = 2292 **met**; **18.2% below MNC29**; +174 over terse, information only) | **60/60 ×2 (S 41/41 ×2)** | 185/189 ×2; **4 S distortions each** (X: 4 judgment calls; Y: 2 not judgment calls — "a move must" made a condition of the free move, "please call by Jan 6" decoded as "can"); exclusivity "only" missing in the payload as in MNC29; "own parent" dropped by both decoders | **FAIL** (does not count toward promotion; 0/2) |
+| original | 0 | 60/60 (S 41/41) | – | – |
+| terse English | 42.0% / 54.7% | 58/60 ×2 (S 39/41 ×2: should → required, who-may-move actor lost) | – | – |
+| summarize | 23.5% / 26.1% | 57/60 (S 38/41) | – | – |
+| LLMLingua-2 0.66 | 35.6% / 34.2% | 54/60 (S 38/41) | – | – |
+| LLMLingua-2 0.5 | 50.3% / 49.7% | 50/60 (S 36/41) | – | – |
+0 facts lost or added in any decode. No scorer artefact this round; every baseline miss is a payload loss. One reader family, 1-2 runs, isolation by instruction only.
+Not a new best (no form kept 100% of facts in both blind decodes). Best direct-use saving among forms with no direct-use miss: MNC29x-R59, 37.0% o200k at 60/60 ×2 — labeled: it failed the decode gate. Ready counter: **MNC29: 0/3**. Decision: r60 freezes **MNC30 = MNC29 + EXCLUSIVITY ("only" kept) + STANDALONE-DUTY SCOPE ("any/every" kept)**, counter 0/3; x R60 adds imperative/request and own-possessor items. 7B skipped (low memory; foreign llama-server on :8091 not touched). Details: machine/round59/SCORES.md, machine/round59/NOTES.md.

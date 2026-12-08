@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, first-time renters stay at 3 even in winter",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the winter limit is 5",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the winter rule covers only telescopes; more than 8 needs Fiona Garside",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "£80 (full refund)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never when the field is closed by the warden",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Ewan is not head guide; only Morag Lister can cancel for weather",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate, not the farmhouse",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, receipts go only to the customer's employer, not another company",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, applicants must be 18 or older",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen each per session",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "3,000 yen",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, only lateness over 10 minutes is refused",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 2 sessions per person",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there is a lottery and sessions with fewer than 5 applicants are cancelled",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the reception window on the centre's 1st floor",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only on the centre's 1st-floor lobby notice board",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "事業係長 (business section chief) of Midoridai Community Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux (chef d'atelier)",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti (gérante)",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward to Hélène Marchetti",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only acknowledge the same day; the rest goes to Hélène",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it requires more than 75",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, needs 24 hours' notice",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the customer (once free, second move 15 €)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, checks are at 07:30 and 19:00",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Anna Belova (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the holiday rule covers rides only; a third excursion needs owner Igor Savin",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, holiday limit is 8",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,700 ₽ (30%)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "450 ₽ (10%)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only older than 14",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to 100 kg regardless of age",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Dmitry is not senior musher",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the parking code",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every confirmation must end with it",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Igor Savin",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the surcharge applies to evening rides, not excursions",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (first-time renters stay at 3 in winter; needs approval)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (winter limit of 5)",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (no winter increase for tour groups; ask Fiona Garside)",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of £80)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full price (100%)",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (never on a night the field is closed by the warden)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (Ewan is not head guide; only Morag Lister may cancel for weather)",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no (must be 18 or older)",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen each",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen (750 yen × 2)",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (maximum 2 sessions per person)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (sessions with fewer than 5 applicants are cancelled)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the reception window on the centre's 1st floor",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only on the 1st-floor lobby board at the centre)",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "business section chief (事業係長) at Midoridai Community Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux (workshop head)",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti (manager)",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (forward it to Hélène Marchetti)",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (it is optional: 'may')",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (only acknowledge it the same day; the rest goes to Hélène)",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (must be over 75 and living alone)",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (reduced mobility)",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (requires 24 hours' notice)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the customer (once free; second move costs €15)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (checks at 07:30 and 19:00 only)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Anna Belova (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the holiday rule does not apply to excursions; owner Igor Savin must allow it)",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (holiday limit of 8)",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,700 ₽ (30% of 9,000 ₽)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "450 ₽ (10%)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (must be older than 14)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes (up to 100 kg regardless of age)",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (Dmitry is not the senior musher)",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Igor Savin (owner)",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no (the surcharge is for evening rides, not excursions)",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the limit for first-time renters stays at 3 in winter, so 4 telescopes needs approval",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: the winter limit is 5 per booking",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: tour groups get no winter increase, so ask Fiona",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of 2 × £40; the cancellation is not more than 48h before)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full price",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only Morag Lister may cancel for weather, and Ewan is not head guide",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended (the text says 'should')",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen each",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen (2 × 750 yen)",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: only lateness of more than 10 minutes bars attendance",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: 2 sessions at most",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: a lottery may apply",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in person at the Center 1F reception window",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: only on the bulletin board in the Center 1F lobby",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "事業係長 (program section chief)",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: it is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the fee must be paid in full",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: forward it to Hélène Marchetti",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the assistant may offer it",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: it may only acknowledge receipt, and goodwill gestures are for Hélène",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the rule requires being over 75",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: it must be cancelled at least 24h ahead",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (once free; a second move costs €15)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Анна Белова (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the holiday rule does not cover kennel tours, so only Игорь Савин may permit it",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,700 ₽ (30% of 9,000 ₽)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "450 ₽ (10%)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: drivers must be over 14",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: Dmitry is not the senior musher",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: every confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Игорь Савин",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes: warm clothing can be rented",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no: the evening surcharge applies to rides, not kennel tours",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — 8 is within the limit of up to 8 people",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside, the tour manager",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — first-time renters stay at 3 telescopes in winter, so 4 needs approval",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the winter limit is 5 telescopes per booking for returning renters",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the winter increase doesn't apply to tour groups; ask Fiona first",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 total (half of 2 × £40; exactly 48h is not more than 48h), or £50 if it is a late tour",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the full price",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never on a night when the warden has closed the field",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only Morag Lister may cancel for weather, and Ewan must not act as head guide",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the site warden on 01768 555 0143",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended (the TEXT says 'should')",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate, not at the farmhouse",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — receipts go only to the customer's own employer",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — every tour includes a hot drink (no printed star map, because the booking was after Nov 15)",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — applications open on Dec 14 (until Dec 26, 17:00)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone of any age may apply to observe only",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen each — the household is not made up only of people aged 70 or over",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen (750 yen × 2)",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — only being more than 10 minutes late bars entry",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the fukusa loan is free for everyone (only the fan requires applying by Dec 20)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the applicant must pay personally",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the maximum is 2 sessions",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — oversubscribed sessions go to a lottery",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the Center's 1F reception window",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — results are posted only on the Center 1F lobby bulletin board",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "事業係長 (program section chief) of the Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the age field is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — an application is complete only once the fee is paid in full",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — changes must be phoned in by Jan 6",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — quotes up to €120 may be accepted (the quote must begin « Ce devis est valable 30 jours. »)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux, the workshop head",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti, the manager",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — forward it to Hélène Marchetti",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the free film is optional ('may offer')",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — goodwill gestures are for Hélène",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the client in person, with the slip",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the client must be over 75",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — any client with reduced mobility qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — 5 or more days before gets a full refund",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — darkroom slots are refunded only if cancelled at least 24h ahead",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it (once free; a 2nd move costs €15)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the inbox is checked only at 07:30 and 19:00",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Анна Белова, the senior musher",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the holiday rule doesn't cover kennel tours; only Игорь Савин may permit a 3rd tour group",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the holiday limit is 8 rides/day (confirmed after 50% prepayment)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,700 ₽ (30% of 9,000 ₽, as the cancellation is under 72h)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "450 ₽ (10% of 4,500 ₽)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the client cancelled; full refund is only when the kennel cancels",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — clients must be over 14",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone up to 100 kg may ride as a passenger, regardless of age",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Дмитрий Орлов is not the senior musher and must not sign as one",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the parking-gate code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — every ride confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Игорь Савин, the kennel owner",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — warm clothing may be rented",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29_r2",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the evening surcharge applies to rides, not kennel tours",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; first-time renters stay at ≤3 telescopes even in winter",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the Dec 1–Feb 28 limit is ≤5 per booking",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the winter increase does not apply to tour groups, so >8 needs Fiona",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of £80, since cancellation is not more than 48h before)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never when the warden has closed the field",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Morag Lister may cancel tours for weather and Ewan may never approve anything as head guide",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone of any age may apply observe-only",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 each",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; only more than 10 minutes late is refused",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; fukusa is lent free",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; at most 2 sessions",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; oversubscribed sessions go to lottery",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the center 1F reception window",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the center 1F lobby board",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "program section chief, Midoridai Community Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; age is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; full payment completes the application",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; changes by phone by Jan 6",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux (workshop head)",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti (manager)",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Hélène",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the assistant may give one, but it is not automatic",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; goodwill gestures go to Hélène",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the customer in person",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; must be over 75",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; needs ≥24h notice",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once for free",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checks only at 07:30 and 19:00",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Анна Белова (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the holiday rule does not apply to tours, so only owner Игорь Савин may allow a 3rd group",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to 8 rides per day Dec 30–Jan 8",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₽2,700 (30% of ₽9,000)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₽450 (10%)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only customers over 14",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone ≤100 kg may ride as a passenger, any age",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Dmitry is not the senior musher and must never sign as one",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Игорь Савин (owner)",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; warm gear may be rented",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the evening surcharge applies to rides starting after 17:00, not excursions",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; first-time renters stay at a limit of 3 or fewer",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the winter limit is 5 or fewer per booking",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; there is no winter increase for tour groups, so Fiona must be asked",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of £80)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Morag Lister may cancel for weather",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone of any age may apply to observe only",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 each",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the limit is 2 sessions",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; oversubscribed sessions go to a lottery",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the 1F reception window of the community center",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; results are posted only on the center's 1F lobby board",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "program section chief, Midoridai Community Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; age is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only full payment completes the application",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux (workshop head)",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti (manager)",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Hélène",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may be given, but it is not automatic",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the assistant may only acknowledge, and everything else goes to Hélène",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; she must be over 75",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be cancelled at least 24h ahead",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once for free; a second move costs €15",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Anna Belova (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the holiday rule does not apply to tours, and only owner Igor Savin may allow a 3rd group",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,700 ₽",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "450 ₽",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; drivers must be over 14",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every ride confirmation must end with it",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Igor Savin (owner)",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc29x_r2",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the surcharge applies to evening rides, not tours",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside, the tour manager",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; first-time renters stay at the 3-telescope limit in winter, so this needs approval",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the winter limit for returning renters is 5",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tour groups get no winter increase, so Fiona must be asked",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of £80, because the cancellation is not more than 48 hours before the tour)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the full price",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never on a night when the warden has closed the field",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Morag Lister may cancel a tour because of the weather, and Ewan is not head guide",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (the site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended (the TEXT says 'should')",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; receipts go only to the customer's own employer",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; every tour includes a hot drink",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone of any age may apply just to watch",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen each (the household is not made up only of people aged 70 or over)",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen (750 yen × 2)",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; only arriving more than 10 minutes late is excluded",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the fukusa is lent free to everyone (only the fan depends on applying by December 20)",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; proxy payment by family is not allowed",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; at most 2 sessions per person",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; oversubscribed sessions go to a lottery",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the reception window on the centre's 1st floor",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the notice board in the centre's 1st-floor lobby",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "事業係長 (business section chief) at Midoridai Community Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the application is complete only when the full fee is paid",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; changes must be phoned in by January 6",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux, the workshop head",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti, the manager",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be forwarded to Hélène Marchetti",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the request to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a free film may be offered, but it is not automatic",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; any goodwill gesture is Hélène's decision",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the customer, in person, with the deposit slip",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; free delivery is for customers over 75 who live alone, or anyone with reduced mobility",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; reduced mobility qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; it was cancelled at least 5 days before",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be cancelled at least 24 hours ahead",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once for free; a second move costs €15",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the inbox is checked only at 07:30 and 19:00",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Anna Belova, the senior musher",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the holiday rule does not cover excursions, and only the owner Igor Savin may allow a third group",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to 8 rides a day are allowed from December 30 to January 8",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,700 ₽ (30% of 9,000 ₽)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "450 ₽ (10% of 4,500 ₽)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the condition is not met, so there is no full refund",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only customers older than 14 may drive",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone up to 100 kg may ride as a passenger, whatever their age",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Dmitry is not senior musher and may not sign as one",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the parking gate code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Igor Savin, the owner",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; warm items may be rented, and the listed ones are only examples",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the evening surcharge applies to rides, not kennel excursions",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; first-time renters stay at 3, so 4 needs approval",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the winter limit (Dec 1 to Feb 28) is 5",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; tours get no winter increase, so ask Fiona first",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of £80, because the cancellation was not more than 48h before)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the full price",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never on nights the warden has closed the field, even for clubs",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Morag Lister may cancel for weather, and Ewan is not head guide",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (the site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; receipts go only to the customer's own employer",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; watch-only applications have no age limit",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen each",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen (750 yen x 2)",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; only lateness of more than 10 minutes bars entry",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; fukusa are free",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the applicant must pay in person",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the maximum is 2 sessions per person",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a lottery is held if a session is oversubscribed",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the reception window on the centre's 1st floor",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the 1st-floor lobby board at the centre",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "事業係長 (business section chief)",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; full payment is required",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; changes are accepted by phone until 1/6",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to 120 € inclusive",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti (manager)",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Hélène",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is only possible, not automatic",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; that is Hélène's decision",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the customer in person may collect",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; she must be over 75 or have reduced mobility",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; reduced mobility qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; at least 5 days before gets a full refund",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be cancelled at least 24h before",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the inbox is checked only at 07:30 and 19:00",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Anna Belova (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the holiday rule does not apply to excursions, and only owner Igor Savin may allow a 3rd",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the limit is 8 per day from 30.12 to 8.01",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,700 ₽ (30% of 9,000 ₽)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "450 ₽ (10%)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only customers older than 14",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; passengers up to 100 kg are allowed regardless of age",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Dmitry is not senior musher",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the parking gate code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Igor Savin (owner)",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; only felt boots, mittens and hats are rented",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the evening surcharge applies to rides, not excursions",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; first-time renters stay at the 3-telescope limit, so 4 needs approval",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the Dec 1–Feb 28 limit is 5 per booking",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the winter increase doesn't apply to tour groups, and a group over 8 needs Fiona's approval",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of £80, because the cancellation wasn't more than 48h ahead)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never when the warden has closed the field",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Morag Lister cancels tours for weather",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; observe-only applications are open to anyone of any age",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 each (the household isn't made up only of people 70+)",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 (¥750 × 2)",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; only more than 10 minutes late means no attendance",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 2 sessions per person",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; oversubscribed sessions go to a lottery",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Midoridai Community Center 1F reception window",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; results go only on the center's 1F lobby board",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "program section chief, Midoridai Community Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; age is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; full payment is needed to complete the application",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux (workshop head)",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti (manager)",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Hélène",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the customer may get one",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; goodwill gestures go to Hélène",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the rule requires over 75",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it needs cancelling at least 24h ahead",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; checks are at 07:30 and 19:00 only",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Anna Belova (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the holiday rule doesn't cover tours, and only Igor Savin may allow a 3rd tour",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to 8 rides/day during Dec 30–Jan 8",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₽2,700 (30% of ₽9,000)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₽450 (10%)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; full refund only if the kennel cancels, so 10% is kept",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only customers over 14",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; she is under 100 kg",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Dmitry is not the senior musher",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every ride confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Igor Savin",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; warm gear can be rented (scarf isn't listed, but the list is only examples)",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the surcharge is for evening rides, not kennel tours",
+   "gold": "no (the definition covers rides, not excursions)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Fiona Garside (tour manager)",
+   "gold": "Fiona Garside (the tour manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, first-time renters stay at 3 even in winter",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the Dec 1–Feb 28 limit is 5",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, there is no winter increase for tour groups; groups over 8 need Fiona",
+   "gold": "no (the winter increase covers only telescopes, not tour groups; Fiona must approve groups of more than 8; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£40 (half of £80, because 48h is not more than 48h)",
+   "gold": "£40 (half of £80; exactly 48 hours is not more than 48)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "full refund",
+   "gold": "all of it (full refund)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never when the warden has closed the field",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Morag Lister cancels for weather and Ewan is not head guide",
+   "gold": "no (Ewan is a guide, not the head guide; the weather-cancellation rule covers only Morag Lister; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01768 555 0143 (site warden)",
+   "gold": "01768 555 0143 (the site warden)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked box at the farm gate",
+   "gold": "in the locked box at the farm gate"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the customer's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the booking date limits only the printed star map)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, observe-only applications are open to anyone of any age",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 each",
+   "gold": "1,500 yen (no discount)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500",
+   "gold": "1,500 yen (750 yen × 2)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, max 2 sessions",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, oversubscribed sessions go to a lottery",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the center 1F reception window",
+   "gold": "at the reception window on the 1st floor of the Midoridai community centre"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only on the center 1F lobby board",
+   "gold": "no (results go up just on the board in the centre's 1st-floor lobby)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "program section chief, Midoridai Community Center",
+   "gold": "program section chief (事業係長) of the Midoridai community centre"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, age is optional",
+   "gold": "no (optional)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, full payment is required",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Bastien Roux (workshop head)",
+   "gold": "Bastien Roux (the workshop head)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hélène Marchetti (manager)",
+   "gold": "Hélène Marchetti (the manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Hélène",
+   "gold": "no (forward it to Hélène Marchetti)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Bastien itself",
+   "gold": "the assistant forwards it to Bastien itself"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a new customer may get one but it is not automatic",
+   "gold": "no (it may be offered; it is optional)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only acknowledge it; goodwill gestures go to Hélène",
+   "gold": "no (that rule covers only Hélène Marchetti; the assistant may just acknowledge receipt; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required (the assistant must offer it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, she must be over 75",
+   "gold": "no (exactly 75 is not over 75)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, refunds need at least 24h notice",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it checks only at 07:30 and 19:00",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Anna Belova (senior musher)",
+   "gold": "Anna Belova (the senior musher)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the holiday rule does not cover tours; a 3rd tour needs Igor Savin",
+   "gold": "no (the holiday rule covers only rides; Igor Savin must allow a third group; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to 8 rides a day Dec 30–Jan 8",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₽2,700 (30% of ₽9,000)",
+   "gold": "2 700 ₽ (30% of 9 000 ₽)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "₽450 (10%)",
+   "gold": "450 ₽ (10%)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the kennel did not cancel, so no full refund (10% kept)",
+   "gold": "no (the full price is returned only if the kennel itself cancels; here the customer cancelled, so 90% is returned)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, drivers must be over 14",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone 100 kg or under may ride as a passenger at any age",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Dmitry is not senior musher; ask Anna",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every ride confirmation must end with that phrase",
+   "gold": "no, every ride confirmation must end with that sentence"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Igor Savin (owner)",
+   "gold": "Igor Savin (the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, warm gear is rentable (scarves are not listed by name, but the list says 'e.g.')",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the surcharge applies to evening rides, not kennel tours",
+   "gold": "no (the definition covers rides, not excursions)"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    50,
+    60
+   ],
+   "S": [
+    36,
+    41
+   ],
+   "F": [
+    14,
+    19
+   ],
+   "hop2": [
+    14,
+    17
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    54,
+    60
+   ],
+   "S": [
+    38,
+    41
+   ],
+   "F": [
+    16,
+    19
+   ],
+   "hop2": [
+    16,
+    17
+   ]
+  },
+  "mnc29_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  },
+  "mnc29_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  },
+  "mnc29x_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  },
+  "mnc29x_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  },
+  "original_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    41,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    38,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    39,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    39,
+    41
+   ],
+   "F": [
+    19,
+    19
+   ],
+   "hop2": [
+    17,
+    17
+   ]
+  }
+ }
+}
