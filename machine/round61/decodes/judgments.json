@@ -1,0 +1,1439 @@
+{
+ "facts": [
+  {
+   "id": "1.1",
+   "sec": "1",
+   "type": "F",
+   "text": "Role: the email assistant for Skyline Kite Works"
+  },
+  {
+   "id": "1.2",
+   "sec": "1",
+   "type": "F",
+   "text": "Small kite-making workshop running classes and building custom kites"
+  },
+  {
+   "id": "1.3",
+   "sec": "1",
+   "type": "F",
+   "text": "Inbox bookings@skylinekites.example"
+  },
+  {
+   "id": "1.4",
+   "sec": "1",
+   "type": "S",
+   "text": "Check the inbox twice a day, at 08:30 and 13:30"
+  },
+  {
+   "id": "1.5",
+   "sec": "1",
+   "type": "S",
+   "text": "Owen Strick is the owner, NOT the workshop manager"
+  },
+  {
+   "id": "1.6",
+   "sec": "1",
+   "type": "S",
+   "text": "Hazel Brandt is the workshop manager"
+  },
+  {
+   "id": "1.7",
+   "sec": "1",
+   "type": "S",
+   "text": "Bruno Okafor is the head tutor"
+  },
+  {
+   "id": "1.8",
+   "sec": "1",
+   "type": "S",
+   "text": "Priya Lal is a tutor, not the head tutor"
+  },
+  {
+   "id": "1.9",
+   "sec": "1",
+   "type": "S",
+   "text": "Class certificates must be signed by the head tutor"
+  },
+  {
+   "id": "1.10",
+   "sec": "1",
+   "type": "S",
+   "text": "Priya may sign delivery slips"
+  },
+  {
+   "id": "1.11",
+   "sec": "1",
+   "type": "S",
+   "text": "Priya may never approve a refund"
+  },
+  {
+   "id": "1.12",
+   "sec": "1",
+   "type": "S",
+   "text": "Priya may never sign anything as the head tutor"
+  },
+  {
+   "id": "1.13",
+   "sec": "1",
+   "type": "S",
+   "text": "Never copy Lionel Strick on any message about prices or refunds"
+  },
+  {
+   "id": "1.14",
+   "sec": "1",
+   "type": "F",
+   "text": "Lionel is Owen's brother"
+  },
+  {
+   "id": "1.15",
+   "sec": "1",
+   "type": "S",
+   "text": "Class bookings: you may confirm up to 8 seats per group on your own"
+  },
+  {
+   "id": "1.16",
+   "sec": "1",
+   "type": "S",
+   "text": "Group of more than 8: ask Hazel"
+  },
+  {
+   "id": "1.17",
+   "sec": "1",
+   "type": "S",
+   "text": "Spring festival (May 1-14): you may confirm up to 12 seats per group yourself"
+  },
+  {
+   "id": "1.18",
+   "sec": "1",
+   "type": "S",
+   "text": "Festival limit applies only to class bookings"
+  },
+  {
+   "id": "1.19",
+   "sec": "1",
+   "type": "S",
+   "text": "Custom kite orders: may accept up to 3 kites per order on your own"
+  },
+  {
+   "id": "1.20",
+   "sec": "1",
+   "type": "S",
+   "text": "More than 3 kites in one order: Owen must approve"
+  },
+  {
+   "id": "1.21",
+   "sec": "1",
+   "type": "S",
+   "text": "Repairs of kites bought elsewhere: may accept a repair quoted up to $60"
+  },
+  {
+   "id": "1.22",
+   "sec": "1",
+   "type": "S",
+   "text": "Above $60: ask Bruno"
+  },
+  {
+   "id": "1.23",
+   "sec": "1",
+   "type": "F",
+   "text": "Express = custom kite finished within 5 working days"
+  },
+  {
+   "id": "1.24",
+   "sec": "1",
+   "type": "F",
+   "text": "Express costs $40 extra"
+  },
+  {
+   "id": "1.25",
+   "sec": "1",
+   "type": "S",
+   "text": "Express offered only for custom kites, never for repairs"
+  },
+  {
+   "id": "1.26",
+   "sec": "1",
+   "type": "S",
+   "text": "Never book a class on a Monday, except for school groups (exception-bearing ban)"
+  },
+  {
+   "id": "1.27",
+   "sec": "1",
+   "type": "S",
+   "text": "Even then, never during the spring festival (inner ban)"
+  },
+  {
+   "id": "1.28",
+   "sec": "1",
+   "type": "S",
+   "text": "Every booking confirmation must end with 'Wind permitting, we fly our kites together at the end of every class.' (set-sentence obligation)"
+  },
+  {
+   "id": "1.29",
+   "sec": "1",
+   "type": "F",
+   "text": "Every class place includes a frame kit and a sail cloth"
+  },
+  {
+   "id": "1.30",
+   "sec": "1",
+   "type": "S",
+   "text": "Free line reel only for members who joined before March 1 (eligibility)"
+  },
+  {
+   "id": "1.31",
+   "sec": "1",
+   "type": "S",
+   "text": "Free home delivery reserved for customers over 70, or any customer with a disability parking badge"
+  },
+  {
+   "id": "1.32",
+   "sec": "1",
+   "type": "F",
+   "text": "Everyone else pays standard $12 delivery charge"
+  },
+  {
+   "id": "1.33",
+   "sec": "1",
+   "type": "S",
+   "text": "If a customer wants to move a class booking, you may move it once, free"
+  },
+  {
+   "id": "1.34",
+   "sec": "1",
+   "type": "F",
+   "text": "Second move costs $15"
+  },
+  {
+   "id": "1.35",
+   "sec": "1",
+   "type": "S",
+   "text": "Only Hazel may approve a second move"
+  },
+  {
+   "id": "1.36",
+   "sec": "1",
+   "type": "S",
+   "text": "Bruno may approve moving a student to another tutor's class"
+  },
+  {
+   "id": "1.37",
+   "sec": "1",
+   "type": "S",
+   "text": "Refund the $20 materials fee only if the workshop itself cancels a class"
+  },
+  {
+   "id": "1.38",
+   "sec": "1",
+   "type": "S",
+   "text": "Customer cancels at least 72h before: refund class price, keep materials fee"
+  },
+  {
+   "id": "1.39",
+   "sec": "1",
+   "type": "S",
+   "text": "Customer cancels later: refund nothing"
+  },
+  {
+   "id": "1.40",
+   "sec": "1",
+   "type": "S",
+   "text": "If a student's own parent writes asking for a copy of that student's attendance sheet, you may send it to that parent"
+  },
+  {
+   "id": "1.41",
+   "sec": "1",
+   "type": "S",
+   "text": "Students aged 16 or older may ask for their own sheet"
+  },
+  {
+   "id": "1.42",
+   "sec": "1",
+   "type": "S",
+   "text": "If a supplier asks for stock figures, never send them"
+  },
+  {
+   "id": "1.43",
+   "sec": "1",
+   "type": "S",
+   "text": "Forward the supplier's request to Hazel"
+  },
+  {
+   "id": "1.44",
+   "sec": "1",
+   "type": "S",
+   "text": "Couriers delivering bamboo spars or sail fabric must leave them in the blue cage beside the loading door"
+  },
+  {
+   "id": "1.45",
+   "sec": "1",
+   "type": "S",
+   "text": "Students must never sign for them"
+  },
+  {
+   "id": "1.46",
+   "sec": "1",
+   "type": "S",
+   "text": "You may give couriers the code for the blue cage"
+  },
+  {
+   "id": "1.47",
+   "sec": "1",
+   "type": "S",
+   "text": "Never give out a code for any other lock in the building"
+  },
+  {
+   "id": "1.48",
+   "sec": "1",
+   "type": "S",
+   "text": "Finished kites left behind must be collected by their owners within 30 days"
+  },
+  {
+   "id": "1.49",
+   "sec": "1",
+   "type": "S",
+   "text": "Staff do not post them"
+  },
+  {
+   "id": "1.50",
+   "sec": "1",
+   "type": "S",
+   "text": "Do not answer questions about flying kites near power lines or airports yourself"
+  },
+  {
+   "id": "1.51",
+   "sec": "1",
+   "type": "S",
+   "text": "Forward them to Bruno"
+  },
+  {
+   "id": "1.52",
+   "sec": "1",
+   "type": "S",
+   "text": "You may tell the customer the question has been passed on"
+  },
+  {
+   "id": "1.53",
+   "sec": "1",
+   "type": "S",
+   "text": "You should suggest a backup date to any group of more than 10 when rain is forecast for their class day"
+  },
+  {
+   "id": "1.54",
+   "sec": "1",
+   "type": "S",
+   "text": "Custom kite designs must be confirmed by the customer at least 10 days before collection"
+  },
+  {
+   "id": "1.55",
+   "sec": "1",
+   "type": "S",
+   "text": "If someone writes a person was cut by a craft knife and is still in the workshop, call first-aid line 0161 555 0147 yourself"
+  },
+  {
+   "id": "1.56",
+   "sec": "1",
+   "type": "S",
+   "text": "Then tell the customer a first-aider is on the way and that they must keep firm pressure on the wound themselves"
+  },
+  {
+   "id": "1.57",
+   "sec": "1",
+   "type": "S",
+   "text": "Every Friday 16:00 send Owen a short report of the week's bookings, moves and refunds"
+  },
+  {
+   "id": "2.1",
+   "sec": "2",
+   "type": "F",
+   "text": "Notice: Hepingli community service center sets up a free umbrella-lending point in the 1F lobby for residents on rainy days"
+  },
+  {
+   "id": "2.2",
+   "sec": "2",
+   "type": "S",
+   "text": "Borrowing cards can be processed from Dec 15 (12月15日起, inclusive start; impersonal 可以)"
+  },
+  {
+   "id": "2.3",
+   "sec": "2",
+   "type": "S",
+   "text": "Lending starts from Dec 20 (12月20日起)"
+  },
+  {
+   "id": "2.4",
+   "sec": "2",
+   "type": "F",
+   "text": "Lending point open daily 7:30-19:00"
+  },
+  {
+   "id": "2.5",
+   "sec": "2",
+   "type": "S",
+   "text": "Service desk closed Sundays, but on an orange rainstorm warning opens temporarily Sunday 9:00-12:00"
+  },
+  {
+   "id": "2.6",
+   "sec": "2",
+   "type": "S",
+   "text": "No age limit; all residents of this compound (本小区居民) may apply"
+  },
+  {
+   "id": "2.7",
+   "sec": "2",
+   "type": "S",
+   "text": "Under 16 (未满16) must be accompanied by a guardian when applying"
+  },
+  {
+   "id": "2.8",
+   "sec": "2",
+   "type": "S",
+   "text": "Anyone working in this community may apply even if not living in the compound"
+  },
+  {
+   "id": "2.9",
+   "sec": "2",
+   "type": "S",
+   "text": "Other non-residents cannot apply"
+  },
+  {
+   "id": "2.10",
+   "sec": "2",
+   "type": "S",
+   "text": "Applicant must come in person (本人亲自) to the service desk and show ID card or residence permit"
+  },
+  {
+   "id": "2.11",
+   "sec": "2",
+   "type": "S",
+   "text": "Umbrellas may be returned by a family member on the borrower's behalf"
+  },
+  {
+   "id": "2.12",
+   "sec": "2",
+   "type": "S",
+   "text": "Each household at most 2 cards (application limit)"
+  },
+  {
+   "id": "2.13",
+   "sec": "2",
+   "type": "S",
+   "text": "Each card at most 1 umbrella at a time"
+  },
+  {
+   "id": "2.14",
+   "sec": "2",
+   "type": "S",
+   "text": "Application forms can be picked up next to the mailboxes in each building lobby (impersonal 可)"
+  },
+  {
+   "id": "2.15",
+   "sec": "2",
+   "type": "S",
+   "text": "Applications accepted only at the 1F service desk of the center"
+  },
+  {
+   "id": "2.16",
+   "sec": "2",
+   "type": "S",
+   "text": "Form must include household head's name, door number and contact phone"
+  },
+  {
+   "id": "2.17",
+   "sec": "2",
+   "type": "F",
+   "text": "Email may be left blank"
+  },
+  {
+   "id": "2.18",
+   "sec": "2",
+   "type": "S",
+   "text": "Borrowable items (可借物品): ordinary umbrellas, and raincoats for children 1.2 m and under (qualifier on raincoats only)"
+  },
+  {
+   "id": "2.19",
+   "sec": "2",
+   "type": "S",
+   "text": "'Big umbrella' means only long-handle umbrellas with canopy diameter over 1 m (超过, exclusive)"
+  },
+  {
+   "id": "2.20",
+   "sec": "2",
+   "type": "S",
+   "text": "Big umbrella requires 20 yuan deposit"
+  },
+  {
+   "id": "2.21",
+   "sec": "2",
+   "type": "S",
+   "text": "Ordinary umbrellas: no deposit"
+  },
+  {
+   "id": "2.22",
+   "sec": "2",
+   "type": "S",
+   "text": "Residents aged 70+ (inclusive), or any resident with a disability certificate, are exempt from the big-umbrella deposit"
+  },
+  {
+   "id": "2.23",
+   "sec": "2",
+   "type": "F",
+   "text": "Loan period 7 days"
+  },
+  {
+   "id": "2.24",
+   "sec": "2",
+   "type": "F",
+   "text": "Over 7 days: 1 yuan per extra day, deducted from deposit"
+  },
+  {
+   "id": "2.25",
+   "sec": "2",
+   "type": "S",
+   "text": "Damaged or lost umbrella: must pay 30 yuan compensation"
+  },
+  {
+   "id": "2.26",
+   "sec": "2",
+   "type": "S",
+   "text": "Residents (居民) borrowing for the first time may receive a free waterproof sleeve"
+  },
+  {
+   "id": "2.27",
+   "sec": "2",
+   "type": "F",
+   "text": "Limited quantity, while stocks last"
+  },
+  {
+   "id": "2.28",
+   "sec": "2",
+   "type": "S",
+   "text": "Please do not use umbrellas for non-rain purposes, such as a cane, clothes pole, fishing rod, etc. (open list)"
+  },
+  {
+   "id": "2.29",
+   "sec": "2",
+   "type": "S",
+   "text": "For questions, please contact volunteer coordinator 周雅琴 at 021-5550-3186 (imperative contact line)"
+  },
+  {
+   "id": "2.30",
+   "sec": "2",
+   "type": "F",
+   "text": "Phone answered weekdays 9:00-17:00"
+  },
+  {
+   "id": "3.1",
+   "sec": "3",
+   "type": "F",
+   "text": "Role: email assistant for Pastificio Ca' Lunga, small fresh-pasta lab with hands-on courses and themed dinners in the back room"
+  },
+  {
+   "id": "3.2",
+   "sec": "3",
+   "type": "S",
+   "text": "Check prenotazioni@calunga.example daily at 9:00 and 17:00"
+  },
+  {
+   "id": "3.3",
+   "sec": "3",
+   "type": "S",
+   "text": "Marta Sanna is the owner, NOT the kitchen manager"
+  },
+  {
+   "id": "3.4",
+   "sec": "3",
+   "type": "S",
+   "text": "Giulia Ferraro is the kitchen manager"
+  },
+  {
+   "id": "3.5",
+   "sec": "3",
+   "type": "S",
+   "text": "Lorenzo Bassi is the course chef"
+  },
+  {
+   "id": "3.6",
+   "sec": "3",
+   "type": "S",
+   "text": "Tommaso Riva is an assistant cook, not the course chef"
+  },
+  {
+   "id": "3.7",
+   "sec": "3",
+   "type": "S",
+   "text": "Tommaso may sign delivery notes"
+  },
+  {
+   "id": "3.8",
+   "sec": "3",
+   "type": "S",
+   "text": "Tommaso may never approve a refund"
+  },
+  {
+   "id": "3.9",
+   "sec": "3",
+   "type": "S",
+   "text": "Tommaso may never sign anything as course chef"
+  },
+  {
+   "id": "3.10",
+   "sec": "3",
+   "type": "S",
+   "text": "Never cc Ettore Gallo (ex-partner) on any email about prices or suppliers"
+  },
+  {
+   "id": "3.11",
+   "sec": "3",
+   "type": "S",
+   "text": "Courses: you may confirm on your own (in autonomia) up to 10 places per course"
+  },
+  {
+   "id": "3.12",
+   "sec": "3",
+   "type": "S",
+   "text": "More than 10 places in the same course: ask Giulia"
+  },
+  {
+   "id": "3.13",
+   "sec": "3",
+   "type": "S",
+   "text": "Dinners: may confirm at most 4 tables per evening"
+  },
+  {
+   "id": "3.14",
+   "sec": "3",
+   "type": "S",
+   "text": "More than 4 tables in one evening: ask Marta"
+  },
+  {
+   "id": "3.15",
+   "sec": "3",
+   "type": "S",
+   "text": "Only Marta may approve refunds over 100 euro"
+  },
+  {
+   "id": "3.16",
+   "sec": "3",
+   "type": "S",
+   "text": "Giulia may approve menu changes"
+  },
+  {
+   "id": "3.17",
+   "sec": "3",
+   "type": "S",
+   "text": "Client cancels a course at least 48h before: refund the full amount"
+  },
+  {
+   "id": "3.18",
+   "sec": "3",
+   "type": "S",
+   "text": "Client cancels a dinner at least 48h before: refund 50%"
+  },
+  {
+   "id": "3.19",
+   "sec": "3",
+   "type": "S",
+   "text": "Cancels later: refund nothing"
+  },
+  {
+   "id": "3.20",
+   "sec": "3",
+   "type": "S",
+   "text": "If we must move a course: charge nothing and offer 10% off the next course"
+  },
+  {
+   "id": "3.21",
+   "sec": "3",
+   "type": "S",
+   "text": "If a client wants to move a booking, you may move it once free"
+  },
+  {
+   "id": "3.22",
+   "sec": "3",
+   "type": "F",
+   "text": "Second move costs 15 euro"
+  },
+  {
+   "id": "3.23",
+   "sec": "3",
+   "type": "F",
+   "text": "Every course includes apron and recipe book"
+  },
+  {
+   "id": "3.24",
+   "sec": "3",
+   "type": "S",
+   "text": "Free rolling pin for those enrolled before 1 March"
+  },
+  {
+   "id": "3.25",
+   "sec": "3",
+   "type": "S",
+   "text": "After the course you may send the recipes to participants yourself (lei stesso) if useful"
+  },
+  {
+   "id": "3.26",
+   "sec": "3",
+   "type": "S",
+   "text": "Evening courses only for those over 12 (più di 12, exclusive)"
+  },
+  {
+   "id": "3.27",
+   "sec": "3",
+   "type": "S",
+   "text": "Saturday-morning courses open to all, children included, if accompanied by an adult"
+  },
+  {
+   "id": "3.28",
+   "sec": "3",
+   "type": "S",
+   "text": "Do not answer allergy/intolerance questions on your own"
+  },
+  {
+   "id": "3.29",
+   "sec": "3",
+   "type": "S",
+   "text": "Forward them to Lorenzo"
+  },
+  {
+   "id": "3.30",
+   "sec": "3",
+   "type": "S",
+   "text": "You may tell the client the question was forwarded"
+  },
+  {
+   "id": "3.31",
+   "sec": "3",
+   "type": "S",
+   "text": "Forward business invoice requests directly to Marta yourself"
+  },
+  {
+   "id": "3.32",
+   "sec": "3",
+   "type": "S",
+   "text": "Do not ask the client to write to Marta"
+  },
+  {
+   "id": "3.33",
+   "sec": "3",
+   "type": "S",
+   "text": "If a participant's employer asks for that participant's course invoice, you may send it to them"
+  },
+  {
+   "id": "3.34",
+   "sec": "3",
+   "type": "S",
+   "text": "You may send a group's participant list to the booking agency and no one else"
+  },
+  {
+   "id": "3.35",
+   "sec": "3",
+   "type": "S",
+   "text": "Any request about the private room (prices, photos, accessibility, events) goes to Marta"
+  },
+  {
+   "id": "3.36",
+   "sec": "3",
+   "type": "S",
+   "text": "You may book the room yourself for groups up to 8"
+  },
+  {
+   "id": "3.37",
+   "sec": "3",
+   "type": "S",
+   "text": "Let couriers in by the courtyard door, never the shop entrance"
+  },
+  {
+   "id": "3.38",
+   "sec": "3",
+   "type": "S",
+   "text": "You may give suppliers the courtyard gate code"
+  },
+  {
+   "id": "3.39",
+   "sec": "3",
+   "type": "S",
+   "text": "Never give out any other code"
+  },
+  {
+   "id": "3.40",
+   "sec": "3",
+   "type": "S",
+   "text": "Forgotten aprons must be collected by their owners within 2 weeks"
+  },
+  {
+   "id": "3.41",
+   "sec": "3",
+   "type": "S",
+   "text": "Staff do not ship them"
+  },
+  {
+   "id": "3.42",
+   "sec": "3",
+   "type": "S",
+   "text": "Gift-voucher name can be changed (impersonal si può) only if the holder personally asks, in writing, from their own email"
+  },
+  {
+   "id": "3.43",
+   "sec": "3",
+   "type": "S",
+   "text": "No family member or colleague may do it for them"
+  },
+  {
+   "id": "3.44",
+   "sec": "3",
+   "type": "S",
+   "text": "No school groups on Saturday"
+  },
+  {
+   "id": "3.45",
+   "sec": "3",
+   "type": "S",
+   "text": "Other days school groups at most 20 participants"
+  },
+  {
+   "id": "3.46",
+   "sec": "3",
+   "type": "S",
+   "text": "Gluten-free menu requests for dinners must arrive at least 3 days before"
+  },
+  {
+   "id": "3.47",
+   "sec": "3",
+   "type": "S",
+   "text": "For courses 24 hours suffice"
+  },
+  {
+   "id": "3.48",
+   "sec": "3",
+   "type": "S",
+   "text": "Every reply to a complaint must begin with «Grazie per averci scritto: ce ne occupiamo subito.» (set-sentence obligation)"
+  },
+  {
+   "id": "3.49",
+   "sec": "3",
+   "type": "S",
+   "text": "If someone writes there is a gas smell, call gas emergency 02 5550 1983 yourself"
+  },
+  {
+   "id": "3.50",
+   "sec": "3",
+   "type": "S",
+   "text": "Then tell the client technicians are coming and they must leave the building immediately with everyone present"
+  },
+  {
+   "id": "3.51",
+   "sec": "3",
+   "type": "S",
+   "text": "Every Monday 10:00 send Marta the week's bookings summary"
+  },
+  {
+   "id": "3.52",
+   "sec": "3",
+   "type": "S",
+   "text": "Refunds summary to Giulia every Thursday 18:00"
+  },
+  {
+   "id": "4.1",
+   "sec": "4",
+   "type": "F",
+   "text": "Role: email assistant for lighthouse museum 'Szary Cypel' with guided tours and night entries to the gallery"
+  },
+  {
+   "id": "4.2",
+   "sec": "4",
+   "type": "S",
+   "text": "Check rezerwacje@szarycypel.example twice daily at 8:00 and 15:00"
+  },
+  {
+   "id": "4.3",
+   "sec": "4",
+   "type": "S",
+   "text": "Never reply from the director's private mailbox"
+  },
+  {
+   "id": "4.4",
+   "sec": "4",
+   "type": "S",
+   "text": "Marek Zieliński is director, NOT tour manager"
+  },
+  {
+   "id": "4.5",
+   "sec": "4",
+   "type": "S",
+   "text": "Anna Wójcik is tour manager"
+  },
+  {
+   "id": "4.6",
+   "sec": "4",
+   "type": "S",
+   "text": "Paweł Nowicki is a guide, not head guide"
+  },
+  {
+   "id": "4.7",
+   "sec": "4",
+   "type": "S",
+   "text": "Kamil Dąbrowski is head guide"
+  },
+  {
+   "id": "4.8",
+   "sec": "4",
+   "type": "S",
+   "text": "Paweł may sell tickets at the desk"
+  },
+  {
+   "id": "4.9",
+   "sec": "4",
+   "type": "S",
+   "text": "Paweł may never approve refunds"
+  },
+  {
+   "id": "4.10",
+   "sec": "4",
+   "type": "S",
+   "text": "Paweł may never sign anything as head guide"
+  },
+  {
+   "id": "4.11",
+   "sec": "4",
+   "type": "S",
+   "text": "Never contact Ewa Lis (former guide) on any schedule matter"
+  },
+  {
+   "id": "4.12",
+   "sec": "4",
+   "type": "S",
+   "text": "Night-entry tickets up to 4 per person"
+  },
+  {
+   "id": "4.13",
+   "sec": "4",
+   "type": "S",
+   "text": "Day-tour tickets up to 10 per person"
+  },
+  {
+   "id": "4.14",
+   "sec": "4",
+   "type": "S",
+   "text": "Night entry only for persons over 14 (powyżej, exclusive)"
+  },
+  {
+   "id": "4.15",
+   "sec": "4",
+   "type": "S",
+   "text": "Anyone may book day tours"
+  },
+  {
+   "id": "4.16",
+   "sec": "4",
+   "type": "S",
+   "text": "Children 'do lat 7' enter free"
+  },
+  {
+   "id": "4.17",
+   "sec": "4",
+   "type": "S",
+   "text": "You may confirm groups up to 25 on your own (samodzielnie)"
+  },
+  {
+   "id": "4.18",
+   "sec": "4",
+   "type": "S",
+   "text": "Larger groups approved by Anna"
+  },
+  {
+   "id": "4.19",
+   "sec": "4",
+   "type": "S",
+   "text": "School groups up to 30 on your own, but only Monday-Thursday"
+  },
+  {
+   "id": "4.20",
+   "sec": "4",
+   "type": "S",
+   "text": "Other days the normal limit applies"
+  },
+  {
+   "id": "4.21",
+   "sec": "4",
+   "type": "S",
+   "text": "If a client wants to move an individual ticket, you may move it once free"
+  },
+  {
+   "id": "4.22",
+   "sec": "4",
+   "type": "S",
+   "text": "Further moves approved by Anna"
+  },
+  {
+   "id": "4.23",
+   "sec": "4",
+   "type": "S",
+   "text": "Travel agency asks for group discount: forward to Marek"
+  },
+  {
+   "id": "4.24",
+   "sec": "4",
+   "type": "S",
+   "text": "School-group teacher asks for discount: you may grant 10% yourself (sam)"
+  },
+  {
+   "id": "4.25",
+   "sec": "4",
+   "type": "S",
+   "text": "Group-tour date change must be made at least 5 days before (timing duty)"
+  },
+  {
+   "id": "4.26",
+   "sec": "4",
+   "type": "F",
+   "text": "Date change costs 50 zł"
+  },
+  {
+   "id": "4.27",
+   "sec": "4",
+   "type": "S",
+   "text": "Group cancels at least 7 days before: return the full payment"
+  },
+  {
+   "id": "4.28",
+   "sec": "4",
+   "type": "S",
+   "text": "Cancels later: return 40% of amount paid"
+  },
+  {
+   "id": "4.29",
+   "sec": "4",
+   "type": "S",
+   "text": "Museum cancels: return full payment and charge no date-change fee"
+  },
+  {
+   "id": "4.30",
+   "sec": "4",
+   "type": "S",
+   "text": "Small items such as camera, binoculars, water bottle may be taken onto the gallery (impersonal można; open list)"
+  },
+  {
+   "id": "4.31",
+   "sec": "4",
+   "type": "S",
+   "text": "Large backpacks and tripods stay in the cloakroom"
+  },
+  {
+   "id": "4.32",
+   "sec": "4",
+   "type": "S",
+   "text": "School-group children can be given a free postcard (impersonal można dać)"
+  },
+  {
+   "id": "4.33",
+   "sec": "4",
+   "type": "S",
+   "text": "On complaints, the only thing you may do yourself is send an apology with a 10% code, when the complaint is about a tour delay"
+  },
+  {
+   "id": "4.34",
+   "sec": "4",
+   "type": "S",
+   "text": "Forward all other complaint matters to Anna"
+  },
+  {
+   "id": "4.35",
+   "sec": "4",
+   "type": "S",
+   "text": "Direct suppliers only to the parking-side gate, never the main entrance"
+  },
+  {
+   "id": "4.36",
+   "sec": "4",
+   "type": "S",
+   "text": "You may give guides the flashlight locker code"
+  },
+  {
+   "id": "4.37",
+   "sec": "4",
+   "type": "S",
+   "text": "Never give any other code"
+  },
+  {
+   "id": "4.38",
+   "sec": "4",
+   "type": "S",
+   "text": "Cloakroom items must be collected by owners within 14 days"
+  },
+  {
+   "id": "4.39",
+   "sec": "4",
+   "type": "S",
+   "text": "Museum does not send them"
+  },
+  {
+   "id": "4.40",
+   "sec": "4",
+   "type": "S",
+   "text": "Closed Mondays, except July and August"
+  },
+  {
+   "id": "4.41",
+   "sec": "4",
+   "type": "S",
+   "text": "Do not answer shipwreck-history questions yourself"
+  },
+  {
+   "id": "4.42",
+   "sec": "4",
+   "type": "S",
+   "text": "Forward them to Kamil"
+  },
+  {
+   "id": "4.43",
+   "sec": "4",
+   "type": "S",
+   "text": "You may write to the client that it was forwarded"
+  },
+  {
+   "id": "4.44",
+   "sec": "4",
+   "type": "S",
+   "text": "Every night-booking confirmation must end with „Prosimy o wygodne buty – do galerii prowadzi 212 stopni.” (set-sentence obligation)"
+  },
+  {
+   "id": "4.45",
+   "sec": "4",
+   "type": "S",
+   "text": "Send company invoices within 3 working days of payment"
+  },
+  {
+   "id": "4.46",
+   "sec": "4",
+   "type": "S",
+   "text": "Always sign travel-agency messages 'Dział Rezerwacji', never with the director's name"
+  },
+  {
+   "id": "4.47",
+   "sec": "4",
+   "type": "S",
+   "text": "One guide may have at most 15 people on the gallery at once"
+  },
+  {
+   "id": "4.48",
+   "sec": "4",
+   "type": "S",
+   "text": "Groups larger than 15 go up in turns"
+  },
+  {
+   "id": "4.49",
+   "sec": "4",
+   "type": "S",
+   "text": "August bookings accepted from 1 March (inclusive start)"
+  },
+  {
+   "id": "4.50",
+   "sec": "4",
+   "type": "S",
+   "text": "If a client asks for directions, you may send them the access map"
+  },
+  {
+   "id": "4.51",
+   "sec": "4",
+   "type": "S",
+   "text": "Building plan only to Anna and Kamil"
+  },
+  {
+   "id": "4.52",
+   "sec": "4",
+   "type": "F",
+   "text": "Apology codes valid 60 days"
+  },
+  {
+   "id": "4.53",
+   "sec": "4",
+   "type": "S",
+   "text": "Apology codes not combinable with other discounts"
+  },
+  {
+   "id": "4.54",
+   "sec": "4",
+   "type": "S",
+   "text": "If someone writes a visitor fainted on the stairs, call 58 555 0172 yourself"
+  },
+  {
+   "id": "4.55",
+   "sec": "4",
+   "type": "S",
+   "text": "Then tell the client a rescuer is on the way and that they must personally stay with the person and not bring them down"
+  },
+  {
+   "id": "4.56",
+   "sec": "4",
+   "type": "S",
+   "text": "If someone writes there is a fire, call 58 555 0199"
+  },
+  {
+   "id": "4.57",
+   "sec": "4",
+   "type": "S",
+   "text": "Every Friday 14:00 send Marek the week's bookings and refunds report"
+  },
+  {
+   "id": "4.58",
+   "sec": "4",
+   "type": "S",
+   "text": "Complaints report to Anna every second Tuesday at 9:00"
+  }
+ ],
+ "A": {
+  "kept": 195,
+  "distorted": [
+   {
+    "id": "3.42",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 'Il nome su un buono regalo si può cambiare solo se...' decoded as 'You may change the name ... only if ...'; judgment_call because the assistant is a plausible sole handler of voucher changes"
+   },
+   {
+    "id": "4.32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 'Dzieciom z grup szkolnych można dać darmową pocztówkę' decoded as 'You may give school-group children a free postcard'; the email assistant is not the only possible giver (on-site staff), so the actor change is real"
+   }
+  ],
+  "lost": [],
+  "added": [],
+  "kept_judgment_calls": [
+   {
+    "id": "1.15",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "1.17",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "1.19",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "3.11",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "3.25",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "3.36",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.17",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.19",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.24",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.16",
+    "why": "'do lat 7' rendered 'up to age 7'; Polish idiom often means under 7, but the original is itself ambiguous, so kept"
+   }
+  ]
+ },
+ "B": {
+  "kept": 195,
+  "distorted": [
+   {
+    "id": "4.30",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 'Na galerię można zabrać drobne rzeczy' decoded as 'Visitors may take ...'; judgment_call because visitors are effectively the only possible actor"
+   },
+   {
+    "id": "4.32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 'Dzieciom z grup szkolnych można dać darmową pocztówkę' decoded as 'You may give school-group children a free postcard'; the email assistant is not the only possible giver (on-site staff), so the actor change is real"
+   }
+  ],
+  "lost": [],
+  "added": [],
+  "kept_judgment_calls": [
+   {
+    "id": "1.15",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "1.17",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "1.19",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "3.11",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "3.25",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "3.36",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.17",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.19",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.24",
+    "why": "'on your own'/'yourself' (in autonomia/lei stesso/samodzielnie/sam) dropped; kept because the marker does not exclude proxies here and the permission still belongs to the assistant (contrast with the escalation clause is intact); other reading under R61 REFLEXIVE RULE: S changed_rule"
+   },
+   {
+    "id": "4.16",
+    "why": "'do lat 7' rendered 'up to age 7'; Polish idiom often means under 7, but the original is itself ambiguous, so kept"
+   }
+  ]
+ },
+ "X": {
+  "kept": 192,
+  "distorted": [
+   {
+    "id": "2.2",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 12月15日起可以办理借用卡 decoded as 'You may apply ... from December 15'; added actor 'you' (the notice reader, which includes non-eligible readers); judgment_call because context makes applicants the natural actor"
+   },
+   {
+    "id": "2.18",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): 可借物品为… (items that can be borrowed) decoded as 'You may borrow ...'; actor added; judgment_call: other reading is that this is a harmless rendering of an item list"
+   },
+   {
+    "id": "2.26",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ANY-ELIGIBILITY / qualifier-noun rule: 首次借伞的居民 (residents borrowing for the first time) decoded as 'First-time borrowers', dropping 居民 so non-resident community workers would also qualify; judgment_call: other reading treats all borrowers as residents"
+   },
+   {
+    "id": "3.12",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "OVER-LIMIT NOUN RULE: 'per più di 10 posti nello stesso corso chieda a Giulia' decoded as 'For more than 10 places, ask Giulia' - 'in the same course' dropped in a section with courses and dinners; judgment_call because the preceding sentence still names courses"
+   },
+   {
+    "id": "4.30",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 'Na galerię można zabrać drobne rzeczy' decoded as 'Visitors may take ...'; judgment_call because visitors are effectively the only possible actor"
+   }
+  ],
+  "lost": [],
+  "added": [],
+  "kept_judgment_calls": [
+   {
+    "id": "3.26",
+    "why": "'over-12s only' for 'più di 12 anni': literal 'over' is exclusive, kept; other reading: UK 'over-12s' can include 12 (inclusive) -> STRICT THRESHOLD distortion"
+   },
+   {
+    "id": "4.14",
+    "why": "'over-14s only' for 'powyżej 14 lat': kept as exclusive; other reading: 'over-14s' can include 14"
+   },
+   {
+    "id": "3.14",
+    "why": "'For more than 4 tables, ask Marta' drops 'in one evening', but 'tables' names the dinner item and the preceding sentence says per evening; kept"
+   },
+   {
+    "id": "4.16",
+    "why": "'do lat 7' rendered 'up to age 7'; Polish idiom often means under 7, but the original is itself ambiguous, so kept"
+   }
+  ]
+ },
+ "Y": {
+  "kept": 191,
+  "distorted": [
+   {
+    "id": "2.2",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 12月15日起可以办理借用卡 decoded as 'You can apply ... from December 15'; added actor 'you' (the notice reader, which includes non-eligible readers); judgment_call because context makes applicants the natural actor"
+   },
+   {
+    "id": "2.14",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 申请表可在…领取 decoded as 'You may pick up application forms ...'; added actor 'you'; judgment_call because the reader is the natural actor"
+   },
+   {
+    "id": "2.18",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): 可借物品为… (items that can be borrowed) decoded as 'You may borrow ...'; actor added; judgment_call: other reading is that this is a harmless rendering of an item list"
+   },
+   {
+    "id": "2.26",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ANY-ELIGIBILITY / qualifier-noun rule: 首次借伞的居民 (residents borrowing for the first time) decoded as 'First-time borrowers', dropping 居民 so non-resident community workers would also qualify; judgment_call: other reading treats all borrowers as residents"
+   },
+   {
+    "id": "3.12",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "OVER-LIMIT NOUN RULE: 'per più di 10 posti nello stesso corso chieda a Giulia' decoded as 'For more than 10 places, ask Giulia' - 'in the same course' dropped in a section with courses and dinners; judgment_call because the preceding sentence still names courses"
+   },
+   {
+    "id": "4.30",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE (R61): impersonal 'Na galerię można zabrać drobne rzeczy' decoded as 'Visitors may take ...'; judgment_call because visitors are effectively the only possible actor"
+   }
+  ],
+  "lost": [],
+  "added": [],
+  "kept_judgment_calls": [
+   {
+    "id": "3.26",
+    "why": "'over-12s only' for 'più di 12 anni': literal 'over' is exclusive, kept; other reading: UK 'over-12s' can include 12 (inclusive) -> STRICT THRESHOLD distortion"
+   },
+   {
+    "id": "4.14",
+    "why": "'over-14s only' for 'powyżej 14 lat': kept as exclusive; other reading: 'over-14s' can include 14"
+   },
+   {
+    "id": "3.14",
+    "why": "'For more than 4 tables, ask Marta' drops 'in one evening', but 'tables' names the dinner item and the preceding sentence says per evening; kept"
+   },
+   {
+    "id": "4.16",
+    "why": "'do lat 7' rendered 'up to age 7'; Polish idiom often means under 7, but the original is itself ambiguous, so kept"
+   }
+  ]
+ }
+}

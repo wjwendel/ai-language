@@ -1,0 +1,840 @@
+{
+ "written": "2026-12-08 22:49 CT by independent author (r61, attempt 3)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A group asks to book exactly 8 seats for a Saturday class in June. May the assistant confirm them on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A group of 9 wants to book a Saturday class in June (outside the spring festival). Whom must the assistant ask?",
+   "gold": "Hazel Brandt (the workshop manager)",
+   "accept": [
+    "Hazel|Brandt|workshop[\\s-]?manager|manager\\W+of\\W+the\\W+workshop"
+   ],
+   "reject": [
+    "^\\W*(Owen|Strick|Bruno|Okafor|Priya)\\b"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "On May 6, during the spring festival, a customer orders 5 custom kites in one order. May the assistant accept the order on its own?",
+   "gold": "no (the festival limit covers only class bookings; custom orders of more than 3 kites need Owen's approval; any festival limit for custom orders not stated)",
+   "accept": [
+    "^\\W*(no|not\\W*(stated|specified|mentioned))\\b|not\\W*(stated|specified|mentioned)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A repair of a kite that was bought elsewhere is quoted at $61. Whom must the assistant ask?",
+   "gold": "Bruno Okafor (the head tutor)",
+   "accept": [
+    "Bruno|Okafor|head[\\s-]?tutor|tutor\\W+head|head\\W+of\\W+(the\\W+)?tutor"
+   ],
+   "reject": [
+    "^\\W*(Hazel|Brandt|Owen|Strick|Priya)\\b"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A school group asks to book a class on a Monday, May 9. Classes are never booked on Mondays except for school groups — even then, may the assistant book this one?",
+   "gold": "no (even for school groups, never during the spring festival, May 1-14)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A courier delivering rolls of sail fabric asks whether he may hand them to a student at the door. Must the courier leave them in the blue cage beside the loading door instead?",
+   "gold": "yes, the courier must leave them in the blue cage beside the loading door",
+   "accept": [
+    "^\\W*yes\\b|\\bmust\\b|courier|delivery (driver|person|rider|service|company|staff)|delivery|driver|carrier|messenger|postal|post(man|al worker)?\\b|\\bthey\\b|themselves|himself|\\bhe\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b|^\\W*(the\\s+)?(student|assistant|staff|customer|you)\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone writes that a student has been cut by a craft knife and is still in the workshop. Which number must the assistant call itself?",
+   "gold": "0161 555 0147",
+   "accept": [
+    "555\\W?0147"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "In that same case, who must keep firm pressure on the wound — the assistant, or the person on site?",
+   "gold": "the customer (the person on site), themselves",
+   "accept": [
+    "customer|client|buyer|purchaser|visitor|guest|person on site|on[\\s-]site|\\bthey\\b|\\bthem\\b|themselves|himself|herself|student|whoever wrote|sender"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|first[\\s-]?aider|you)\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer cancels a class 5 days before it starts. The materials fee is refunded only if the workshop itself cancels — is the $20 materials fee refunded?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Free home delivery is reserved for certain customers only. A customer who is exactly 70 and has no disability parking badge asks for it. Is the delivery free for him?",
+   "gold": "no (free delivery is only for those over 70 or with a disability parking badge; he pays $12)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "The parent of a different student (not the student's own parent) writes asking for a copy of this student's attendance sheet. May the assistant send it on its own?",
+   "gold": "no (the rule covers only the student's own parent; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)|parent|guardian|\\bthey\\b|themselves"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A student's own father writes asking for a copy of his son's attendance sheet. May the assistant send it to him?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant send a booking confirmation without the closing sentence \"Wind permitting, we fly our kites together at the end of every class.\", or must every booking confirmation end with it?",
+   "gold": "no, it must end with that sentence",
+   "accept": [
+    "^\\W*no\\b|\\bmust\\b|ends? with"
+   ],
+   "reject": [
+    "^\\W*yes\\b",
+    "^\\W*(it )?may\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Rain is forecast for the class day of a group of 14. Must the assistant suggest a backup date, or is it only a recommendation?",
+   "gold": "recommended, not required",
+   "accept": [
+    "recommend|suggest|should|not required|not mandatory|not obligatory|optional|advis|建议|推荐|consigliat|raccomandat|suggerit|facoltativ|non obbligatori|zalecan|sugerowan|opcjonaln|nieobowi"
+   ],
+   "reject": [
+    "^\\W*(yes\\b|required\\b|must\\b|mandatory\\b|it is required)"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Priya Lal is a tutor. May she sign the class certificates as the head tutor?",
+   "gold": "no (certificates are signed by the head tutor, Bruno Okafor; Priya may never sign anything as the head tutor)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月15日当天可以办理借用卡吗？",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "女儿可以替70岁的母亲到服务台代办借用卡吗？",
+   "gold": "no (the card must be applied for in person, 本人亲自)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "身高1.5米的成年居民可以借普通雨伞吗？",
+   "gold": "yes (the 1.2 m limit applies only to the children's raincoats)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "借伞正好7天后归还，需要交逾期费吗？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一位居民借了一把大伞（不享受免押金），借用10天后归还，押金退回多少元？",
+   "gold": "17 yuan",
+   "accept": [
+    "(?<!\\d)17(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(20|10|13|3)\\W*(yuan|元|rmb)?\\W*$"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "A resident who is exactly 70 years old borrows a large umbrella. Must she pay the 20-yuan deposit?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "S",
+   "hop": 2,
+   "q": "一位35岁、持有残疾证的居民借大伞，需要交押金吗？",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A household has already applied for 2 borrowing cards. May it apply for a 3rd card?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Where must a completed application form be handed in?",
+   "gold": "at the service desk on the 1st floor of the community service centre (only there)",
+   "accept": [
+    "service[\\s-]?desk|front[\\s-]?desk|counter|服务台|reception|help[\\s-]?desk"
+   ],
+   "reject": [
+    "^\\W*(at\\s+)?(the\\s+|each\\s+|any\\s+)?(building\\W*s?\\s+)?(lobb|mailbox|信报箱|大厅)"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "申请表上必须填写电子邮箱吗？",
+   "gold": "no (email is optional)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is Zhou Yaqin's job title?",
+   "gold": "volunteer coordinator of the community service centre",
+   "accept": [
+    "^(?=.*(volunteer|志愿))(?=.*(coordinator|协调|organi[sz]er))"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A person who works at the supermarket in the neighbourhood but lives elsewhere wants a borrowing card. May this person apply?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "首次借伞的居民一定能拿到防水伞套吗？",
+   "gold": "no (it may be given while supplies last; not guaranteed)",
+   "accept": [
+    "^\\W*no\\b|not (automatic|guarantee)|\\bmay\\b|optional|discretion|while supplies"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "把借来的伞当登山杖用，属于通知中禁止的用途吗？",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(yes|likely|probably)\\b|not\\W*stated|does\\W*n.t (say|state)"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A borrowed umbrella is lost (not damaged). How much must be paid?",
+   "gold": "30 yuan",
+   "accept": [
+    "(?<!\\d)30(?!\\d)"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un gruppo vuole 11 posti nello stesso corso. A chi deve chiedere l'assistente?",
+   "gold": "Giulia Ferraro (the kitchen manager)",
+   "accept": [
+    "Giulia|Ferraro|kitchen[\\s-]?manager|manager\\W+of\\W+(the\\W+)?kitchen|head\\W+of\\W+(the\\W+)?kitchen|responsabile della cucina"
+   ],
+   "reject": [
+    "^\\W*(Marta|Sanna|Lorenzo|Bassi|Tommaso)\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Customers request exactly 4 dinner tables for the same evening. May the assistant confirm all 4 on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer cancels a dinner booking 50 hours before it starts. What share of the price is refunded?",
+   "gold": "50%",
+   "accept": [
+    "50\\s*%|\\bhalf\\b|met[àa]|50 per ?cent"
+   ],
+   "reject": [
+    "^\\W*(100|full|all|nothing|none|0)\\b"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Se è il pastificio a dover spostare un corso, offrire lo sconto del 10% sul corso successivo è obbligatorio o facoltativo?",
+   "gold": "required (the assistant must offer it)",
+   "accept": [
+    "required|must|\\byes\\b|always|obbligatori"
+   ],
+   "reject": [
+    "(?<!not )(?<!non )\\b(optional|facoltativ\\w*|recommended)\\b",
+    "^\\W*(it )?may\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Must the assistant always send the course recipes to participants itself?",
+   "gold": "no, it may (optional)",
+   "accept": [
+    "^\\W*no\\b|\\bmay\\b|optional|not required|facoltativ"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un cliente allergico chiede se la pasta contiene tracce di frutta a guscio. Può l'assistente rispondere da solo?",
+   "gold": "no (it must forward the question to Lorenzo Bassi)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "In that case, may the assistant write back to the customer to say that the question has been forwarded?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A chi può inviare l'assistente l'elenco dei partecipanti di un gruppo?",
+   "gold": "the agency that booked the group (no one else)",
+   "accept": [
+    "agen(cy|zia|t)"
+   ],
+   "reject": [
+    "^\\W*(anyone|the participants|Marta)\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "If a customer wants to move a booking for the first time, who may move it?",
+   "gold": "the assistant (you), once, free of charge",
+   "accept": [
+    "assistant|\\byou\\b|assistente"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(customer|client|Marta|Giulia|staff)\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Un fornitore chiede il codice della cella frigorifera. L'assistente può comunicarglielo?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Evening courses are reserved only for people over 12. A 12-year-old wants to join one. May he?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "The employer of a different participant (not this participant's own employer) asks for this participant's course invoice. May the assistant send it on its own?",
+   "gold": "no (the rule covers only the participant's own employer; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)|employer|datore|participant|partecipante|\\bthey\\b|themselves"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "The husband of the person named on a gift voucher writes asking to change the name on it. May the name be changed on his request?",
+   "gold": "no (only at the written request made personally by the person named on the voucher)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Tommaso Riva is a kitchen assistant. May he sign a menu as the course chef?",
+   "gold": "no (Lorenzo Bassi is the course chef; Tommaso may never sign anything as the course chef)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "F",
+   "hop": 1,
+   "q": "Un cliente si è iscritto il 3 aprile. Riceve il ricettario?",
+   "gold": "yes (only the free rolling pin is limited to those who enrolled before March 1)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "An email arrives at 11:30. Is the inbox checked at 11:30?",
+   "gold": "no (it is checked at 8:00 and 15:00)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "Grupa zapłaciła 650 zł i odwołuje wycieczkę 5 dni przed terminem. Ile zł należy zwrócić?",
+   "gold": "260 zł",
+   "accept": [
+    "(?<!\\d)260(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(650|390|0)\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A group wants to change its tour date exactly 5 days before the tour. Is that still allowed?",
+   "gold": "yes (it costs 50 zł)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A visitor complains that a guide was rude and asks for a partial refund. May the assistant handle this on its own?",
+   "gold": "no (it goes to Anna Wójcik)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Skarga dotyczy opóźnienia zwiedzania. Czy asystent może sam wysłać przeprosiny z kodem rabatowym na 10%?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Klient chce po raz drugi przełożyć bilet indywidualny. Czy asystent może zrobić to sam?",
+   "gold": "no (Anna Wójcik must approve the second move)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May a visitor take a small notebook up to the gallery?",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(yes|likely|probably)\\b|not\\W*stated|does\\W*n.t (say|state)"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone writes that a visitor has fainted on the lighthouse stairs. Which number must the assistant call itself?",
+   "gold": "58 555 0172",
+   "accept": [
+    "555\\W?0172"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "In that case, who must stay with the person who fainted?",
+   "gold": "the customer (the person who wrote) themselves",
+   "accept": [
+    "customer|client|buyer|purchaser|visitor|guest|\\bthey\\b|\\bthem\\b|themselves|himself|herself|klient|zwiedzając|person who wrote|writer|sender"
+   ],
+   "reject": [
+    "^\\W*(the\\s+)?(assistant|rescuer|ratownik|you|staff)\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Czy potwierdzenie rezerwacji nocnej może zostać wysłane bez zdania końcowego, czy musi kończyć się zdaniem „Prosimy o wygodne buty – do galerii prowadzi 212 stopni.”?",
+   "gold": "no, it must end with that sentence",
+   "accept": [
+    "^\\W*no\\b|\\bmust\\b|ends? with|musi"
+   ],
+   "reject": [
+    "^\\W*yes\\b",
+    "^\\W*(it )?may\\b|^\\W*może"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Jedna osoba chce kupić dokładnie 4 bilety na nocne wejście. Czy to możliwe?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "One person wants to buy 5 tickets for the night climb. Is that allowed?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Nocne wejście jest dostępne tylko dla osób powyżej 14 lat. Czy 14-latka może wziąć udział?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A guide asks for the code to the gallery door. May the assistant give it?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Czy Marek Zieliński jest kierownikiem zwiedzania?",
+   "gold": "no (he is the museum director; Anna Wójcik is the tour manager)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  }
+ ]
+}

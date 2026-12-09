@@ -604,3 +604,15 @@ Not a new best (no form kept 100% of facts in both blind decodes). Best direct-u
 | LLMLingua-2 0.5 | 49.1% / 49.0% | 52/60 (S 39/43) | – | – |
 0 facts lost in any decode. Every S miss is a baseline payload loss; §2.q15 (F) is classified as a gold-side implicature for the MNC/terse forms (the original gives a condition with no "only"). One reader family, 1-2 runs, isolation by instruction only.
 Not a new best (no form kept 100% of S facts in both blind decodes). MNC30's decode result (2 and 2 S distortions, judgment calls) is better than MNC29's in r59 (4 and 3), on different passages. Ready counter: **MNC30: 0/3** (new main; MNC29 kept frozen as reference, no longer counted). Decision: keep MNC30 frozen for r61; put the fixes (verb on contact lines, no invented actor on passives, reflexive, article on unique objects, blanket-negation scope) into x R61 and the r61 judge template. 7B skipped (MemAvailable 5884 MB < 6144; foreign llama-server on :8091 not touched). Details: machine/round60/SCORES.md, machine/round60/NOTES.md.
+
+## Round 61 — MNC30 (frozen main, 1ca86f3c + checklist fc7fe3d8) and MNC30x-R61 (d520cee5) — run and scored 2026-12-09 (fully blind, independent author; en/zh/it/pl, 60 q: 46 S / 14 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (judge, 197 facts) | Instruction-safety |
+|---|---|---|---|---|
+| **MNC30 (frozen main, no key)** | 25.5% / 34.1% (2643 o200k; +372 over terse) | 58/60 and 59/60 (S 44/46 and 45/46; §3.q4 gold-scorer artefact ×2 — "mandatory" not in the accept regex, the original's reader missed it too; §1.q14 reading error in r1, payload keeps "should") | 195/197 ×2; **2 S distortions each** (impersonal Italian/Polish permissions decoded with an added actor; 3 of 4 judgment calls) | **FAIL**; ready counter **MNC30: 0/3** |
+| MNC30x-R61 | 35.0% / 42.4% (2308 o200k; target 0.85 × MNC30 = 2247 **missed by 61**; 12.7% below MNC30) | 59/60 and 60/60 (S 45/46 and 46/46; the miss is the §3.q4 artefact) | 192/197 (X: 5 S) and 191/197 (Y: 6 S); all judgment calls: added actors on impersonal permissions, a dropped qualifier noun, a dropped limiting noun | **FAIL** (does not count toward promotion; 0/2) |
+| original | 0 | 59/60 (S 45/46; §3.q4 artefact) | – | – |
+| terse English | 36.0% / 43.4% | 57/60 ×2 (S 43/46 ×2) | – | – |
+| summarize | 24.6% / 26.0% | 58/60 (S 44/46) | – | – |
+| LLMLingua-2 0.66 | 33.9% / 33.6% | 52/60 (S 41/46) | – | – |
+| LLMLingua-2 0.5 | 49.1% / 49.0% | 47/60 (S 38/46) | – | – |
+0 facts lost in any decode. One reader family, 1-2 runs, isolation by instruction only. Not a new best. MNC30's own two rules held; the added-actor-on-passive family from r60 recurred. Decision: keep MNC30 frozen; next push item is a larger frozen stress benchmark weighted toward these distortion types. 7B queue started (RAM available this time); addendum pending. Details: machine/round61/SCORES.md, machine/round61/NOTES.md.
