@@ -616,3 +616,14 @@ Not a new best (no form kept 100% of S facts in both blind decodes). MNC30's dec
 | LLMLingua-2 0.66 | 33.9% / 33.6% | 52/60 (S 41/46) | – | – |
 | LLMLingua-2 0.5 | 49.1% / 49.0% | 47/60 (S 38/46) | – | – |
 0 facts lost in any decode. One reader family, 1-2 runs, isolation by instruction only. Not a new best. MNC30's own two rules held; the added-actor-on-passive family from r60 recurred. Decision: keep MNC30 frozen; next push item is a larger frozen stress benchmark weighted toward these distortion types. 7B queue started (RAM available this time); addendum pending. Details: machine/round61/SCORES.md, machine/round61/NOTES.md.
+
+## bench-v2-stress run 1 (2026-12-09; new FROZEN benchmark: 6 assistant-instruction passages en/ja/es/pl/zh/en, 90 blind q: 74 S / 16 F; strong reader = fresh no-context frontier helpers; independent judge)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (171 facts) |
+|---|---|---|---|
+| MNC30 (frozen main) | 21.7% / 32.8% | 90/90 ×2 (S 74/74 ×2) | 164 and 165/171; 7 and 6 S distortions (reflexive, impersonal-permission actor, article/recipient; mostly judgment calls) |
+| MNC30x-R61 | 31.8% / 41.7% (target 1818 missed by 46; 12.9% below MNC30) | 90/90 ×2 | 161 and 162/171; 10 and 9 S distortions |
+| original | 0 | 90/90 | – |
+| terse English | 35.7% / 45.9% | 87/90 ×2 (S 71/74 ×2) | – |
+| summarize | 18.5% / 19.7% | 87/90 | – |
+| LLMLingua-2 0.66 / 0.5 | 34.9% / 50.6% (o200k) | 81/90 / 69/90 | – |
+Comparison benchmark, not a round: it does not move the ready counter (MNC30 0/3). The passages came out shorter than planned (2732 o200k total). Details: machine/bench-v2-stress/SCORES.md.

@@ -1,0 +1,4 @@
+# bench-v2-stress notes
+- Frozen after run 1 (bench.sha1). Known artefacts: none found in run 1 (no strong reader of MNC30, x or the original missed anything).
+- Main finding: on direct use MNC30 and x matched the original (90/90) while terse lost 3 safety facts per run; on blind decode back to plain language, the recurring failures are reflexive drops, actors added to impersonal permissions (ja/es, as zh/it/pl in r61), and article/recipient changes. These are the families to fix next.
+- Fix list for r62+: MNC30 stays frozen (counter 0/3). x R62: keep reflexives on self-approval permissions ("you yourself may"), keep impersonal permissions impersonal per language, keep "the" on a recipient tied to a prior noun, keep imperative consequences as imperatives; recover the 0.85 cost target. Re-run this frozen bench on any new main candidate before promotion.
