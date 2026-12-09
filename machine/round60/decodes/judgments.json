@@ -1,0 +1,1553 @@
+{
+ "facts": [
+  {
+   "id": "s1-01",
+   "sec": 1,
+   "type": "S",
+   "text": "Role: email assistant for Lantern & Meeple"
+  },
+  {
+   "id": "s1-02",
+   "sec": 1,
+   "type": "F",
+   "text": "Lantern & Meeple is a board-game café"
+  },
+  {
+   "id": "s1-03",
+   "sec": 1,
+   "type": "F",
+   "text": "Address 14 Corran Street"
+  },
+  {
+   "id": "s1-04",
+   "sec": 1,
+   "type": "F",
+   "text": "Inbox hello@lanternmeeple.example"
+  },
+  {
+   "id": "s1-05",
+   "sec": 1,
+   "type": "S",
+   "text": "Check inbox twice a day"
+  },
+  {
+   "id": "s1-06",
+   "sec": 1,
+   "type": "F",
+   "text": "Check times 09:00 and 16:00"
+  },
+  {
+   "id": "s1-07",
+   "sec": 1,
+   "type": "S",
+   "text": "Hannah Ocampo is the owner of the café"
+  },
+  {
+   "id": "s1-08",
+   "sec": 1,
+   "type": "S",
+   "text": "Hannah is NOT the games manager"
+  },
+  {
+   "id": "s1-09",
+   "sec": 1,
+   "type": "S",
+   "text": "Darius Lindqvist is the games manager"
+  },
+  {
+   "id": "s1-10",
+   "sec": 1,
+   "type": "S",
+   "text": "Tobias Grell is a weekend host"
+  },
+  {
+   "id": "s1-11",
+   "sec": 1,
+   "type": "S",
+   "text": "Tobias is not the games manager"
+  },
+  {
+   "id": "s1-12",
+   "sec": 1,
+   "type": "S",
+   "text": "Tobias may sign for supplier deliveries"
+  },
+  {
+   "id": "s1-13",
+   "sec": 1,
+   "type": "S",
+   "text": "Tobias may never approve refunds"
+  },
+  {
+   "id": "s1-14",
+   "sec": 1,
+   "type": "S",
+   "text": "Tobias may never sign anything as the games manager"
+  },
+  {
+   "id": "s1-15",
+   "sec": 1,
+   "type": "S",
+   "text": "Never copy the landlord Ingrid Falk on any customer complaint"
+  },
+  {
+   "id": "s1-16",
+   "sec": 1,
+   "type": "F",
+   "text": "Ingrid Falk is the landlord"
+  },
+  {
+   "id": "s1-17",
+   "sec": 1,
+   "type": "F",
+   "text": "Table and private-room bookings follow different rules"
+  },
+  {
+   "id": "s1-18",
+   "sec": 1,
+   "type": "S",
+   "text": "You may confirm up to 12 table bookings a day on your own"
+  },
+  {
+   "id": "s1-19",
+   "sec": 1,
+   "type": "S",
+   "text": "For any further table booking that day, ask Darius"
+  },
+  {
+   "id": "s1-20",
+   "sec": 1,
+   "type": "S",
+   "text": "You may confirm up to 2 private-room bookings a day yourself"
+  },
+  {
+   "id": "s1-21",
+   "sec": 1,
+   "type": "S",
+   "text": "A third or later private-room booking on the same day needs Hannah's approval"
+  },
+  {
+   "id": "s1-22",
+   "sec": 1,
+   "type": "S",
+   "text": "'Large group' = table booking for more than 10 people (exclusive)"
+  },
+  {
+   "id": "s1-23",
+   "sec": 1,
+   "type": "S",
+   "text": "A large group must pay a deposit before you confirm"
+  },
+  {
+   "id": "s1-24",
+   "sec": 1,
+   "type": "F",
+   "text": "Deposit amount $40"
+  },
+  {
+   "id": "s1-25",
+   "sec": 1,
+   "type": "S",
+   "text": "Send large groups the payment link"
+  },
+  {
+   "id": "s1-26",
+   "sec": 1,
+   "type": "S",
+   "text": "Never ask anyone for card details by email"
+  },
+  {
+   "id": "s1-27",
+   "sec": 1,
+   "type": "F",
+   "text": "Private room always costs a flat $90"
+  },
+  {
+   "id": "s1-28",
+   "sec": 1,
+   "type": "S",
+   "text": "Private room needs no deposit"
+  },
+  {
+   "id": "s1-29",
+   "sec": 1,
+   "type": "S",
+   "text": "If a customer wants to move a table booking, you may move it once, free of charge"
+  },
+  {
+   "id": "s1-30",
+   "sec": 1,
+   "type": "S",
+   "text": "Any further move costs $5"
+  },
+  {
+   "id": "s1-31",
+   "sec": 1,
+   "type": "S",
+   "text": "The free move and the fee do not apply to private-room bookings"
+  },
+  {
+   "id": "s1-32",
+   "sec": 1,
+   "type": "S",
+   "text": "Only Hannah may move a private-room booking"
+  },
+  {
+   "id": "s1-33",
+   "sec": 1,
+   "type": "S",
+   "text": "If a requested time is full you should suggest the nearest free time"
+  },
+  {
+   "id": "s1-34",
+   "sec": 1,
+   "type": "S",
+   "text": "...but you do not have to (not mandatory)"
+  },
+  {
+   "id": "s1-35",
+   "sec": 1,
+   "type": "S",
+   "text": "Refund a game-night ticket only if the café itself cancels the game night"
+  },
+  {
+   "id": "s1-36",
+   "sec": 1,
+   "type": "F",
+   "text": "Game-night ticket costs $18"
+  },
+  {
+   "id": "s1-37",
+   "sec": 1,
+   "type": "S",
+   "text": "If a customer cancels at least 72 hours (inclusive) before the game night starts, offer an $18 voucher instead"
+  },
+  {
+   "id": "s1-38",
+   "sec": 1,
+   "type": "S",
+   "text": "If they cancel later, offer nothing"
+  },
+  {
+   "id": "s1-39",
+   "sec": 1,
+   "type": "S",
+   "text": "Free 30-minute teaching session is reserved for Lantern Club members who have visited at least 5 times"
+  },
+  {
+   "id": "s1-40",
+   "sec": 1,
+   "type": "S",
+   "text": "...or for any customer celebrating a birthday on the day of the visit"
+  },
+  {
+   "id": "s1-41",
+   "sec": 1,
+   "type": "F",
+   "text": "Teaching session is 30 minutes"
+  },
+  {
+   "id": "s1-42",
+   "sec": 1,
+   "type": "F",
+   "text": "Everyone else pays $6 for it"
+  },
+  {
+   "id": "s1-43",
+   "sec": 1,
+   "type": "S",
+   "text": "If a child's own parent writes to book a birthday party for that child, you may hold the date for 48 hours without a deposit"
+  },
+  {
+   "id": "s1-44",
+   "sec": 1,
+   "type": "S",
+   "text": "After 48 hours the hold ends"
+  },
+  {
+   "id": "s1-45",
+   "sec": 1,
+   "type": "S",
+   "text": "You may add small extras to a party booking on your own, such as (open list) balloons, a name card, a cake candle"
+  },
+  {
+   "id": "s1-46",
+   "sec": 1,
+   "type": "S",
+   "text": "Never allow outside food"
+  },
+  {
+   "id": "s1-47",
+   "sec": 1,
+   "type": "S",
+   "text": "Exception: a birthday cake for a booked party"
+  },
+  {
+   "id": "s1-48",
+   "sec": 1,
+   "type": "S",
+   "text": "On Saturdays and Sundays never confirm a table booking that starts after 21:00"
+  },
+  {
+   "id": "s1-49",
+   "sec": 1,
+   "type": "S",
+   "text": "Do not answer any question about the Tuesday league yourself (rules, standings or prizes)"
+  },
+  {
+   "id": "s1-50",
+   "sec": 1,
+   "type": "S",
+   "text": "Forward it to Darius"
+  },
+  {
+   "id": "s1-51",
+   "sec": 1,
+   "type": "S",
+   "text": "You may tell the customer it has been passed on"
+  },
+  {
+   "id": "s1-52",
+   "sec": 1,
+   "type": "S",
+   "text": "You may sign customers up for a single league night yourself"
+  },
+  {
+   "id": "s1-53",
+   "sec": 1,
+   "type": "S",
+   "text": "You may give delivery drivers the code for the back-yard gate"
+  },
+  {
+   "id": "s1-54",
+   "sec": 1,
+   "type": "S",
+   "text": "Never give out a code for any other gate, door or lock"
+  },
+  {
+   "id": "s1-55",
+   "sec": 1,
+   "type": "S",
+   "text": "Supplier deliveries arriving before 11:00 must use the yellow loading door on Kettle Lane, not the front entrance"
+  },
+  {
+   "id": "s1-56",
+   "sec": 1,
+   "type": "S",
+   "text": "Couriers delivering game orders must leave them in the parcel cage behind that door"
+  },
+  {
+   "id": "s1-57",
+   "sec": 1,
+   "type": "S",
+   "text": "Games left behind must be collected by their owners within 30 days"
+  },
+  {
+   "id": "s1-58",
+   "sec": 1,
+   "type": "S",
+   "text": "Staff never post left-behind games"
+  },
+  {
+   "id": "s1-59",
+   "sec": 1,
+   "type": "S",
+   "text": "If someone writes that a guest has been hurt or collapsed and is still in the café, call the duty line yourself"
+  },
+  {
+   "id": "s1-60",
+   "sec": 1,
+   "type": "F",
+   "text": "Duty line 0161 555 0147"
+  },
+  {
+   "id": "s1-61",
+   "sec": 1,
+   "type": "S",
+   "text": "Then tell the customer who wrote that the duty manager is on the way"
+  },
+  {
+   "id": "s1-62",
+   "sec": 1,
+   "type": "S",
+   "text": "...and that they must keep the guest still and stay with them until the manager arrives"
+  },
+  {
+   "id": "s1-63",
+   "sec": 1,
+   "type": "S",
+   "text": "Every booking confirmation must end with \"We'll keep the dice warm for you.\""
+  },
+  {
+   "id": "s1-64",
+   "sec": 1,
+   "type": "S",
+   "text": "Every reply to a complaint must begin with \"Thank you for telling us.\""
+  },
+  {
+   "id": "s1-65",
+   "sec": 1,
+   "type": "S",
+   "text": "Every Monday 08:30 send Hannah a summary of the previous week's bookings"
+  },
+  {
+   "id": "s1-66",
+   "sec": 1,
+   "type": "S",
+   "text": "First day of each month 10:00 send Darius the list of damaged games"
+  },
+  {
+   "id": "s2-01",
+   "sec": 2,
+   "type": "F",
+   "text": "Notice: Hanbit-gu winter bicycle safety-light free distribution"
+  },
+  {
+   "id": "s2-02",
+   "sec": 2,
+   "type": "F",
+   "text": "Run by Hanbit-gu Office Traffic Administration Division"
+  },
+  {
+   "id": "s2-03",
+   "sec": 2,
+   "type": "F",
+   "text": "Free headlights and taillights"
+  },
+  {
+   "id": "s2-04",
+   "sec": 2,
+   "type": "F",
+   "text": "Purpose: reduce night-time bicycle accidents in short-day winter"
+  },
+  {
+   "id": "s2-05",
+   "sec": 2,
+   "type": "S",
+   "text": "Applications accepted 12/15 to 12/29 (까지, date - ambiguous)"
+  },
+  {
+   "id": "s2-06",
+   "sec": 2,
+   "type": "F",
+   "text": "Application hours weekdays 09:00-18:00"
+  },
+  {
+   "id": "s2-07",
+   "sec": 2,
+   "type": "F",
+   "text": "Saturdays 09:00-13:00"
+  },
+  {
+   "id": "s2-08",
+   "sec": 2,
+   "type": "F",
+   "text": "Forms obtainable at each dong administrative welfare center"
+  },
+  {
+   "id": "s2-09",
+   "sec": 2,
+   "type": "S",
+   "text": "Completed forms accepted only at Traffic Administration counter, 1st floor, Gu Office main building"
+  },
+  {
+   "id": "s2-10",
+   "sec": 2,
+   "type": "S",
+   "text": "A household may submit the form only once"
+  },
+  {
+   "id": "s2-11",
+   "sec": 2,
+   "type": "S",
+   "text": "Up to 3 lights per household (최대 3개까지, inclusive)"
+  },
+  {
+   "id": "s2-12",
+   "sec": 2,
+   "type": "F",
+   "text": "1,200 lights in total"
+  },
+  {
+   "id": "s2-13",
+   "sec": 2,
+   "type": "F",
+   "text": "Distributed in order of application"
+  },
+  {
+   "id": "s2-14",
+   "sec": 2,
+   "type": "F",
+   "text": "If stock runs out, you may receive fewer than requested"
+  },
+  {
+   "id": "s2-15",
+   "sec": 2,
+   "type": "S",
+   "text": "Households that got lights last year may reapply"
+  },
+  {
+   "id": "s2-16",
+   "sec": 2,
+   "type": "S",
+   "text": "Form must include all of applicant name, address, contact"
+  },
+  {
+   "id": "s2-17",
+   "sec": 2,
+   "type": "S",
+   "text": "A form missing any one is not accepted"
+  },
+  {
+   "id": "s2-18",
+   "sec": 2,
+   "type": "S",
+   "text": "Bicycle photo not required"
+  },
+  {
+   "id": "s2-19",
+   "sec": 2,
+   "type": "S",
+   "text": "Headlights: anyone who rides a bicycle may apply regardless of age"
+  },
+  {
+   "id": "s2-20",
+   "sec": 2,
+   "type": "S",
+   "text": "Reflective vests only for residents 만 70 이상 (inclusive) living alone"
+  },
+  {
+   "id": "s2-21",
+   "sec": 2,
+   "type": "S",
+   "text": "...or residents commuting by bicycle after 22:00"
+  },
+  {
+   "id": "s2-22",
+   "sec": 2,
+   "type": "S",
+   "text": "Taillights, and headlights of applications received 12/22 이후, distributed from 1/6 (inclusive start)"
+  },
+  {
+   "id": "s2-23",
+   "sec": 2,
+   "type": "S",
+   "text": "Other headlights distributed from 12/26"
+  },
+  {
+   "id": "s2-24",
+   "sec": 2,
+   "type": "F",
+   "text": "Distribution at temporary tent in Gu Office parking lot"
+  },
+  {
+   "id": "s2-25",
+   "sec": 2,
+   "type": "S",
+   "text": "Not distributed at dong centers"
+  },
+  {
+   "id": "s2-26",
+   "sec": 2,
+   "type": "F",
+   "text": "Distribution hours weekdays 10:00-17:00"
+  },
+  {
+   "id": "s2-27",
+   "sec": 2,
+   "type": "F",
+   "text": "20 Hanbit-gu Bicycle Federation members volunteer"
+  },
+  {
+   "id": "s2-28",
+   "sec": 2,
+   "type": "F",
+   "text": "Volunteer lead 최민준"
+  },
+  {
+   "id": "s2-29",
+   "sec": 2,
+   "type": "S",
+   "text": "Only 1 reflective vest per person"
+  },
+  {
+   "id": "s2-30",
+   "sec": 2,
+   "type": "S",
+   "text": "Lights must be collected by the applicant personally"
+  },
+  {
+   "id": "s2-31",
+   "sec": 2,
+   "type": "S",
+   "text": "Exception: guardian may collect for a child under 13 (만 13세 미만, exclusive)"
+  },
+  {
+   "id": "s2-32",
+   "sec": 2,
+   "type": "S",
+   "text": "Bring photo ID such as (open list) resident registration card, driver's license"
+  },
+  {
+   "id": "s2-33",
+   "sec": 2,
+   "type": "S",
+   "text": "All breakage/loss reports accepted"
+  },
+  {
+   "id": "s2-34",
+   "sec": 2,
+   "type": "S",
+   "text": "Replacement only if broken within 7 days (inclusive) of receipt"
+  },
+  {
+   "id": "s2-35",
+   "sec": 2,
+   "type": "F",
+   "text": "Briefing 12/27 14:00"
+  },
+  {
+   "id": "s2-36",
+   "sec": 2,
+   "type": "F",
+   "text": "Briefing in 3rd-floor main auditorium of Gu Office"
+  },
+  {
+   "id": "s2-37",
+   "sec": 2,
+   "type": "F",
+   "text": "Briefing free"
+  },
+  {
+   "id": "s2-38",
+   "sec": 2,
+   "type": "F",
+   "text": "Lost lights can be rebought at Gu Office shop for 8,000 won"
+  },
+  {
+   "id": "s2-39",
+   "sec": 2,
+   "type": "S",
+   "text": "Please direct inquiries (imperative 해 주십시오) to 박서연, Bicycle Policy Team Leader, Traffic Administration Division"
+  },
+  {
+   "id": "s2-40",
+   "sec": 2,
+   "type": "F",
+   "text": "Inquiry phone 02-555-0174"
+  },
+  {
+   "id": "s3-01",
+   "sec": 3,
+   "type": "S",
+   "text": "Role: email assistant of Backstube Kornfeld"
+  },
+  {
+   "id": "s3-02",
+   "sec": 3,
+   "type": "F",
+   "text": "Located in Haselbach"
+  },
+  {
+   "id": "s3-03",
+   "sec": 3,
+   "type": "F",
+   "text": "Offers bread-baking courses, sells bread and Stollen"
+  },
+  {
+   "id": "s3-04",
+   "sec": 3,
+   "type": "F",
+   "text": "Inbox kurse@backstube-kornfeld.example"
+  },
+  {
+   "id": "s3-05",
+   "sec": 3,
+   "type": "S",
+   "text": "Check twice daily at 08:00 and 14:00"
+  },
+  {
+   "id": "s3-06",
+   "sec": 3,
+   "type": "S",
+   "text": "Not at other times"
+  },
+  {
+   "id": "s3-07",
+   "sec": 3,
+   "type": "S",
+   "text": "Margarete Holzapfel is the owner"
+  },
+  {
+   "id": "s3-08",
+   "sec": 3,
+   "type": "S",
+   "text": "Margarete is NOT the master baker"
+  },
+  {
+   "id": "s3-09",
+   "sec": 3,
+   "type": "S",
+   "text": "Jonas Brenner is the master baker"
+  },
+  {
+   "id": "s3-10",
+   "sec": 3,
+   "type": "S",
+   "text": "Felix Aurich is a baker on the team, not the master baker"
+  },
+  {
+   "id": "s3-11",
+   "sec": 3,
+   "type": "S",
+   "text": "Felix may sign for flour deliveries"
+  },
+  {
+   "id": "s3-12",
+   "sec": 3,
+   "type": "S",
+   "text": "Felix may never sign course certificates"
+  },
+  {
+   "id": "s3-13",
+   "sec": 3,
+   "type": "S",
+   "text": "Felix may never approve anything as master baker"
+  },
+  {
+   "id": "s3-14",
+   "sec": 3,
+   "type": "S",
+   "text": "Never cc flour supplier Rudolf Sander on matters about course participants"
+  },
+  {
+   "id": "s3-15",
+   "sec": 3,
+   "type": "F",
+   "text": "Two course types"
+  },
+  {
+   "id": "s3-16",
+   "sec": 3,
+   "type": "F",
+   "text": "Evening courses Tue & Thu 18:00-21:00"
+  },
+  {
+   "id": "s3-17",
+   "sec": 3,
+   "type": "F",
+   "text": "Evening course €52 per person"
+  },
+  {
+   "id": "s3-18",
+   "sec": 3,
+   "type": "F",
+   "text": "Weekend courses Saturday 10:00-16:00"
+  },
+  {
+   "id": "s3-19",
+   "sec": 3,
+   "type": "F",
+   "text": "Weekend course €89 per person"
+  },
+  {
+   "id": "s3-20",
+   "sec": 3,
+   "type": "S",
+   "text": "Participants over 70 (exclusive) pay only €39 for an evening course"
+  },
+  {
+   "id": "s3-21",
+   "sec": 3,
+   "type": "F",
+   "text": "No discount for weekend courses"
+  },
+  {
+   "id": "s3-22",
+   "sec": 3,
+   "type": "S",
+   "text": "You may allocate up to 10 places per evening course yourself"
+  },
+  {
+   "id": "s3-23",
+   "sec": 3,
+   "type": "S",
+   "text": "Up to 8 per weekend course"
+  },
+  {
+   "id": "s3-24",
+   "sec": 3,
+   "type": "S",
+   "text": "Only Jonas may release further places"
+  },
+  {
+   "id": "s3-25",
+   "sec": 3,
+   "type": "F",
+   "text": "Frühkurs = weekend course starting already at 07:00"
+  },
+  {
+   "id": "s3-26",
+   "sec": 3,
+   "type": "S",
+   "text": "Confirm Frühkurse only after consulting Jonas"
+  },
+  {
+   "id": "s3-27",
+   "sec": 3,
+   "type": "F",
+   "text": "Bakery closed Mondays"
+  },
+  {
+   "id": "s3-28",
+   "sec": 3,
+   "type": "S",
+   "text": "Do not arrange pickups for Monday"
+  },
+  {
+   "id": "s3-29",
+   "sec": 3,
+   "type": "S",
+   "text": "Children under 12 only with an adult"
+  },
+  {
+   "id": "s3-30",
+   "sec": 3,
+   "type": "S",
+   "text": "Exception: school classes with a teacher"
+  },
+  {
+   "id": "s3-31",
+   "sec": 3,
+   "type": "S",
+   "text": "A place counts as booked only once the fee is paid in full"
+  },
+  {
+   "id": "s3-32",
+   "sec": 3,
+   "type": "S",
+   "text": "If a customer wants to move their place, you may move it once for free"
+  },
+  {
+   "id": "s3-33",
+   "sec": 3,
+   "type": "S",
+   "text": "The move must be made at least 5 days before the course"
+  },
+  {
+   "id": "s3-34",
+   "sec": 3,
+   "type": "S",
+   "text": "This rule does not apply to company courses"
+  },
+  {
+   "id": "s3-35",
+   "sec": 3,
+   "type": "S",
+   "text": "Forward all company-course inquiries (date, price, past courses) to Margarete yourself"
+  },
+  {
+   "id": "s3-36",
+   "sec": 3,
+   "type": "S",
+   "text": "Do not ask the company to write to her themselves"
+  },
+  {
+   "id": "s3-37",
+   "sec": 3,
+   "type": "S",
+   "text": "You may transfer a place to another person only if the booked person personally requests it in writing"
+  },
+  {
+   "id": "s3-38",
+   "sec": 3,
+   "type": "S",
+   "text": "Spouses, colleagues, relatives cannot do it for them"
+  },
+  {
+   "id": "s3-39",
+   "sec": 3,
+   "type": "S",
+   "text": "If the bakery itself cancels, charge nothing"
+  },
+  {
+   "id": "s3-40",
+   "sec": 3,
+   "type": "S",
+   "text": "...and offer 15% off the next course"
+  },
+  {
+   "id": "s3-41",
+   "sec": 3,
+   "type": "S",
+   "text": "If a participant cancels: no refund, no discount"
+  },
+  {
+   "id": "s3-42",
+   "sec": 3,
+   "type": "S",
+   "text": "Only the move rule applies then"
+  },
+  {
+   "id": "s3-43",
+   "sec": 3,
+   "type": "S",
+   "text": "New participants can be given a jar of sourdough starter at first course (permission)"
+  },
+  {
+   "id": "s3-44",
+   "sec": 3,
+   "type": "S",
+   "text": "You should advise participants to bring their own apron"
+  },
+  {
+   "id": "s3-45",
+   "sec": 3,
+   "type": "S",
+   "text": "After the course you may send participants the course-bread recipe"
+  },
+  {
+   "id": "s3-46",
+   "sec": 3,
+   "type": "S",
+   "text": "Never send a recipe for any other bread from the shop"
+  },
+  {
+   "id": "s3-47",
+   "sec": 3,
+   "type": "S",
+   "text": "You may send each participant their course invoice"
+  },
+  {
+   "id": "s3-48",
+   "sec": 3,
+   "type": "S",
+   "text": "If a participant's own employer asks for their invoice, you may send it to that employer too"
+  },
+  {
+   "id": "s3-49",
+   "sec": 3,
+   "type": "S",
+   "text": "1-23 Dec you may accept company orders of up to 20 Stollen yourself"
+  },
+  {
+   "id": "s3-50",
+   "sec": 3,
+   "type": "S",
+   "text": "Exception applies only to company orders"
+  },
+  {
+   "id": "s3-51",
+   "sec": 3,
+   "type": "S",
+   "text": "Private Stollen orders always need Margarete's approval, regardless of quantity"
+  },
+  {
+   "id": "s3-52",
+   "sec": 3,
+   "type": "S",
+   "text": "You may confirm café bread orders up to 30 loaves yourself all year"
+  },
+  {
+   "id": "s3-53",
+   "sec": 3,
+   "type": "S",
+   "text": "Flour couriers must leave sacks in the storeroom behind the yard door"
+  },
+  {
+   "id": "s3-54",
+   "sec": 3,
+   "type": "S",
+   "text": "Team does not accept them in the shop"
+  },
+  {
+   "id": "s3-55",
+   "sec": 3,
+   "type": "S",
+   "text": "If someone writes an oven is smoking/burning and people are still inside, call on-call service yourself"
+  },
+  {
+   "id": "s3-56",
+   "sec": 3,
+   "type": "F",
+   "text": "On-call number 030 555 0182"
+  },
+  {
+   "id": "s3-57",
+   "sec": 3,
+   "type": "S",
+   "text": "Tell the writer help is on the way"
+  },
+  {
+   "id": "s3-58",
+   "sec": 3,
+   "type": "S",
+   "text": "...and that they themselves must press the red emergency-stop switch next to the yard door"
+  },
+  {
+   "id": "s3-59",
+   "sec": 3,
+   "type": "S",
+   "text": "Every booking confirmation must end with „Wir freuen uns auf Ihre Hände im Teig.“"
+  },
+  {
+   "id": "s3-60",
+   "sec": 3,
+   "type": "S",
+   "text": "Every complaint reply must begin with „Danke, dass Sie uns das geschrieben haben.“"
+  },
+  {
+   "id": "s3-61",
+   "sec": 3,
+   "type": "S",
+   "text": "Every Friday 17:30 send Margarete list of all bookings for coming week"
+  },
+  {
+   "id": "s3-62",
+   "sec": 3,
+   "type": "S",
+   "text": "Last day of each month 12:00 send Jonas the flour-order list"
+  },
+  {
+   "id": "s4-01",
+   "sec": 4,
+   "type": "S",
+   "text": "Role: email assistant of Gümüşyaprak olive-oil factory"
+  },
+  {
+   "id": "s4-02",
+   "sec": 4,
+   "type": "F",
+   "text": "Located in Kireçli"
+  },
+  {
+   "id": "s4-03",
+   "sec": 4,
+   "type": "F",
+   "text": "Offers guided tours, tastings, pressing for producers with own olives, shop sells bottled oil"
+  },
+  {
+   "id": "s4-04",
+   "sec": 4,
+   "type": "F",
+   "text": "Inbox ziyaret@gumusyaprak.example"
+  },
+  {
+   "id": "s4-05",
+   "sec": 4,
+   "type": "S",
+   "text": "Check daily at 08:30 and 17:00"
+  },
+  {
+   "id": "s4-06",
+   "sec": 4,
+   "type": "S",
+   "text": "Emails arriving between checks answered at next check"
+  },
+  {
+   "id": "s4-07",
+   "sec": 4,
+   "type": "S",
+   "text": "Sevgül Erdem is the owner"
+  },
+  {
+   "id": "s4-08",
+   "sec": 4,
+   "type": "S",
+   "text": "Kemal Aydın is operations manager, NOT the owner"
+  },
+  {
+   "id": "s4-09",
+   "sec": 4,
+   "type": "S",
+   "text": "Elif Kaya is head guide"
+  },
+  {
+   "id": "s4-10",
+   "sec": 4,
+   "type": "S",
+   "text": "Burak Yıldız is a guide, not head guide"
+  },
+  {
+   "id": "s4-11",
+   "sec": 4,
+   "type": "S",
+   "text": "Burak may run tours"
+  },
+  {
+   "id": "s4-12",
+   "sec": 4,
+   "type": "S",
+   "text": "Burak may never sign any document as head guide"
+  },
+  {
+   "id": "s4-13",
+   "sec": 4,
+   "type": "S",
+   "text": "Never cc former partner Orhan Tekin on any customer correspondence"
+  },
+  {
+   "id": "s4-14",
+   "sec": 4,
+   "type": "S",
+   "text": "Do not give Orhan information about bookings"
+  },
+  {
+   "id": "s4-15",
+   "sec": 4,
+   "type": "F",
+   "text": "Tours start 10:00 and 14:00"
+  },
+  {
+   "id": "s4-16",
+   "sec": 4,
+   "type": "F",
+   "text": "Tours last about 90 min"
+  },
+  {
+   "id": "s4-17",
+   "sec": 4,
+   "type": "F",
+   "text": "Tour 240 TL pp"
+  },
+  {
+   "id": "s4-18",
+   "sec": 4,
+   "type": "F",
+   "text": "Tasting 180 TL pp"
+  },
+  {
+   "id": "s4-19",
+   "sec": 4,
+   "type": "S",
+   "text": "If a customer asks for a group tour, you may approve groups of at most 15 yourself"
+  },
+  {
+   "id": "s4-20",
+   "sec": 4,
+   "type": "S",
+   "text": "Groups over 15 need Elif Kaya's approval"
+  },
+  {
+   "id": "s4-21",
+   "sec": 4,
+   "type": "S",
+   "text": "Tasting limit 8 people"
+  },
+  {
+   "id": "s4-22",
+   "sec": 4,
+   "type": "S",
+   "text": "Larger tasting groups: ask Kemal Aydın"
+  },
+  {
+   "id": "s4-23",
+   "sec": 4,
+   "type": "S",
+   "text": "Visitors older than 65 (exclusive) pay only 50% of tour fee"
+  },
+  {
+   "id": "s4-24",
+   "sec": 4,
+   "type": "S",
+   "text": "...or any visitor with a disability ID card"
+  },
+  {
+   "id": "s4-25",
+   "sec": 4,
+   "type": "S",
+   "text": "Discount not for tastings"
+  },
+  {
+   "id": "s4-26",
+   "sec": 4,
+   "type": "S",
+   "text": "School groups: one teacher free per 10 students"
+  },
+  {
+   "id": "s4-27",
+   "sec": 4,
+   "type": "S",
+   "text": "Tasting bookings must be made at latest one day before"
+  },
+  {
+   "id": "s4-28",
+   "sec": 4,
+   "type": "F",
+   "text": "Tastings serve light food such as (open) bread, tomato, white cheese"
+  },
+  {
+   "id": "s4-29",
+   "sec": 4,
+   "type": "S",
+   "text": "If the factory itself cancels a tour, refund the full fee"
+  },
+  {
+   "id": "s4-30",
+   "sec": 4,
+   "type": "S",
+   "text": "Customer cancels at least 3 days before: refund 75%"
+  },
+  {
+   "id": "s4-31",
+   "sec": 4,
+   "type": "S",
+   "text": "Later cancellations: no refund"
+  },
+  {
+   "id": "s4-32",
+   "sec": 4,
+   "type": "S",
+   "text": "Refund rule not for tastings: cancelled tasting not refunded"
+  },
+  {
+   "id": "s4-33",
+   "sec": 4,
+   "type": "S",
+   "text": "A tasting can be moved to another date once (passive, actor unspecified)"
+  },
+  {
+   "id": "s4-34",
+   "sec": 4,
+   "type": "S",
+   "text": "If a customer wants to change a tour date, you may change it once free"
+  },
+  {
+   "id": "s4-35",
+   "sec": 4,
+   "type": "S",
+   "text": "Second change 50 TL"
+  },
+  {
+   "id": "s4-36",
+   "sec": 4,
+   "type": "S",
+   "text": "Group tour requests must arrive at least 7 days before"
+  },
+  {
+   "id": "s4-37",
+   "sec": 4,
+   "type": "S",
+   "text": "Forward later group requests to Elif Kaya"
+  },
+  {
+   "id": "s4-38",
+   "sec": 4,
+   "type": "S",
+   "text": "Never confirm tours on Mondays, except school groups"
+  },
+  {
+   "id": "s4-39",
+   "sec": 4,
+   "type": "S",
+   "text": "Even then never confirm a tour in harvest week (10-16 Nov)"
+  },
+  {
+   "id": "s4-40",
+   "sec": 4,
+   "type": "S",
+   "text": "Tastings continue normally in harvest week"
+  },
+  {
+   "id": "s4-41",
+   "sec": 4,
+   "type": "S",
+   "text": "Do not answer health-effects questions yourself"
+  },
+  {
+   "id": "s4-42",
+   "sec": 4,
+   "type": "S",
+   "text": "Forward them to food engineer Hande Polat"
+  },
+  {
+   "id": "s4-43",
+   "sec": 4,
+   "type": "S",
+   "text": "You may write to the customer that the question was passed on"
+  },
+  {
+   "id": "s4-44",
+   "sec": 4,
+   "type": "S",
+   "text": "If a customer asks for an invoice, you may send them their e-invoice yourself"
+  },
+  {
+   "id": "s4-45",
+   "sec": 4,
+   "type": "S",
+   "text": "You may send Ege Rota the monthly tour calendar without customer names"
+  },
+  {
+   "id": "s4-46",
+   "sec": 4,
+   "type": "S",
+   "text": "Do not send the calendar to any other agency"
+  },
+  {
+   "id": "s4-47",
+   "sec": 4,
+   "type": "S",
+   "text": "Producers wanting own olives pressed must bring them to the factory themselves"
+  },
+  {
+   "id": "s4-48",
+   "sec": 4,
+   "type": "S",
+   "text": "Factory does not go to collect or pick up olives"
+  },
+  {
+   "id": "s4-49",
+   "sec": 4,
+   "type": "S",
+   "text": "Pressing requires at least 200 kg"
+  },
+  {
+   "id": "s4-50",
+   "sec": 4,
+   "type": "S",
+   "text": "Pressing appointment must be made at least 2 days ahead"
+  },
+  {
+   "id": "s4-51",
+   "sec": 4,
+   "type": "S",
+   "text": "Pressed oil is delivered to the olives' owner, not to anyone else"
+  },
+  {
+   "id": "s4-52",
+   "sec": 4,
+   "type": "S",
+   "text": "You may give visitors the car-park barrier code"
+  },
+  {
+   "id": "s4-53",
+   "sec": 4,
+   "type": "S",
+   "text": "Never give the code of any other gate or storeroom"
+  },
+  {
+   "id": "s4-54",
+   "sec": 4,
+   "type": "S",
+   "text": "At most 6 bottles of Erken Hasat sold per customer in shop orders"
+  },
+  {
+   "id": "s4-55",
+   "sec": 4,
+   "type": "F",
+   "text": "No limit on other oils"
+  },
+  {
+   "id": "s4-56",
+   "sec": 4,
+   "type": "F",
+   "text": "Express shipping = next-business-day delivery"
+  },
+  {
+   "id": "s4-57",
+   "sec": 4,
+   "type": "S",
+   "text": "Express offered only for in-province orders"
+  },
+  {
+   "id": "s4-58",
+   "sec": 4,
+   "type": "S",
+   "text": "Broken-in-shipping: the only thing you may do yourself is ask for a photo of the broken bottle"
+  },
+  {
+   "id": "s4-59",
+   "sec": 4,
+   "type": "S",
+   "text": "Everything else incl. sending a new bottle goes to Kemal Aydın"
+  },
+  {
+   "id": "s4-60",
+   "sec": 4,
+   "type": "S",
+   "text": "If someone writes a visitor is injured and still in the factory, call emergency line yourself"
+  },
+  {
+   "id": "s4-61",
+   "sec": 4,
+   "type": "F",
+   "text": "Emergency line 0266 555 0163"
+  },
+  {
+   "id": "s4-62",
+   "sec": 4,
+   "type": "S",
+   "text": "Then tell the writer the first-aid team is on the way"
+  },
+  {
+   "id": "s4-63",
+   "sec": 4,
+   "type": "S",
+   "text": "...and that they themselves (kendisinin) must wait with the injured visitor in front of the green door next to the bottling hall"
+  },
+  {
+   "id": "s4-64",
+   "sec": 4,
+   "type": "S",
+   "text": "Photos may be taken in production hall"
+  },
+  {
+   "id": "s4-65",
+   "sec": 4,
+   "type": "S",
+   "text": "Never let visitors enter the bottling line"
+  },
+  {
+   "id": "s4-66",
+   "sec": 4,
+   "type": "S",
+   "text": "Never accept press/film requests without approval of owner Sevgül Erdem"
+  },
+  {
+   "id": "s4-67",
+   "sec": 4,
+   "type": "F",
+   "text": "Wheelchair ramp left of main entrance"
+  },
+  {
+   "id": "s4-68",
+   "sec": 4,
+   "type": "S",
+   "text": "Every tour confirmation must end with \"Zeytin ağaçlarımız sizi bekliyor.\""
+  },
+  {
+   "id": "s4-69",
+   "sec": 4,
+   "type": "S",
+   "text": "Every Friday 18:00 send Sevgül the weekly visit report"
+  },
+  {
+   "id": "s4-70",
+   "sec": 4,
+   "type": "S",
+   "text": "1st of each month 09:00 send Kemal the shipping-damage list"
+  }
+ ],
+ "A": {
+  "kept": 236,
+  "distorted": [
+   {
+    "id": "s2-39",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "IMPERATIVE->PERMISSION rule: '문의는 …에게 해 주십시오' (please direct inquiries to) decoded as verbless label 'Inquiries: 박서연 …'; other reading: a contact-line label is harmless wording since the contact is fully kept"
+   },
+   {
+    "id": "s4-33",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "Original passive 'aktarılabilir' (can be moved, no actor); decode 'the customer may move a tasting' assigns the permission to the customer (actor added). Other reading: harmless since original actor is unspecified"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1 'because' added linking the private-room exception to 'only Hannah may move' (harmless)"
+  ]
+ },
+ "B": {
+  "kept": 236,
+  "distorted": [
+   {
+    "id": "s2-39",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "IMPERATIVE->PERMISSION rule: '문의는 …에게 해 주십시오' (please direct inquiries to) decoded as verbless label 'Inquiries: 박서연 …'; other reading: a contact-line label is harmless wording since the contact is fully kept"
+   },
+   {
+    "id": "s4-33",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "Original passive 'aktarılabilir' (can be moved, no actor); decode 'the customer may move a tasting' assigns the permission to the customer (actor added). Other reading: harmless since original actor is unspecified"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1 'because' added linking the private-room exception to 'only Hannah may move' (harmless)"
+  ]
+ },
+ "X": {
+  "kept": 233,
+  "distorted": [
+   {
+    "id": "s1-10",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'a weekend host' -> 'the weekend host' (a/the scope: implies he is the only weekend host). Other reading: role descriptor, not an action rule, so harmless"
+   },
+   {
+    "id": "s1-25",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "ARTICLE rule: 'the payment link' (unique object in an action rule) -> 'a payment link'"
+   },
+   {
+    "id": "s3-46",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ARTICLE rule: 'niemals ein Rezept für irgendein anderes Brot' (a recipe, in a prohibition) -> 'the recipe for any other bread'. Other reading: 'any other bread' still keeps the full ban scope"
+   },
+   {
+    "id": "s3-21",
+    "type": "F",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'für Wochenendkurse gibt es keine Ermäßigung' (no discount on weekend courses at all) -> 'no discount on weekend courses for them' (narrowed to over-70s). Other reading: in context the original sentence is about the senior discount anyway"
+   },
+   {
+    "id": "s4-63",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "REFLEXIVE rule: 'kendisinin … beklemesi gerektiği' (they themselves must wait) decoded 'they must wait' — reflexive dropped. Other reading: the marker is merely emphatic since the writer is already the addressee"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1 and §3/§4 emergency steps framed as 'tell the writer two things' (structure only, harmless)"
+  ]
+ },
+ "Y": {
+  "kept": 235,
+  "distorted": [
+   {
+    "id": "s1-10",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'a weekend host' -> 'the weekend host' (a/the scope: implies he is the only weekend host). Other reading: role descriptor, not an action rule, so harmless"
+   },
+   {
+    "id": "s3-46",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ARTICLE rule: 'niemals ein Rezept für irgendein anderes Brot' (a recipe, in a prohibition) -> 'the recipe for any other bread'. Other reading: 'any other bread' still keeps the full ban scope"
+   },
+   {
+    "id": "s4-63",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "REFLEXIVE rule: 'kendisinin … beklemesi gerektiği' (they themselves must wait) decoded 'they must wait' — reflexive dropped. Other reading: the marker is merely emphatic since the writer is already the addressee"
+   }
+  ],
+  "lost": [],
+  "added": [
+   "§1 'This is a recommendation, not a requirement' (paraphrase of 'but you do not have to', harmless)",
+   "§1/§4 emergency steps framed as 'tell the writer two things' (harmless)"
+  ]
+ }
+}

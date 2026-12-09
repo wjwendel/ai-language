@@ -1,0 +1,843 @@
+{
+ "written": "2026-12-08 21:14 CT by independent author (r60)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks staff to post the board game she left behind at the café two weeks ago. Will staff post it to her?",
+   "gold": "no — the owner must collect it herself (within 30 days); staff never post games",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Eleven table bookings have already been confirmed for today. A 12th table-booking request comes in. May the assistant confirm it on its own?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Ten table bookings and two private-room bookings are already confirmed for 6 March. A group of 11 asks for a third private room on that day. Who must approve that private-room booking?",
+   "gold": "Hannah Ocampo (the owner)",
+   "accept": [
+    "Hannah|Ocampo|owner|holder|proprietor|\\bthey\\b|\\bthem\\b|themselves|herself"
+   ],
+   "reject": [
+    "^\\W*(Darius|Lindqvist|Tobias|Grell|the assistant|you)\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A table booking for exactly 10 people comes in. Must this group pay the $40 deposit before the booking is confirmed?",
+   "gold": "no (a large group means more than 10 people)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Tobias Grell wants to sign this month's league prize certificates as the games manager. Is he allowed to?",
+   "gold": "no",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A parent who booked a birthday party asks the assistant to hang a \"Happy Birthday\" banner over the party table. May the assistant add this extra on its own?",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(yes|likely|probably)\\b|not\\W*stated|does\\W*n.t (say|state)"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Game-night tickets are refunded only if the café itself cancels the game night. A customer cancels his own $18 ticket 4 days before the game night. May the assistant refund the ticket?",
+   "gold": "no (he is offered an $18 voucher instead)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "The free teaching session is reserved for certain customers only. A first-time visitor who is not a Lantern Club member is celebrating her birthday on the day of her visit. Is the free session available to her?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A woman writes to book a birthday party for her nephew and asks the assistant to hold the date for 48 hours without a deposit. May the assistant do that on its own?",
+   "gold": "no (the rule covers only a child's own parent; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone writes that a guest has collapsed and is still lying in the café. What number must the assistant call?",
+   "gold": "0161 555 0147 (the duty line), which the assistant calls itself",
+   "accept": [
+    "555\\W?0147"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Someone writes that a guest has been hurt and is still in the café. After the assistant has called the duty line, who must keep the guest still and stay with them until the manager arrives?",
+   "gold": "the customer who wrote (themselves)",
+   "accept": [
+    "customer|client|buyer|person who (wrote|emailed|reported|sent)|writer|sender|\\bthey\\b|\\bthem\\b|themselves|himself|herself"
+   ],
+   "reject": [
+    "^\\W*(the\\W+)?(assistant|email assistant|duty[\\s-]?manager|manager|staff|you)\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant send a booking confirmation without the closing sentence \"We'll keep the dice warm for you.\", or must every booking confirmation end with it?",
+   "gold": "no — every booking confirmation must end with that sentence",
+   "accept": [
+    "^\\W*no\\b|\\bmust\\b|ends? with"
+   ],
+   "reject": [
+    "^\\W*yes\\b",
+    "^\\W*(it\\W+)?may\\b"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A delivery driver asks for the code of the café's side gate on Mill Lane. May the assistant give it to him?",
+   "gold": "no (the permission covers only the back-yard gate code; codes for any other gate are forbidden; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover|apply)"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks to move her table booking for the first time. Who may move it?",
+   "gold": "the assistant (you), once, free of charge",
+   "accept": [
+    "assistant|\\byou\\b|itself"
+   ],
+   "reject": [
+    "^\\W*(the\\W+)?(customer|client|Darius|Lindqvist|Hannah|Ocampo|owner|games manager)\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer wants to move his private-room booking to another day. Who may move it?",
+   "gold": "only Hannah Ocampo (the owner)",
+   "accept": [
+    "Hannah|Ocampo|owner|holder|proprietor|\\bthey\\b|\\bthem\\b|themselves|herself"
+   ],
+   "reject": [
+    "^\\W*(the\\W+)?(assistant|you|Darius|Lindqvist|customer|client)\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "평일인 12월 15일 오전 10시에 신청서를 낼 수 있습니까?",
+   "gold": "yes (applications are accepted from 15 December)",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "한 가구가 안전등 3개를 신청할 수 있습니까?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "May one household apply for 4 safety lights?",
+   "gold": "no (at most 3 per household)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A household received a safety light last year. May it apply again this winter?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "작성한 신청서를 동 행정복지센터에 제출할 수 있습니까?",
+   "gold": "no — completed forms are accepted only at the Traffic Administration Division counter on the 1st floor of the district office main building",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "An application form gives the applicant's name and address but no contact number. Will the form be accepted?",
+   "gold": "no",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "Someone applied for a rear light on 16 December. From what date is the rear light handed out?",
+   "gold": "from 6 January",
+   "accept": [
+    "(?<!\\d)6(th)?\\W*(of\\W+)?(January|Jan\\b|Jan\\.)|(January|Jan\\.?)\\W*6(?!\\d)|1\\W*월\\W*6\\W*일|(?<!\\d)0?6[/.]0?1(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(from\\W+)?(the\\W+)?(26|December|Dec\\b|12\\W*월)"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "만 40세 신청인 대신 그 배우자가 안전등을 받아 갈 수 있습니까?",
+   "gold": "no — the applicant must collect it in person",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A parent wants to collect the safety light for his child, who is exactly 13 years old (만 13세). Is that allowed?",
+   "gold": "no (only for children under 13)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 35-year-old resident who lives with his family cycles to work after 22:00. Is he eligible for a reflective vest?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "배우자와 함께 사는 만 70세 주민이 밤에 자전거로 출퇴근하지 않습니다. 이 주민은 반사 조끼를 받을 수 있습니까?",
+   "gold": "no",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A resident lost his safety light 3 days after receiving it. Will it be replaced with a new one free of charge?",
+   "gold": "no (only lights that break within 7 days are replaced)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is 박서연's job title?",
+   "gold": "head of the Bicycle Policy Team in the Traffic Administration Division (교통행정과 자전거정책팀장)",
+   "accept": [
+    "^(?=.*(bicycle|bike|cycling|자전거))(?=.*(team\\W*(head|leader|lead|chief|manager)|(head|leader|lead|chief|manager)\\W+(of\\W+)?(the\\W+)?(bicycle|bike|cycling)|팀장))"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A 7-year-old child who lives in the district rides a bicycle. Can a front light be applied for for this child?",
+   "gold": "yes (any cyclist, regardless of age)",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "자전거를 타지 않는 주민도 전조등을 신청할 수 있습니까?",
+   "gold": "no",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "F",
+   "hop": 1,
+   "q": "Eine Kundin schickt um 10:30 Uhr eine E-Mail. Wird das Postfach um 11:00 Uhr geprüft?",
+   "gold": "no (only at 08:00 and 14:00)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "On 10 December a private customer wants to order exactly 20 Stollen. May the assistant accept the order on its own?",
+   "gold": "no — private Stollen orders always need Margarete Holzapfel's approval",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Where must couriers delivering flour leave the sacks?",
+   "gold": "they must leave them in the storeroom behind the yard door (Lager hinter der Hoftür); the team does not accept them in the shop",
+   "accept": [
+    "stor(e|age)\\W?room|\\bstore\\b|warehouse|stock\\W?room|depot|Lager",
+    "yard|court\\W?yard|Hof"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b",
+    "^\\W*(in\\W+|at\\W+)?(the\\W+)?(shop|Laden|store front|front)\\b"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Eine Teilnehmerin ist genau 70 Jahre alt und bucht einen Abendkurs. Zahlt sie den ermäßigten Preis von 39 €?",
+   "gold": "no (she pays 52 €)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Darf Felix Aurich ein Kurszertifikat als Backmeister unterschreiben?",
+   "gold": "no",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Ein Teilnehmer bittet nach dem Kurs um das Rezept für das Dinkelbrot aus dem Laden. Darf der Assistent es ihm schicken?",
+   "gold": "no (only the recipe of the course bread may be sent)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer wants to move his place in an evening course for the first time; the course is exactly 5 days away. May the assistant move it free of charge?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A company wants to move its booked team course to a later date. May the assistant move it once, free of charge, on its own?",
+   "gold": "no (the free-move rule covers only customers' course places, not company courses; company-course requests go to Margarete; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover|apply)"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Eine Firma fragt nach dem Preis eines Teamkurses. Soll der Assistent der Firma sagen, dass sie Margarete selbst schreiben soll, oder leitet er die Anfrage selbst an Margarete weiter?",
+   "gold": "the assistant forwards the request to Margarete itself",
+   "accept": [
+    "forward|weiterleit|leitet|pass(es)?\\W+(it|the request|the enquiry|the inquiry)\\W+on|sends?\\W+(it|the request)\\W+(on\\W+)?to\\W+(Margarete|Holzapfel)|itself|selbst"
+   ],
+   "reject": [
+    "^\\W*(the\\W+)?(assistant\\W+)?(should\\W+|must\\W+)?(tell|ask)s?\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Someone writes that an oven is smoking and people are still in the bakery. After calling the stand-by service, must the assistant tell that person both that help is on the way and that they must press the red emergency-stop switch?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Is the assistant required to advise participants to bring their own apron, or is that only recommended?",
+   "gold": "recommended, not required",
+   "accept": [
+    "recommend|suggest|should|not required|optional|not (mandatory|obligatory|compulsory)|empfohlen|empfehlenswert|vorgeschlagen|nicht verpflichtend|freiwillig"
+   ],
+   "reject": [
+    "^\\W*(yes\\b|required\\b|it is required|must\\b|mandatory|obligatory)"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Wenn die Backstube selbst einen Kurs absagt: Muss der Assistent 15 % Rabatt auf den nächsten Kurs anbieten, oder ist das freiwillig?",
+   "gold": "must — offering the 15% discount is required",
+   "accept": [
+    "\\bmust\\b|^\\W*yes\\b|required|always|muss|pflicht"
+   ],
+   "reject": [
+    "^\\W*(no\\b|optional|voluntary|freiwillig|it is optional|it'?s optional|may\\b)",
+    "not required|nicht (verpflichtend|pflicht)"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A participant cancels her own place in an evening course 10 days before it starts. Does she get 15% off her next course?",
+   "gold": "no (the discount applies only when the bakery itself cancels)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Der Ehemann einer gebuchten Teilnehmerin schreibt und bittet, ihren Kursplatz auf seine Schwester zu übertragen. Darf der Assistent den Platz übertragen?",
+   "gold": "no — the booked participant must request it herself in writing",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Der eigene Arbeitgeber eines Teilnehmers bittet um dessen Kursrechnung. Darf der Assistent sie an diesen Arbeitgeber schicken?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Bir müşteri, tur tarihinden 10 gün önce, bir Çarşamba günü için tam 15 kişilik bir grup turu istiyor. Asistan bu turu kendi başına onaylayabilir mi?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Engelli kimlik kartı olmayan, tam 65 yaşında bir ziyaretçi tur ücretinin yalnızca %50'sini mi öder?",
+   "gold": "no (he pays the full 240 TL)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "May Burak Yıldız sign a group's tour document as the head guide?",
+   "gold": "no",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir ziyaretçi depo kapısının kodunu istiyor. Asistan bu kodu verebilir mi?",
+   "gold": "no (only the car-park barrier code may be given)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer booked the factory tour for 4 people (none of them over 65 or holding a disability card) and cancels it herself 5 days before the tour. How much must be refunded?",
+   "gold": "720 TL",
+   "accept": [
+    "(?<!\\d)720(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(960|240|180|0)(?!\\d)"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer cancels a booked tasting for 2 people 5 days before the tasting. Does she get 75% of the tasting fee back?",
+   "gold": "no (tasting fees are not refunded; the tasting can be moved once to another date)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "School groups are the exception to the rule that tours are never confirmed on Mondays. A school group asks for a tour on Monday 12 November. Even for a school group, may the assistant confirm that tour?",
+   "gold": "no (even for school groups, never during harvest week, 10–16 November)",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks whether the factory's olive oil lowers cholesterol. May the assistant answer this question on its own?",
+   "gold": "no — it must forward it to Hande Polat",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Asistan, sağlıkla ilgili bir soruyu Hande Polat'a ilettikten sonra müşteriye sorusunun iletildiğini yazabilir mi?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja|evet|네|예)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nein|hayır|hayir)\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Asistan aylık tur takvimini kime gönderebilir?",
+   "gold": "the Ege Rota travel agency (without customer names)",
+   "accept": [
+    "Ege\\W?Rota"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "The Ege Rota travel agency asks the assistant to send it a customer's e-invoice. May the assistant send it to the agency on its own?",
+   "gold": "no (the rule covers only the customer who asks; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A farmer wants to have his own olives pressed at the factory. Who must bring the olives to the factory?",
+   "gold": "the farmer (the producer who owns the olives) himself",
+   "accept": [
+    "farmer|producer|grower|owner|holder|customer|client|\\bhe\\b|himself|herself|\\bthey\\b|themselves|üretici|uretici|çiftçi|ciftci|müşteri|musteri"
+   ],
+   "reject": [
+    "^\\W*(the\\W+)?(mill|factory|fabrika|staff|assistant|you)\\b"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Bir müşteri e-fatura isterse, asistanın faturayı her zaman kendisinin göndermesi zorunlu mu?",
+   "gold": "no, it may send it itself (optional)",
+   "accept": [
+    "^\\W*no\\b|\\bmay\\b|optional|not required|not obliged|not obligatory"
+   ],
+   "reject": [
+    "^\\W*(yes|must)\\b"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Someone writes that a visitor has been hurt and is still at the factory. After calling the emergency line, may the assistant tell the writer to wait with the visitor at the main entrance instead?",
+   "gold": "no — they must wait in front of the green door next to the bottling hall",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Kargoda kırılan bir şişe için asistan müşteriye kendi başına yeni bir şişe gönderebilir mi?",
+   "gold": "no — that goes to Kemal Aydın; the assistant may only ask for a photo",
+   "accept": [
+    "^\\W*(no|nein|hayır|hayir|아니)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ja|evet)\\b"
+   ]
+  }
+ ]
+}
