@@ -52,3 +52,7 @@ x cost target: round(0.85 × 2333) = 1983 → x 1977, **target met for the first
 
 ## 7B (secondary)
 queue7b.sh started 2026-12-14 01:08 CT (MemAvailable 11.6 GB, :8091 free); 3 runs × mnc30/original/mnc30x, results pending (addendum later, not a gate).
+
+### 7B addendum (written 2026-12-14 ~05:35 ET)
+queue7b.sh ran 02:08-02:38 ET: 3 runs × mnc30/original/mnc30x. **No usable 7B scores.** Every answer file is INCOMPLETE (queue7b.log): 15/60 keys in 7 of 9 runs (only §1 answered, ~180 completion tokens) and 59/60 in mnc30x r1 and r3. Recorded as a harness failure; no 7B numbers are reported for round 62. Raw files: answers_7b/.
+

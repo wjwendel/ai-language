@@ -638,3 +638,10 @@ Comparison benchmark, not a round: it does not move the ready counter (MNC30 0/3
 | LLMLingua-2 0.66 | 35.6% / 34.3% | 47/60 (S 43/52) | – | – |
 | LLMLingua-2 0.5 | 50.1% / 49.1% | 44/60 (S 41/52) | – | – |
 0 facts lost in any decode. One reader family, 1-2 runs. Not a new best. Decision: freeze MNC31 = MNC30 + self-approval "yourself" rule (x R44, which held in both x decodes) + stricter impersonal-permission rule; ready counter restarts at 0/3 on MNC31 (it was 0/3); re-run bench-v2-stress on MNC31. 7B addendum pending. Details: machine/round62/SCORES.md, machine/round62/NOTES.md.
+
+## bench-v2-stress run 2 — MNC31 (new frozen main, ccdaa8cf + checklist 825d79ef) — run and scored 2026-12-14 (frozen bench, 90 blind q: 74 S / 16 F; strong reader = fresh no-context frontier helpers; one independent judge, who also re-scored the run-1 MNC30 decodes)
+| Text | Saved o200k / cl100k | Direct use, strong (S) | Blind decode (same judge, 158 facts: 142 S) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main = MNC30 + self-approval "yourself" + strict impersonal permission, no key)** | 13.4% / 26.0% (2366 o200k; +227 over MNC30's run-1 payload) | 90/90 ×2 (S 74/74 ×2) | 156 and 154/158; **2 and 4 S distortions** ("tarde" → "evening" (judgment call), imperative → description ×1-2, one actor added to a Japanese subjectless permission in B); no self-approval drop | **FAIL** (strict decode gate); bench run, ready counter unchanged **MNC31: 0/3** |
+| MNC30 (run-1 decodes, re-judged) | 21.7% / 32.8% (run 1) | 90/90 ×2 (run 1) | 148 and 149/158; 9 and 8 S distortions ("yourself" dropped ×3, impersonal actor ×4, article ×1) | reference |
+Better decode fidelity than MNC30 on the same bench and judge, at a real token cost (13.4% vs 21.7% saved). Not a new best. Lean run: x form, baselines and 7B not re-run (run-1 baselines: terse 35.7% at 87/90 ×2). One reader family, 2 runs per role, one encoder sample. Round 62's 7B queue produced no usable scores (all answer files incomplete). Details: machine/bench-v2-stress/run2-mnc31/SCORES.md.
