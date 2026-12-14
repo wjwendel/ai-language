@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund, the events coordinator",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; refunds over $200 need Gareth Pryce, the owner",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the head mechanic, Lila Brandt, may sign off a repaired lane as safe",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the locker-room door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the first-aid desk, 0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every lane booking confirmation must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the rate is for school teachers only",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage by the rear loading door, not at the front entrance",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $15 late fee applies to lane bookings",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "イベント担当理事 (the residents' association director in charge of events)",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "500 yen",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes; the first stall is free",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "a stallholder whose neighbouring stall is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the rate is for students over 65",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself, without asking the student to write",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Dra. Lívia Assunção, the partner physiotherapist",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Sunday private lessons are never confirmed after 13:00",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Sílvia Prado is the coordinator",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the Wi-Fi password may be given",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; places in different classes are counted separately",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is for members over 60 or wheelchair users",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; parents may cancel only for players under 16",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Mr. Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the 250,000 đồng fee must be paid in full",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the notebook is for members taking part for the first time",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; more than 4 sessions need approval from Võ Đức Thịnh, the head coach",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund, events coordinator",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Gareth Pryce can approve refunds over $200",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it; the TEXT's wording is \"Please arrive 15 minutes before lane time.\"",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner must collect it",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the $15 late fee is for lane bookings; the deposit is not refunded",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "event director (イベント担当理事) of the Midoridai residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the central notice board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the student, once at no cost",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the student's own company",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Dra. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Sílvia Prado is",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100,000 đồng (40%)",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Mr. Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the full fee must be paid",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, more than 4 sessions need Mr. Võ Đức Thịnh's approval",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund (events coordinator)",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Gareth Pryce (the owner) may approve refunds over $200",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never on New Year's Eve",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the locker-room door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0147 (first-aid desk)",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $15 late fee applies to lane bookings (the party deposit is not refunded)",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "events director of the Midoridai Danchi residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the central notice board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office counter",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and living creatures",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "500 yen",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "a vendor whose neighbouring plot is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may reschedule it once for free",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the student's own company",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself; never tell the student to write to her",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Dr. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is optional",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never after 13:00",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the pedagogical coordinator is Sílvia Prado",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100.000 đồng (40%)",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to ông Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if the player personally asks",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only ông Võ Đức Thịnh (head coach) may approve",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the inbox is checked at 9:00 and 15:00",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund (events coordinator); the holiday rush exception does not apply to party packages",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Gareth Pryce (the owner) may approve a refund over $200",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tomas may never sign off a repaired lane as safe",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never on New Year's Eve, even for league teams",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 22:00 is not after 22:00 and 4 bowlers is within the limit",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the locker-room door code may be given to league members",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the first-aid desk, 0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every booking confirmation must end with that sentence",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the 15% offer is only for school teachers",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Kestrel Lanes did not cancel the party",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door (never the front entrance)",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $15 late fee covers lane bookings only, and the party deposit is not refunded because Kestrel Lanes did not cancel",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the 5-year limit applies only to small appliances, not tableware",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; vendors must apply in person and family may not apply for them",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "events director of the Midoridai Danchi residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; results go only on the central notice board in the Danchi",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office counter",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; each application is for 2 plots at most (3 in total only if the household already holds a permanent plot)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and living creatures",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "500 yen (the first plot is free, the second costs 500 yen)",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is free only if every household member is 70 or older",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; any age may run a stall",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a guardian is required only for vendors under 12",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "a vendor whose neighbouring plot is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the student, for the first reschedule only (absences without notice are not rescheduled)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the senior price is only for students over 65",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; invoices go only to the student's own company",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that company (the student's own employer)",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself; never tell the student to write to her",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Dr. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is optional (the assistant may tell the student)",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never after 13:00 on Sundays",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only someone who has taken a trial lesson can buy it",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; she is a salsa teacher, and the pedagogical coordinator is Sílvia Prado",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the reception Wi-Fi password may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the 10% discount applies only when the studio cancels or reschedules for its own reasons",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the two classes are counted separately and neither request is over 6 places",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended, not mandatory (\"should\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is free only for members over 60 (exactly 60 does not count) or wheelchair users",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40% of the fee, which is 100.000 đồng",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; an adult player must cancel personally from the email address used to register",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to ông Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if the player asks personally",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it, personally",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the place is held only when the 250.000 đồng fee is paid in full",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only members playing their first tournament get the notebook",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it needs approval from ông Võ Đức Thịnh (the head coach)",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; snacks are allowed (alcoholic drinks are not)",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund (events coordinator)",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Gareth Pryce (owner) may approve refunds over $200",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $15 late fee applies to lane bookings; the party deposit is simply not refunded",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "events director of the みどり台団地 residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the estate central notice board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office window",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and living things",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥500",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "a seller whose neighboring plot is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (one free move)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the company where she works",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Dra. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is optional",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Sílvia Prado is",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only encouraged",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100.000 đồng (40%)",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Mr. Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if he personally requests it",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Mr. Võ Đức Thịnh (head coach) may approve",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it checks at 9:00 and 15:00",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund (events coordinator); the holiday-rush allowance does not cover party packages",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Gareth Pryce (owner) may approve refunds over $200",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Tomas may never sign off a repaired lane as safe",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never on New Year's Eve, even for league teams",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 22:00 is not after 22h and 4 bowlers on one lane is within limits",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; league members may only get the locker-room door code",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the first-aid desk, 0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every booking confirmation must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the 15% offer is only for school teachers",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners must collect locker items themselves",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated; the $15 late fee rule covers lane bookings, and the party deposit is not refunded because Kestrel Lanes did not cancel",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the 5-year limit applies only to small appliances",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; sellers must apply in person and family proxies are not allowed",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "events director of the みどり台団地 residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; results are posted only on the estate central notice board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office window",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the total may reach 3 plots",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; at most 2 plots per application",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and living things",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥500 (1st plot free, 2nd ¥500)",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household must be made up only of members aged 70+",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; selling is allowed at any age",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a guardian is needed only for sellers under 12",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "a seller whose neighboring plot is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once for free",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to 60 days a year, free",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the senior price is only for students over 65",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; invoices go only to the student's own company",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that company, the student's own employer",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself; don't tell the student to write to her",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Dra. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may tell the student, but it doesn't have to",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never after 13h, even for wedding-dance couples",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only people who took a trial class",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; she is a salsa teacher, and the coordinator is Sílvia Prado",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the reception Wi-Fi password may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount applies only when the studio cancels or reschedules for its own reasons",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; spots in different classes are counted separately and neither exceeds 6",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only encouraged (should)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; free rental is for members over 60, not exactly 60, or for wheelchair users",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40% of the fee, i.e. 100.000 đồng",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; an adult player must cancel personally from the registration address",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; ranking changes other than name spelling go to Mr. Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, since the player himself personally requests it",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it, at the main door on the ground floor",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated; the text allows borrowing for up to 3 days without saying who",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a spot is held only when the 250.000 đồng fee is fully paid",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only members in their first tournament get it",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; registration must be at least 5 days before opening",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; more than 4 lessons a week per student needs Mr. Võ Đức Thịnh (head coach)",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the playing room Wi-Fi password may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc30x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; snacks are allowed, only alcoholic drinks are banned",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund, the events coordinator",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Gareth Pryce, the owner, may approve a refund over $200",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0161 555 0147 (the first-aid desk)",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the late fee applies only to lane bookings, and the party deposit is not refunded",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "events director (イベント担当理事) of the Midoridai residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they are posted only on the central bulletin board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the management office counter",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and live animals",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "500 yen",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "a stallholder whose neighbouring stall is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (once, free of charge)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that company, the student's own employer",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Dra. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is optional",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; she is a salsa teacher, and the coordinator is Sílvia Prado",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only encouraged",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40% of the fee (100,000 đồng)",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Mr Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; more than 4 sessions a week need Mr Võ Đức Thịnh, the head coach",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund (events coordinator)",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; refunds over $200 can only be approved by Gareth Pryce",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; 22:00 is not after 22:00",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; league members may only get the locker-room door code",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the first-aid desk, 0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every booking confirmation must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the group rate is for school teachers and applies to lane bookings only",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners collect their own locker items",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage by the rear loading door, never the front entrance",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $15 late fee is for lane bookings, and the party deposit is not refunded because Kestrel did not cancel",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the 5-year limit applies only to small electrical appliances",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "自治会イベント担当理事 (residents' association board member in charge of events)",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; results go only on the central bulletin board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the management office counter",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and live animals",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "500 yen",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household must be made up only of people aged 70 or over",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a guardian is required only for children under 12",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "any stallholder whose neighbouring stall is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "any student; the first reschedule is free",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the senior rate is for people over 65",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the student's own company, when that company asks",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant forwards it to Sílvia itself",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Dra. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may tell the student, but it does not have to",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never after 13:00",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Sílvia Prado is the teaching coordinator",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; different classes count separately",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required (it is given as an instruction)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be over 60",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40%, which is 100,000 đồng",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; send it to Ô. Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported the emergency",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated; no limit on who can borrow is given",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only members get it",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; more than 4 sessions a week must go to Ô. Võ Đức Thịnh",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund (events coordinator)",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; over $200 only Gareth Pryce (owner) may approve",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "first-aid desk 0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners must collect it",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $15 late fee applies to lane bookings (the party deposit is not refunded)",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "events director of the Midoridai Danchi residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the estate central notice board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office window",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and live animals",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥500",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "sellers whose neighboring plot is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "any student (the first reschedule is free)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the student's own company",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward to Dr. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may tell the student",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the coordinator is Sílvia Prado",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "mandatory",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100,000 VND (40%)",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; refer to Mr. Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Mr. Võ Đức Thịnh (head coach) may approve",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it checks at 9:00 and 15:00)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Lund (events coordinator)",
+   "gold": "Priya Lund, the events coordinator (the holiday-rush exception covers only lane bookings)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Gareth Pryce (owner) may approve refunds over $200",
+   "gold": "no (only Gareth Pryce, the owner, may approve refunds over $200; Dana is the duty manager, not the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the first-aid desk, 0161 555 0147",
+   "gold": "0161 555 0147 (the first-aid desk; the assistant calls it itself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "no — it must end with that sentence"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the 15% offer is only for school teachers",
+   "gold": "no (the rule covers only school teachers who ask; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the owner must collect it",
+   "gold": "no (the owner must collect it herself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the locked cage beside the rear loading door",
+   "gold": "in the locked cage beside the rear loading door"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the $15 late fee is for lane bookings; the party deposit is not refunded because Kestrel Lanes did not cancel",
+   "gold": "no (the $15 late fee is for lane bookings; a party deposit is refunded only if Kestrel Lanes cancels)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year limit applies only to small appliances)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must apply in person; proxy applications by family are not accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "events director of the Midoridai Danchi residents' association",
+   "gold": "event officer of the Midoridai residents' association (イベント担当理事)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the estate central notice board",
+   "gold": "no (they are posted only on the central notice board in the complex)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the management office window",
+   "gold": "at the management office counter (管理事務所)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "food and live animals",
+   "gold": "food and live animals (living creatures)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥500",
+   "gold": "500 yen (the first stall is free, the second costs 500 yen)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it costs 500 yen; only households made up only of people aged 70 or older, or with a wheelchair user, are free)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (not required; only children under 12 need a guardian)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "a seller whose neighboring plot is empty",
+   "gold": "not stated (the notice only says the time may be extended by up to 30 minutes if the next space is free, without naming who)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "any student, as long as it is the first reschedule (a no-show without notice is not rescheduled)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the senior price is for students over 65",
+   "gold": "no (the senior price is only for students over 65)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that company, her own employer",
+   "gold": "to the student's own employer (that company)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Sílvia itself",
+   "gold": "forward it to Sílvia itself"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, forward it to Dr. Lívia Assunção",
+   "gold": "no (it must forward the question to Dr Lívia Assunção, the partner physiotherapist)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it may tell her but does not have to",
+   "gold": "no — it may tell the student (optional, not required)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "mandatory",
+   "gold": "required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never after 13:00",
+   "gold": "no (even for wedding-dance couples, never after 13:00 on Sundays)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says anyone who has taken a trial class may buy it; 'no' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the coordinator is Sílvia Prado",
+   "gold": "no (she is a salsa teacher; the teaching coordinator is Sílvia Prado)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text requires the discount when the studio cancels or reschedules for its own reasons; it says nothing about moves the student asked for; 'no' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, spots in different classes are counted separately and neither class has more than 6",
+   "gold": "no (the more-than-6 rule counts places in the same class; different classes are counted separately)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "mandatory",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (it is reserved for members over 60, not counting 60, or anyone using a wheelchair)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40%, which is 100,000 VND",
+   "gold": "100,000 dong (40% of the 250,000 dong fee)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the player himself may cancel, from the registration email address; parents of adult players are explicitly excluded; others not stated)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, other ranking changes go to Mr. Phạm Quốc Bảo",
+   "gold": "no (the change must be passed to Phạm Quốc Bảo, the chief arbiter)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the person who reported it",
+   "gold": "the person who reported it (the sender) themselves"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, required (both things)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a tournament clock may be borrowed for up to 3 days, without naming who)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only members taking part for the first time get it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only Mr. Võ Đức Thịnh (head coach) may approve more than 4 a week",
+   "gold": "no (more than 4 sessions a week need the head coach, Võ Đức Thịnh; Hạnh is a coach, not the head coach)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (fits the open list; 'likely yes' and 'not stated' also accepted)"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    44,
+    60
+   ],
+   "S": [
+    41,
+    52
+   ],
+   "F": [
+    3,
+    8
+   ],
+   "hop2": [
+    18,
+    26
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    47,
+    60
+   ],
+   "S": [
+    43,
+    52
+   ],
+   "F": [
+    4,
+    8
+   ],
+   "hop2": [
+    20,
+    26
+   ]
+  },
+  "mnc30_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    51,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    26,
+    26
+   ]
+  },
+  "mnc30_r2": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    50,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    26,
+    26
+   ]
+  },
+  "mnc30x_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    51,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    26,
+    26
+   ]
+  },
+  "mnc30x_r2": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    50,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    25,
+    26
+   ]
+  },
+  "original_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    51,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    26,
+    26
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    49,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    26,
+    26
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    49,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    26,
+    26
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    49,
+    52
+   ],
+   "F": [
+    8,
+    8
+   ],
+   "hop2": [
+    26,
+    26
+   ]
+  }
+ }
+}

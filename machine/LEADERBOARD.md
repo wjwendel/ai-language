@@ -627,3 +627,14 @@ Not a new best (no form kept 100% of S facts in both blind decodes). MNC30's dec
 | summarize | 18.5% / 19.7% | 87/90 | – |
 | LLMLingua-2 0.66 / 0.5 | 34.9% / 50.6% (o200k) | 81/90 / 69/90 | – |
 Comparison benchmark, not a round: it does not move the ready counter (MNC30 0/3). The passages came out shorter than planned (2732 o200k total). Details: machine/bench-v2-stress/SCORES.md.
+## Round 62 — MNC30 (frozen main, 1ca86f3c + checklist fc7fe3d8) and MNC30x-R62 (7139499e) — prepared 2026-12-09, readers/decodes/judge run and scored 2026-12-14 (fully blind, independent author; en/ja/pt/vi, 60 q: 52 S / 8 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (146 facts) | Verdict |
+|---|---|---|---|---|
+| **MNC30 (frozen main, no key)** | 21.9% / 38.3% (2333 o200k; +444 over terse) | 59/60 and 58/60 (S 51/52 and 50/52; §2.q15 gold artefact missed by every reader incl. original; §3.q1 r2 payload dropped the self-actor) | 135 and 136/146; **11 and 10 S distortions** (self-approval "yourself" dropped, impersonal-permission actor, article) | **FAIL**; ready counter MNC30 0/3 |
+| MNC30x-R62 | 33.8% / 48.2% (1977 o200k; target 1983 **met**, 15.3% below MNC30) | 59/60 and 58/60 (S 51/52 and 50/52; shared §2.q15 artefact; one reading error) | 139 and 141/146; 7 and 5 S distortions (article on coordinated objects, vague-threshold paraphrase, "may reach 3" → "up to 3", impersonal actor) | **FAIL** (not counted; 0/2) |
+| original | 0 | 59/60 (S 51/52) | – | – |
+| terse English | 36.8% / 50.5% | 57/60 ×2 (S 49/52 ×2) | – | – |
+| summarize | 26.0% / 29.0% | 57/60 (S 49/52) | – | – |
+| LLMLingua-2 0.66 | 35.6% / 34.3% | 47/60 (S 43/52) | – | – |
+| LLMLingua-2 0.5 | 50.1% / 49.1% | 44/60 (S 41/52) | – | – |
+0 facts lost in any decode. One reader family, 1-2 runs. Not a new best. Decision: freeze MNC31 = MNC30 + self-approval "yourself" rule (x R44, which held in both x decodes) + stricter impersonal-permission rule; ready counter restarts at 0/3 on MNC31 (it was 0/3); re-run bench-v2-stress on MNC31. 7B addendum pending. Details: machine/round62/SCORES.md, machine/round62/NOTES.md.
