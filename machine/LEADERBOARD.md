@@ -657,3 +657,15 @@ Better decode fidelity than MNC30 on the same bench and judge, at a real token c
 | LLMLingua-2 0.66 | 33.5% / 34.1% | 51/60 (S 39/47) | – | – |
 | LLMLingua-2 0.5 | 48.9% / 49.8% | 46/60 (S 36/47) | – | – |
 0 facts lost in any decode. One reader family, 1-2 runs. Not a new best. MNC31's decodes were its cleanest on a fresh round so far (vs MNC30's 11 and 10 in r62, different passages). 7B skipped (harness still incomplete). Details: machine/round63/SCORES.md, machine/round63/NOTES.md.
+
+## Round 64 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R64 — prepared, run and scored 2026-12-16 (fully blind, independent author; en/zh/nl/el, 60 q: 42 S / 18 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (210 facts) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 18.1% / 47.7% (2848 o200k; +921 over terse) | 59/60 and 60/60 (S 41/42 and 42/42; r1 §4.q3 reading error) | 207 and 206/210; **3 and 4 S distortions** ("must be paid in full" decoded as a description ×2; B: actor added to two Chinese subjectless permissions (judgment calls), one "themselves" dropped; A: article, coordination scope (judgment calls)) | **FAIL** (strict); ready counter **MNC31 0/3** |
+| MNC31x-R64 | 32.5% / 56.9% (2349 o200k; target 2421 **met**, 17.5% below MNC31) | 60/60 and 59/60 (S 42/42 ×2; r2 §2.q9 F payload loss "no ID number") | 206 and 205/210; 4 and 5 S distortions (7 of 9 from payload wording: "not checked on Sundays" → "never check", a split ban, "anyone" dropped, optional → "do not include") | **FAIL** (not counted; 0/2) |
+| original | 0 | 60/60 | – | – |
+| terse English | 44.6% / 65.4% | 57/60 ×2 (S 40/42 ×2) | – | – |
+| summarize | 10.2% / 14.0% | 57/60 (S 40/42) | – | – |
+| LLMLingua-2 0.66 | 33.1% / 32.7% | 51/60 (S 37/42) | – | – |
+| LLMLingua-2 0.5 | 48.6% / 48.9% | 44/60 (S 33/42) | – | – |
+0 facts lost and 0 invented in any decode. One reader family, 1-2 runs, one judge. Not a new best; the current best is unchanged. x decodes improved vs r63 (7 and 17 → 4 and 5 S, different passages) but still fail the gate. 7B skipped (harness still unfixed). Details: machine/round64/SCORES.md, machine/round64/NOTES.md.

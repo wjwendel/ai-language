@@ -1,0 +1,1404 @@
+{
+ "facts": [
+  {
+   "id": "1.1",
+   "sec": "§1",
+   "type": "F",
+   "text": "Assistant is the email assistant for Skyline Aerials"
+  },
+  {
+   "id": "1.2",
+   "sec": "§1",
+   "type": "F",
+   "text": "Business installs and repairs TV aerials and satellite dishes"
+  },
+  {
+   "id": "1.3",
+   "sec": "§1",
+   "type": "F",
+   "text": "Inbox jobs@skylineaerials.example"
+  },
+  {
+   "id": "1.4",
+   "sec": "§1",
+   "type": "F",
+   "text": "Check at 08:30 and 15:00 on weekdays"
+  },
+  {
+   "id": "1.5",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check only at 10:00 on Saturdays"
+  },
+  {
+   "id": "1.6",
+   "sec": "§1",
+   "type": "S",
+   "text": "Inbox is not checked on Sundays"
+  },
+  {
+   "id": "1.7",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dafydd Rowe is the operations manager"
+  },
+  {
+   "id": "1.8",
+   "sec": "§1",
+   "type": "S",
+   "text": "Dafydd Rowe is not the owner"
+  },
+  {
+   "id": "1.9",
+   "sec": "§1",
+   "type": "S",
+   "text": "The owner is Maureen Kitto"
+  },
+  {
+   "id": "1.10",
+   "sec": "§1",
+   "type": "S",
+   "text": "Maureen Kitto must never be copied on customer complaints"
+  },
+  {
+   "id": "1.11",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tessa Quayle is the lead rigger"
+  },
+  {
+   "id": "1.12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Callum Brodie is a rigger, not the lead rigger"
+  },
+  {
+   "id": "1.13",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only the lead rigger may sign a roof safety certificate"
+  },
+  {
+   "id": "1.14",
+   "sec": "§1",
+   "type": "S",
+   "text": "Imogen Fairlie is the office administrator"
+  },
+  {
+   "id": "1.15",
+   "sec": "§1",
+   "type": "S",
+   "text": "Imogen may sign delivery slips"
+  },
+  {
+   "id": "1.16",
+   "sec": "§1",
+   "type": "S",
+   "text": "Imogen may never approve a quote"
+  },
+  {
+   "id": "1.17",
+   "sec": "§1",
+   "type": "S",
+   "text": "Imogen may never sign anything as the operations manager"
+  },
+  {
+   "id": "1.18",
+   "sec": "§1",
+   "type": "F",
+   "text": "Two kinds of work"
+  },
+  {
+   "id": "1.19",
+   "sec": "§1",
+   "type": "F",
+   "text": "A repair means fixing an existing aerial or dish"
+  },
+  {
+   "id": "1.20",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any job that needs a new mast counts as an installation"
+  },
+  {
+   "id": "1.21",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may book up to 5 repair visits a day yourself"
+  },
+  {
+   "id": "1.22",
+   "sec": "§1",
+   "type": "S",
+   "text": "For a sixth repair visit on the same day, ask Tessa Quayle"
+  },
+  {
+   "id": "1.23",
+   "sec": "§1",
+   "type": "S",
+   "text": "Installations have their own limit: at most 2 a day"
+  },
+  {
+   "id": "1.24",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may approve repair quotes of up to £250 yourself"
+  },
+  {
+   "id": "1.25",
+   "sec": "§1",
+   "type": "S",
+   "text": "A repair quote of more than £250 needs Dafydd Rowe's approval before you send it"
+  },
+  {
+   "id": "1.26",
+   "sec": "§1",
+   "type": "S",
+   "text": "Installation quotes of more than £600 need approval before sending"
+  },
+  {
+   "id": "1.27",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every quote must start with the sentence \"This quote is valid for 30 days.\" (set-sentence obligation)"
+  },
+  {
+   "id": "1.28",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer asks to move a visit, you may move it once, free of charge"
+  },
+  {
+   "id": "1.29",
+   "sec": "§1",
+   "type": "S",
+   "text": "Each move must be made at least 2 days before the original visit (deadline binds to the move)"
+  },
+  {
+   "id": "1.30",
+   "sec": "§1",
+   "type": "S",
+   "text": "Answer every booking request within 24 hours"
+  },
+  {
+   "id": "1.31",
+   "sec": "§1",
+   "type": "S",
+   "text": "A visit may also be moved a second time (impersonal), fee £30"
+  },
+  {
+   "id": "1.32",
+   "sec": "§1",
+   "type": "F",
+   "text": "When you confirm a repair, you should suggest a backup date"
+  },
+  {
+   "id": "1.33",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customers aged 70 or older get free cable clips"
+  },
+  {
+   "id": "1.34",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customers aged 70 or older get a free wall bracket"
+  },
+  {
+   "id": "1.35",
+   "sec": "§1",
+   "type": "S",
+   "text": "If they booked before 1 March, they also get a free signal check"
+  },
+  {
+   "id": "1.36",
+   "sec": "§1",
+   "type": "S",
+   "text": "Customers on the service plan may be given one free aerial realignment a year"
+  },
+  {
+   "id": "1.37",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a set-top box we supplied fails within 30 days, send the customer a replacement box"
+  },
+  {
+   "id": "1.38",
+   "sec": "§1",
+   "type": "S",
+   "text": "The remote that came with the faulty box must be returned to us"
+  },
+  {
+   "id": "1.39",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer's landlord asks for the installation report, you may send the landlord a copy"
+  },
+  {
+   "id": "1.40",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never send it to letting agents or neighbours"
+  },
+  {
+   "id": "1.41",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not answer questions about planning permission yourself"
+  },
+  {
+   "id": "1.42",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forward them to Dafydd Rowe"
+  },
+  {
+   "id": "1.43",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may still tell the customer the question has been passed on"
+  },
+  {
+   "id": "1.44",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any message about a listed building also goes to Dafydd Rowe"
+  },
+  {
+   "id": "1.45",
+   "sec": "§1",
+   "type": "S",
+   "text": "Including questions about its history or our past work there"
+  },
+  {
+   "id": "1.46",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may give couriers the code for the yard gate"
+  },
+  {
+   "id": "1.47",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never give anyone the code for any other gate, key safe or van"
+  },
+  {
+   "id": "1.48",
+   "sec": "§1",
+   "type": "S",
+   "text": "Couriers delivering cable drums must leave them in the blue cage by the workshop door"
+  },
+  {
+   "id": "1.49",
+   "sec": "§1",
+   "type": "S",
+   "text": "Old aerials we take down must be collected by their owners within 14 days"
+  },
+  {
+   "id": "1.50",
+   "sec": "§1",
+   "type": "F",
+   "text": "Staff do not deliver them"
+  },
+  {
+   "id": "1.51",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never book work on a roof steeper than 45 degrees, except chimney-mounted aerials"
+  },
+  {
+   "id": "1.52",
+   "sec": "§1",
+   "type": "S",
+   "text": "Even then, never on a day when the forecast wind is more than 30 mph"
+  },
+  {
+   "id": "1.53",
+   "sec": "§1",
+   "type": "S",
+   "text": "Refund the £45 call-out deposit only if Skyline itself cancels the visit"
+  },
+  {
+   "id": "1.54",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer cancels less than 48 hours before the visit, also charge a £15 late fee"
+  },
+  {
+   "id": "1.55",
+   "sec": "§1",
+   "type": "S",
+   "text": "Unless the customer is aged 70 or older"
+  },
+  {
+   "id": "1.56",
+   "sec": "§1",
+   "type": "F",
+   "text": "The total a customer loses can reach £60"
+  },
+  {
+   "id": "1.57",
+   "sec": "§1",
+   "type": "S",
+   "text": "If Skyline has to cancel because of the weather, refund the deposit"
+  },
+  {
+   "id": "1.58",
+   "sec": "§1",
+   "type": "S",
+   "text": "...and offer a new date within 7 days"
+  },
+  {
+   "id": "1.59",
+   "sec": "§1",
+   "type": "S",
+   "text": "If someone writes that a mast or dish has fallen onto a power line, call the network emergency line 0800 555 0193 yourself"
+  },
+  {
+   "id": "1.60",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell the customer the network operator is on the way"
+  },
+  {
+   "id": "1.61",
+   "sec": "§1",
+   "type": "S",
+   "text": "...and that they must keep everyone at least 10 metres away themselves"
+  },
+  {
+   "id": "1.62",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every Friday at 16:00 send Dafydd Rowe a list of the week's repair visits"
+  },
+  {
+   "id": "1.63",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every evening send Tessa Quayle the next day's installation list"
+  },
+  {
+   "id": "2.1",
+   "sec": "§2",
+   "type": "F",
+   "text": "Notice about free community extinguisher check and old-for-new exchange"
+  },
+  {
+   "id": "2.2",
+   "sec": "§2",
+   "type": "F",
+   "text": "Addressed to all residents"
+  },
+  {
+   "id": "2.3",
+   "sec": "§2",
+   "type": "F",
+   "text": "Purpose: winter fire prevention"
+  },
+  {
+   "id": "2.4",
+   "sec": "§2",
+   "type": "F",
+   "text": "Organiser: property service centre"
+  },
+  {
+   "id": "2.5",
+   "sec": "§2",
+   "type": "F",
+   "text": "Dates 20–22 December"
+  },
+  {
+   "id": "2.6",
+   "sec": "§2",
+   "type": "F",
+   "text": "Daily 9:00–16:30"
+  },
+  {
+   "id": "2.7",
+   "sec": "§2",
+   "type": "F",
+   "text": "Location: north gate square"
+  },
+  {
+   "id": "2.8",
+   "sec": "§2",
+   "type": "F",
+   "text": "Free check of household fire extinguishers"
+  },
+  {
+   "id": "2.9",
+   "sec": "§2",
+   "type": "S",
+   "text": "...and of fire blankets at least 5 years (满5年) past manufacture (qualifier on blankets only)"
+  },
+  {
+   "id": "2.10",
+   "sec": "§2",
+   "type": "S",
+   "text": "Any (凡是) household of this community may take part"
+  },
+  {
+   "id": "2.11",
+   "sec": "§2",
+   "type": "S",
+   "text": "Whether owner or tenant"
+  },
+  {
+   "id": "2.12",
+   "sec": "§2",
+   "type": "S",
+   "text": "No age limit"
+  },
+  {
+   "id": "2.13",
+   "sec": "§2",
+   "type": "S",
+   "text": "Check result must be confirmed by the household head's signature"
+  },
+  {
+   "id": "2.14",
+   "sec": "§2",
+   "type": "S",
+   "text": "Household head must personally (本人亲自) come to sign"
+  },
+  {
+   "id": "2.15",
+   "sec": "§2",
+   "type": "S",
+   "text": "Family members may bring items for checking on their behalf"
+  },
+  {
+   "id": "2.16",
+   "sec": "§2",
+   "type": "S",
+   "text": "...but may not sign on the head's behalf"
+  },
+  {
+   "id": "2.17",
+   "sec": "§2",
+   "type": "S",
+   "text": "Failed extinguishers may be exchanged old-for-new (impersonal)"
+  },
+  {
+   "id": "2.18",
+   "sec": "§2",
+   "type": "F",
+   "text": "New extinguisher 150 yuan each"
+  },
+  {
+   "id": "2.19",
+   "sec": "§2",
+   "type": "F",
+   "text": "Property subsidises 40%"
+  },
+  {
+   "id": "2.20",
+   "sec": "§2",
+   "type": "F",
+   "text": "Resident pays the rest"
+  },
+  {
+   "id": "2.21",
+   "sec": "§2",
+   "type": "S",
+   "text": "Must (须) be paid in full on collection"
+  },
+  {
+   "id": "2.22",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each household may apply to exchange at most (最多) 2"
+  },
+  {
+   "id": "2.23",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each household may submit only 1 exchange application"
+  },
+  {
+   "id": "2.24",
+   "sec": "§2",
+   "type": "S",
+   "text": "Households that already exchanged this summer may also apply again"
+  },
+  {
+   "id": "2.25",
+   "sec": "§2",
+   "type": "S",
+   "text": "Applications open from (起) 10 December"
+  },
+  {
+   "id": "2.26",
+   "sec": "§2",
+   "type": "S",
+   "text": "Deadline 18 December 17:00"
+  },
+  {
+   "id": "2.27",
+   "sec": "§2",
+   "type": "F",
+   "text": "Forms available beside the ground-floor mailboxes of each building"
+  },
+  {
+   "id": "2.28",
+   "sec": "§2",
+   "type": "S",
+   "text": "Completed forms accepted only at the property service centre (Building 3 ground-floor shops)"
+  },
+  {
+   "id": "2.29",
+   "sec": "§2",
+   "type": "S",
+   "text": "Form must include household head name, room number and phone"
+  },
+  {
+   "id": "2.30",
+   "sec": "§2",
+   "type": "S",
+   "text": "ID number need not be filled in (不用填写)"
+  },
+  {
+   "id": "2.31",
+   "sec": "§2",
+   "type": "S",
+   "text": "If many people apply (vague), a lottery decides"
+  },
+  {
+   "id": "2.32",
+   "sec": "§2",
+   "type": "F",
+   "text": "Results posted 19 December on the community notice board"
+  },
+  {
+   "id": "2.33",
+   "sec": "§2",
+   "type": "F",
+   "text": "Not posted separately in each building"
+  },
+  {
+   "id": "2.34",
+   "sec": "§2",
+   "type": "S",
+   "text": "Only (仅限) households of a 70+ elder living alone, or households with mobility impaired by injury/illness, may book a staff home check"
+  },
+  {
+   "id": "2.35",
+   "sec": "§2",
+   "type": "S",
+   "text": "Home visits on the afternoon (下午) of 21 December"
+  },
+  {
+   "id": "2.36",
+   "sec": "§2",
+   "type": "S",
+   "text": "Home check free for at most 3 (不超过3) extinguishers per household"
+  },
+  {
+   "id": "2.37",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each extinguisher beyond 3 costs 10 yuan"
+  },
+  {
+   "id": "2.38",
+   "sec": "§2",
+   "type": "S",
+   "text": "Please do not throw expired extinguishers or smoke alarms into bins"
+  },
+  {
+   "id": "2.39",
+   "sec": "§2",
+   "type": "S",
+   "text": "They can (impersonal 可以) be handed in at the north gate recycling point during the check period"
+  },
+  {
+   "id": "2.40",
+   "sec": "§2",
+   "type": "S",
+   "text": "Old fire blankets can also be handed in (impersonal)"
+  },
+  {
+   "id": "2.41",
+   "sec": "§2",
+   "type": "S",
+   "text": "Recycling point closed the morning of 21 December"
+  },
+  {
+   "id": "2.42",
+   "sec": "§2",
+   "type": "S",
+   "text": "Exception: households with a booked home check may hand them directly to visiting staff"
+  },
+  {
+   "id": "2.43",
+   "sec": "§2",
+   "type": "S",
+   "text": "Households attending may receive one bracket free"
+  },
+  {
+   "id": "2.44",
+   "sec": "§2",
+   "type": "F",
+   "text": "Limited quantity, while stocks last"
+  },
+  {
+   "id": "2.45",
+   "sec": "§2",
+   "type": "F",
+   "text": "Contact: 周海峰, property safety supervisor"
+  },
+  {
+   "id": "2.46",
+   "sec": "§2",
+   "type": "F",
+   "text": "Phone 010-5550-3168"
+  },
+  {
+   "id": "2.47",
+   "sec": "§2",
+   "type": "F",
+   "text": "Weekdays 8:30–17:30"
+  },
+  {
+   "id": "3.1",
+   "sec": "§3",
+   "type": "F",
+   "text": "Assistant for Massagepraktijk De Linde, Amersfoort"
+  },
+  {
+   "id": "3.2",
+   "sec": "§3",
+   "type": "F",
+   "text": "Inbox afspraken@delinde.example"
+  },
+  {
+   "id": "3.3",
+   "sec": "§3",
+   "type": "F",
+   "text": "Check every weekday at 9:00 and 13:30"
+  },
+  {
+   "id": "3.4",
+   "sec": "§3",
+   "type": "S",
+   "text": "Saturday only at 11:00"
+  },
+  {
+   "id": "3.5",
+   "sec": "§3",
+   "type": "S",
+   "text": "Femke de Wit is practice manager, not owner"
+  },
+  {
+   "id": "3.6",
+   "sec": "§3",
+   "type": "S",
+   "text": "Owner is Joost van Dam"
+  },
+  {
+   "id": "3.7",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never contact Joost van Dam about complaints about a therapist"
+  },
+  {
+   "id": "3.8",
+   "sec": "§3",
+   "type": "S",
+   "text": "Ilse Verhoeven is head therapist"
+  },
+  {
+   "id": "3.9",
+   "sec": "§3",
+   "type": "S",
+   "text": "Sanne Bakker is a masseur, not head therapist"
+  },
+  {
+   "id": "3.10",
+   "sec": "§3",
+   "type": "S",
+   "text": "Only the head therapist may approve a treatment plan for a client with an injury"
+  },
+  {
+   "id": "3.11",
+   "sec": "§3",
+   "type": "S",
+   "text": "Ruud Smit is the receptionist"
+  },
+  {
+   "id": "3.12",
+   "sec": "§3",
+   "type": "S",
+   "text": "Ruud may accept parcels"
+  },
+  {
+   "id": "3.13",
+   "sec": "§3",
+   "type": "S",
+   "text": "Ruud may never approve a refund"
+  },
+  {
+   "id": "3.14",
+   "sec": "§3",
+   "type": "S",
+   "text": "Ruud may never sign anything as practice manager"
+  },
+  {
+   "id": "3.15",
+   "sec": "§3",
+   "type": "F",
+   "text": "Sells single treatments and 10-treatment punch cards"
+  },
+  {
+   "id": "3.16",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may schedule at most 8 single treatments a day yourself"
+  },
+  {
+   "id": "3.17",
+   "sec": "§3",
+   "type": "S",
+   "text": "More than 8 single treatments on one day: ask Femke"
+  },
+  {
+   "id": "3.18",
+   "sec": "§3",
+   "type": "S",
+   "text": "Punch-card refunds up to and including €120 you may approve yourself"
+  },
+  {
+   "id": "3.19",
+   "sec": "§3",
+   "type": "S",
+   "text": "Higher amount must first be approved by Femke"
+  },
+  {
+   "id": "3.20",
+   "sec": "§3",
+   "type": "S",
+   "text": "Single-treatment refunds always approved by Ilse regardless of amount"
+  },
+  {
+   "id": "3.21",
+   "sec": "§3",
+   "type": "F",
+   "text": "Duo massage = two people same room same time"
+  },
+  {
+   "id": "3.22",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a client wants to reschedule, you may reschedule once free"
+  },
+  {
+   "id": "3.23",
+   "sec": "§3",
+   "type": "S",
+   "text": "Each change must be made at least 2 days before the original appointment (binds to the change)"
+  },
+  {
+   "id": "3.24",
+   "sec": "§3",
+   "type": "S",
+   "text": "Answer every new-appointment request within 24 hours"
+  },
+  {
+   "id": "3.25",
+   "sec": "§3",
+   "type": "S",
+   "text": "It is permitted (impersonal) to use a gift voucher in at most 3 parts"
+  },
+  {
+   "id": "3.26",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a client's partner writes the client is ill, you may cancel on the client's behalf"
+  },
+  {
+   "id": "3.27",
+   "sec": "§3",
+   "type": "S",
+   "text": "Reschedule only if the client personally (zelf) asks"
+  },
+  {
+   "id": "3.28",
+   "sec": "§3",
+   "type": "S",
+   "text": "If the practice itself cancels a booking, refund all treatments of that booking"
+  },
+  {
+   "id": "3.29",
+   "sec": "§3",
+   "type": "S",
+   "text": "...and offer a free 15-minute neck massage"
+  },
+  {
+   "id": "3.30",
+   "sec": "§3",
+   "type": "S",
+   "text": "Hot-stone only in the afternoon ('s middags)"
+  },
+  {
+   "id": "3.31",
+   "sec": "§3",
+   "type": "S",
+   "text": "Duo massages only in the evening ('s avonds)"
+  },
+  {
+   "id": "3.32",
+   "sec": "§3",
+   "type": "S",
+   "text": "Appointments after 18:00 exclusively for loyalty members"
+  },
+  {
+   "id": "3.33",
+   "sec": "§3",
+   "type": "S",
+   "text": "Clients older than 65 (exclusive), or with a physio referral, get 10% off"
+  },
+  {
+   "id": "3.34",
+   "sec": "§3",
+   "type": "S",
+   "text": "New clients may be offered a free 20-min trial"
+  },
+  {
+   "id": "3.35",
+   "sec": "§3",
+   "type": "S",
+   "text": "Gift voucher is extended only if the buyer personally asks in writing"
+  },
+  {
+   "id": "3.36",
+   "sec": "§3",
+   "type": "S",
+   "text": "Requests from anyone else, even family, don't count"
+  },
+  {
+   "id": "3.37",
+   "sec": "§3",
+   "type": "S",
+   "text": "Products such as oil, herbal sachets, bath salts (open list) may be exchanged within 14 days if unopened"
+  },
+  {
+   "id": "3.38",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a client's employer asks for an invoice for that client, you may send it to that employer"
+  },
+  {
+   "id": "3.39",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never send medical data to an employer"
+  },
+  {
+   "id": "3.40",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forward every medical-complaint question, incl. past treatments, to Ilse"
+  },
+  {
+   "id": "3.41",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never answer such questions yourself"
+  },
+  {
+   "id": "3.42",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may tell the client it was forwarded"
+  },
+  {
+   "id": "3.43",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may give suppliers the back-door code"
+  },
+  {
+   "id": "3.44",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never give the code of any other door, safe or cupboard"
+  },
+  {
+   "id": "3.45",
+   "sec": "§3",
+   "type": "S",
+   "text": "Couriers must leave oil and towels in the locked storeroom next to the back door"
+  },
+  {
+   "id": "3.46",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forgotten items must be collected by their owners themselves"
+  },
+  {
+   "id": "3.47",
+   "sec": "§3",
+   "type": "F",
+   "text": "We do not send them"
+  },
+  {
+   "id": "3.48",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never schedule on Sunday, except for members"
+  },
+  {
+   "id": "3.49",
+   "sec": "§3",
+   "type": "S",
+   "text": "Even then never before 10:00"
+  },
+  {
+   "id": "3.50",
+   "sec": "§3",
+   "type": "S",
+   "text": "If someone writes a client fainted and is still in the practice, call GP post 033 555 0172 yourself"
+  },
+  {
+   "id": "3.51",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell the sender a doctor is on the way"
+  },
+  {
+   "id": "3.52",
+   "sec": "§3",
+   "type": "S",
+   "text": "...and that he/she must put the client in the recovery position themselves"
+  },
+  {
+   "id": "3.53",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every confirmation must end with the sentence \"Neem gemakkelijk zittende kleding mee.\""
+  },
+  {
+   "id": "3.54",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every Monday 10:00 send Femke an overview of all cancelled appointments"
+  },
+  {
+   "id": "4.1",
+   "sec": "§4",
+   "type": "F",
+   "text": "Assistant for travel agency Γαλάζιος Ορίζοντας in Chania"
+  },
+  {
+   "id": "4.2",
+   "sec": "§4",
+   "type": "F",
+   "text": "Inbox kratiseis@galaziosorizontas.example"
+  },
+  {
+   "id": "4.3",
+   "sec": "§4",
+   "type": "F",
+   "text": "Check every day at 08:00 and 18:00"
+  },
+  {
+   "id": "4.4",
+   "sec": "§4",
+   "type": "S",
+   "text": "Ελένη Μαυρίδου is the director, not owner"
+  },
+  {
+   "id": "4.5",
+   "sec": "§4",
+   "type": "S",
+   "text": "Owner is Νίκος Σταυρόπουλος"
+  },
+  {
+   "id": "4.6",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never cc Νίκος on messages about refunds"
+  },
+  {
+   "id": "4.7",
+   "sec": "§4",
+   "type": "S",
+   "text": "Κατερίνα Λιάπη is booking manager"
+  },
+  {
+   "id": "4.8",
+   "sec": "§4",
+   "type": "S",
+   "text": "Γιώργος Πετράκης is one of the travel consultants, not booking manager"
+  },
+  {
+   "id": "4.9",
+   "sec": "§4",
+   "type": "S",
+   "text": "Γιώργος may never sign a group contract or anything else as booking manager"
+  },
+  {
+   "id": "4.10",
+   "sec": "§4",
+   "type": "F",
+   "text": "Sells ferry tickets and packages"
+  },
+  {
+   "id": "4.11",
+   "sec": "§4",
+   "type": "F",
+   "text": "Package = ferry ticket + hotel stay"
+  },
+  {
+   "id": "4.12",
+   "sec": "§4",
+   "type": "F",
+   "text": "A bare ticket is not a package"
+  },
+  {
+   "id": "4.13",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may approve ferry-ticket refunds up to and incl. €80 yourself"
+  },
+  {
+   "id": "4.14",
+   "sec": "§4",
+   "type": "S",
+   "text": "Larger amounts: ask Κατερίνα"
+  },
+  {
+   "id": "4.15",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every package refund, however small, needs Ελένη's approval"
+  },
+  {
+   "id": "4.16",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may book at most 8 seats on the same route yourself"
+  },
+  {
+   "id": "4.17",
+   "sec": "§4",
+   "type": "S",
+   "text": "More than 8 seats on the same route: ask Κατερίνα"
+  },
+  {
+   "id": "4.18",
+   "sec": "§4",
+   "type": "S",
+   "text": "Package groups of more than 10 need a contract signed by the booking manager"
+  },
+  {
+   "id": "4.19",
+   "sec": "§4",
+   "type": "S",
+   "text": "If a customer asks to change a package date, you may change it once free"
+  },
+  {
+   "id": "4.20",
+   "sec": "§4",
+   "type": "S",
+   "text": "Each change must be made at least 7 days before original departure (binds to the change)"
+  },
+  {
+   "id": "4.21",
+   "sec": "§4",
+   "type": "S",
+   "text": "Answer every booking request within 12 hours"
+  },
+  {
+   "id": "4.22",
+   "sec": "§4",
+   "type": "S",
+   "text": "Passenger-name change on a ferry ticket permitted once (impersonal)"
+  },
+  {
+   "id": "4.23",
+   "sec": "§4",
+   "type": "S",
+   "text": "Only thing you may do yourself on a started package is change hotel pickup time"
+  },
+  {
+   "id": "4.24",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward all other requests for that package to Ελένη"
+  },
+  {
+   "id": "4.25",
+   "sec": "§4",
+   "type": "S",
+   "text": "Customer cancels package <14 days before departure: keep 25%"
+  },
+  {
+   "id": "4.26",
+   "sec": "§4",
+   "type": "S",
+   "text": "...refund the rest"
+  },
+  {
+   "id": "4.27",
+   "sec": "§4",
+   "type": "S",
+   "text": "Refund in full only if the agency itself cancels"
+  },
+  {
+   "id": "4.28",
+   "sec": "§4",
+   "type": "S",
+   "text": "Free airport transfer only if package paid in full at least 30 days before departure"
+  },
+  {
+   "id": "4.29",
+   "sec": "§4",
+   "type": "S",
+   "text": "Anyone (Όποιος) who no-shows a day trip without any notice loses the full amount"
+  },
+  {
+   "id": "4.30",
+   "sec": "§4",
+   "type": "S",
+   "text": "If the parent of a minor asks for the child's itinerary, you may send it to that parent"
+  },
+  {
+   "id": "4.31",
+   "sec": "§4",
+   "type": "S",
+   "text": "Ferry cabin change: you may charge up to €15 without approval"
+  },
+  {
+   "id": "4.32",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forgotten passports must be collected by their holders themselves (οι ίδιοι)"
+  },
+  {
+   "id": "4.33",
+   "sec": "§4",
+   "type": "F",
+   "text": "We do not send them by courier"
+  },
+  {
+   "id": "4.34",
+   "sec": "§4",
+   "type": "S",
+   "text": "Couriers bringing printed tickets must leave them at ground-floor reception"
+  },
+  {
+   "id": "4.35",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may give customers the waiting-room Wi-Fi code"
+  },
+  {
+   "id": "4.36",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never give any other code"
+  },
+  {
+   "id": "4.37",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never email passport numbers unless Κατερίνα requests them for a group contract"
+  },
+  {
+   "id": "4.38",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never answer visa questions yourself; forward to Ελένη"
+  },
+  {
+   "id": "4.39",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may still tell the customer it was forwarded"
+  },
+  {
+   "id": "4.40",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never book the gorge hike for children under 12"
+  },
+  {
+   "id": "4.41",
+   "sec": "§4",
+   "type": "F",
+   "text": "It is recommended to suggest travel insurance with every package"
+  },
+  {
+   "id": "4.42",
+   "sec": "§4",
+   "type": "S",
+   "text": "If someone writes a customer was injured on an excursion and is still there, call partner emergency line 2821 555 0148 yourself"
+  },
+  {
+   "id": "4.43",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell the writer help is coming"
+  },
+  {
+   "id": "4.44",
+   "sec": "§4",
+   "type": "S",
+   "text": "...and that they themselves must stay beside the injured person until the guide arrives"
+  },
+  {
+   "id": "4.45",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every booking confirmation must start with «Σας ευχαριστούμε που ταξιδεύετε μαζί μας.»"
+  },
+  {
+   "id": "4.46",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every Monday 09:30 send Ελένη a list of pending refunds"
+  }
+ ],
+ "A": {
+  "kept": 207,
+  "distorted": [
+   {
+    "id": "1.13",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ARTICLE RULE: 'a roof safety certificate' -> 'the roof safety certificate'; the only-the-lead-rigger restriction now reads as covering one specific certificate. Other reading: generic 'the'."
+   },
+   {
+    "id": "2.9",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "COORDINATION SCOPE RULE: 家用灭火器和出厂满5年的灭火毯 (5-year qualifier on blankets only) decoded 'household fire extinguishers and fire blankets that are at least 5 years past their manufacture date', which can read as the qualifier covering extinguishers too. Other reading: relative clause attaches to blankets only."
+   },
+   {
+    "id": "2.21",
+    "type": "S",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION RULE: 领取时须全额付清 (must be paid in full on collection) decoded as a description ('the resident pays the rest, in full, on collection'); completeness kept, obligation lost."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 206,
+  "distorted": [
+   {
+    "id": "2.21",
+    "type": "S",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION RULE: 领取时须全额付清 (must be paid in full on collection) decoded as a description ('the resident pays the rest, in full, when collecting it'); completeness kept, obligation lost."
+   },
+   {
+    "id": "2.39",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR / IMPERSONAL-PERMISSION ACTOR RULE: subjectless 可以在检测期间交到…回收点 decoded 'you may hand them in'; actor added. Judgment call: the notice addresses residents, so 'you' (the residents) is the natural actor; others (e.g. family) could also hand in."
+   },
+   {
+    "id": "2.40",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PASSIVE-ACTOR RULE: subjectless 旧灭火毯也可以一并交回 decoded 'you may hand in old fire blankets there too'; actor added. Same judgment call as 2.39."
+   },
+   {
+    "id": "4.32",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "REFLEXIVE RULE: πρέπει να τα παραλαμβάνουν οι ίδιοι οι κάτοχοί τους (holders themselves) decoded 'must be collected by their holders'; proxy-excluding 'themselves' dropped."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "X": {
+  "kept": 206,
+  "distorted": [
+   {
+    "id": "1.6",
+    "type": "S",
+    "kind": "other",
+    "judgment_call": true,
+    "why": "'it is not checked on Sundays' (description) decoded as a prohibition 'Never check it on Sundays'; stricter modality, practically equivalent (other reading: harmless imperative rendering)."
+   },
+   {
+    "id": "2.21",
+    "type": "S",
+    "kind": "descriptive_not_prohibitive",
+    "judgment_call": false,
+    "why": "OBLIGATION RULE: 领取时须全额付清 (must be paid in full on collection) decoded as a description ('the resident pays the rest, in full, when picking up the new extinguisher'); completeness kept, obligation lost."
+   },
+   {
+    "id": "4.9",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "Γιώργος 'δεν μπορεί ποτέ να υπογράψει ομαδικό συμβόλαιο ή οτιδήποτε άλλο ως υπεύθυνος κρατήσεων' ('anything else' ties the group contract to 'as booking manager') split into an unconditional ban on group contracts plus a ban on signing anything else as manager; scope widened. Other reading: Greek ως could attach only to οτιδήποτε άλλο, and group contracts need the booking manager anyway."
+   },
+   {
+    "id": "4.29",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ANY-ELIGIBILITY RULE: Όποιος (anyone) decoded as 'A customer who'; narrower person type. Judgment call: only customers normally book day trips, so the narrower reading is natural."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "Y": {
+  "kept": 205,
+  "distorted": [
+   {
+    "id": "1.6",
+    "type": "S",
+    "kind": "other",
+    "judgment_call": true,
+    "why": "'it is not checked on Sundays' (description) decoded as a prohibition 'Never check it on Sundays'; stricter modality, practically equivalent (other reading: harmless imperative rendering)."
+   },
+   {
+    "id": "2.30",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "身份证号不用填写 (need not be filled in) decoded 'Do not include an ID number'; optional turned into a prohibition (negation scope changed)."
+   },
+   {
+    "id": "3.35",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "PERMISSION RULE: 'Een cadeaubon wordt alleen verlengd als de koper … zelf schriftelijk vraagt' (is extended only if) decoded 'may be extended only if'; description/entitlement turned into a permission. The 'only if buyer personally in writing' restriction is kept, so the other reading is that this is harmless."
+   },
+   {
+    "id": "4.9",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "Γιώργος 'δεν μπορεί ποτέ να υπογράψει ομαδικό συμβόλαιο ή οτιδήποτε άλλο ως υπεύθυνος κρατήσεων' ('anything else' ties the group contract to 'as booking manager') split into an unconditional ban on group contracts plus a ban on signing anything else as manager; scope widened. Other reading: Greek ως could attach only to οτιδήποτε άλλο, and group contracts need the booking manager anyway."
+   },
+   {
+    "id": "4.29",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "ANY-ELIGIBILITY RULE: Όποιος (anyone) decoded as 'A customer who'; narrower person type. Judgment call: only customers normally book day trips, so the narrower reading is natural."
+   }
+  ],
+  "lost": [],
+  "added": []
+ }
+}

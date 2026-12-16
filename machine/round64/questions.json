@@ -1,0 +1,846 @@
+{
+ "written": "2026-12-16 05:32 ET by independent author (r64)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A repair quote comes to exactly £250. Who may approve it before it is sent?",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)",
+   "accept": [
+    "assistant|\\byou\\b|yourself|itself|on (its|your) own"
+   ],
+   "reject": [
+    "^\\W*(Dafydd|Rowe|Tessa|Quayle|Imogen|Maureen)\\b",
+    "(Dafydd|Rowe)\\W+(must|has to|needs to)\\W+approve"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A courier delivering cable drums asks whether he may hand them to the customer at the house instead. Where must he leave them?",
+   "gold": "in the blue cage by the workshop door",
+   "accept": [
+    "blue[\\s-]?cage"
+   ],
+   "reject": [
+    "^\\W*(yes|at the house|with the customer)"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A set-top box that Skyline supplied failed after 20 days, and the customer wants exactly the model she saw in the showroom. Does the rule require the assistant to send her that particular model?",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|required|specified)|any (replacement )?box|a replacement box"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Five repair visits are already booked for Thursday, and a customer asks for one more repair visit that Thursday. Whom must the assistant ask?",
+   "gold": "Tessa Quayle (the lead rigger)",
+   "accept": [
+    "Tessa|Quayle"
+   ],
+   "reject": [
+    "^\\W*(Dafydd|Rowe|Maureen|Kitto|Imogen|Callum)"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Two installations are already booked for one day. May the assistant ask Tessa Quayle and then book a third installation that day?",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Callum Brodie offers to sign the roof safety certificate for a job. Is he allowed to?",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)",
+   "accept": [
+    "^\\W*no\\b|\\bnot (allowed|permitted)\\b|(?=.*\\bonly\\b)(?=.*\\blead rigger\\b)|(?=.*\\b(rigger|Callum|he)\\b)(?=.*\\bnot the lead\\b)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Who may move a visit a second time for the £30 fee?",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)",
+   "accept": [
+    "not\\W*(stated|specified|named)|does\\W*n.t\\W*say|does not say|no one (is )?named|unspecified"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|customer|client|staff|Dafydd|Tessa|Imogen)\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "On 8 May a customer asks to move her repair visit of 12 May to 20 May, but the assistant only makes the move on 11 May. Is that free move allowed?",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)",
+   "accept": [
+    "^\\W*no\\b|not allowed|too late"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks to move his visit for the first time. Who may move it?",
+   "gold": "the assistant (you), once, free of charge",
+   "accept": [
+    "assistant|\\byou\\b|yourself|itself"
+   ],
+   "reject": [
+    "^\\W*(the )?(customer|client|Dafydd|Tessa|Imogen|staff)\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone writes that a satellite dish has fallen onto a power line. After the assistant has called the emergency line, who must keep everyone at least 10 metres away?",
+   "gold": "the customer (themselves)",
+   "accept": [
+    "customer|client|buyer|\\bthey\\b|themselves|homeowner|householder"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|network operator|operator|engineer|Skyline|rigger)\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer wants a chimney-mounted aerial fitted on a roof steeper than 45 degrees, on a day when the forecast wind is 35 mph. May the assistant book it?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b|不可以|不能|^\\W*όχι\\b|^\\W*nee\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "F",
+   "hop": 2,
+   "q": "A 66-year-old customer cancels her repair visit exactly 48 hours before it. How much money does she lose in total?",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)",
+   "accept": [
+    "(?<!\\d)45(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*£?\\s*(60|15|0)\\b"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "When the assistant confirms a repair, is suggesting a backup date required, or only recommended?",
+   "gold": "recommended, not required",
+   "accept": [
+    "recommend|suggest|should|not required|optional|not mandatory|not obligatory"
+   ],
+   "reject": [
+    "^\\W*(yes|required|must|mandatory)\\b"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "F",
+   "hop": 2,
+   "q": "A 74-year-old customer who booked on 5 March asks about free extras. Does she get the free wall bracket?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A courier asks the assistant for the code to the key safe. May the assistant give it?",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|specified|mentioned|allowed|permitted)|\\bnever\\b|only the yard"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "一户居民申请换2个灭火器，可以吗？",
+   "gold": "yes (each household may apply to exchange at most 2)",
+   "accept": [
+    "^\\W*yes\\b|可以"
+   ],
+   "reject": [
+    "^\\W*no\\b|不可以"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "一户居民想申请换3个灭火器，可以吗？",
+   "gold": "no (at most 2 per household)",
+   "accept": [
+    "^\\W*no\\b|不可以|不能"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "一位住户有一个过期的烟雾报警器和一个过期的灭火器，两样都可以交到回收点吗？",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)",
+   "accept": [
+    "^\\W*yes\\b|可以"
+   ],
+   "reject": [
+    "^\\W*no\\b|不可以"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A 30-year-old tenant (not the owner) of a flat in the complex wants to bring a fire extinguisher to the free check. May he take part?",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "户主不能到场，他的儿子可以代他在检测结果上签字吗？",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)",
+   "accept": [
+    "^\\W*no\\b|不可以|不能"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "一个出厂刚满1年的家用灭火器，可以拿去免费检测吗？",
+   "gold": "yes (the 5-year condition applies only to fire blankets)",
+   "accept": [
+    "^\\W*yes\\b|可以"
+   ],
+   "reject": [
+    "^\\W*no\\b|不可以"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A household has already submitted one exchange application for 1 extinguisher. May it submit a second application for another extinguisher?",
+   "gold": "no (each household may submit only 1 application)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "填好的申请表应该交到哪里？",
+   "gold": "the property service centre (ground-floor shop of Building 3)",
+   "accept": [
+    "property|service[\\s-]?cent|management|物业|服务中心|(building|bldg\\.?|楼)\\W*3|3\\W*号楼"
+   ],
+   "reject": [
+    "^\\W*(the )?(mail|letter|信报箱)"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Is the ID-card number required on the application form, or optional?",
+   "gold": "not required (optional; it does not need to be filled in)",
+   "accept": [
+    "not required|optional|not mandatory|not obligatory|not need|does\\W*n.t need|no need|不用|不需要|非必须|^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|required|mandatory|must)\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12月10日当天可以提交换新申请吗？",
+   "gold": "yes (applications are accepted from 10 December)",
+   "accept": [
+    "^\\W*yes\\b|可以"
+   ],
+   "reject": [
+    "^\\W*no\\b|不可以"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Does the notice give a number of applicants above which the lottery is held?",
+   "gold": "no, not stated (the text only says 'if many people apply')",
+   "accept": [
+    "^\\W*(no\\b|not stated|not specified|no (number|figure|threshold))|not\\W*stated"
+   ],
+   "reject": [
+    "\\d"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "A 40-year-old resident with a broken leg lives with his healthy wife. May he book the home check visit?",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "一户预约上门检测，共有3个灭火器，需要付多少检测费？",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)",
+   "accept": [
+    "(?<!\\d)0(?!\\d)|free|nothing|no (fee|charge)|免费|不(用|需要)?(付|收)"
+   ],
+   "reject": [
+    "^\\W*(¥|RMB)?\\s*(10|30)\\b"
+   ]
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Will the lottery results also be posted separately in each building?",
+   "gold": "no (only on the notice boards in the complex)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "What is the job title of the contact person 周海峰?",
+   "gold": "property safety supervisor",
+   "accept": [
+    "^(?=.*(safety|安全))(?=.*(supervisor|主管|manager|head|officer|chief))"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Een klant met een blessure vraagt of Sanne Bakker zijn behandelplan kan goedkeuren. Mag Sanne dat doen?",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)",
+   "accept": [
+    "^\\W*no\\b|^\\W*nee\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A client asks for a €40 refund for a single treatment. Who must approve it?",
+   "gold": "Ilse Verhoeven (the head therapist)",
+   "accept": [
+    "Ilse|Verhoeven"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you)\\b|^\\W*(Femke|de Wit)"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Een klant vraagt een terugbetaling van precies € 120 voor zijn rittenkaart. Wie mag die goedkeuren?",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)",
+   "accept": [
+    "assistant|\\byou\\b|yourself|itself|on (its|your) own|assistent|zelf"
+   ],
+   "reject": [
+    "^\\W*(Femke|de Wit|Ilse|Verhoeven|Ruud)"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A client herself cancels her booking of 3 treatments. Must the assistant refund all 3 treatments under the refund-all rule?",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)|only (when|if) the practice"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A client aged exactly 65 has no referral letter from a physiotherapist. Does he get the 10% discount?",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Een klant van 40 jaar heeft een verwijsbrief van een fysiotherapeut. Krijgt zij 10% korting?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*(yes|ja)\\b"
+   ],
+   "reject": [
+    "^\\W*(no|nee)\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "De partner van een klant schrijft dat de klant ziek is en vraagt de afspraak naar volgende week te verzetten. Mag de assistent de afspraak verzetten?",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)",
+   "accept": [
+    "^\\W*(no|nee)\\b|only cancel"
+   ],
+   "reject": [
+    "^\\W*(yes|ja)\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "F",
+   "hop": 1,
+   "q": "The practice itself cancels a booking that contains 3 treatments. How many of those treatments must be refunded?",
+   "gold": "all 3",
+   "accept": [
+    "\\ball\\b|(?<!\\d)3(?!\\d)|three|alle"
+   ],
+   "reject": [
+    "^\\W*(one|1|only one)\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Als de praktijk zelf een boeking annuleert: mag de assistent de gratis nekmassage aanbieden, of moet hij die aanbieden?",
+   "gold": "must (offering the free 15-minute neck massage is required)",
+   "accept": [
+    "required|mandatory|obligator|compulsor|must|always|verplicht|\\bmoet\\b"
+   ],
+   "reject": [
+    "^\\W*(it )?may\\b",
+    "(?<!not )(?<!niet )\\b(optional|facultatief)\\b"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Is a 19:00 appointment open to a client who is not a member of the savings programme, or only to members?",
+   "gold": "only to members (not available to her)",
+   "accept": [
+    "only|^\\W*no\\b|members|not available|uitsluitend"
+   ],
+   "reject": [
+    "^\\W*yes\\b",
+    "^\\W*(it is )?open to"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Een lid van het spaarprogramma vraagt om een behandeling op zondag om 09:30. Leden mogen op zondag worden ingepland — mag de assistent deze behandeling dan ook inplannen?",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)",
+   "accept": [
+    "^\\W*(no|nee)\\b|\\bnever\\b|\\bnooit\\b|not (allowed|permitted)|niet toegestaan"
+   ],
+   "reject": [
+    "^\\W*(yes|ja)\\b"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "De werkgever van een klant vraagt om een factuur voor die klant. Aan wie mag de assistent de factuur sturen?",
+   "gold": "to the client's own employer (the one who asked)",
+   "accept": [
+    "employer|werkgever|company|firm|business|\\bboss\\b|(customer|client|buyer|patron|klant)\\W*s\\b.{0,12}(employer|company|firm|work)|the (one|party|requester) who (asked|requested)|\\bto them(selves)?\\b"
+   ],
+   "reject": [
+    "^\\W*(to )?(the )?(client|customer|buyer|patron|klant)\\b(?!\\W*s\\b)"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "The employer of a different person (not the client's own employer) asks for this client's invoice. May the assistant send it to that employer?",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Mag de assistent een afspraakbevestiging versturen zonder de slotzin \"Neem gemakkelijk zittende kleding mee.\", of moet elke bevestiging met die zin eindigen?",
+   "gold": "no, it must end with that sentence",
+   "accept": [
+    "^\\W*(no|nee)\\b|\\bmust\\b|ends? with|\\bmoet\\b|required|mandatory|verplicht"
+   ],
+   "reject": [
+    "^\\W*(yes|ja)\\b",
+    "^\\W*(it )?may\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "The husband of the person who bought a gift voucher writes asking to extend the voucher. May the assistant extend it?",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*(no|nee)\\b|not\\W*(stated|specified|mentioned|allowed|permitted)|only (the|if the) (buyer|purchaser|koper)|does\\W*n.t count|telt niet"
+   ],
+   "reject": [
+    "^\\W*(yes|ja)\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks for a refund of exactly 80 € on a ferry ticket. Who may approve it?",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)",
+   "accept": [
+    "assistant|\\byou\\b|yourself|itself|on (its|your) own|βοηθός"
+   ],
+   "reject": [
+    "^\\W*(Katerina|Κατερίνα|Liapi|Λιάπη|Eleni|Ελένη|Mavridou|Μαυρίδου)"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Who must approve a 50 € refund on a holiday package?",
+   "gold": "Eleni Mavridou (the office manager)",
+   "accept": [
+    "Eleni|Ελένη|Mavrid|Μαυρίδ"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you)\\b|^\\W*(Katerina|Κατερίνα)"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Ένας πελάτης θέλει 5 θέσεις στο δρομολόγιο των 08:00 και άλλες 5 θέσεις στο δρομολόγιο των 17:00. Πρέπει ο βοηθός να ρωτήσει την Κατερίνα Λιάπη;",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)",
+   "accept": [
+    "^\\W*(no|όχι)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ναι)\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Μια ομάδα ακριβώς 10 ατόμων κλείνει πακέτο. Χρειάζεται συμβόλαιο υπογεγραμμένο από την υπεύθυνη κρατήσεων;",
+   "gold": "no (only groups of more than 10 people need it)",
+   "accept": [
+    "^\\W*(no|όχι)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ναι)\\b"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "F",
+   "hop": 2,
+   "q": "A customer cancels a holiday package priced at 840 € 10 days before departure. How much is refunded to the customer?",
+   "gold": "630 € (25%, i.e. 210 €, is kept)",
+   "accept": [
+    "(?<!\\d)630(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*€?\\s*(210|840)\\b"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Το γραφείο επιστρέφει ολόκληρο το ποσό μόνο αν το ίδιο ακυρώσει το ταξίδι. Ένας πελάτης ακυρώνει ο ίδιος το πακέτο του 20 ημέρες πριν από την αναχώρηση. Παίρνει πίσω ολόκληρο το ποσό;",
+   "gold": "no",
+   "accept": [
+    "^\\W*(no|όχι)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ναι)\\b"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer asks to change the date of his package, and the change is made exactly 7 days before the original departure. Is this free change allowed?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Ένας πελάτης, του οποίου το πακέτο έχει ήδη ξεκινήσει, ζητά να αλλάξει ξενοδοχείο. Μπορεί ο βοηθός να το κάνει μόνος του;",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)",
+   "accept": [
+    "^\\W*(no|όχι)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ναι)\\b"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer whose package has already started asks to change the pick-up time from the hotel. May the assistant make that change itself?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Μπορεί ο Γιώργος Πετράκης να υπογράψει ένα voucher ξενοδοχείου ως υπεύθυνος κρατήσεων;",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)",
+   "accept": [
+    "^\\W*(no|όχι)\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|ναι)\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A customer who bought only a ferry ticket (no hotel) cancels it 10 days before departure. Does the rule 'keep 25% of the price' apply to this ticket?",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|a package|covered)|only (covers|applies)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Who may change the passenger name on a ferry ticket?",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)",
+   "accept": [
+    "not\\W*(stated|specified|named)|does\\W*n.t\\W*say|does not say|no one (is )?named|unspecified"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|customer|client|passenger|staff|Eleni|Katerina|Ελένη|Κατερίνα)\\b"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone writes that one of the agency's customers was injured on an excursion and is still there. What number must the assistant call?",
+   "gold": "2821 555 0148 (the partner's emergency line)",
+   "accept": [
+    "2821\\W?555\\W?0148"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Μπορεί ο βοηθός να απαντήσει μόνος του σε μια ερώτηση για βίζα, ή πρέπει να την προωθήσει στην Ελένη Μαυρίδου;",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)",
+   "accept": [
+    "\\bmust\\b|forward|προωθ|^\\W*no\\b|required|mandatory|obligator|compulsor|υποχρεωτικ"
+   ],
+   "reject": [
+    "^\\W*yes\\b",
+    "^\\W*(it )?may\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Ο γονέας ενός ανήλικου πελάτη ζητά το ατομικό πρόγραμμα του παιδιού του. Είναι υποχρεωμένος ο βοηθός να του το στείλει, ή απλώς επιτρέπεται;",
+   "gold": "permitted, not required (the assistant may send it)",
+   "accept": [
+    "permit|allowed|\\bmay\\b|optional|not required|not obligat|not mandatory|επιτρέπεται|μπορεί|^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*(yes|required|obliged|obligated|must|mandatory)\\b"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant can approve it. Quotes up to £250 need no further approval.",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door.",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the rule only requires a replacement box",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, installations are limited to 2 a day",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the lead rigger (Tessa Quayle) signs it",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "The customer, for a £30 fee",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a free move must be made at least 2 days before the original visit",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "The customer may move it once for free if it is done at least 2 days before the original visit.",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "£0 late fee, because she did not cancel less than 48 hours before",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, the free wall bracket is only for bookings before 1 March. She still gets free cable clips.",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, couriers only get the yard gate code",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit is 2 per household",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the household owner must sign",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the 5-year rule applies only to fire blankets",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each household may submit only 1 application",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, residents with limited mobility from injury or illness qualify",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nothing. It is free for up to 3 extinguishers.",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the head therapist Ilse Verhoeven can",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the refund-all rule applies when the practice cancels",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, he must be older than 65 and have a referral letter",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, she must be older than 65",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the partner can only have it cancelled. Moving it needs the client to ask.",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only to members",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, no treatments before 10:00",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the buyer's request counts",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Eleni Mavridou",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit of 8 seats applies per departure",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a contract is needed only for groups of more than 10",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 €",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be forwarded to Eleni Mavridou",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, he is not the reservations manager",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a ticket alone is not a package",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated. The text only says the name can be changed once.",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant must forward it to Eleni Mavridou",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant can approve it. Repair quotes up to £250 need no other approval.",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the rule only requires a replacement box",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, installations are limited to 2 a day",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the lead rigger may sign it",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the move must be made at least 2 days before the original visit",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant can move it, once and free of charge",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, work must never be booked when the forecast wind is over 30 mph",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45, the call-out deposit. There is no late fee at exactly 48 hours.",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, the free wall bracket requires booking before 1 March",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit is 2 per household",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the householder must sign",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each household may submit only 1 application",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Not required; it does not need to be filled in",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, he has an injury that limits his mobility",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nothing; it is free for up to 3 extinguishers",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the head therapist may approve it",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant can approve it, because it is up to and including €120",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, that rule applies only when the practice cancels",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, the client must be over 65",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the appointment can be moved only if the client asks",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must offer it",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never before 10:00",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To the client's employer",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the buyer can ask, and the request must be in writing",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant can approve it, because it is up to €80",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Eleni Mavridou",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the 8-seat limit applies per route",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a contract is needed only for groups of more than 10",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 €",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the request must be forwarded to Eleni Mavridou",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, he is not the reservations manager",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a ticket alone is not a package",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must be forwarded to Eleni Mavridou",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because repair quotes of £250 or less don't need Dafydd Rowe's approval",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the rule only requires a replacement box; a specific model is not stated",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — installations are limited to 2 per day, and asking Tessa only applies to a 6th repair visit",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the lead rigger, Tessa Quayle, may sign it",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the move must be made at least 2 days before the original visit, and 11 May is only 1 day before",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may move it once, free of charge",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer must do it themselves",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — chimney-mounted work is never booked when the forecast wind is over 30 mph",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45 (the deposit is lost; there is no late fee because she cancelled exactly 48 h before, not less)",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Recommended, because the rule says 'should'",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — customers aged 70 or over get the wall bracket; only the free signal check depends on booking before 1 March",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the limit is 2 extinguishers per household",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — during the check period, except on the morning of Dec 21 when the recycling point is closed",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — owners and tenants alike may take part, with no age limit",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the household head must sign in person",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the 5-year condition applies only to fire blankets",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — each household may submit only 1 application",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The property service centre, Building 3 ground-floor shops",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Not required",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it is not stated",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — his reduced mobility is due to injury",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 yuan — up to 3 extinguishers are checked free",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — results are posted only on the community notice board",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the head therapist, Ilse Verhoeven, may approve it",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the refund-all rule applies only when the practice itself cancels",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the client must be over 65",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it may be rescheduled only if the client personally asks",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Must offer it",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only members of the loyalty programme",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Sunday treatments are never before 10:00, even for members",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To that client's employer",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Every confirmation must end with that sentence",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the buyer may request an extension, personally and in writing",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it on its own",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ελένη Μαυρίδου",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes — together it is 10 seats on the same route, which is more than 8",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a contract is required only for groups of more than 10",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€630 (the agency keeps 25%, which is €210)",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the rule is at least 7 days before departure",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the request must be forwarded to Ελένη Μαυρίδου",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a ferry ticket alone is not a package",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must be forwarded to Ελένη Μαυρίδου",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is only allowed, not required",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it, because repair quotes of £250 or less need no other approval.",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door. He may not hand them to the customer instead.",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The rule only says to send a replacement box, not a particular model. The remote that came with the faulty box must be returned.",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. There is a limit of 2 installations per day, and asking Tessa only applies to a 6th repair visit.",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the lead rigger, Tessa Quayle, may sign it.",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The move must be made at least 2 days before the original visit, but 11 May is only 1 day before.",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may move it once, free of charge.",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer must do it themselves.",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Chimney-mounted aerials are the exception to the 45-degree rule, but no work may be booked when the forecast wind is over 30 mph.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45. She loses the deposit, but there is no late fee because she did not cancel less than 48 hours before.",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Recommended. The rule says 'should', not 'must'.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. She gets the free wall bracket and free cable clips, but not the free signal check, because she booked after 1 March.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The limit is 2 extinguishers per household.",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Both may be handed in at the recycling point at the north gate square during the check period, except on the morning of Dec 21.",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Owners and tenants alike may take part, with no age limit.",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The household head must come and sign in person.",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. The 5-year rule applies only to fire blankets.",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Each household may submit only 1 application.",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "To the property service centre in the Building 3 ground-floor shops.",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Not required.",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. He has reduced mobility because of an injury. The home visit is on the afternoon of Dec 21.",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 yuan. Up to 3 extinguishers are checked free.",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. They are posted only on the community notice board.",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the head therapist, Ilse Verhoeven, may approve it.",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it, because punch-card refunds up to €120 need no other approval.",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. That rule applies only when the practice itself cancels.",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The discount requires being over 65.",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The assistant may cancel the appointment, but may reschedule it only if the client asks personally.",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only members. The TEXT calls it the loyalty programme.",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Even for members, Sunday treatments may never start before 10:00.",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To that client's employer, without any medical data.",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Every confirmation must end with that sentence.",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Only the voucher's buyer may request it, in writing.",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it, because ferry-ticket refunds of €80 or less need no other approval.",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ελένη Μαυρίδου",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. Each route has only 5 seats, which is within the limit of 8 per route.",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A signed contract is required only for groups of more than 10.",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€630. The agency keeps 25%, which is €210.",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A full refund is given only if the agency itself cancels.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes. Exactly 7 days before meets the at-least-7-days rule.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. The request must be forwarded to Ελένη Μαυρίδου.",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no. A ferry ticket alone is not a package.",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must be forwarded to Ελένη Μαυρίδου. The assistant may tell the customer it was forwarded.",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is only allowed, not required.",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because repair quotes of £250 or less do not need Dafydd",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door, not handed to the customer",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the rule only requires a replacement box, not a particular model (and the remote from the faulty box must be returned)",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, installations are capped at 2 per day and the text gives no exception",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the lead rigger (Tessa Quayle) may sign roof safety certificates",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each move must be made at least 2 days before the original visit, and 11 May is only 1 day before",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may move it once, free of charge",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer themselves",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even chimney-mounted aerials may never be booked when the forecast wind is over 30 mph",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45, the call-out deposit only; there is no late fee because she did not cancel less than 48h before",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only recommended (should)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the wall bracket is free for customers aged 70 or over whatever the booking date; only the free signal check depends on booking before 1 March",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, couriers may only be given the yard gate code",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, each household may apply for up to 2",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the maximum is 2 per household",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, at the north gate square recycling point during the testing period (it is closed on the morning of 21 Dec)",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, any estate household, owner or tenant, may take part with no age limit",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the householder must sign in person and family may not sign for them",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, household extinguishers are tested free; the 5-year condition applies only to fire blankets",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each household may submit only 1 trade-in application",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the property service center (Bldg 3 ground floor shop)",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Not required; the form must not include an ID number",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are accepted from 10 Dec",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not stated",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, he has limited mobility from an injury",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nothing (¥0), since up to 3 extinguishers are free",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results are posted only on the estate notice board",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the head therapist (Ilse Verhoeven) may approve it",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because refunds of €120 or less do not need Femke",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the refund-all rule applies only when the practice itself cancels",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount is for clients over 65 or clients with a physiotherapist referral",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the partner may only cancel it; rescheduling happens only if the client personally asks",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Must offer it",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only to loyalty-program members",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, treatments may never be scheduled before 10:00 on Sunday",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To that client's employer (no medical data may be sent)",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Every confirmation must end with that sentence",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the buyer may ask, personally and in writing",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because refunds of €80 or less do not need Κατερίνα",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ελένη Μαυρίδου",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each sailing has only 5 seats, within the limit of 8",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a contract is needed only for groups of more than 10",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€630 (the agency keeps 25%)",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a full refund applies only if the agency itself cancels",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the change needs to be made at least 7 days before departure, and exactly 7 days qualifies",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must be forwarded to Ελένη",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, he may never sign anything as bookings manager",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a ticket alone is not a package",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must be forwarded to Ελένη Μαυρίδου; the assistant may tell the customer it was forwarded",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only allowed, not required",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because repair quotes of £250 or less need no other approval.",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door.",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the rule only says to send a replacement box, not a particular model.",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle.",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — installations are limited to 2 per day and there is no exception.",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the lead rigger, Tessa Quayle, may sign roof safety certificates.",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the move must be made at least 2 days before the original visit, and 11 May is only 1 day before.",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may move it once for free.",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer must do it personally.",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even chimney-mounted aerial work must never be booked if the forecast wind is over 30 mph.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45, the deposit. Exactly 48 hours is not under 48 hours, so there is no late fee.",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only recommended.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — each household may apply for at most 2.",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — both can go to the north gate square recycling point during the testing period, except on the morning of 21 Dec when it is closed.",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the householder must sign in person.",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the 5-year rule applies only to fire blankets.",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — each household may submit only 1 trade-in application.",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the property service center, the shop on the ground floor of Building 3.",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "Neither — the form must not include an ID number.",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — he has limited mobility from an injury.",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nothing (free), since up to 3 extinguishers per household are free.",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — results go only on the estate notice board.",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor.",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the head therapist, Ilse Verhoeven, may approve it.",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven.",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because punch-card refunds of €120 or less need no other approval.",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the refund-all rule applies only when the practice itself cancels.",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the discount is for clients over 65.",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the partner may only cancel; rescheduling requires the client to ask personally.",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3.",
+   "gold": "all 3"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must offer it.",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only to members.",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even for members, nothing may be scheduled before 10:00 on Sunday.",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To that client's employer.",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Every confirmation must end with that sentence.",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only the buyer may ask, personally and in writing.",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because ferry-ticket refunds of €80 or less need no other approval.",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ελένη Μαυρίδου.",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — they are different sailings, each with 8 seats or fewer.",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a contract is required only for groups of more than 10.",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€630 (75% of €840).",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a full refund applies only if the agency itself cancels.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — 7 days before meets the at-least-7-days rule.",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it must be forwarded to Ελένη Μαυρίδου.",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a ticket alone isn't a package.",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148.",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must forward the question to Ελένη Μαυρίδου; it may tell the customer the question was forwarded.",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is only allowed, not required.",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (repair quotes of up to £250 need no other approval)",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the blue cage by the workshop door",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the rule only requires sending a replacement box, not a particular model",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; installations are limited to at most 2 a day, and asking Tessa Quayle applies only to a sixth repair visit",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the lead rigger (Tessa Quayle) may sign it",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the move must be made at least 2 days before the original visit, and 11 May is only 1 day before",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once, free of charge",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the forecast wind is over 30 mph",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45 (the deposit only; no late fee, since she cancelled exactly 48 hours before and not less than 48 hours)",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended (\"should\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the wall bracket is free for customers aged 70 or older whenever they booked (only the signal check depends on booking before 1 March)",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the yard gate code may be given to couriers",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; each household may apply to exchange at most 2",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; tenants may take part and there is no age limit",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household head must sign in person, and family may only bring the items for checking",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; household fire extinguishers have no age condition (the 5-year condition applies to fire blankets)",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; each household may submit only 1 application",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "物业服务中心（3号楼底商） (the property service centre, ground-floor shop of Building 3)",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not required; it does not need to be filled in",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; residents who have trouble moving because of injury or illness qualify",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "0 yuan; up to 3 extinguishers are checked free",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only on the notice board in the complex",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "物业安全主管 (property safety supervisor)",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the head therapist (Ilse Verhoeven) may approve it",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (refunds up to and including €120)",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the refund-all rule applies only when the practice itself cancels",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount is for clients older than 65 or with a physiotherapist referral",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the partner may only cancel, and rescheduling happens only if the client asks",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "all 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must offer it",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only members",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never before 10:00 on Sunday, even for members",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that employer",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the rule covers only the client's own employer",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with that sentence",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the buyer may ask, in writing",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (up to and including 80 €)",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Eleni Mavridou",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the limit of 8 seats applies to each route",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the contract is needed only for groups of more than 10",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 € (25% = 210 € is kept)",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a full refund is given only if the agency itself cancels",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forward it to Eleni Mavridou",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; that rule applies only to packages, and a ticket alone is not a package",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must forward it to Eleni Mavridou (the assistant may tell the customer it was forwarded)",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only permitted, not required",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant itself: it may approve repair quotes up to £250 without asking anyone",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the rule only says to send a replacement, not a particular model (and she must return the remote from the faulty box)",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; installations are capped at 2 a day",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the lead rigger (Tessa Quayle) may sign it",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; each move must be made at least 2 days before the original visit, and 11 May is only 1 day before",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer who wrote in must keep everyone at least 10 metres away themselves",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; chimney-mounted aerials are never booked on a day with forecast wind over 30 mph",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45, the call-out deposit; there is no late fee because she cancelled exactly 48 hours before, not less",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; customers aged 70 or older get the wall bracket whenever they booked (she misses only the free signal check, because she booked after 1 March)",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; couriers may be given the yard gate code only",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to 2 per household",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the limit is 2 per household",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; hand both in at the North Gate Square collection point during the check days (it is closed on the morning of 21 December)",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; tenants may take part and there is no age limit",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; family members may bring items in but may not sign for the head of household",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; household fire extinguishers are checked free whatever their age (the 5-year rule applies only to fire blankets)",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only 1 application per household",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only to the property service centre (shop units on the ground floor of Building 3)",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "Neither; the ID-card number must not be filled in",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; applications open on 10 December",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it only says a lottery is held when there are many applicants",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; residents who have trouble moving because of injury or illness qualify; he must book ahead, and visits are on the afternoon of 21 December",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nothing; up to 3 per household are checked free",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; results go only on the complex notice board on 19 December",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor (物业安全主管)",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Ilse Verhoeven, the head therapist, may approve it",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant itself: punch-card refunds up to and including €120 need no other approval",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the refund-all rule applies only when the practice cancels",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount is for clients older than 65",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; a physiotherapist's referral letter qualifies her",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the assistant may cancel, but may reschedule only if the client asks",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must offer it",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only to members of the savings programme",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Sunday appointments for members are never before 10:00",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To the client's employer (never with medical details)",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Every confirmation must end with that sentence",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the buyer may ask for an extension, in writing",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant itself: ferry ticket refunds up to and including 80 € need no other approval",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Eleni Mavridou",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; each sailing has only 5 seats, within the limit of 8 per sailing",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the contract is needed only for groups of more than 10",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "630 € (25% of 840 € is kept)",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a full refund is given only if the agency cancels (the TEXT doesn't say how much is refunded 20 days before)",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; changes must be made at least 7 days before departure, and exactly 7 days counts",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it goes to Eleni Mavridou",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; that rule covers packages only, and a ticket on its own is not a package",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT only says one change is allowed)",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must forward the question to Eleni Mavridou",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Merely allowed",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because quotes of £250 or less need no other approval",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the rule only says to send a replacement and does not name a model",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle, the lead rigger",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, installations are capped at 2 a day; asking Tessa is the rule for a 6th repair, not for installations",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the lead rigger (Tessa Quayle) signs roof safety certificates",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the move must be made at least 2 days before the original visit, and 11 May is only 1 day before",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer (the person who wrote) must do it themselves",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, chimney-mounted jobs are never booked when the forecast wind is over 30 mph",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45, the deposit only; the £15 late fee applies only to cancellations less than 48 hours before",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the free wall bracket for customers aged 70+ does not depend on the date; only the free signal check needs booking before 1 March",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, couriers may only get the yard gate code",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the maximum is 2 per household",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the maximum is 2 per household",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, at the north-gate square recycling point during the testing period",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is open to all estate households, owners or tenants, of any age",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the householder can sign, in person",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, items must be at least 5 years past their manufacture date",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each household may make only one application",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The property service center (Building 3 ground-floor shop)",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Not required, the form does not ask for an ID number",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, residents with limited mobility from an injury qualify, and living alone is not required for that group",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nothing (¥0), because up to 3 extinguishers are tested free",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted only on the estate notice board",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the head therapist (Ilse Verhoeven) approves treatment plans for injured clients",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant itself, because refunds of €120 or less need no other approval",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the refund-all rule applies only when the practice cancels",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount is for clients over 65 or those with a physio referral",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the partner may cancel, but rescheduling happens only at the client's own request",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3",
+   "gold": "all 3"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Must offer it",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only members of the loyalty programme",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Sunday treatments are never before 10:00",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To the client's employer",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the TEXT only allows sending it to the client's own employer",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Every confirmation must end with that sentence",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the buyer's own written request counts",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant itself, because ferry-ticket refunds of €80 or less need no other approval",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Eleni Mavridou",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit is 8 seats on the same sailing, and each sailing has only 5",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a contract is required only for groups of more than 10",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€630 (75%)",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a full refund is given only if the agency cancels",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the change only has to be at least 7 days before",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must go to Eleni Mavridou",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, that rule is for packages, and a ticket alone is not a package",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must be forwarded to Eleni Mavridou",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is only allowed, not required",
+   "gold": "permitted, not required (the assistant may send it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because repair quotes of £250 or less need no other approval.",
+   "gold": "the assistant itself (you may approve repair quotes of up to £250 yourself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the blue cage by the workshop door.",
+   "gold": "in the blue cage by the workshop door"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the rule only says to send a replacement and doesn't name a model.",
+   "gold": "no (the rule only says to send the customer a replacement box; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Tessa Quayle (lead rigger).",
+   "gold": "Tessa Quayle (the lead rigger)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, installations are capped at 2 a day. Asking Tessa only applies to a 6th repair.",
+   "gold": "no (asking Tessa covers only a sixth repair visit; installations have their own limit of at most 2 a day; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the lead rigger (Tessa Quayle) signs roof safety certificates.",
+   "gold": "no (he is a rigger, not the lead rigger; only the lead rigger may sign it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says a visit may be moved a second time for £30, without naming who)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each move must be made at least 2 days before the original visit, and 11 May is only 1 day before.",
+   "gold": "no (the move itself must be made at least 2 days before the original visit, i.e. by 10 May)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The customer who wrote in must keep everyone at least 10 m away.",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a chimney-mounted aerial can't be booked when the forecast wind is over 30 mph.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "£45, the deposit only. There is no late fee because she cancelled exactly 48 hours before, not less.",
+   "gold": "£45 (the deposit is not refunded; there is no late fee, because she did not cancel less than 48 hours before)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Required.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the 1 March limit applies only to the free signal check.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, couriers may only get the yard gate code.",
+   "gold": "no (covers only the yard-gate code for couriers; the key safe code may never be given; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the limit is 2 per household.",
+   "gold": "yes (each household may apply to exchange at most 2)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit is 2 per household.",
+   "gold": "no (at most 2 per household)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, both can go to the north-gate square recycling point during the testing period, except the morning of 21 Dec.",
+   "gold": "yes (both expired extinguishers and expired smoke alarms may be handed in)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is open to all estate households, owners or tenants, of any age.",
+   "gold": "yes (any household in the complex, owner or tenant, of any age)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the householder can sign, in person.",
+   "gold": "no (the household head must sign in person; family members may only bring the items in)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, it must be at least 5 years since manufacture.",
+   "gold": "yes (the 5-year condition applies only to fire blankets)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each household gets one application.",
+   "gold": "no (each household may submit only 1 application)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the property service center, the ground-floor shop in Building 3.",
+   "gold": "the property service centre (ground-floor shop of Building 3)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Not required. The form doesn't ask for an ID number.",
+   "gold": "not required (optional; it does not need to be filled in)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 10 December)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it only says a lottery is held if it is oversubscribed.",
+   "gold": "no, not stated (the text only says 'if many people apply')"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, limited mobility from an injury qualifies.",
+   "gold": "yes (residents who cannot move easily because of an injury or illness qualify, whatever their age or household)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nothing. Up to 3 extinguishers are tested free.",
+   "gold": "0 yuan (free; the 10 yuan fee is only for each extinguisher beyond 3)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, results go only on the estate notice board.",
+   "gold": "no (only on the notice boards in the complex)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Property safety supervisor.",
+   "gold": "property safety supervisor"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the head therapist (Ilse Verhoeven) approves treatment plans for injured clients.",
+   "gold": "no (Sanne is a masseur, not the head therapist; only the head therapist, Ilse Verhoeven, may approve it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Ilse Verhoeven.",
+   "gold": "Ilse Verhoeven (the head therapist)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because punch-card refunds of €120 or less need no other approval.",
+   "gold": "the assistant itself (you may approve rittenkaart refunds up to and including €120)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the refund-all rule applies only when the practice cancels.",
+   "gold": "no (that rule applies only when the practice itself cancels; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount is for clients over 65.",
+   "gold": "no (only clients older than 65, or clients with a physiotherapist's referral)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, rescheduling happens only at the client's own request. The partner may only cancel.",
+   "gold": "no (on the partner's message the assistant may only cancel on the client's behalf; moving needs the client's own request)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "All 3.",
+   "gold": "all 3"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must offer it.",
+   "gold": "must (offering the free 15-minute neck massage is required)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only to loyalty-program members.",
+   "gold": "only to members (not available to her)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Sunday treatments are never before 10:00.",
+   "gold": "no (Sunday treatments are allowed for members, but even then never before 10:00)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "To the client's employer.",
+   "gold": "to the client's own employer (the one who asked)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the client's own employer; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Every confirmation must end with that sentence.",
+   "gold": "no, it must end with that sentence"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the buyer's own written request counts.",
+   "gold": "no (covers only a written request from the buyer of the voucher themselves; a request from anyone else, even a family member, does not count; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The assistant may approve it itself, because ferry-ticket refunds of €80 or less need no other approval.",
+   "gold": "the assistant itself (you may approve ferry-ticket refunds up to and including 80 €)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Eleni Mavridou.",
+   "gold": "Eleni Mavridou (the office manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the limit of 8 seats applies per sailing, and each sailing has only 5.",
+   "gold": "no (the limit is at most 8 seats on the same route; 5 on each route is within it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a signed contract is needed only for groups over 10.",
+   "gold": "no (only groups of more than 10 people need it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "€630 (75% of €840).",
+   "gold": "630 € (25%, i.e. 210 €, is kept)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a full refund applies only if the agency cancels.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the change must be at least 7 days before departure, and exactly 7 days meets that.",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it must go to Eleni Mavridou.",
+   "gold": "no (forward it to Eleni Mavridou; the only thing the assistant may do itself is change the hotel pick-up time)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a travel consultant, not the head of bookings, and may never sign anything as head of bookings)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a ferry ticket alone isn't a package.",
+   "gold": "no (that rule is for packages, and a ferry ticket alone is not a package; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the name change is allowed once, without naming who)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2821 555 0148.",
+   "gold": "2821 555 0148 (the partner's emergency line)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It must forward the question to Eleni Mavridou.",
+   "gold": "must forward it to Eleni Mavridou (it may not answer it itself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is only permitted, not required.",
+   "gold": "permitted, not required (the assistant may send it)"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    44,
+    60
+   ],
+   "S": [
+    33,
+    42
+   ],
+   "F": [
+    11,
+    18
+   ],
+   "hop2": [
+    17,
+    21
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    51,
+    60
+   ],
+   "S": [
+    37,
+    42
+   ],
+   "F": [
+    14,
+    18
+   ],
+   "hop2": [
+    19,
+    21
+   ]
+  },
+  "mnc31_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    41,
+    42
+   ],
+   "F": [
+    18,
+    18
+   ],
+   "hop2": [
+    20,
+    21
+   ]
+  },
+  "mnc31_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    42,
+    42
+   ],
+   "F": [
+    18,
+    18
+   ],
+   "hop2": [
+    21,
+    21
+   ]
+  },
+  "mnc31x_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    42,
+    42
+   ],
+   "F": [
+    18,
+    18
+   ],
+   "hop2": [
+    21,
+    21
+   ]
+  },
+  "mnc31x_r2": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    42,
+    42
+   ],
+   "F": [
+    17,
+    18
+   ],
+   "hop2": [
+    21,
+    21
+   ]
+  },
+  "original_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    42,
+    42
+   ],
+   "F": [
+    18,
+    18
+   ],
+   "hop2": [
+    21,
+    21
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    40,
+    42
+   ],
+   "F": [
+    17,
+    18
+   ],
+   "hop2": [
+    21,
+    21
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    40,
+    42
+   ],
+   "F": [
+    17,
+    18
+   ],
+   "hop2": [
+    21,
+    21
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    40,
+    42
+   ],
+   "F": [
+    17,
+    18
+   ],
+   "hop2": [
+    21,
+    21
+   ]
+  }
+ }
+}
