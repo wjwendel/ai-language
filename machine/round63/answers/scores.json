@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (a 4th drum-booth booking needs approval, but the TEXT does not say who gives it)",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "full refund",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "optional",
+   "gold": "required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0113 555 0147 (caretaker line)",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the caretaker",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the senior centre on the 1st floor of their building",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "head of the resident support team at the management office",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya (head coach)",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna Sari itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "only to the member himself",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 15,000 (75% of TSh 20,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the assistant, if no one else has the table booked right after",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa (treasurer)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; leave them in the back room",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar (operations manager)",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (a 4th booth booking needs approval, and the Saturday allowance doesn't apply, but the TEXT doesn't name who approves)",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owners must collect it within 14 days, and staff do not post items",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; drum-booth sessions don't count, so they have only 3 room sessions",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing; a full refund needs more than 48 hours' notice",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated (the TEXT says to offer one free booth hour but doesn't say whether this is required or optional)",
+   "gold": "required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the caretaker line, 0113 555 0147",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Della Osei is the head technician",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the front door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the drum booth is never booked after 23:00",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the TEXT says to suggest a backup date but gives no 'must' or 'may')",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; dates go only to the student's own music school",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the senior centre on the ground floor of each building (building 203's own)",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; forms are accepted only at the management office",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 form",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the maximum is 4 people per form",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; only children under 10 are excluded",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; age doesn't matter for yut-nori",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only a relative may pay on the applicant's behalf",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; all participants get water on the day (only the towel is limited to sign-ups by Dec 10)",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; injured people who find walking difficult may use it",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the 72-year-old mother may (70 or older); the TEXT doesn't cover the healthy son",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "resident support team leader at the management office",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Dewi Lestari is not the head coach",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya (head coach)",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (up to 12 per day is allowed)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a rain-cancelled court booking is rescheduled, not refunded",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount is for members over 65",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; the discount is for members only",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the form asks only for full name, phone number and date of birth",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the package must be paid in full by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the question to Ratna Sari itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joko Prasetyo decides compensation, and the complaint goes in the complaint book",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "only to the member",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the card is handed only to the member",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; court fees are refunded only when the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75% (TSh 15,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never more than 5 consecutive hours",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners must collect within 30 days, and staff don't post items",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Amina Mwakyusa is the treasurer, and Baraka is the secretary",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa (treasurer)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the back door code may be given",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; he must leave them in the back room, not at reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "approval is required before confirming, but the TEXT does not say who gives it (the Saturday allowance does not cover drum-booth bookings)",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it within 14 days, and staff do not post instruments",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only 3 room sessions count, because drum-booth sessions never count towards a block (4 or more needed)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing; a full refund needs cancellation more than 48h before the start",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the caretaker line, 0113 555 0147",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the front-door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the drum booth is never booked after 23:00, even with a late-night pass",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; dates go only to the student's own music school",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the 1st-floor notice board of building 203 (or at the senior center)",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; completed forms are accepted only at the management office",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; at most 4 persons per form, and only 1 form per household",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the applicant must pay in person",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; every participant gets bottled water",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household must be made up only of seniors aged 70 or over",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "management office resident support team leader",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (12 or fewer court bookings a day may be self-approved)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the booking may be rescheduled once, but the money is not refunded",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount is only for members older than 65",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the form must include only full name, phone number and date of birth",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the package must be paid in full by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna Sari itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only Joko Prasetyo decides on compensation",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that member's employer office",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; court rent is refunded only if the club itself cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75% of the fee (TSh 15,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even tournament teams may never rent more than 5h in a row",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it within 30 days",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (once free, at least 2 days before the original date)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a new member may be given one, but it is not an automatic right",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the hall's back-door code may be given",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "they must leave the tables in the back room, not at reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the assistant may send it but is not required to",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the 4th drum-booth booking needs approval, but the TEXT does not say who gives it; the Saturday allowance doesn't apply to drum-booth bookings)",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owners must collect it within 14 days",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it needs at least 4 room sessions, and drum-booth sessions never count",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing; a full refund needs more than 48h notice",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0113 555 0147 (caretaker line)",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the front-door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the drum booth is never booked after 23:00, even with the late-night pass",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (should)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; dates may be sent only to the student's own music school",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the 1st-floor notice board of each building, or the senior center",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only at the management office",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; at most 4 persons per form",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the applicant must pay in person",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household must be made up only of seniors aged 70 or over",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "management office resident support team leader",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (12 or fewer bookings a day are allowed)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the booking may be rescheduled once instead",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only full name, phone number and date of birth are required",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the package must be paid in full by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna Sari itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joko Prasetyo decides on compensation",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that employer office",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; court rent is refunded only if the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75% of the fee (TSh 15,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never more than 5 h in a row, even for them",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it within 30 days",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (once free, at least 2 days before the original date)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they may be given one, but it is not guaranteed",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the assistant itself (refunds up to TSh 15,000)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the back-door code may be given",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "leave them in the back room, not at reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the assistant may send it but doesn't have to",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar (ops manager)",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Approval is required before confirming (booth limit is 3/day and the Saturday exception excludes the booth), but the TEXT does not say who approves: not stated",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners must collect within 14 days, staff don't post",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; booth sessions never count, so only 3 room sessions (block needs at least 4)",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing; a full refund needs more than 48h notice",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0113 555 0147 (caretaker)",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the drum booth is never booked after 23:00, even for late-night pass bands",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the student's own music school",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "their building's 1F notice board, or the seniors' centre",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; completed forms go to the management office only",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 form",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; at most 4 names per form",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; water is for all participants",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; not everyone in the household is 70 or older",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "resident support team lead, management office",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya (head coach)",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (up to 12/day)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; rain cancellations may be rescheduled once, with no refund",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; must be over 65",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only full name, phone and date of birth are required",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be paid in full by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joko Prasetyo (head of maintenance) decides",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that member's employer",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the court fee is refunded only if the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75% (TSh 15,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never more than 5 consecutive hours",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners must collect within 30 days",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they may be given one, but it is not automatic",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa (treasurer)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "they must be left in the back room, not reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the assistant may send it but isn't required to",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar (ops manager)",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (it is the 4th booth booking that day, so it needs approval before it is confirmed, but the TEXT does not say who approves it)",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owners must collect it within 14 days",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only 3 room sessions, and booth sessions never count",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (a full refund needs more than 48h)",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0113 555 0147 (caretaker)",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the drum booth is never booked after 23:00",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the 1F notice board of their building, or the seniors' centre",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; management office only",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; 4 names at most per form",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "resident support team lead, management office",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya (head coach)",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (12 or fewer per day)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only full name, phone and date of birth are required",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joko Prasetyo (head of maintenance) decides",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the member's employer",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the court fee is refunded only if the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75% of the fee (TSh 15,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even tournament teams have a maximum of 5 consecutive hours",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it within 30 days",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (once free, at least 2 days before the original date)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may be given, it is not a right",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa (treasurer)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "they must be left in the back room, not at reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may send it, it is not required",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar, the operations manager",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "approval is needed, but the TEXT does not say who approves it (the Saturday allowance does not apply to the drum booth)",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it within 14 days",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only 3 room sessions, and drum-booth sessions never count towards a block",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing (£0); a full refund needs more than 48 hours' notice",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the caretaker line, 0113 555 0147",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the front-door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the drum booth is never booked after 23:00, even with a late-night pass",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; dates may only be sent to the student's own music school",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, if handed in at the management office (applications run from Dec 7 to Dec 14 at 6 pm)",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the 1st-floor bulletin board of their building (203동) or at the senior centre",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; completed forms are accepted only at the management office",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 form",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; one form holds at most 4 names",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the applicant must pay in person",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; all participants get water (the towel goes only to households that signed up by Dec 10)",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household must be made up only of residents aged 70 or older",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; not stated",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Resident Support Team Leader (주민지원팀장) at the management office",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127 (Han Ji-su)",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya, the head coach",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (it may approve up to 12 per day)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may be rescheduled once, but there is no refund",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount is for those over 65",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; it applies to anyone who plays wheelchair tennis",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only full name, phone number and date of birth",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the package must be fully paid by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may only log the complaint in the complaints book, and Joko Prasetyo decides",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that workplace office",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; court fees are refunded only if the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 15,000 (75% of TSh 20,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never more than 5 consecutive hours",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it within 30 days",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (once free of charge, at least 2 days before the original date)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a free racket may be given, but it is not automatic",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; he is the secretary and can never approve refunds",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa, the treasurer",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they must be left in the back room, not at reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may send the schedule but is not required to",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar (ops manager)",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Approval is needed before confirming, but the TEXT does not say who gives it",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the owner must collect it within 14 days",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they have only 3 room sessions, and booth sessions never count toward a block",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "nothing; only cancellations more than 48h before start get a full refund",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0113 555 0147 (the caretaker)",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; he is not head tech and may never approve repairs or sign as head tech",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the front-door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the booth is never booked after 23:00",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the student's own music school may get the dates",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the 1st-floor notice board of each building, or at the senior centre (경로당)",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; completed forms are accepted only at the management office",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1 form",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; one form holds at most 4 people",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (만 65세 and over)",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; only children under 10 are excluded",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; yut-nori has no age limit",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the applicant must pay in person, and proxy payment is not allowed",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; everyone gets bottled water on the day",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; people who find walking hard because of a leg injury qualify",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household must be made up only of people aged 70 or over",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it only says a lottery is held if applications are oversubscribed (not stated)",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "주민지원팀장 (head of the Resident Support Team)",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya (head coach)",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself, since it may approve up to 12 a day (15 on Saturdays)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; rain means one reschedule and no refund",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount is only for those over 65",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; it applies to any wheelchair-tennis player",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the form asks only for full name, phone number and date of birth",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be paid in full by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward the question to Ratna itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only log it in the complaint book, because Joko Prasetyo decides on compensation",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the member's office",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the card goes only to the member in person",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; court fees are refunded only if the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75%, which is TSh 15,000",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even tournament teams may not go over 5 consecutive hours",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be collected within 30 days and is not posted",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (allowed up to 1 hour if the table is not booked after)",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a free racket may be given but it is not automatic",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Baraka is not the treasurer and may never approve refunds",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa (treasurer)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; locker and store codes are never given",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; new tables must be left in the back room, not at reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it may be sent but is not required",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar (ops manager)",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (approval is needed before confirming, but the TEXT does not say from whom; the Saturday limit of 9 does not cover the booth)",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners collect within 14 days",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only 3 room sessions, and booth sessions never count",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none (full refund only if cancelled more than 48h before)",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0113 555 0147 (caretaker)",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the front-door code",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the booth is never booked after 23:00",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the student's own music school",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1F notice board of their building (203), or the seniors' centre",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; management office only",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 4 names per form",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (65+)",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the applicant pays in person",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; water for all participants",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; leg injury, hard to walk",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household is not all 70+",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "resident support team lead, management office",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya (head coach)",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (up to 12/day)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; reschedule once, no refund",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; must be over 65",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; must be paid in full by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Joko Prasetyo decides",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the member's employer",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; refunded only if the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75% (TSh 15,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; max 5 consecutive hours even for tournament teams",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owner collects within 30 days",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (allowed if no one has booked the table after)",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they may get 1 free racket",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Amina Mwakyusa (treasurer)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the back room, not reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; may send",
+   "gold": "no, it may (optional, not required)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Priya Nandakumar (ops manager)",
+   "gold": "Priya Nandakumar, the operations manager"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated: more than 3 booth sessions need approval before confirming, but the TEXT doesn't name who approves; the Saturday allowance excludes the booth",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners collect within 14 days and staff don't post",
+   "gold": "no (owners must collect it themselves within 14 days)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only 3 room sessions, and booth sessions never count",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "none; a full refund needs cancelling more than 48h before",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "50%",
+   "gold": "50%"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "caretaker, 0113 555 0147",
+   "gold": "0113 555 0147 (the caretaker line)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the band themselves",
+   "gold": "the band (the customers themselves)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the front-door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the booth is never booked after 23:00",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; every confirmation must end with it",
+   "gold": "must (every booking confirmation must end with that sentence)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; only the student's own music school may receive them",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; applications run Dec 7 to Dec 14 18:00",
+   "gold": "yes (applications are accepted from 7 December)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the 1F notice board of their building (203) or the seniors' centre",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; completed forms go to the management office only",
+   "gold": "no (completed forms are accepted only at the management office)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1",
+   "gold": "1 (one form, with all 4 names on it)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; maximum 4 names per form",
+   "gold": "no (at most 4 names per form)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "free (65+ pay nothing)",
+   "gold": "free (0 won)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; only under-10s are excluded",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; yut is open to any age",
+   "gold": "yes (yutnori has no age limit)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the applicant must pay in person",
+   "gold": "no (the applicant must pay in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; water is for all participants",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; a leg injury that makes walking hard qualifies (deadline Dec 14, or phone by 08:00 on the day if injured Dec 15 or later)",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the household must be all 70+",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the notice only says 'if many apply')"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "resident support team lead, management office",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0127 (Han Ji-su)",
+   "gold": "02-555-0127 (Han Ji-su)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hendra Wijaya (head coach)",
+   "gold": "Hendra Wijaya, the head coach"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant itself (up to 12 a day)",
+   "gold": "the assistant itself (you, on your own)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; rain cancellations get one reschedule, no refund",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the discount is only for over 65",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; it applies to anyone playing wheelchair tennis",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the form needs only full name, phone and date of birth",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it must be paid in full by the 5th",
+   "gold": "no (the package must be paid in full by the 5th)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "forward it to Ratna itself",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; log it in the complaint book, and Joko Prasetyo decides compensation",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the member's employer",
+   "gold": "to the member's own employer (that office)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the card goes to the member only, in person",
+   "gold": "no (the card is handed only to the member in person)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the court fee is refunded only if the club cancels",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "75% (TSh 15,000)",
+   "gold": "TSh 15,000 (75% of TSh 20,000)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even tournament teams get at most 5 consecutive hours",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; owners collect within 30 days and staff don't post",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated; up to 1h extension is allowed if no one has booked the table after",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "TSh 5,000",
+   "gold": "TSh 5,000"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone living or working in Mwanga ward, member or not",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they may get 1 free racket",
+   "gold": "no (the bat may be given; it is optional, not automatic)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Baraka is secretary, and Amina is treasurer",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the assistant itself (up to TSh 15,000)",
+   "gold": "Amina Mwakyusa, the treasurer"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; cabinet codes are never given",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; they go to the back room, not reception",
+   "gold": "no — couriers must leave new tables in the back room"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (required)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the assistant may send it but doesn't have to",
+   "gold": "no, it may (optional, not required)"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    46,
+    60
+   ],
+   "S": [
+    36,
+    47
+   ],
+   "F": [
+    10,
+    13
+   ],
+   "hop2": [
+    19,
+    22
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    51,
+    60
+   ],
+   "S": [
+    39,
+    47
+   ],
+   "F": [
+    12,
+    13
+   ],
+   "hop2": [
+    19,
+    22
+   ]
+  },
+  "mnc31_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "mnc31_r2": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    46,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    21,
+    22
+   ]
+  },
+  "mnc31x_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "mnc31x_r2": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "original_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    47,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    45,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    45,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    22,
+    22
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    44,
+    47
+   ],
+   "F": [
+    13,
+    13
+   ],
+   "hop2": [
+    21,
+    22
+   ]
+  }
+ }
+}

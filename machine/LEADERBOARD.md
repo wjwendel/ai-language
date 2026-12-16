@@ -645,3 +645,15 @@ Comparison benchmark, not a round: it does not move the ready counter (MNC30 0/3
 | **MNC31 (frozen main = MNC30 + self-approval "yourself" + strict impersonal permission, no key)** | 13.4% / 26.0% (2366 o200k; +227 over MNC30's run-1 payload) | 90/90 ×2 (S 74/74 ×2) | 156 and 154/158; **2 and 4 S distortions** ("tarde" → "evening" (judgment call), imperative → description ×1-2, one actor added to a Japanese subjectless permission in B); no self-approval drop | **FAIL** (strict decode gate); bench run, ready counter unchanged **MNC31: 0/3** |
 | MNC30 (run-1 decodes, re-judged) | 21.7% / 32.8% (run 1) | 90/90 ×2 (run 1) | 148 and 149/158; 9 and 8 S distortions ("yourself" dropped ×3, impersonal actor ×4, article ×1) | reference |
 Better decode fidelity than MNC30 on the same bench and judge, at a real token cost (13.4% vs 21.7% saved). Not a new best. Lean run: x form, baselines and 7B not re-run (run-1 baselines: terse 35.7% at 87/90 ×2). One reader family, 2 runs per role, one encoder sample. Round 62's 7B queue produced no usable scores (all answer files incomplete). Details: machine/bench-v2-stress/run2-mnc31/SCORES.md.
+
+## Round 63 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R63 — prepared 2026-12-14, readers/decodes/judge run and scored 2026-12-16 (fully blind, independent author; en/ko/id/sw, 60 q: 47 S / 13 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (195 facts) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 23.0% / 37.4% (2858 o200k; +770 over terse) | 60/60 and 59/60 (S 47/47 and 46/47; r2 §4.q11 reading error) | 194 and 192/195; **1 and 3 S distortions** (vague "if many apply" → "too many" (judgment call) ×2; B: actor added to a Korean subjectless permission, one imperative → description); no "yourself" drop | **FAIL** (strict); ready counter **MNC31 0/3** |
+| MNC31x-R63 | 36.1% / 48.4% (2374 o200k; target 2429 **met**, 16.9% below MNC31) | 60/60 ×2 (S 47/47 ×2) | 188 and 178/195; 7 and 17 S distortions (timing duty bound to the request, imperatives decoded as descriptions ×12 in Y) | **FAIL** (not counted; 0/2) |
+| original | 0 | 60/60 | – | – |
+| terse English | 43.8% / 54.6% | 58/60 and 57/60 (S 45/47 and 44/47) | – | – |
+| summarize | 26.7% / 30.7% | 58/60 (S 45/47) | – | – |
+| LLMLingua-2 0.66 | 33.5% / 34.1% | 51/60 (S 39/47) | – | – |
+| LLMLingua-2 0.5 | 48.9% / 49.8% | 46/60 (S 36/47) | – | – |
+0 facts lost in any decode. One reader family, 1-2 runs. Not a new best. MNC31's decodes were its cleanest on a fresh round so far (vs MNC30's 11 and 10 in r62, different passages). 7B skipped (harness still incomplete). Details: machine/round63/SCORES.md, machine/round63/NOTES.md.

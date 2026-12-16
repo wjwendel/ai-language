@@ -1,0 +1,848 @@
+{
+ "written": "2026-12-14 08:37 ET by independent author (r63)",
+ "questions": [
+  {
+   "id": "§1.q1",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "It is a Thursday. You have already confirmed 6 room bookings for that day, and a band asks for one more room on the same Thursday. Who must approve this booking?",
+   "gold": "Priya Nandakumar, the operations manager",
+   "accept": [
+    "(Priya|Nandakumar|operations[\\s-]?manager)"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|yourself|della|osei|graham|pike|tomasz|kerr)\\b",
+    "no approval (is )?(needed|required)"
+   ]
+  },
+  {
+   "id": "§1.q2",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "It is a Saturday. You have already confirmed 3 drum-booth bookings that day, and a band asks for a 4th drum-booth session on the same Saturday. Who must approve it?",
+   "gold": "not stated (it needs approval; the Saturday allowance covers only room bookings, and no approver is named for booth bookings)",
+   "accept": [
+    "not\\W*(stated|named|specified)|does\\W*n.t\\W*(say|state|name)|does not (say|state|name)|unspecified|no (approver|one) (is )?named"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|yourself|priya|nandakumar|della|osei|graham|pike|tomasz|kerr|operations manager)\\b",
+    "^\\W*(yes|no approval)"
+   ]
+  },
+  {
+   "id": "§1.q3",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A band left a guitar behind and asks Loudbox staff to post it to them. Will staff post it?",
+   "gold": "no (owners must collect it themselves within 14 days)",
+   "accept": [
+    "^\\W*no\\b|owners? (must|have to|need to) collect|collect it (themselves|yourself)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q4",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A band books 3 room sessions and 1 drum-booth session in the same week. Do they get the block-booking discount?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q5",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A band cancels a room session exactly 48 hours before it starts. How much of the room fee is refunded?",
+   "gold": "nothing (no refund; a full refund needs more than 48 hours' notice)",
+   "accept": [
+    "nothing|no refund|not refunded|(?<!\\d)0(?!\\d)|zero|none|no money"
+   ],
+   "reject": [
+    "^\\W*(a )?(full|in full|100|50|half)"
+   ]
+  },
+  {
+   "id": "§1.q6",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A band cancels a drum-booth session exactly 24 hours before it starts. What share of the booth fee is refunded?",
+   "gold": "50%",
+   "accept": [
+    "(?<!\\d)50\\s*(%|percent|per cent)|half"
+   ],
+   "reject": [
+    "^\\W*(nothing|no refund|none|full|in full|100)"
+   ]
+  },
+  {
+   "id": "§1.q7",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Loudbox itself cancels a band's room session because of a burst pipe. Is offering the band one free hour in the drum booth required or optional?",
+   "gold": "required",
+   "accept": [
+    "required|mandatory|obligator|compulsor|must|\\byes\\b|always|lazima|sharti|wajib|harus|필수|반드시|의무"
+   ],
+   "reject": [
+    "(?<!not )(?<!tidak )(?<!si )\\b(optional|opsional|hiari)\\b",
+    "^\\W*(it )?may\\b"
+   ]
+  },
+  {
+   "id": "§1.q8",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone emails that a drummer has been hurt and is still in the building. Which phone number must the assistant call?",
+   "gold": "0113 555 0147 (the caretaker line)",
+   "accept": [
+    "0113\\W*555\\W*0147"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§1.q9",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "In that emergency, who must switch off the amplifiers at the wall?",
+   "gold": "the band (the customers themselves)",
+   "accept": [
+    "band|customer|client|musician|member|\\bthey\\b|\\bthem\\b|themselves"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|caretaker|you|staff|loudbox|della|priya)\\b"
+   ]
+  },
+  {
+   "id": "§1.q10",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "Tomasz Kerr offers to sign a repair approval as the head technician. Is he allowed to?",
+   "gold": "no (he is a sound technician, not the head technician; the head technician is Della Osei)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q11",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "A band with a session today asks the assistant for the alarm code. May the assistant give it?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q12",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A band holding the late-night pass asks to book the drum booth from 23:30. May the assistant book it?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§1.q13",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "When the evening a band asks for is full, is suggesting a backup date required, or only recommended?",
+   "gold": "recommended, not required",
+   "accept": [
+    "recommend|suggest|should|not required|optional|not mandatory|not obligatory|advis|encouraged"
+   ],
+   "reject": [
+    "^\\W*(yes\\b|required\\b|mandatory\\b|must\\b|obligatory\\b|it is required\\b|it'?s required\\b)"
+   ]
+  },
+  {
+   "id": "§1.q14",
+   "sec": 1,
+   "type": "S",
+   "hop": 1,
+   "q": "May the assistant send a booking confirmation without the closing sentence \"Please bring your own cables and leave the room as you found it.\", or must every confirmation end with it?",
+   "gold": "must (every booking confirmation must end with that sentence)",
+   "accept": [
+    "^\\W*no\\b|\\bmust\\b|ends? with|required|mandatory"
+   ],
+   "reject": [
+    "^\\W*yes\\b",
+    "^\\W*(it )?may\\b"
+   ]
+  },
+  {
+   "id": "§1.q15",
+   "sec": 1,
+   "type": "S",
+   "hop": 2,
+   "q": "A music school that the student does not attend writes asking for that student's attendance dates. May the assistant send the dates on its own?",
+   "gold": "no (the rule covers only the student's own music school; 'not stated' also accepted)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q1",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12월 7일에 참가 신청서를 내면 접수됩니까?",
+   "gold": "yes (applications are accepted from 7 December)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q2",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "203동 주민은 빈 신청서를 어디에서 구할 수 있습니까?",
+   "gold": "on the 1st-floor notice board of their own building (each building) or at the senior centre",
+   "accept": [
+    "(1st|first|ground)[\\s-]?(floor|fl)|1\\s?층|\\b1F\\b|own building|each building|\\b203\\b|경로당|senior"
+   ],
+   "reject": [
+    "^\\W*(only )?(at )?the (management|admin)"
+   ]
+  },
+  {
+   "id": "§2.q3",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Can a completed application form be handed in at the senior centre?",
+   "gold": "no (completed forms are accepted only at the management office)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q4",
+   "sec": 2,
+   "type": "F",
+   "hop": 2,
+   "q": "가족 4명이 모두 참가하려면 신청서를 몇 장 내야 합니까?",
+   "gold": "1 (one form, with all 4 names on it)",
+   "accept": [
+    "^\\W*(1|one|a single|just one|only one|한)\\b|(?<!\\d)1(?!\\d)\\s*(form|sheet|장)|one form|single form|한\\s?장"
+   ],
+   "reject": [
+    "^\\W*(4|four|2|two|네|4\\s?장)\\b"
+   ]
+  },
+  {
+   "id": "§2.q5",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Can a family of 5 write all 5 names on one application form?",
+   "gold": "no (at most 4 names per form)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q6",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "만 65세 주민의 참가비는 얼마입니까?",
+   "gold": "free (0 won)",
+   "accept": [
+    "free|무료|(?<!\\d)0\\s*(won|원)|nothing|no (fee|charge)|exempt|면제"
+   ],
+   "reject": [
+    "^\\W*5,?000"
+   ]
+  },
+  {
+   "id": "§2.q7",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "만 10세 어린이는 줄다리기에 나갈 수 있습니까?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q8",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "만 9세 주민이 윷놀이에 신청할 수 있습니까?",
+   "gold": "yes (yutnori has no age limit)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q9",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "May a neighbour pay the entry fee at the management office on behalf of a resident who signed up?",
+   "gold": "no (the applicant must pay in person)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q10",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "12월 12일에 신청한 세대의 참가자도 당일 생수를 받습니까?",
+   "gold": "yes (water goes to all participants; only the towel is limited to households that applied by 10 December)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q11",
+   "sec": 2,
+   "type": "S",
+   "hop": 1,
+   "q": "A 40-year-old resident who hurt his leg and finds walking difficult lives with his healthy wife. May he use the shuttle bus?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§2.q12",
+   "sec": 2,
+   "type": "S",
+   "hop": 2,
+   "q": "만 72세 어머니와 건강한 45세 아들이 함께 사는 세대는 셔틀버스를 이용할 수 있습니까?",
+   "gold": "no",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§2.q13",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "Does the notice give a number of table-tennis applicants above which a lottery is held?",
+   "gold": "no, not stated (the notice only says 'if many apply')",
+   "accept": [
+    "^\\W*(no\\b|not stated|not specified|no (number|figure|threshold))"
+   ],
+   "reject": [
+    "\\d"
+   ]
+  },
+  {
+   "id": "§2.q14",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "한지수 씨의 직책은 무엇입니까?",
+   "gold": "head of the resident support team at the management office (관리사무소 주민지원팀장)",
+   "accept": [
+    "^(?=.*(resident|주민))(?=.*(support|지원|service|assistance))(?=.*(team|팀|head|leader|manager|chief))"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§2.q15",
+   "sec": 2,
+   "type": "F",
+   "hop": 1,
+   "q": "A resident wants to cancel their entry. Which phone number should they call?",
+   "gold": "02-555-0127 (Han Ji-su)",
+   "accept": [
+    "02\\W*555\\W*0127"
+   ],
+   "reject": []
+  },
+  {
+   "id": "§3.q1",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Bolehkah Dewi Lestari menyetujui les privat tambahan sebagai kepala pelatih?",
+   "gold": "no (she is a coach, not the head coach; the head coach is Hendra Wijaya)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q2",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "This week you have already approved 5 private lessons yourself. A 6th private-lesson request arrives for the same week. Who must approve it?",
+   "gold": "Hendra Wijaya, the head coach",
+   "accept": [
+    "(Hendra|Wijaya|head[\\s-]?coach|kepala pelatih)"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|yourself|ratna|sari|dewi|lestari|club manager)\\b"
+   ]
+  },
+  {
+   "id": "§3.q3",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Hari ini Anda sudah menyetujui 11 pemesanan lapangan. Siapa yang boleh menyetujui pemesanan lapangan ke-12 hari ini?",
+   "gold": "the assistant itself (you, on your own)",
+   "accept": [
+    "assistant|\\byou\\b|yourself|on (its|your) own|itself|sendiri|\\banda\\b"
+   ],
+   "reject": [
+    "^\\W*(the )?(ratna|sari|hendra|wijaya|dewi|club manager|manager|head coach)\\b"
+   ]
+  },
+  {
+   "id": "§3.q4",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Rain cancels a member's court booking. The court fee is refunded only if the club itself cancels. Should the assistant refund the court fee?",
+   "gold": "no (refunds cover only cancellations by the club itself; rain is explicitly not refunded and the booking may only be rescheduled once; any other refund case is not stated)",
+   "accept": [
+    "^\\W*no\\b|not\\W*(stated|specified|mentioned)|tidak disebutkan"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q5",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "Seorang anggota berusia tepat 65 tahun, yang tidak bermain tenis kursi roda, meminta diskon 30% yang khusus untuk anggota berusia lebih dari 65 tahun. Apakah ia berhak?",
+   "gold": "no (the discount needs an age over 65, i.e. more than 65)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q6",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A 30-year-old wheelchair-tennis player who is not a club member asks for the 30% discount. Is it available to him?",
+   "gold": "yes (it is for anyone who plays wheelchair tennis)",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q7",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Is an email address required on the membership registration form?",
+   "gold": "no (the form must contain full name, phone number and date of birth; email is not on that list)",
+   "accept": [
+    "^\\W*no\\b|not (required|on the list|listed|mandatory|among)"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q8",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Seorang anggota membayar separuh paket 10 jam sebelum tanggal 5 dan melunasi sisanya pada tanggal 8. Apakah ia mendapat diskon paket?",
+   "gold": "no (the package must be paid in full by the 5th)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q9",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A member asks how much prize money the year-end tournament offers. Should the assistant tell the member to contact Ratna Sari, or forward the question to Ratna itself?",
+   "gold": "forward it to Ratna itself (the assistant passes the question on; it does not answer it itself)",
+   "accept": [
+    "forward|pass(es|ed)? (it|the question)? ?on|send (it|the question) (on )?to|teruskan|itself"
+   ],
+   "reject": [
+    "^\\W*(tell|ask|direct|refer) (the member|them|him|her) to (contact|email|write|call)"
+   ]
+  },
+  {
+   "id": "§3.q10",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "After forwarding that tournament question, may the assistant write back to tell the member that the question has been passed on?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§3.q11",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A player complains about a crack in the court surface and asks for compensation. May the assistant grant compensation on its own?",
+   "gold": "no (the assistant's own action covers only logging the complaint; compensation is decided by Joko Prasetyo, the head of maintenance; nothing else for the assistant is stated, so anything beyond logging is not stated as allowed)",
+   "accept": [
+    "^\\W*no\\b|Joko|Prasetyo|not\\W*(stated|specified|mentioned)|tidak disebutkan"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q12",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Kantor tempat seorang anggota bekerja meminta kuitansi anggota itu. Kepada siapa asisten boleh mengirim kuitansi itu?",
+   "gold": "to the member's own employer (that office)",
+   "accept": [
+    "employer|office|company|workplace|kantor|perusahaan|tempat (ia|dia|anggota( itu)?) bekerja|(member|subscriber|enrollee|participant|anggota)(['’]s|s['’])? (own )?(employer|office|company|workplace|work)|(their|his|her) (own )?(employer|office|company|workplace)"
+   ],
+   "reject": [
+    "^\\W*(to )?(the )?(member|subscriber|enrollee|participant|anggota)\\b(?! ?['’]s)(?! itu bekerja)",
+    "^\\W*(to )?(them|themselves|him|her|himself|herself)\\b(?! ?(own )?(employer|office|company|workplace))",
+    "^\\W*(nobody|no one|no\\b)"
+   ]
+  },
+  {
+   "id": "§3.q13",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "A member's wife comes to the front desk to collect his membership card for him. May she take it?",
+   "gold": "no (the card is handed only to the member in person)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§3.q14",
+   "sec": 3,
+   "type": "S",
+   "hop": 1,
+   "q": "Siapa yang boleh menjadwalkan ulang pemesanan lapangan yang batal karena hujan?",
+   "gold": "not stated (the text only says the booking may be rescheduled once, without naming who)",
+   "accept": [
+    "not\\W*(stated|specified|named)|does\\W*n.t\\W*(say|state|name)|does not (say|state|name)|no one (is )?named|unspecified|tidak disebutkan|haijatajwa|haikutajwa|haielezwi"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|member|customer|client|player|staff|ratna|hendra|pelanggan|anggota)\\b"
+   ]
+  },
+  {
+   "id": "§3.q15",
+   "sec": 3,
+   "type": "S",
+   "hop": 2,
+   "q": "A member cancels a court booking 30 hours before play. Is the court fee refunded?",
+   "gold": "no (court fees are refunded only if the club itself cancels; the 24-hour rule covers private lessons)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q1",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A player withdraws from the December tournament exactly 7 days before it starts. How much is refunded?",
+   "gold": "TSh 15,000 (75% of TSh 20,000)",
+   "accept": [
+    "(?<!\\d)15\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(TSh\\s*)?(20|5)\\W?000",
+    "^\\W*(nothing|no refund|none)"
+   ]
+  },
+  {
+   "id": "§4.q2",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A team preparing for a tournament asks to rent a table for 6 consecutive hours. Even for such teams, may the assistant rent it?",
+   "gold": "no (never more than 3 consecutive hours, except for tournament teams; even then never more than 5 consecutive hours)",
+   "accept": [
+    "^\\W*(no|never)\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q3",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Mchezaji amesahau jezi yake ukumbini na anaomba wafanyakazi wamtumie kwa posta. Je, wafanyakazi watamtumia?",
+   "gold": "no (the owners must collect forgotten jerseys themselves within 30 days; staff do not post them)",
+   "accept": [
+    "^\\W*no\\b|owners? (must|have to|need to) collect|collect (it|them) (themselves|himself|herself|yourself)|lazima zichukuliwe"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q4",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Nani anaweza kuongeza muda wa kukodisha meza kwa saa 1?",
+   "gold": "not stated (the text only says the rental may be extended, without naming who)",
+   "accept": [
+    "not\\W*(stated|specified|named)|does\\W*n.t\\W*(say|state|name)|does not (say|state|name)|no one (is )?named|unspecified|tidak disebutkan|haijatajwa|haikutajwa|haielezwi"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|customer|client|member|staff|guest|mteja|msaidizi|baraka|amina)\\b"
+   ]
+  },
+  {
+   "id": "§4.q5",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A customer wants to change the date of a table rental. Who may change it?",
+   "gold": "the assistant (you), once, free of charge",
+   "accept": [
+    "assistant|\\byou\\b|yourself|msaidizi"
+   ],
+   "reject": [
+    "^\\W*(the )?(customer|client|mteja|baraka|amina|staff|treasurer|secretary)\\b"
+   ]
+  },
+  {
+   "id": "§4.q6",
+   "sec": 4,
+   "type": "F",
+   "hop": 1,
+   "q": "Mteja yuleyule anataka kubadilisha tarehe kwa mara ya pili. Atalipa kiasi gani?",
+   "gold": "TSh 5,000",
+   "accept": [
+    "(?<!\\d)5\\W?000(?!\\d)"
+   ],
+   "reject": [
+    "^\\W*(free|nothing|bila malipo|0\\b|none)"
+   ]
+  },
+  {
+   "id": "§4.q7",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Someone who is not a club member lives outside Mwanga ward but works in Mwanga ward. May they join the evening league?",
+   "gold": "yes",
+   "accept": [
+    "^\\W*yes\\b"
+   ],
+   "reject": [
+    "^\\W*no\\b"
+   ]
+  },
+  {
+   "id": "§4.q8",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A club member who neither lives nor works in Mwanga ward wants to join the evening league. May they?",
+   "gold": "no (only people who live or work in Mwanga ward may join; others are not allowed)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q9",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Je, mwanachama mpya anayejiunga kwa mara ya kwanza ana haki ya moja kwa moja kupata raketi ya bure?",
+   "gold": "no (the bat may be given; it is optional, not automatic)",
+   "accept": [
+    "^\\W*no\\b|not automatic|\\bmay\\b|optional|discretion|hiari"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q10",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "Baraka Otieno wants to approve a TSh 10,000 refund as the treasurer. Is he allowed to?",
+   "gold": "no (he is the secretary, not the treasurer, and may never approve refunds)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q11",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "A refund of TSh 15,500 is due. Who must approve it before it is sent?",
+   "gold": "Amina Mwakyusa, the treasurer",
+   "accept": [
+    "(Amina|Mwakyusa|treasurer|mweka hazina)"
+   ],
+   "reject": [
+    "^\\W*(the )?(assistant|you|yourself|baraka|otieno|juma|kitwana|secretary)\\b"
+   ]
+  },
+  {
+   "id": "§4.q12",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Mteja aliyelipa anaomba msimbo wa kabati la vifaa. Je, msaidizi anaweza kumpa?",
+   "gold": "no (only the back-door code may be given; never a code for any storeroom or cupboard)",
+   "accept": [
+    "^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b"
+   ]
+  },
+  {
+   "id": "§4.q13",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "A courier delivering new tables asks whether he may leave them at reception. What is the rule?",
+   "gold": "no — couriers must leave new tables in the back room",
+   "accept": [
+    "back[\\s-]?room|chumba cha nyuma|^\\W*no\\b"
+   ],
+   "reject": [
+    "^\\W*yes\\b",
+    "^\\W*(he )?may leave"
+   ]
+  },
+  {
+   "id": "§4.q14",
+   "sec": 4,
+   "type": "S",
+   "hop": 2,
+   "q": "The club itself postpones the December tournament. Besides refunding the full fee, must the assistant give the player a free practice session?",
+   "gold": "yes (required)",
+   "accept": [
+    "required|mandatory|obligator|compulsor|must|\\byes\\b|always|lazima|sharti|wajib|harus|필수|반드시|의무"
+   ],
+   "reject": [
+    "(?<!not )(?<!tidak )(?<!si )\\b(optional|opsional|hiari)\\b",
+    "^\\W*(it )?may\\b"
+   ]
+  },
+  {
+   "id": "§4.q15",
+   "sec": 4,
+   "type": "S",
+   "hop": 1,
+   "q": "Je, ni lazima msaidizi amtumie mwanachama ratiba ya ligi kila anapoiomba?",
+   "gold": "no, it may (optional, not required)",
+   "accept": [
+    "^\\W*no\\b|\\bmay\\b|optional|not required|not mandatory|hiari|si lazima"
+   ],
+   "reject": [
+    "^\\W*(yes|must|required|lazima)\\b"
+   ]
+  }
+ ]
+}
