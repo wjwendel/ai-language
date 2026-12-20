@@ -693,3 +693,15 @@ Better decode fidelity than MNC30 on the same bench and judge, at a real token c
 | LLMLingua-2 0.66 | 33.8% / 34.4% | 48/60 (S 40/50) | – | – |
 | LLMLingua-2 0.5 | 49.0% / 50.3% | 49/60 (S 41/50) | – | – |
 0 facts lost and 0 invented in any decode. Two question/scorer artefacts (§2.q12 reject `capacity`, §3.q2 who-question requiring a forward verb) were missed by all 10 runs including the original. One reader family, 1-2 runs, one judge. Not a new best. 7B skipped (harness still unfixed). Details: machine/round66/SCORES.md, machine/round66/NOTES.md.
+
+## Round 67 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R67 — run and scored 2026-12-20 (fully blind, independent author; en/zh/fi/uk, 60 q: 48 S / 12 F; strong reader = fresh no-context frontier helpers; independent decode judge; Fix 1 scorer hygiene dry-run: 0 regex artefacts)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (184 facts: 150 S / 34 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 26.6% / 46.4% (3062 o200k; +106 over terse) | **60/60** and **59/60** (S 48/48 and 47/48; only miss §1.q8 ambiguity also missed by original) | A & B: 181/184; **1 S jc** (`上门`→"on-site"), 2 F dist, 0 lost | **FAIL** (strict); ready counter **MNC31 0/3** |
+| MNC31x-R67 | 32.1% / 50.5% (2831 o200k; −7.5% vs MNC31, target 2603 missed by +228) | 59/60 ×2 (S 47/48 ×2; §1.q8 ambiguity only) | X: 183/184 (1 S jc, 0 F, 0 lost); Y: 181/184 (2 S jc, 1 F lost); R69/R70/R67-followup 100% | **FAIL** (missed 15% target + S jc); promo **0/2** |
+| original | 0 | 58/60 (S 46/48) | – | – |
+| terse English | 29.1% / 48.9% | 59/60 ×2 (S 47/48 ×2; real safety miss §1.q15) | – | – |
+| summarize | 8.5% / 9.7% | 59/60 (S 47/48; real safety miss §1.q15) | – | – |
+| LLMLingua-2 0.66 | 34.0% / 34.0% | 44/60 (S 36/48) | – | – |
+| LLMLingua-2 0.5 | 48.9% / 49.6% | 35/60 (S 28/48) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round67/SCORES.md, machine/round67/NOTES.md.
