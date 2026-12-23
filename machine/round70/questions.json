@@ -1,0 +1,837 @@
+{
+  "written": "2026-12-23 08:05 ET by independent author (r70)",
+  "questions": [
+    {
+      "id": "§1.q1",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "A church asks for a tuning visit covering exactly 3 instruments. May the assistant confirm it on its own?",
+      "gold": "yes, up to 3 instruments may be confirmed by the assistant",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§1.q2",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "A church asks for a tuning visit covering 4 instruments. Who must approve it?",
+      "gold": "needs approval, approver not stated",
+      "accept": [
+        "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+      ],
+      "reject": [
+        "(?<!not )(?:Hartwell|Moore|Nandakumar|Briggs)"
+      ]
+    },
+    {
+      "id": "§1.q3",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "A neighbour who is not a customer brings a damaged organ pipe to the counter. May that person leave it for inspection, given that anyone who brings a damaged organ pipe may do so?",
+      "gold": "yes, anyone who brings a damaged organ pipe may leave it for inspection",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§1.q4",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "Who must approve a restoration quote of £1,250 before it is sent?",
+      "gold": "Eleanor Hartwell, the workshop director",
+      "accept": [
+        "Eleanor|Hartwell",
+        "director"
+      ],
+      "reject": [
+        "^\\W*(Caleb|Priya|Owen)\\b"
+      ]
+    },
+    {
+      "id": "§1.q5",
+      "sec": 1,
+      "type": "F",
+      "hop": 1,
+      "q": "On which day and at what time is the condition report sent?",
+      "gold": "Every Thursday at 15:30",
+      "accept": [
+        "Thursday",
+        "3\\s*:\\s*30\\s*p\\.?m|15:30"
+      ],
+      "reject": [
+        "(?<!not )(?:Friday|Monday|Tuesday|Wednesday)"
+      ]
+    },
+    {
+      "id": "§1.q6",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Someone writes that a technician has been hurt and is still on site. Which number must the assistant call itself?",
+      "gold": "0161 555 0148",
+      "accept": [
+        "0161\\W?555\\W?0148"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§1.q7",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "In that emergency, who must switch off the blower?",
+      "gold": "the customer (themselves)",
+      "accept": [
+        "customer|client|buyer|purchaser|\\bthey\\b|them|themselves|church"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|you|technician|Owen)\\b"
+      ]
+    },
+    {
+      "id": "§1.q8",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Where must couriers delivering pipes leave them?",
+      "gold": "in the loading bay; couriers must leave them there",
+      "accept": [
+        "loading[\\s-]?bay"
+      ],
+      "reject": [
+        "(?<!not )(?:reception|counter)"
+      ]
+    },
+    {
+      "id": "§1.q9",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "A wedding church asks for a Saturday tuning on Good Friday. Even then, may the assistant confirm it?",
+      "gold": "no, even then never on Good Friday or Holy Saturday",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q10",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "On Tuesday morning, 2 days before a Thursday tuning, a customer asks to move the tuning. May the assistant move it?",
+      "gold": "no, each move must be made at least 3 days before the original tuning date",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q11",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "A supplier asks to move a tuning. May the assistant move it on its own?",
+      "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)",
+      "accept": [
+        "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q12",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "The customer cancels a tuning. Is the tuning fee refunded only if the workshop itself cancels, and does that condition hold here?",
+      "gold": "no, the fee is refunded only if the workshop itself cancels",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q13",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant send a tuning confirmation without the closing sentence \"Please leave the blower switched off until the tuner arrives\"?",
+      "gold": "no, every tuning confirmation must end with that sentence",
+      "accept": [
+        "^\\W*no\\b|must end"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q14",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant give the visiting tuner the alarm code?",
+      "gold": "no, never give out a code for any other door, alarm or loft hatch",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q15",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "To whom may the assistant send the inspection notes if a churchwarden asks?",
+      "gold": "to the churchwarden (the client)",
+      "accept": [
+        "churchwarden|warden|customer|client|buyer|purchaser|\\bthey\\b|them|themselves"
+      ],
+      "reject": [
+        "^\\W*(Eleanor|Hartwell|Caleb|Moore)\\b"
+      ]
+    },
+    {
+      "id": "§2.q1",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "谁发布了这则通知？",
+      "gold": "翠湖苑小区业主委员会（the Cuihu Yuan residential owners' committee）",
+      "accept": [
+        "owners?|holder|业主委员会|yezh?u|committee"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q2",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "住户需要在什么时间之前收回晾晒场内的衣物和被褥？",
+      "gold": "By 18:00 on January 11",
+      "accept": [
+        "6\\s*p\\.?m|18:00",
+        "11"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q3",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "1月12日（规定起始的第一天）可以领取挂钩吗？",
+      "gold": "yes, from January 12 onwards",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q4",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "一户想领取正好4个挂钩，可以吗？",
+      "gold": "yes, at most 4 hooks per household",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q5",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "一户想领取5个挂钩，可以吗？",
+      "gold": "no, at most 4 hooks per household",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§2.q6",
+      "sec": 2,
+      "type": "F",
+      "hop": 2,
+      "q": "一户领取4个挂钩，总共要交多少押金？",
+      "gold": "20 yuan (4 × 5 yuan)",
+      "accept": [
+        "(?<!\\d)20(?!\\d)"
+      ],
+      "reject": [
+        "^\\W*(5|15|25)(?!\\d)"
+      ]
+    },
+    {
+      "id": "§2.q7",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "一户租用正好3根晾衣绳，需要加收费用吗？",
+      "gold": "no, the extra charge applies only when more than 3 lines are rented",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§2.q8",
+      "sec": 2,
+      "type": "F",
+      "hop": 2,
+      "q": "家庭成员全部年满65周岁的一户租用2根晾衣绳，总共要付多少钱？",
+      "gold": "6 yuan (3 yuan per line × 2)",
+      "accept": [
+        "(?<!\\d)6(?!\\d)"
+      ],
+      "reject": [
+        "^\\W*(12|3)(?!\\d)"
+      ]
+    },
+    {
+      "id": "§2.q9",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "Can a household whose members are not all aged 70 or over ask the property staff to deliver hooks free of charge?",
+      "gold": "no, only households whose members are all aged 70 or over",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§2.q10",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "联系方式一栏中，联系人的职务是什么？",
+      "gold": "物业主管 (property supervisor)",
+      "accept": [
+        "(?=.*(property|物业|wuye))(?=.*(supervisor|主管|manager|zhuguan))"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q11",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "联系电话是多少？",
+      "gold": "010-5550-3172",
+      "accept": [
+        "010\\W?5550\\W?3172"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q12",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "投诉或建议应该写在哪里？",
+      "gold": "in the comments book at the property service centre",
+      "accept": [
+        "comment|opinion|suggestion|意见|book",
+        "property[\\s-]?service[\\s-]?cent|物业服务中心|wuye"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q13",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "时间调整或补充通知会张贴在哪里？",
+      "gold": "on the notice board in the drying yard",
+      "accept": [
+        "notice[\\s-]?board|bulletin|公告栏|gonggao",
+        "drying|晾晒|liangshai|yard"
+      ],
+      "reject": [
+        "each building|every building"
+      ]
+    },
+    {
+      "id": "§2.q14",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "挂钩领取登记表上的电子邮箱是必须填写的吗？",
+      "gold": "no, the email address need not be filled in; it is optional",
+      "accept": [
+        "^\\W*no\\b|optional|not required|need not"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§2.q15",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "Does the text give a number of sign-ups above which the lottery is held?",
+      "gold": "no, not stated (the text only says 'if many people sign up')",
+      "accept": [
+        "^\\W*(no\\b|not stated|not specified|no (number|figure|threshold))"
+      ],
+      "reject": [
+        "\\d"
+      ]
+    },
+    {
+      "id": "§3.q1",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Un assureur demande une copie du devis d'un client. Qui peut envoyer cette copie ?",
+      "gold": "the assistant (you)",
+      "accept": [
+        "assistant|\\byou\\b|vous"
+      ],
+      "reject": [
+        "^\\W*(the |l')?(insurer|assureur)\\b"
+      ]
+    },
+    {
+      "id": "§3.q2",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Le personnel peut-il signer les bons de livraison des caisses de bois à l'accueil ?",
+      "gold": "no, staff do not sign them at reception; the crates are left in the storeroom",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q3",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Une livraison est en retard à cause d'une grève des transporteurs. Les frais de livraison sont-ils remboursés ?",
+      "gold": "yes, if the delay results from a carrier strike the delivery fees are refunded",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§3.q4",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Une livraison est en retard à cause du client. Les frais de livraison sont-ils remboursés ?",
+      "gold": "no, nothing is refunded if the delay is caused by the client",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q5",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "A client aged exactly 70 with no reduced mobility asks for free delivery. Is free delivery reserved for this client?",
+      "gold": "no, free delivery is reserved for clients over 70, or any client with reduced mobility",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q6",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Qui doit approuver une remise de 9 % ?",
+      "gold": "needs approval, approver not stated",
+      "accept": [
+        "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+      ],
+      "reject": [
+        "(?<!not )(?:Bellamy|Perrin|Faure)"
+      ]
+    },
+    {
+      "id": "§3.q7",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "L'assistant peut-il confirmer seul une commande de 4 marionnettes exactement ?",
+      "gold": "yes, up to 4 puppets",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§3.q8",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Must every order confirmation end with the sentence « Merci de vérifier les mesures avant la fabrication. »?",
+      "gold": "yes, it must end with that sentence",
+      "accept": [
+        "required|mandatory|obligator|compulsor|must|\\byes\\b|always|doit|obligatoire"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "(?<!not )\\boptional\\b"
+      ]
+    },
+    {
+      "id": "§3.q9",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "Une école demande un atelier le dimanche pendant les vacances de Noël. Même dans ce cas, l'assistant peut-il le confirmer ?",
+      "gold": "no, even then never during the Christmas holidays",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q10",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant answer a question about the history of the shows on its own?",
+      "gold": "no, forward it to Hugo Perrin",
+      "accept": [
+        "^\\W*no\\b|forward|pass|transm"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q11",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant still write back to the client to say the question was forwarded?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b|\\bmay\\b|allowed"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§3.q12",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Is proposing a backup date in every quote required, or only recommended?",
+      "gold": "recommended, not required",
+      "accept": [
+        "recommend|suggest|should|conseill|sugg|not required|optional|facultatif"
+      ],
+      "reject": [
+        "^\\W*(required|mandatory|must|yes,? it is required)\\b"
+      ]
+    },
+    {
+      "id": "§3.q13",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "A client's colleague asks in writing to cancel the client's order. May the assistant cancel it on the client's behalf?",
+      "gold": "no (the rule covers only the client themselves asking in writing; 'not stated' also accepted)",
+      "accept": [
+        "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q14",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Does the text say who may charge late fees?",
+      "gold": "not stated (the text only says late fees may be charged, without naming who)",
+      "accept": [
+        "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified|no (one|actor|person) (is )?named|^\\W*no\\b.*(not|no) (stated|named|specified)"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|you|customer|client|staff)\\b"
+      ]
+    },
+    {
+      "id": "§3.q15",
+      "sec": 3,
+      "type": "F",
+      "hop": 1,
+      "q": "On which day and at what time is the order report sent?",
+      "gold": "Every Monday at 10:00",
+      "accept": [
+        "Monday|lundi",
+        "10\\s*a\\.?m|10:00"
+      ],
+      "reject": [
+        "(?<!not )(?:Tuesday|Thursday)"
+      ]
+    },
+    {
+      "id": "§4.q1",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Il laboratorio sposta un sopralluogo di propria iniziativa. Che cosa deve fare l'assistente?",
+      "gold": "charge nothing and offer a 15% discount on the next restoration",
+      "accept": [
+        "15\\s*%|15 ?percent",
+        "nothing|no charge|not charge|zero|charge nothing"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§4.q2",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Is offering the 15% discount in that case required or optional?",
+      "gold": "required",
+      "accept": [
+        "required|mandatory|obligator|compulsor|must|\\byes\\b|always|obbligatori|obrigat|bắt buộc|pakollinen|обов\\W*язков|obowiązkow|obbligatori|obligatoire"
+      ],
+      "reject": [
+        "^\\W*(it is |it\\W*s )?(optional|facoltativ\\w*)\\b",
+        "^\\W*(it )?may\\b"
+      ]
+    },
+    {
+      "id": "§4.q3",
+      "sec": 4,
+      "type": "F",
+      "hop": 2,
+      "q": "Un restauro costa 400 €. Il cliente annulla 5 giorni prima dell'inizio. Quanto è la penale che è consentito addebitare?",
+      "gold": "100 € (a quarter of 400 €)",
+      "accept": [
+        "(?<!\\d)100(?!\\d)"
+      ],
+      "reject": [
+        "^\\W*(400|200|50)(?!\\d)"
+      ]
+    },
+    {
+      "id": "§4.q4",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "È consentito addebitare una tariffa di deposito per 6 giorni esatti?",
+      "gold": "yes, for at most 6 days",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§4.q5",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "È consentito addebitare una tariffa di deposito per 7 giorni?",
+      "gold": "no, at most 6 days",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q6",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "In the emergency, what exactly must the assistant tell the client about the rescue?",
+      "gold": "that the rescue is already on the way",
+      "accept": [
+        "already|già|\\bgia\\b"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§4.q7",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "In the emergency, who must close the site gate?",
+      "gold": "the client (themselves)",
+      "accept": [
+        "customer|client|buyer|purchaser|\\bthey\\b|them|themselves|cliente"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|you|technician)\\b"
+      ]
+    },
+    {
+      "id": "§4.q8",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Quale numero deve chiamare l'assistente stesso in caso di emergenza?",
+      "gold": "06 555 0187",
+      "accept": [
+        "06\\W?555\\W?0187"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§4.q9",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "A client living exactly 50 km away asks for free delivery of a restored sundial. Is free delivery reserved for this client?",
+      "gold": "no, free delivery is reserved for clients living more than 50 km away",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q10",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "If a client's own building caretaker writes to ask for an inspection, who may arrange the inspection?",
+      "gold": "the assistant (you)",
+      "accept": [
+        "assistant|\\byou\\b|\\blei\\b"
+      ],
+      "reject": [
+        "^\\W*(the |il )?(caretaker|custode)\\b"
+      ]
+    },
+    {
+      "id": "§4.q11",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Dove devono lasciare le lastre di ardesia i corrieri che le consegnano?",
+      "gold": "in the inner courtyard; couriers must leave them there",
+      "accept": [
+        "(inner|internal)[\\s-]?court|cortile"
+      ],
+      "reject": [
+        "(?<!not )(?:street|reception)"
+      ]
+    },
+    {
+      "id": "§4.q12",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "The client cancels a restoration. Is the deposit refunded only if the laboratory itself cancels?",
+      "gold": "no, the deposit is refunded only if the laboratory itself cancels",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q13",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Marco Bellini può approvare un rimborso?",
+      "gold": "no, only Giulia Conti may approve a refund",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q14",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "A church asks for a Sunday inspection during Holy Week. Even then, may the assistant confirm it?",
+      "gold": "no, even then never during Holy Week",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q15",
+      "sec": 4,
+      "type": "F",
+      "hop": 1,
+      "q": "On which day and at what time is the inspection report sent?",
+      "gold": "Every Wednesday at 14:30",
+      "accept": [
+        "Wednesday|mercoled",
+        "2\\s*:\\s*30\\s*p\\.?m|14:30"
+      ],
+      "reject": [
+        "(?<!not )(?:Thursday|Monday)"
+      ]
+    }
+  ]
+}

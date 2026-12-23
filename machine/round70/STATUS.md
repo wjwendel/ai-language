@@ -1,0 +1,5 @@
+# Round 70 — STATUS (finished and scored 2026-12-23 CST)
+Finished. Fully blind; en/zh/fr/it; 60 q (45 S / 15 F, 8 hop2); seal `56975be0…` verified; all 7 texts hashed before unsealing.
+- **MNC31 (frozen main):** 14.1% o200k / 23.0% cl100k saved (2654). Strong reader strict 57/60 ×2 (**60/60 ×2 audited**, 0 real misses; 3 strict misses were author regex bugs on §1.q12, §3.q14, §4.q12). Decodes A/B: **340/342 ×2 (99.4% — 0 non-jc S, 0 S lost, 0 F, 0 added, 2 S jc)**. **Strict FAIL → strict ready counter MNC31 stays 0/3.**
+- **MNC31x-R70:** 19.8% / 28.3% (2477; −6.7% vs MNC31, **missed 15% target 2256 by +221** because terse alone was 2432). **R76 held 100%.** Direct use 57/60 & 56/60 strict (**59/60 ×2 audited**, 1 real miss §4.q10 from `palace caretaker` for `custode di palazzo`). Decodes X/Y: **341/342 ×2 (99.7% — 0 non-jc S, 0 S lost, 0 F, 0 added, only 1 S jc `3.45`)** — cleanest x-form blind decode to date. **FAIL → promo 0/2.**
+- 7B skipped (harness unfixed). Next: round 71 per NOTES.md fix list.

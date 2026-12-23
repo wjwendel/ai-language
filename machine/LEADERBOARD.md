@@ -729,3 +729,15 @@ Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness un
 | LLMLingua-2 0.66 | 34.9% / 33.2% | 45/60 (S 37/50) | – | – |
 | LLMLingua-2 0.5 | 49.1% / 47.7% | 36/60 (S 29/50) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round69/SCORES.md, machine/round69/NOTES.md.
+
+## Round 70 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R70 — run and scored 2026-12-23 (fully blind, independent author; en/zh/fr/it, 60 q: 45 S / 15 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (342 facts: 306 S / 36 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 14.1% / 23.0% (2654 o200k; +222 over terse) | 57/60 ×2 (**60/60 ×2 audited**, 0 real misses; 3 strict misses were author regex bugs on §1.q12/§3.q14/§4.q12) | A & B: **340/342 (99.4%)** — 2 S jc, **0 non-jc S, 0 S lost, 0 F, 0 added** | **STRICT FAIL** (2 S jc + regex bugs); strict ready counter **MNC31 0/3** |
+| MNC31x-R70 | 19.8% / 28.3% (2477 o200k; −6.7% vs MNC31, target 2256 missed by +221) | 57/60 and 56/60 (**59/60 ×2 audited**; 1 real S miss §4.q10 from `palace caretaker` for `custode di palazzo`) | **X & Y: 341/342 (99.7%)** — **1 S jc** (`3.45` dropped `to them`), **0 non-jc S, 0 S lost, 0 F, 0 added**; **R76 100%** | **FAIL** (missed 15% target + 1 real miss + 1 S jc); promo **0/2** |
+| original | 0 | 58/60 [60/60 audited] | – | – |
+| terse English | 21.3% / 29.7% | 58/60 (§4.q10 answered "not stated" with parenthetical) | – | – |
+| summarize | 13.3% / 13.5% | 57/60 (1 real S miss §3.q12 recommended→required) | – | – |
+| LLMLingua-2 0.66 | 34.4% / 33.0% | 47/60 (S 34/45) | – | – |
+| LLMLingua-2 0.5 | 50.1% / 48.8% | 31/60 (S 20/45) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round70/SCORES.md, machine/round70/NOTES.md.
