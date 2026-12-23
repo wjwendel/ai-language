@@ -705,3 +705,15 @@ Better decode fidelity than MNC30 on the same bench and judge, at a real token c
 | LLMLingua-2 0.66 | 34.0% / 34.0% | 44/60 (S 36/48) | – | – |
 | LLMLingua-2 0.5 | 48.9% / 49.6% | 35/60 (S 28/48) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round67/SCORES.md, machine/round67/NOTES.md.
+
+## Round 68 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R68 — run and scored 2026-12-23 (fully blind, independent author; en/ja/es/pl, 60 q: 48 S / 12 F; strong reader = fresh no-context frontier helpers; independent decode judge; R68 timing-move author fix: 0 ambiguity misses)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (145 facts: 125 S / 20 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 30.1% / 39.0% (2417 o200k) | **57/60** and **59/60** (S 47/48 and 48/48; **60/60 ×2 audited**, all strict misses regex artefacts; beats original 55/60) | A & B: 139/145; **0 non-jc S, 0 S lost**, 3 S jc (`"the exact sentence"`), 2 F dist, 1 F lost (§4 header name), 1 added (§4.31) | **FAIL** (strict decode); ready counter **MNC31 0/3** |
+| MNC31x-R68 | 40.7% / 48.1% (2050 o200k; **−15.2% vs MNC31, target 2054 MET**) | 55/60 and 51/60 (S 45/48 and 44/48; 59/60 ×2 audited, §4.q15 `must`→`should`) | X: 130/145 (11 S jc, 0 S lost); Y: 121/145 (17 S dist incl. 3 non-jc recurring schedule, 3 S lost `approver not stated`); R71/R72 100% | **FAIL** (decode distortions & losses); promo **0/2** |
+| original | 0 | 55/60 (S 47/48; 60/60 audited) | – | – |
+| terse English | 44.4% / 51.5% | 53/60 ×2 (S 43/48 ×2) | – | – |
+| summarize | 26.7% / 28.1% | 54/60 (S 46/48) | – | – |
+| LLMLingua-2 0.66 | 34.8% / 34.0% | 49/60 (S 40/48) | – | – |
+| LLMLingua-2 0.5 | 49.4% / 48.8% | 33/60 (S 26/48) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round68/SCORES.md, machine/round68/NOTES.md.

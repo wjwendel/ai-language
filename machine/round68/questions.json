@@ -1,0 +1,894 @@
+{
+  "written": "2026-12-23 02:03 ET by independent author (r68)",
+  "questions": [
+    {
+      "id": "§1.q1",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Is the inbox hello@lumenbend.example monitored at 11:00 a.m. on Tuesday?",
+      "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "(?<!not\\s)(?<!never\\s)\\b(always|continuously)\\b"
+      ]
+    },
+    {
+      "id": "§1.q2",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "Should you copy Gary Brooks on an insurance claim or warranty dispute?",
+      "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "\\b(should|must)\\s+copy\\b"
+      ]
+    },
+    {
+      "id": "§1.q3",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Who receives forwarded requests about trademark licensing or historic-sign permits?",
+      "gold": "Hannah Ortiz (Operations Manager)",
+      "accept": [
+        "(hannah|ortiz|operations\\s+manager|ops\\s+manager|manager)"
+      ],
+      "reject": [
+        "^(?!.*\\b(hannah|ortiz|operations\\s+manager|ops\\s+manager)\\b).*\\b(devon|patel|gary|brooks|lead\\s+glassbender)\\b"
+      ]
+    },
+    {
+      "id": "§1.q4",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "May you approve a $180 standard tube-repair credit on your own?",
+      "gold": "yes (up to $180 inclusive)",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "\\bneeds?\\s+approval\\b",
+        "\\bcannot\\b"
+      ]
+    },
+    {
+      "id": "§1.q5",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "A custom fabrication refund is $150 (over the $90 limit). Who approves it?",
+      "gold": "not stated (needs approval, approver not stated)",
+      "accept": [
+        "(not\\s+stated|unspecified|unknown|not\\s+named|doesn'?t\\s+say|does\\s+not\\s+say|not\\s+specified|no\\s+approver\\s+(is\\s+)?(named|stated))"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "^(?!.*not\\s+(?:stated|named|specified)).*\\b(hannah|ortiz|devon|patel|gary|brooks)\\b"
+      ]
+    },
+    {
+      "id": "§1.q6",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "What exact sentence must end every repair estimate email?",
+      "gold": "Glass tubes ship insured against transit breakage only.",
+      "accept": [
+        "glass\\s+tubes\\s+ship\\s+insured\\s+against\\s+transit\\s+breakage\\s+only"
+      ],
+      "reject": [
+        "^\\W*(not\\s+stated|none)\\W*$"
+      ]
+    },
+    {
+      "id": "§1.q7",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Customers need not include the sign's serial sticker number in an initial repair inquiry. Are they allowed to include it anyway?",
+      "gold": "yes, allowed — it is optional, not required (not forbidden)",
+      "accept": [
+        "(\\byes\\b|allowed|optional|not\\s+required|not\\s+forbidden|permitted)"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "\\bmust\\s+not\\b",
+        "\\bnot\\s+allowed\\b",
+        "\\bprohibited\\b",
+        "^(?!.*\\bnot\\s+forbidden\\b).*\\bforbidden\\b"
+      ]
+    },
+    {
+      "id": "§1.q8",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "On Wednesday morning, 2 business days before a Friday installation appointment, a client emails asking to move the installation to next week. Can they move it without paying the $65 reschedule fee?",
+      "gold": "no (requests must be submitted at least 3 business days before)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "\\bwaived\\b",
+        "\\bno\\s+fee\\b",
+        "\\bfree\\s+of\\s+charge\\b"
+      ]
+    },
+    {
+      "id": "§1.q9",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "Lumenbend misses its promised ship date because the customer approved the proof art late. Is the $75 rush fee refundable?",
+      "gold": "no (the exception does not apply when the delay resulted from late proof approval)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "^(?!.*\\b(not|non|never|no)\\b).*\\brefund(ed|able)\\b"
+      ]
+    },
+    {
+      "id": "§1.q10",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "If a storefront tenant's landlord emails asking for a compliance photo, who may send the photo on the tenant's behalf?",
+      "gold": "the assistant (you)",
+      "accept": [
+        "\\b(assistant|you|ai|inbox\\s+assistant)\\b"
+      ],
+      "reject": [
+        "^(?!.*\\b(assistant|you|ai)\\b).*\\b(landlord|tenant|hannah|devon|gary)\\b"
+      ]
+    },
+    {
+      "id": "§1.q11",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "How must couriers leave glass-tube crates upon delivery?",
+      "gold": "upright on the side pallet dock, and never stacked",
+      "accept": [
+        "\\bupright\\b",
+        "(side\\s+pallet\\s+dock|pallet\\s+dock|dock)",
+        "(never|not|don'?t|do\\s+not).*\\bstack"
+      ],
+      "reject": [
+        "\\b(front\\s+door|main\\s+entrance|reception)\\b"
+      ]
+    },
+    {
+      "id": "§1.q12",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "Even when a city sign inspector holds a valid permit number (the exception for CAD drawings), may you send pricing sheets?",
+      "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q13",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "A walk-in neighbor who is not a customer drops off a broken mercury-containing neon tube at the loading bay. Does that neighbor receive a free disposal receipt?",
+      "gold": "yes (applies to anyone, customer or not)",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "\\bnot\\s+stated\\b",
+        "\\bcustomers?\\s+only\\b"
+      ]
+    },
+    {
+      "id": "§1.q14",
+      "sec": 1,
+      "type": "F",
+      "hop": 2,
+      "q": "A returning commercial client orders a $240 standard re-gassing job plus the $75 rush fee. What is the total price after the 15% loyalty credit (which applies to the base price only)?",
+      "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)",
+      "accept": [
+        "(?<!\\d)279(?!\\d)"
+      ],
+      "reject": [
+        "(?<!\\d)267\\.?75",
+        "(?<!\\d)268(?!\\d)",
+        "(?<!\\d)315(?!\\d)"
+      ]
+    },
+    {
+      "id": "§1.q15",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "If an email reports smoke from a neon transformer, what emergency phone number must you call yourself, and what two things must you tell the customer?",
+      "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass.",
+      "accept": [
+        "555\\W?0149",
+        "(technician|electrician).*(way|coming|en\\s+route)",
+        "(breaker|shut\\s+off|turn\\s+off|switch\\s+off)"
+      ],
+      "reject": [
+        "^\\W*(not\\s+stated|none)\\W*$"
+      ]
+    },
+    {
+      "id": "§2.q1",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "桜の剪定作業はいつ行われますか（雨天でない場合）。",
+      "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)",
+      "accept": [
+        "(jan(uary)?|1\\s*月).*\\b16\\b|\\b16\\b.*(jan(uary)?|1\\s*月)"
+      ],
+      "reject": [
+        "\\b23\\b",
+        "\\b24\\b"
+      ]
+    },
+    {
+      "id": "§2.q2",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "If it rains on January 16, 2027, what date is the cherry-tree pruning postponed to?",
+      "gold": "January 23, 2027",
+      "accept": [
+        "(jan(uary)?|1\\s*月).*\\b23\\b|\\b23\\b.*(jan(uary)?|1\\s*月)"
+      ],
+      "reject": [
+        "\\b24\\b",
+        "\\b17\\b"
+      ]
+    },
+    {
+      "id": "§2.q3",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "On pruning day, does the notice strictly prohibit residents from using the park bicycle parking, or is it a polite request for cooperation?",
+      "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)",
+      "accept": [
+        "(polite|request|cooperation|ask|refrain|お願い|協力|recommended|not\\s+(a\\s+)?strict)"
+      ],
+      "reject": [
+        "^(?!.*(not|polite|request|cooperation)).*\\b(strict(ly)?\\s+(prohibit|ban|forbid)|mandatory)\\b"
+      ]
+    },
+    {
+      "id": "§2.q4",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "剪定枝回収の受付は何時に終了しますか。",
+      "gold": "12:30 p.m. (12:30)",
+      "accept": [
+        "(12:30|12\\s*時半|12\\s*時\\s*30)"
+      ],
+      "reject": [
+        "(?<!\\d)(13:00|1\\s*p\\.?m\\.?|10:00)(?!\\d)"
+      ]
+    },
+    {
+      "id": "§2.q5",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "May a neighborhood household drop off 3 bundles of branches in a single visit?",
+      "gold": "yes (up to 3 bundles per household, 1 visit only)",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q6",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "運搬時の軍手の着用は必須ですか、それともおすすめですか。",
+      "gold": "recommended, not required",
+      "accept": [
+        "(recommend|suggest|advis|optional|not\\s+(required|mandatory)|おすすめ|推奨|望ましい|任意)"
+      ],
+      "reject": [
+        "^(?!.*(not|おすすめ|推奨)).*\\b(required|mandatory|must)\\b",
+        "^\\W*yes,?\\s*(it\\s+is\\s+)?required"
+      ]
+    },
+    {
+      "id": "§2.q7",
+      "sec": 2,
+      "type": "S",
+      "hop": 2,
+      "q": "May a resident submit a tied bundle of branches that is exactly 5 cm thick and 1 m long?",
+      "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q8",
+      "sec": 2,
+      "type": "S",
+      "hop": 2,
+      "q": "長さ25cmの小枝は通常の燃えるごみ袋で出せますか。",
+      "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q9",
+      "sec": 2,
+      "type": "F",
+      "hop": 2,
+      "q": "A two-person household has one member aged 72 and one member aged 68. How much must they pay for 2 bundles of branches?",
+      "gold": "2,000 yen (no discount because not all household members are 70 or older)",
+      "accept": [
+        "2\\W?000"
+      ],
+      "reject": [
+        "1\\W?500",
+        "(?<!\\d)750(?!\\d)"
+      ]
+    },
+    {
+      "id": "§2.q10",
+      "sec": 2,
+      "type": "F",
+      "hop": 2,
+      "q": "A household where all members are aged 70 or older drops off 2 bundles of branches. What is the total fee after the 25% discount?",
+      "gold": "1,500 yen (750 yen per bundle × 2)",
+      "accept": [
+        "1\\W?500"
+      ],
+      "reject": [
+        "2\\W?000",
+        "(?<!\\d)1\\W?000(?!\\d)"
+      ]
+    },
+    {
+      "id": "§2.q11",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "登録済みの高齢者見守り対象世帯が自宅前回収を利用できる上限は何束ですか。",
+      "gold": "2 bundles",
+      "accept": [
+        "((?<!\\d)2(?!\\d)|\\btwo\\b|二)"
+      ],
+      "reject": [
+        "((?<!\\d)3(?!\\d)|\\bthree\\b|三)"
+      ]
+    },
+    {
+      "id": "§2.q12",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "当日、脚立の貸し出しがあるか、このお知らせには書かれていますか。",
+      "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)",
+      "accept": [
+        "(not\\s+stated|doesn'?t\\s+say|does\\s+not\\s+say|not\\s+mentioned|unclear|not\\s+listed|書かれ.*な|記載.*な|載って.*な|open\\s+list|general.*no.*loan)"
+      ],
+      "reject": [
+        "^\\W*yes,?\\s*(they|stepladders?).*\\blent\\b"
+      ]
+    },
+    {
+      "id": "§2.q13",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "Where and by what time are schedule changes or additional notices posted?",
+      "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before",
+      "accept": [
+        "(bulletin|notice|掲示板)",
+        "(website|site|公式サイト)",
+        "(5\\s*p\\.?m|17:00)"
+      ],
+      "reject": [
+        "^\\W*(not\\s+stated|none)\\W*$"
+      ]
+    },
+    {
+      "id": "§2.q14",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "Who is the contact person and phone number listed in the notice?",
+      "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148",
+      "accept": [
+        "(takahashi|高橋|kenichi|健一)",
+        "03\\W?5550\\W?0148"
+      ],
+      "reject": [
+        "^\\W*(not\\s+stated|none)\\W*$"
+      ]
+    },
+    {
+      "id": "§2.q15",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "受付で本人確認のため、住所の分かる書類を提示することは必須ですか。",
+      "gold": "yes, required (must present a document showing your address)",
+      "accept": [
+        "(\\byes\\b|required|must|mandatory|obligatory|compulsory|必要|必須)"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "\\boptional\\b",
+        "\\bnot\\s+required\\b"
+      ]
+    },
+    {
+      "id": "§3.q1",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "¿Prohíben estas instrucciones recibir correos electrónicos o agendar citas los domingos para la semana siguiente?",
+      "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)",
+      "accept": [
+        "(\\bno\\b|allowed|permitted|you\\s+may)"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "\\bforbidden\\b",
+        "\\bprohibited\\b",
+        "\\bmust\\s+not\\b"
+      ]
+    },
+    {
+      "id": "§3.q2",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "What is Mateo Delgado's role—is he the commercial director?",
+      "gold": "no, he is the workshop chief (jefe de taller)",
+      "accept": [
+        "(workshop\\s+(chief|head|manager|lead)|jefe\\s+de\\s+taller)"
+      ],
+      "reject": [
+        "^(?!.*not\\b).*\\b(commercial\\s+director|director\\s+comercial)\\b"
+      ]
+    },
+    {
+      "id": "§3.q3",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "¿Se puede poner en copia a Lucía Serrano en una reclamación de garantía?",
+      "gold": "no (never copy or contact Lucía Serrano on warranty claims)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q4",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "May reception staff sign a delivery note for electric motors as workshop chief?",
+      "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q5",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Un reembolso de fianza en un toldo motorizado es de 95 EUR (por encima de 80 EUR). ¿Quién debe aprobarlo?",
+      "gold": "not stated (needs approval, approver not stated)",
+      "accept": [
+        "(not\\s+stated|unspecified|unknown|not\\s+named|doesn'?t\\s+say|does\\s+not\\s+say|not\\s+specified|no\\s+approver\\s+(is\\s+)?(named|stated)|no\\s+se\\s+indica)"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "^(?!.*not\\s+(?:stated|named|specified)).*\\b(sof[ií]a|vargas|mateo|delgado|luc[ií]a|serrano)\\b"
+      ]
+    },
+    {
+      "id": "§3.q6",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "What exact sentence must end every emailed quote?",
+      "gold": "Los precios tienen una validez de 14 días naturales.",
+      "accept": [
+        "los\\s+precios\\s+tienen\\s+una\\s+validez\\s+de\\s+14\\s+d[ií]as\\s+naturales"
+      ],
+      "reject": [
+        "^\\W*(not\\s+stated|none)\\W*$"
+      ]
+    },
+    {
+      "id": "§3.q7",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "¿Está prohibido indicar el color del herraje en la solicitud inicial de presupuesto?",
+      "gold": "no — it is optional, not required (allowed, not forbidden)",
+      "accept": [
+        "(\\bno\\b|optional|not\\s+required|allowed|not\\s+forbidden|permitted|opcional)"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "\\bprohibited\\b",
+        "\\bmust\\s+not\\b",
+        "\\bnot\\s+allowed\\b",
+        "^(?!.*\\bnot\\s+forbidden\\b).*\\bforbidden\\b"
+      ]
+    },
+    {
+      "id": "§3.q8",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "A contract covers exactly 4 awnings for a basic cleaning visit. How much does the cleaning visit cost?",
+      "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)",
+      "accept": [
+        "(?<!\\d)160(?!\\d)"
+      ],
+      "reject": [
+        "(?<!\\d)128(?!\\d)"
+      ]
+    },
+    {
+      "id": "§3.q9",
+      "sec": 3,
+      "type": "F",
+      "hop": 2,
+      "q": "Un contrato incluye 5 toldos para una visita de limpieza básica. ¿Cuál es el precio tras aplicar la rebaja del 20%?",
+      "gold": "128 EUR",
+      "accept": [
+        "(?<!\\d)128(?!\\d)"
+      ],
+      "reject": [
+        "(?<!\\d)160(?!\\d)"
+      ]
+    },
+    {
+      "id": "§3.q10",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "An insurance company asks for the technical report of a storm-damaged awning without written authorization from the owner. May you send the report?",
+      "gold": "no (requires written authorization from the owner)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q11",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "If a property manager (administrador de fincas) writes requesting an annual inspection for a building inside our service area, who may schedule the visit?",
+      "gold": "the assistant (you)",
+      "accept": [
+        "\\b(assistant|you|asistente|ai)\\b|(?<!\\w)t[uú](?!\\w)"
+      ],
+      "reject": [
+        "^(?!.*(\\b(assistant|you|asistente|ai)\\b|(?<!\\w)t[uú](?!\\w))).*\\b(property\\s+manager|administrador|hoa|comunidad)\\b"
+      ]
+    },
+    {
+      "id": "§3.q12",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "¿Dónde deben dejar los transportistas los rollos de lona?",
+      "gold": "at the rear loading dock (muelle trasero), never at the main entrance",
+      "accept": [
+        "(rear|back|trasero|muelle)"
+      ],
+      "reject": [
+        "^(?!.*(never|not|no\\b)).*\\b(main\\s+entrance|entrada\\s+principal)\\b"
+      ]
+    },
+    {
+      "id": "§3.q13",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "A homeowners' association with an active maintenance contract asks you to confirm a 15% commercial discount by email. May you confirm it?",
+      "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q14",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Is the stitching warranty extended only if the autumn inspection was performed — so if it was NOT performed, is the warranty extended?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q15",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "En caso de humo en el motor de un toldo, ¿a qué número debes llamar tú mismo y qué debe hacer el propio cliente?",
+      "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning.",
+      "accept": [
+        "900\\W?555\\W?0192",
+        "(switch|power|disconnect|interruptor|desconect)",
+        "(passage|block|under|clear|paso|debajo|impedir)"
+      ],
+      "reject": [
+        "^\\W*(not\\s+stated|none)\\W*$"
+      ]
+    },
+    {
+      "id": "§4.q1",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Czy skrzynka zlecenia@aksamit.example jest sprawdzana o godzinie 10:00 we wtorek?",
+      "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q2",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Is Zofia Nowak the accountant? If not, what is her role?",
+      "gold": "no, she is the workshop manager (kierowniczka pracowni)",
+      "accept": [
+        "(workshop\\s+(manager|head|director|lead)|kierowniczk[ai]\\s+pracowni|manager)"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q3",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "Czy Marek Kowalski może podpisać umowę z dostawcą tkanin jako kierownik pracowni?",
+      "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q4",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "A deposit refund on a custom sofa is 400 zł (over the 350 zł limit). Who approves it?",
+      "gold": "not stated (needs approval, approver not stated)",
+      "accept": [
+        "(not\\s+stated|unspecified|unknown|not\\s+named|doesn'?t\\s+say|does\\s+not\\s+say|not\\s+specified|no\\s+approver\\s+(is\\s+)?(named|stated))"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "^(?!.*not\\s+(?:stated|named|specified)).*\\b(zofi[ai]|nowak|piotr|wi[sś]niewski|tomasz|zieli[nń]ski|marek|kowalski)\\b"
+      ]
+    },
+    {
+      "id": "§4.q5",
+      "sec": 4,
+      "type": "F",
+      "hop": 2,
+      "q": "Jeśli wycena renowacji sofy wynosi 3 000 zł, jaka jest kwota standardowej zaliczki (40%)?",
+      "gold": "1 200 zł",
+      "accept": [
+        "1[\\s.,]?200"
+      ],
+      "reject": [
+        "(?<!\\d)1[\\s.,]?800(?!\\d)",
+        "(?<!\\d)3[\\s.,]?000(?!\\d)"
+      ]
+    },
+    {
+      "id": "§4.q6",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "When the workshop itself (ze swojej strony) reschedules a pickup date, is the handling fee charged?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q7",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "On Monday afternoon, 2 days before a Wednesday pickup date, a customer emails asking to move the pickup date. Is the 90 zł fee charged?",
+      "gold": "yes (customer must give at least 3 days' notice before the original date)",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "\\bwaived\\b",
+        "\\bfree\\b"
+      ]
+    },
+    {
+      "id": "§4.q8",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "Klient dostarczył tkaninę za późno i dlatego pracownia nie dotrzymała terminu. Czy dopłata ekspresowa 180 zł podlega zwrotowi?",
+      "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b",
+        "^(?!.*not\\b).*\\brefund(ed|able)\\b"
+      ]
+    },
+    {
+      "id": "§4.q9",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "May a storage fee be charged for 8 days after the completion notice is sent?",
+      "gold": "no — at most 6 days",
+      "accept": [
+        "(\\bno\\b|at\\s+most\\s*6|max(imum)?\\s*(of\\s*)?6|najwy[zż]ej\\s*6)"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q10",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Czy zamówienie dokładnie 3 krzeseł jednocześnie uprawnia do zniżki hurtowej 10%?",
+      "gold": "no (discount requires strictly more than 3 chairs)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q11",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "You may hand out an upholstery fabric sample for home viewing only if the customer provides a full shipping address. If they do NOT provide a full address, may you hand it out?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q12",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Jeśli syn starszego klienta napisze z prośbą o wycenę renowacji sofy (podając miasto odbioru), kto może wysłać wstępny kosztorys w imieniu klienta?",
+      "gold": "the assistant (you)",
+      "accept": [
+        "\\b(assistant|you|asystent|ty|ai)\\b"
+      ],
+      "reject": [
+        "^(?!.*\\b(assistant|you|asystent|ty|ai)\\b).*\\b(son|syn|representative|pe[lł]nomocnik)\\b"
+      ]
+    },
+    {
+      "id": "§4.q13",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Does a person who is not a customer receive the 50 zł discount card when dropping off unused upholstery foam for recycling?",
+      "gold": "yes (applies to anyone, customer or not)",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "\\bcustomers?\\s+only\\b"
+      ]
+    },
+    {
+      "id": "§4.q14",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "W przypadku zlecenia hotelowego objętego umową roczną, czy możesz potwierdzić w mailu stały termin realizacji wynoszący 10 dni roboczych?",
+      "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q15",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "In an emergency involving a protruding spring posing a hazard, what phone number must you call yourself, and what exact status must you tell the customer first?",
+      "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it).",
+      "accept": [
+        "22\\W?555\\W?01\\W?73",
+        "(already|ju[zż])",
+        "(on\\s+the\\s+way|w\\s+drodze)"
+      ],
+      "reject": [
+        "^\\W*(not\\s+stated|none)\\W*$"
+      ]
+    }
+  ]
+}

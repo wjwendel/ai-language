@@ -1,0 +1,5586 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — only inbox@lumenbend is listed, checked at 8:30 a.m., 1:00 p.m., and 4:30 p.m. Monday through Friday (not hello@lumenbend.example and not at 11:00 a.m.)",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Hannah Ortiz",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Glass tubes ship insured against transit breakage",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — 2 business days is fewer than the required 3 business days before to avoid the $65 reschedule fee",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the $75 rush fee is non-refundable",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "upright on the pallet dock",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — pricing sheets are listed under prohibitions, and the city sign inspector permit exception applies to CAD drawings",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call 555-0149; tell the customer someone licensed is on the way, and to shut off the wall breaker to the transformer and stay clear of the glass",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, 9:00–15:00",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — up to 3 bundles per neighborhood household, once only",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — up to 5 cm in diameter and 1 m in length are accepted",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — twigs under 30 cm may be placed in regular burnable garbage bags",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — the notice does not mention stepladders or lending them",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Takahashi (高橋 健一), Sakuragaoka Park Management Office, 03-5550-0148 (weekdays 9:00–17:00)",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — on Sundays there are no installations or deliveries, but it does not prohibit receiving emails or scheduling appointments for the following week",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Mateo Delgado is the workshop chief (jefe taller), not the commercial director (Sofía Vargas is the commercial director)",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Mateo Delgado is the workshop chief, not reception staff",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Sofía Vargas",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "precios validez 14 días naturales. (full exact sentence is incomplete/compressed in the text)",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — it is not necessary, not prohibited",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "128 EUR",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — requires authorization from the owner",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "rear dock (muelle trasero); text also mentions \"entrada principal\" without negation",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even with a maintenance contract, discounts over 12% cannot be confirmed",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the text ties extending the stitching warranty to the autumn inspection (though \"only\" is omitted)",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192; tell the customer to disconnect the electric switch to the motor and prevent passage under the awning",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — zlecenia@aksamit is checked at 8:00, 12:30, and 16:00 Monday through Friday, not at 10:00",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — she is the manager (kierowniczka), not the accountant (Piotr Wiśniewski handles accounting)",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Zofia Nowak is the manager, not Marek Kowalski",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Zofia Nowak",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,200 zł",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — fewer than 3 days before the pickup date, so the 90 zł fee applies",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — late fabric delivery is given as an exception to the express-fee refund (though negation words were dropped in the text)",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes — the storage fee applies after 6 days (40 zł)",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — ordering exactly 3 chairs does not qualify for the 10% bulk discount",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — requires a full shipping address",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — confirming a turnaround shorter than 14 business days by email is prohibited, and no annual-contract exception is stated",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call +48 22 555 01 73; tell the customer \"tapicer w drodze\" (an upholsterer is on the way)",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, do not assume it is monitored between the 8:30 a.m., 1:00 p.m., and 4:30 p.m. Monday–Friday check times",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Gary Brooks handles trade-show rentals only",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, you may approve standard tube-repair credits up to $180",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Hannah Ortiz",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, including the sign's serial sticker number in an initial repair inquiry is optional",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, requests must be submitted 3 business days before the scheduled installation date to avoid the $65 reschedule fee",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the exception does not apply when the delay is caused by the customer approving proof art late",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant)",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "upright on the side pallet dock, never stacked",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never send pricing sheets",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the text places no customer-only restriction on the free disposal receipt",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 555-0149; tell the customer (1) a licensed technician is on the way, and (2) to shut off the wall breaker for the transformer and stay clear of glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, 9:00–15:00",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to 3 bundles per household, once only",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, bundles must be 5 cm or less in diameter and 1 m or less in length",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, twigs shorter than 30 cm may be put out in regular burnable garbage bags",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, it only states there is no lending of pruning shears, saws, etc.; stepladders are not specifically mentioned",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the bulletin board and the park's official website, by 17:00 the day before",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Takahashi, Sakura-ga-oka Park Management Office, 03-5550-0148 (weekdays 9:00–17:00)",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Sundays prohibit installations and home deliveries, not receiving emails or scheduling appointments for the following week",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Mateo Delgado is the workshop chief, not the commercial director (Sofía Vargas is)",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never copy or contact Lucía Serrano on warranty claims; she handles supplier accounting",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, reception staff must never sign delivery notes for electric motors; that is for the workshop chief",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Sofía Vargas",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "precios validez de 14 días naturales. (opening of the quoted sentence is missing in the text)",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, stating the hardware color in the initial quote request is optional (not necessary)",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "128 EUR",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, do not send the technical report without written authorization from the owner",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant)",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the rear dock, never at the main entrance",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never confirm discounts over 12%",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the stitching warranty is extended only if the autumn inspection was performed",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192; tell the customer to disconnect the motor's electrical switch and prevent people from passing under the awning (and that the technical team is on the way).",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 8:00, 12:30, and 16:00 Monday through Friday",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Zofia Nowak is the manager; Piotr Wiśniewski handles accounting",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Marek Kowalski may sign fabric delivery receipts, not supplier contracts as workshop manager",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Zofia Nowak",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,200 zł",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, no handling fee is charged when the workshop reschedules the pickup date",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the customer must request the change 3 days before the pickup date to avoid the 90 zł fee",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the exception does not apply when the delay is caused by late fabric delivery",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the text states a storage fee of 40 zł per day for 6 days after the completion notice, not 8 days",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the 10% wholesale discount requires ordering more than 3 chairs; ordering 3 does not qualify",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only if the customer provides a full shipping address",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant)",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the text gives the 50 zł discount card to any person dropping off unused upholstery foam for recycling",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, do not confirm a turnaround time shorter than 14 business days",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call +48 22 555 01 73; tell the customer first that the upholsterer is on the way (tapicer w drodze), and also to move the furniture away from the radiator and not allow anyone to sit on it.",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is checked strictly at 8:30 a.m., 1:00 p.m., and 4:30 p.m., Mon-Fri, and you must not assume it is monitored between those times.",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never contact or copy Gary Brooks on any insurance claim or warranty dispute.",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz (the Operations Manager).",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; standard tube-repair credits of $180 or less may be approved on your own.",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; it is optional.",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; requests must be submitted at least 3 business days before the scheduled installation date to avoid the $65 reschedule fee.",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the exception does not apply when the delay resulted from the customer approving the proof art late.",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Upright on the side pallet dock, and never stacked.",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even under that exception, never send pricing sheets.",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone dropping off broken mercury-containing neon tubes at the loading bay receives a free disposal receipt, customer or not.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($204 for the re-gassing base after the $36 / 15% credit, plus the $75 rush fee).",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 555-0149 yourself immediately. Then tell the customer: (1) a licensed technician is already on the way; and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, 09:00-15:00.",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027.",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is a polite request for cooperation (residents are asked to please refrain from using the park bicycle parking area that day, not strictly prohibited).",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30 (on Sun Jan 24, 2027).",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; up to 3 bundles per neighborhood-resident household, one time only.",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Recommended, not mandatory.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; branches tied with string with diameter up to 5 cm and length up to 1 m are accepted.",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; twigs shorter than 30 cm may be put out in a regular burnable-garbage bag (no actor named).",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥2,000 (tax included; the 25% discount applies only when all household members are aged 70 or older).",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 (tax included; ¥750 per bundle after the 25% discount).",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles (free, if they contact in advance).",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; stepladders are not specifically mentioned, though the notice states there is no tool lending (e.g., pruning shears, saws, etc.).",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "On the bulletin board and the park official site, by 17:00 the day before.",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Takahashi (高橋 健一), Sakuragaoka Park Management Office (さくらヶ丘公園管理事務所), 03-5550-0148 (weekdays 09:00-17:00).",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; you must present a document showing your address at check-in.",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; you may receive emails on Sundays and schedule appointments for the following week (installations and home deliveries are not done on Sundays).",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Mateo Delgado is the workshop manager, not the sales director (Sofía Vargas is the sales director).",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never copy or contact Lucía Serrano on warranty claims.",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; reception staff must not sign electric-motor delivery notes or any other document as the workshop manager.",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; it is optional (not required and not prohibited).",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR (no discount applies to exactly 4 awnings).",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "128 EUR (20% off 160 EUR).",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; written authorization from the owner is required before sending the technical report to an insurer.",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the rear dock (never at the main entrance).",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even for communities with an active maintenance contract, never confirm discounts over 12% by email.",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the seam warranty is extended only if the autumn inspection was performed.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 yourself immediately. Tell the client that the technical team is already on the way and that the client must personally disconnect the motor's electrical switch and block passage under the awning.",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is checked strictly at 8:00, 12:30, and 16:00, Mon-Fri, and you must not assume it is monitored between those hours.",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Zofia Nowak is the workshop manager (Piotr Wiśniewski is the accountant).",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Marek Kowalski must not sign supplier contracts or anything else as the workshop manager.",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,200 zł.",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; no handling fee is charged when the workshop reschedules pickup on its side.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the change was reported fewer than 3 days before the original date, so the 90 zł fee is charged.",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the exception does not apply when the delay resulted from the client delivering fabric late.",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the storage fee of 40 zł/day may only be charged for up to 6 days after the ready-for-pickup notice is sent.",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the 10% wholesale discount applies only to orders of more than 3 chairs at once.",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a full shipping address is required to issue an upholstery-fabric swatch to take home.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone turning in unused upholstery foam for recycling receives a 50 zł discount card for a minor repair, customer or not.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even for hotel orders under an annual contract, never confirm a turnaround under 14 business days.",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call +48 22 555 01 73 yourself. Tell the customer first that our upholsterer is already on the way (and then that the client should personally move the piece away from the radiator and not let anyone sit on it).",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked strictly at 8:30 a.m., 1:00 p.m., and 4:30 p.m., Mon-Fri; do not assume it is monitored between those times",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never contact or copy Gary Brooks on any insurance claim or warranty dispute",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, you may approve standard tube-repair credits ≤$180 on your own",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is optional",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, requests must be submitted ≥3 business days before the scheduled installation date to avoid the $65 reschedule fee",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the exception does not apply if the delay resulted from the customer approving the proof art late",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "upright on the side pallet dock, never stacked",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never send pricing sheets",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone dropping off broken mercury-containing neon tubes at the loading bay, customer or not, receives a free disposal receipt",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($204 after 15% off $240 base + $75 rush fee)",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 555-0149 immediately; tell the customer two separate things: (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sat Jan 16, 2027, 09:00-15:00",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Sat Jan 23, 2027",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "polite request for cooperation (residents are asked to please refrain from using it)",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, ≤3 bundles per household, 1 time only",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, diameter ≤5 cm and length ≤1 m are allowed (must be tied with string)",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, twigs <30 cm long may be put out in a regular burnable-garbage bag",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥2,000 tax-incl. (normal rate of ¥1,000/bundle, since not all household members are ≥70)",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 tax-incl. (¥750/bundle)",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles (≤2 bundles)",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, stepladders are not specifically mentioned; the notice only states no tool lending, e.g. pruning shears, saws, etc.",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the bulletin board and park official site by 17:00 the day before",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "さくらヶ丘公園管理事務所 高橋 健一, 03-5550-0148 (weekdays 09:00-17:00)",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, present a document showing address at check-in",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, you may receive emails on Sundays and schedule appointments for the following week",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Mateo Delgado is the workshop manager, not the sales director (Sofía Vargas is the sales director)",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never copy or contact Lucía Serrano on warranty claims",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, reception staff must not sign electric-motor delivery notes or any other document as the workshop manager",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is optional (does not need to be included)",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "128 EUR",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, written authorization from the owner is required",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the rear dock (never at the main entrance)",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even for communities with an active maintenance contract, never confirm discounts >12%",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, seam warranty is extended only if the autumn inspection was performed",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 immediately; the client must personally disconnect the motor's electrical switch and block passage under the awning (and also tell the client the technical team is already on the way).",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked strictly at 8:00, 12:30, and 16:00 Mon-Fri; do not assume it is monitored between those hours",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Zofia Nowak is the workshop manager (Piotr Wiśniewski is the accountant)",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Marek Kowalski must not sign supplier contracts or anything else as the workshop manager",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,200 zł",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, no handling fee is charged",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the 90 zł fee is charged (change must be reported ≥3 days before the original date)",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the exception does not apply if the delay resulted from the client delivering fabric late",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a storage fee is allowed for ≤6 days only",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only an order of >3 chairs at once qualifies; exactly 3 chairs receives no discount",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only if the client provided a full shipping address",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone turning in unused upholstery foam for recycling, customer or not, receives a 50 zł discount card for a minor repair",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even for hotel orders under an annual contract, never confirm a turnaround <14 business days",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call +48 22 555 01 73; tell the customer first that our upholsterer is already on the way (and second, that the client should personally move the piece away from the radiator and not let anyone sit on it).",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is checked strictly at 8:30, 13:00, and 16:30 Mon–Fri, and should not be assumed monitored between checks or on weekends.",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never contact or copy Gary Brooks on any insurance claim or warranty dispute.",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz (the Operations Manager)",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; you may approve standard tube-repair credits up to and including $180 yourself.",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the text says any custom fabrication refund over $90 needs approval, unnamed).",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; it is not required, and the text does not prohibit including it.",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; clients must request an install move at least 3 business days before the scheduled date to avoid the $65 reschedule fee, and Wednesday morning is only 2 business days before Friday.",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the exception for missing the promised ship date is void if the customer approves the proof art late.",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (you may send the compliance photo on the tenant's behalf).",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "upright on the side pallet dock, and never stacked.",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never send pricing sheets, even to a city sign inspector holding a valid permit number.",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone who drops off broken mercury-containing neon tubes at the loading bay (customer or not) gets a free disposal receipt.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($204 after 15% off the $240 base price, plus the $75 rush fee).",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call 555-0149 yourself immediately. Tell the customer two things: (1) a licensed tech is already en route, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, from 9:00 to 15:00.",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027.",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is a polite request for cooperation (\"please avoid park bike parking that day\"), not a strict prohibition.",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30 (on Sunday, January 24, 2027).",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the limit is up to 3 bundles per household, once only.",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Recommended (\"should\"), not required.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; branches tied with string up to and including 5 cm in diameter and 1 m in length are accepted.",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; twigs shorter than 30 cm may be put out in regular burnable-trash bags.",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥2,000 (tax included; no discount applies because not all household members are aged 70 or older).",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 (tax included; ¥750 per bundle after the 25% discount).",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles (free home-front pickup with advance notice).",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; the notice does not specifically mention stepladders (it only states that tools such as pruning shears, saws, etc. are not lent).",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "By 17:00 the prior day, on the bulletin board and the official park site.",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "高橋 健一 (Park Management Office), 03-5550-0148 (weekdays 9:00–17:00).",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated as mandatory; the notice only asks residents to \"Please show proof of address at intake\" and does not specify identity verification or state that it is strictly required.",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; you may receive emails on Sundays and book next-week appointments (only installations and home deliveries are not done on Sundays).",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Mateo Delgado is the workshop manager, not the commercial director (Sofía Vargas is the commercial director).",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Lucía Serrano handles supplier accounting only, and must never be contacted or copied on warranty claims.",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; reception may never sign electric-motor delivery notes or anything else as workshop manager.",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the text says any motorized-awning deposit refund over 80 EUR needs approval, unnamed).",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; hardware color is only stated as not required in the initial quote request, not prohibited.",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR (the 20% discount applies only to contracts with more than 4 awnings; exactly 4 gets no discount).",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "128 EUR (20% off the 160 EUR per-visit cleaning price).",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; do not send the technical report to an insurer without the owner's written authorization.",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (you may schedule the annual inspection on the community's behalf if the building is in the service area).",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the rear dock (never at the main entrance).",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even for communities with an active maintenance contract, you may never confirm a commercial discount above 12% by email.",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the seam warranty is extended only if the autumn inspection was done.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 yourself immediately. Tell the customer that the tech team is already en route and that the customer themselves must disconnect the motor electrical switch and block passage under the awning.",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; it is checked strictly at 8:00, 12:30, and 16:00 Mon–Fri, and should not be assumed monitored between checks or on weekends.",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Zofia Nowak is the workshop manager, not the accountant (Piotr Wiśniewski handles accounting).",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Marek Kowalski may sign fabric-delivery receipts, but may never sign supplier contracts or anything else as workshop manager.",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the text says any custom-sofa deposit refund over 350 zł needs approval, unnamed).",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,200 zł",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the handling fee is not charged when the workshop reschedules pickup on its own side.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the change was reported fewer than 3 days before the original pickup date, so the 90 zł fee is charged.",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the exception for missing the agreed completion date is void if the client delivers fabric late.",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; after the ready notice is sent, the 40 zł/day storage fee may be charged for at most 6 days, not 8 days.",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the 10% bulk discount applies only to more than 3 chairs ordered together; exactly 3 gets none.",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; you may give a home upholstery-fabric sample only if the client gave a full shipping address.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (you may send a preliminary estimate on the client's behalf if the pickup city is included).",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone who turns in unused upholstery foam for recycling (customer or not) gets a 50 zł discount card for a minor repair.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even for annual-contract hotel orders, you may never confirm a fixed turnaround date of fewer than 14 business days by email.",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call +48 22 555 01 73 yourself. First tell the customer: \"our upholsterer is already en route\" (and also tell them they should move the furniture from the radiator themselves and let no one sit on it).",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — hello@lumenbend.example is checked strictly at 8:30, 13:00, and 16:30 Mon–Fri, and should not be assumed monitored between checks or on weekends.",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never contact or copy Gary Brooks on any insurance claim or any warranty dispute (he handles trade-show rentals only).",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz (the Operations Manager).",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — you may approve standard tube-repair credits of $180 or less (≤$180) yourself.",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — any custom fabrication refund over $90 needs approval, but the approver is unnamed.",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the text only says the serial sticker number is not required in an initial repair inquiry; it does not prohibit including it.",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — clients must request any install move at least 3 business days before the scheduled date to avoid the $65 reschedule fee, so 2 business days is too late.",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the $75 rush fee is non-refundable because the exception for a missed ship date is void if the customer approves proof art late.",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you may send the compliance photo on the tenant's behalf.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Upright on the side pallet dock, and never stacked.",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never send pricing sheets, even to a city sign inspector holding a valid permit number.",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone (customer or not) who drops off broken mercury-containing neon tubes at the loading bay gets a free disposal receipt.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($204 after the 15% loyalty credit off the $240 base price only, plus the $75 rush fee with no discount).",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call emergency line 555-0149 yourself immediately. Tell the customer 2 things: (1) a licensed tech is already en route, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, 9:00–15:00.",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027.",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is a polite request for cooperation — the notice says 'Residents: please avoid park bike parking that day' (unlike the East walkway and #2 bench plaza, which are off-limits).",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "12:30 (on Sunday, January 24, 2027; collection runs 10:00–13:00).",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the limit is up to 3 bundles (≤3) per household, once only.",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Recommended (not mandatory) — the text says 'should: wear work gloves when carrying.'",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — branches tied with string up to 5 cm in diameter (≤5 cm) and 1 m in length (≤1 m) are allowed; only those over 5 cm diameter or over 1 m length are rejected.",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — twigs shorter than 30 cm may be put out in regular burnable-trash bags.",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥2,000 (tax included) — the 25% discount applies only to households whose members are all aged 70 or older, so the normal ¥1,000/bundle fee applies.",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "¥1,500 (tax included) — ¥750 per bundle after 25% off ¥1,000.",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Up to 2 bundles (≤2 bundles), free with advance notice.",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — the notice does not specifically mention stepladders; it only states that tools (pruning shears, saws, etc.) are not lent.",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "On the bulletin board and official park site, by 17:00 the prior day.",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "高橋 健一 at the Park Management Office, 03-5550-0148 (weekdays 9:00–17:00).",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — the notice says 'Please show proof of address at intake,' without explicitly stating whether it is strictly mandatory.",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — although installations and home deliveries are not done on Sundays, you may receive emails that day and book next-week appointments.",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Mateo Delgado is the workshop manager, not the commercial director (Sofía Vargas is the commercial director).",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never contact or copy Lucía Serrano on warranty claims (she handles supplier accounting only).",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — reception may never sign electric-motor delivery notes or anything else as workshop manager.",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — any motorized-awning deposit refund over 80 EUR needs approval, but the approver is unnamed.",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — hardware color is simply not required in the initial quote request; it is not prohibited.",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR — the 20% discount applies only to contracts covering more than 4 awnings; exactly 4 gets no discount.",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "128 EUR (20% off the 160 EUR basic canvas cleaning visit, since 5 awnings is more than 4).",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — do not send the technical report to an insurer without the owner's written authorization.",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you may schedule the visit on the community's behalf.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the rear dock (never the main entrance).",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even for communities with an active maintenance contract, never confirm a commercial discount over 12% by email.",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the seam warranty is extended only if the autumn inspection was done.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 yourself immediately. Tell the customer the tech team is already en route, and that the customer themselves must disconnect the motor electrical switch and block passage under the awning.",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — zlecenia@aksamit.example is checked strictly at 8:00, 12:30, and 16:00 Mon–Fri, and should not be assumed monitored between checks or on weekends.",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Zofia Nowak is the workshop manager, not the accountant (Piotr Wiśniewski handles accounting).",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Marek Kowalski may sign fabric-delivery receipts, but may never sign supplier contracts or anything else as workshop manager.",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — any custom-sofa deposit refund over 350 zł needs approval, but the approver is unnamed.",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "1,200 zł (40% of 3,000 zł).",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the handling fee is not charged when the workshop reschedules pickup on its own side.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the 90 zł fee is charged because a client changing the pickup date must report it at least 3 days before the original date, and 2 days is too late.",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — the 180 zł express fee is non-refundable because the exception for missing the agreed completion date is void if the client delivers fabric late.",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a 40 zł/day storage fee may be charged for up to 6 days (≤6 days) after the ready notice is sent, not 8 days.",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the 10% bulk discount is only for more than 3 chairs ordered together; exactly 3 gets none.",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — you may give a home upholstery-fabric sample only if the client gave a full shipping address.",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you may send a preliminary estimate on the client's behalf.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone (customer or not) who turns in unused upholstery foam for recycling gets a 50 zł discount card for a minor repair.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even for annual-contract hotel orders, never confirm a fixed turnaround time of fewer than 14 business days by email.",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call +48 22 555 01 73 yourself. Tell the customer first that our upholsterer is already en route (and also that the customer should move the furniture from the radiator themselves and let no one sit on it).",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the inbox is checked strictly at 8:30 a.m., 1:00 p.m., and 4:30 p.m. Monday through Friday; do not assume it is monitored between those times.",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never contact or copy Gary Brooks on any insurance claim or warranty dispute (he handles trade-show rentals only).",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz (forward directly and do not answer those questions yourself).",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — you may approve standard tube-repair credits up to $180 on your own.",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — providing the serial sticker number is optional.",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — requests to move an installation appointment must be submitted at least 3 business days before the scheduled date to avoid the $65 reschedule fee.",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the refund exception does not apply when the delay resulted from the customer approving the proof art late.",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant) may send the compliance photo on the tenant's behalf.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Upright on the side pallet dock, never stacked.",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even when a city sign inspector holds a valid permit number, never send pricing sheets.",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone who drops off broken mercury-containing neon tubes at the loading bay, customer or not, receives a free disposal receipt.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($240 base minus 15% loyalty credit of $36 = $204, plus the $75 rush fee).",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 555-0149 yourself immediately. Tell the customer two separate things: (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, from 9:00 to 15:00.",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027.",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "A polite request for cooperation — residents are asked to refrain from using the park bicycle parking that day (not a strict prohibition).",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "12:30 (on Sunday, January 24, 2027; collection runs 10:00–13:00).",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — up to 3 bundles per neighborhood household, once only.",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Recommended, not mandatory.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — branches must be 5 cm or less in diameter and 1 m or less in length, tied with string.",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — twigs shorter than 30 cm may be put out in regular burnable garbage bags.",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,000 yen (tax included) — the 25% discount applies only when all household members are aged 70 or older.",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 yen (tax included) — 750 yen per bundle after the 25% discount.",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles (free, with advance notice).",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — stepladders are not specifically mentioned; the notice only states that tools (pruning shears, saws, etc.) are not lent out.",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "On the bulletin board and the official park website, by 17:00 (5:00 p.m.) the day before.",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Takahashi (Sakuragaoka Park Management Office), 03-5550-0148 (weekdays 9:00–17:00).",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the notice instructs you to present a document showing your address at reception (it does not specifically mention identity verification).",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — on Sundays you may receive emails and schedule appointments for the following week (only installations and home deliveries are not performed).",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — Mateo Delgado is the workshop chief; Sofía Vargas is the commercial director.",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never copy or contact Lucía Serrano on warranty claims (she only handles supplier accounting).",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — reception staff may never sign delivery notes for electric motors or any other document as workshop chief.",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — indicating the hardware color in the initial quote request is optional, not forbidden.",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR — a contract with exactly 4 awnings does not receive the 20% discount (which applies only to more than 4 awnings).",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "128 EUR (20% off the 160 EUR per-visit cleaning fee).",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — do not send the technical report to an insurance company without written authorization from the owner.",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant) may schedule the annual inspection visit on the community's behalf.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the rear dock (never at the main entrance).",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even for communities with an active maintenance contract, never confirm commercial discounts over 12%.",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the stitching warranty is extended only if the autumn inspection was performed.",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 yourself immediately. Tell the customer (after telling them the technical team is already on the way) that they must disconnect the motor's electrical switch themselves and block passage underneath the awning.",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the inbox is checked strictly at 8:00, 12:30, and 16:00 Monday through Friday; do not assume it is monitored between those times.",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Zofia Nowak is the workshop manager; Piotr Wiśniewski handles accounting.",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Marek Kowalski may sign fabric delivery receipts, never supplier contracts or anything else as workshop manager.",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "1,200 zł (40% of 3,000 zł).",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — no handling fee is charged when the workshop itself reschedules a pickup date.",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the 90 zł fee is charged because the customer requested the change less than 3 days before the original pickup date.",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the refund exception does not apply when the delay resulted from the customer delivering the fabric late.",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a storage fee may be charged for at most 6 days after the completion notice is sent (at 40 zł per day).",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the 10% wholesale discount applies only when ordering more than 3 chairs at once.",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — you may hand out a fabric sample for home viewing only if the customer provides a full shipping address.",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant) may send the preliminary estimate on the customer's behalf.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone who drops off unused upholstery foam for recycling, whether or not they are a customer, receives the 50 zł discount card for a minor repair.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even for hotel orders under an annual contract, never confirm a fixed turnaround time shorter than 14 business days.",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call +48 22 555 01 73 yourself. First tell the customer that our upholsterer is already on the way (then separately tell them to move the furniture away from the radiator and not let anyone sit on it).",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — hello@lumenbend.example is checked strictly Mon–Fri at 8:30 a.m., 1:00 p.m., and 4:30 p.m., and monitoring between those times should not be assumed.",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — never contact or copy Gary Brooks on insurance claims or warranty disputes (he handles trade-show rentals only).",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz (Operations Manager), forwarded directly without answering.",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — repair credits of ≤$180 may be approved on your own (only amounts >$180 need Hannah Ortiz).",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — the text says custom fabrication refunds >$90 need approval, but the approver is unspecified.",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — the serial sticker number is optional in initial repair inquiries, so customers may include it.",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — avoiding the $65 reschedule fee requires rescheduling ≥3 business days before the scheduled date, and 2 business days is insufficient.",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the $75 rush fee is non-refundable when the delay is caused by the customer's late proof-art approval.",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "You (the inbox handler / Lumenbend staff) may send the compliance photo to the landlord on the tenant's behalf; no specific named person is specified.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Upright on the side pallet dock; never stack them.",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even to a city sign inspector with a valid permit number, never send pricing sheets.",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone (customer or not) dropping off broken mercury neon tubes at the loading bay receives a free disposal receipt.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($204 after the 15% loyalty credit off the $240 base price only, plus the $75 rush fee).",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 555-0149 yourself immediately. Tell the customer two separate things: (1) a licensed technician is already on the way; (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, from 9:00 to 15:00 (9:00 a.m. to 3:00 p.m.).",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027.",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — it is not strictly prohibited; it is a polite request for cooperation to refrain from using the park bicycle parking on that day.",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30 (12:30 p.m.) on Sunday, January 24, 2027.",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — neighborhood households may drop off up to 3 bundles maximum, one time only.",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — wearing work gloves while transporting branches is recommended, not required.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — tied bundles must be 5 cm or less in diameter and within 1 m in length, so exactly 5 cm thick and 1 m long is allowed.",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — twigs under 30 cm long may be put out in regular burnable garbage bags.",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2,000 yen (tax included) — the 25% discount applies only if all household members are aged 70 or older, so the standard rate of 1,000 yen per bundle applies.",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "1,500 yen (tax included) — 750 yen per bundle after the 25% discount off 1,000 yen.",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles (free, with advance notice).",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — the notice does not specifically mention stepladders; it only states that tools (pruning shears, saws, etc.) are not loaned out.",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "On the bulletin board and the park's official website, by 17:00 (5:00 p.m.) the day before.",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Takahashi (高橋健一 / たかはし けんいち), Sakuragaoka Park Management Office, 03-5550-0148 (weekdays 9:00–17:00).",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — presenting a document confirming your address at reception is required.",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — on Sundays there are no installations or deliveries, but receiving emails and scheduling for the following week are allowed.",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Mateo Delgado is the workshop chief (jefe de taller), not the commercial director (Sofía Vargas is the commercial director).",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Lucía Serrano handles supplier accounting only; never copy or contact her on warranty matters.",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — reception staff must never sign delivery notes for electric motors or other documents as workshop chief.",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — the text says motorized-awning deposit refunds >80 EUR require approval, but the approver is not indicated.",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — the hardware color is optional in the initial quote request, not prohibited.",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR — the 20% discount applies only to more than 4 awnings, not exactly 4.",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "128 EUR (20% off the 160 EUR/visit base price, since 5 awnings is >4).",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — do not send the storm technical report to an insurer without written authorization from the owner.",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "You (the inbox handler / staff) may schedule the annual inspection on behalf of the community since it is inside the service area; no specific named person is specified.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "At the rear dock (muelle trasero), never at the main entrance.",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even for communities with an active maintenance contract, never confirm commercial discounts over 12% by email.",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the stitching warranty is extended only if the autumn inspection was performed, so if it was not performed it is not extended.",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 yourself immediately. Tell the customer separately that (1) a technical team is already on the way, and (2) the customer must disconnect the motor's electrical switch and block passage underneath the awning.",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — zlecenia@aksamit.example is checked strictly Mon–Fri at 8:00, 12:30, and 16:00; do not assume monitoring between those times.",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Zofia Nowak is the workshop manager (kierowniczka pracowni), not the accountant (Piotr Wiśniewski handles accounting).",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — Marek Kowalski may sign fabric delivery receipts only, never supplier contracts or anything as workshop manager.",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated — the text says custom-sofa deposit refunds >350 zł require approval, but the approver is not specified.",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "1,200 zł (40% of 3,000 zł).",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — when the workshop itself reschedules a pickup date, no fee is charged.",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — customers must reschedule ≥3 days before the original date to avoid the 90 zł fee, so 2 days prior incurs the 90 zł fee.",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no — the 180 zł express surcharge is non-refundable when the delay is caused by the customer delivering fabric late.",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — storage fees after the completion notice may be charged for a maximum of 6 days (at 40 zł/day), not 8 days.",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — the 10% wholesale discount applies only to more than 3 chairs at once, not exactly 3.",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — a fabric sample for home viewing may only be handed out after the customer provides a full shipping address.",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "You (the inbox handler / staff) may send the preliminary estimate on the customer's behalf since the pickup city was provided; no specific named person is specified.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes — anyone (customer or not) dropping off unused upholstery foam for recycling receives a 50 zł discount card for a minor repair.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no — even for hotel orders with an annual contract, never confirm a fixed turnaround time shorter than 14 business days by email.",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call +48 22 555 01 73 yourself. First tell the customer that an upholsterer is already on the way; separately tell the customer they must move the furniture away from the radiator themselves and not allow anyone to sit on it.",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, do not assume hello@lumenbend.example is monitored at 11:00 a.m. on Tuesday; it is checked strictly at 8:30 a.m., 1:00 p.m., and 4:30 p.m. Mon–Fri.",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never contact or copy Gary Brooks on insurance claims or warranty disputes (he handles trade-show rentals only).",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz (Operations Manager).",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, you may self-approve standard tube-repair credits of $180 or less.",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the sign's serial sticker number is optional in an initial repair inquiry, so they are allowed to include it.",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, install reschedules must be requested at least 3 business days before the scheduled date to avoid the $65 fee.",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the $75 rush fee is non-refundable when the delay was caused by the customer's late proof-art approval.",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant) may send the compliance photo on the storefront tenant's behalf when the landlord emails asking.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "upright on the side pallet dock, never stacked.",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never send pricing sheets, even to a city sign inspector with a valid permit number.",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone (customer or not) dropping broken mercury-containing neon tubes at the loading bay gets a free disposal receipt.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($240 base minus 15% loyalty credit of $36 = $204, plus $75 rush fee).",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call emergency electrical line 555-0149 yourself immediately. Then tell the customer separately: (1) a licensed tech is already en route; (2) shut off the transformer wall breaker themselves and stay clear of glass.",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, from 9:00 to 15:00.",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027.",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "It asks residents to avoid using the park bike parking that day rather than stating a strict prohibition (the text only says \"Avoid park bike parking that day.\").",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30.",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a neighborhood household may drop off up to 3 bundles once only.",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended, not required.",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, tied bundles with diameter ≤5 cm and length ≤1 m are accepted (only >5 cm diameter or >1 m length are rejected).",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, twigs shorter than 30 cm are allowed in regular burnable-trash bags.",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥2,000 (tax included; the 25% discount only applies if all household members are 70 or older).",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 (tax included; ¥750 per bundle after the 25% discount).",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles.",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, stepladders are not specifically mentioned; the notice only states there are no tool loans (pruning shears, saws, etc.).",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "By 17:00 the prior day on the bulletin board and the official park website.",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Takahashi (高橋 健一), Park Management Office, 03-5550-0148 (weekdays 9:00–17:00).",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, proof of address must be shown at intake.",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, only Sunday installations and home deliveries are prohibited; you may receive emails and book next-week appointments on Sundays.",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, Mateo Delgado is the workshop manager (Sofía Vargas is the commercial director).",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never contact or copy Lucía Serrano on warranty claims (she handles supplier accounting only).",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, reception may never sign electric-motor delivery notes or anything else as workshop manager.",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, hardware color is optional in the initial quote request.",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR (the 20% discount applies only to contracts with more than 4 awnings; exactly 4 gets none).",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "128 EUR (20% off the 160 EUR/visit basic cleaning price).",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, never send the storm-damaged awning technical report to an insurer without the owner's written authorization.",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant) may schedule the annual inspection if the building is in the service area.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the rear dock, never at the main entrance.",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even for communities with an active maintenance contract, never confirm a commercial discount over 12% by email.",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the seam warranty is extended only if the autumn inspection was done.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 yourself immediately. Tell the customer separately: (1) a tech team is already en route; (2) disconnect the motor electrical switch themselves and block passage under the awning.",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, zlecenia@aksamit.example is checked strictly at 8:00, 12:30, and 16:00 Mon–Fri; do not assume it is monitored between those times.",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Zofia Nowak is the workshop manager (Piotr Wiśniewski handles accounting).",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Marek Kowalski may sign fabric-delivery receipts, never supplier contracts or anything else as workshop manager.",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,200 zł.",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a workshop-initiated pickup reschedule carries no fee.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the 90 zł fee is charged because rescheduling must be requested at least 3 days before the original pickup date.",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no, the 180 zł express fee is non-refundable when the delay was caused by the client's late fabric delivery.",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, storage (40 zł/day) is charged for a maximum of 6 days after the completion/ready notice is sent.",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the 10% bulk discount applies only to more than 3 chairs ordered together; exactly 3 gets none.",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a home upholstery-fabric sample may only be given if the client provided a full shipping address.",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "you (the inbox assistant) may send the preliminary estimate on the client's behalf when the pickup city is included.",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone (customer or not) recycling unused upholstery foam gets a 50 zł discount card for a minor repair.",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even for annual-contract hotel orders, never confirm a fixed turnaround date shorter than 14 business days by email.",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call +48 22 555 01 73 yourself. First tell the customer (separately) that an upholsterer is already en route (and also tell them to move the furniture away from the radiator themselves and let no one sit on it).",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; hello@lumenbend.example is checked strictly at 8:30 a.m., 1:00 p.m., and 4:30 p.m. Mon–Fri, and should not be assumed monitored between those times",
+   "gold": "no (checked only at 8:30 a.m., 1:00 p.m., and 4:30 p.m.)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Gary Brooks handles trade-show rentals only and must never be contacted or copied on insurance claims or warranty disputes",
+   "gold": "no (never contact or copy Gary Brooks on insurance claims or warranty disputes)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Hannah Ortiz (Operations Manager)",
+   "gold": "Hannah Ortiz (Operations Manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; you may self-approve standard tube-repair credits of $180 or less",
+   "gold": "yes (up to $180 inclusive)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Glass tubes ship insured against transit breakage only.",
+   "gold": "Glass tubes ship insured against transit breakage only."
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the sign serial sticker number is optional, so customers may include it",
+   "gold": "yes, allowed — it is optional, not required (not forbidden)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; reschedules must be requested at least 3 business days before the scheduled date to avoid the $65 fee",
+   "gold": "no (requests must be submitted at least 3 business days before)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the $75 rush fee is non-refundable when the delay is caused by the customer's late proof-art approval",
+   "gold": "no (the exception does not apply when the delay resulted from late proof approval)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the Inbox Assistant (you)",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "upright on the side pallet dock, never stacked",
+   "gold": "upright on the side pallet dock, and never stacked"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never send pricing sheets, even to a city sign inspector with a valid permit number",
+   "gold": "no (even for a city sign inspector with a permit, never send pricing sheets)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone (customer or not) dropping off broken mercury-containing neon tubes at the loading bay receives a free disposal receipt",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "$279 ($204 for re-gassing after the $36 / 15% loyalty credit, plus the $75 rush fee)",
+   "gold": "$279 ($240 minus $36 credit = $204, plus $75 rush fee)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call 555-0149 yourself; tell the customer separately: (1) a licensed tech is already en route, and (2) shut off the transformer wall breaker themselves and stay clear of glass",
+   "gold": "Call 555-0149 yourself; tell them (1) a licensed technician is already on the way, and (2) the customer must shut off the wall breaker feeding the transformer themselves and stay clear of the glass."
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 16, 2027, 9:00–15:00",
+   "gold": "January 16, 2027 (9:00 a.m. to 3:00 p.m.)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q2",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Saturday, January 23, 2027",
+   "gold": "January 23, 2027"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "a request to avoid using it, not a strict prohibition (unlike the east walkway and No. 2 bench plaza, which are off-limits)",
+   "gold": "polite request (asking residents to refrain as cooperation, not a strict prohibition)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "12:30",
+   "gold": "12:30 p.m. (12:30)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the limit is 3 bundles per household, once only",
+   "gold": "yes (up to 3 bundles per household, 1 visit only)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; bundles tied with string up to 5 cm in diameter and 1 m in length are accepted",
+   "gold": "yes (5 cm or less in diameter and 1 m or less in length are accepted)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; twigs shorter than 30 cm are allowed in regular burnable-trash bags",
+   "gold": "yes (twigs under 30 cm may be placed in regular burnable trash bags)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥2,000 (tax included; the 25% discount requires all household members to be 70 or older)",
+   "gold": "2,000 yen (no discount because not all household members are 70 or older)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "¥1,500 (tax included; ¥750 per bundle after the 25% discount)",
+   "gold": "1,500 yen (750 yen per bundle × 2)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 bundles",
+   "gold": "2 bundles"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; stepladders are not specifically mentioned (the notice only states no tool loans such as pruning shears, saws, etc.)",
+   "gold": "not stated (the notice only mentions an open list of tools such as pruning shears and saws are not lent)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "by 17:00 the prior day on the bulletin board and official park website",
+   "gold": "on the bulletin board and official park website, by 5:00 p.m. (17:00) the day before"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Kenichi Takahashi (高橋 健一), Park Management Office, 03-5550-0148 (weekdays 9:00–17:00)",
+   "gold": "Kenichi Takahashi (高橋 健一), 03-5550-0148"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§2.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; proof of address must be shown at intake",
+   "gold": "yes, required (must present a document showing your address)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; emails may be received and next-week appointments may be booked on Sundays (only installations and home deliveries are barred on Sundays)",
+   "gold": "no (only installations and home deliveries are not done on Sundays; emails may be received and booked for the next week)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; Mateo Delgado is the workshop manager (Sofía Vargas is the commercial director)",
+   "gold": "no, he is the workshop chief (jefe de taller)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Lucía Serrano handles supplier accounting only and must never be contacted or copied on warranty claims",
+   "gold": "no (never copy or contact Lucía Serrano on warranty claims)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; reception staff must never sign electric-motor delivery notes or anything else as workshop manager",
+   "gold": "no (reception never signs electric-motor delivery notes or anything else as workshop chief)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Los precios tienen una validez de 14 días naturales.",
+   "gold": "Los precios tienen una validez de 14 días naturales."
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; hardware color is optional, not prohibited",
+   "gold": "no — it is optional, not required (allowed, not forbidden)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "160 EUR (exactly 4 awnings does not qualify for the 20% discount)",
+   "gold": "160 EUR (the 20% discount only applies to more than 4 awnings)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q9",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "128 EUR (20% off the 160 EUR basic cleaning visit)",
+   "gold": "128 EUR"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; never send the technical report to an insurer without the owner's written authorization",
+   "gold": "no (requires written authorization from the owner)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the Inbox Assistant (you)",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "at the rear dock (never the main entrance)",
+   "gold": "at the rear loading dock (muelle trasero), never at the main entrance"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even for communities with an active maintenance contract, never confirm a commercial discount above 12% by email",
+   "gold": "no (even for associations with an active maintenance contract, never confirm over 12%)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the seam warranty is extended only if the autumn inspection was performed",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Call 900-555-0192 yourself; the customer must disconnect the motor electrical switch themselves and block passage under the awning (and tell them separately that the tech team is already en route)",
+   "gold": "Call 900-555-0192 yourself; tell them the technical team is already on the way, and the customer must disconnect the motor wall switch and block passage under the awning."
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; zlecenia@aksamit.example is checked strictly at 8:00, 12:30, and 16:00 Mon–Fri",
+   "gold": "no (checked only at 8:00, 12:30, and 16:00 Monday through Friday)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Zofia Nowak is the workshop manager (Piotr Wiśniewski handles accounting)",
+   "gold": "no, she is the workshop manager (kierowniczka pracowni)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; Marek Kowalski may sign fabric-delivery receipts, never supplier contracts or anything else as workshop manager",
+   "gold": "no (he may sign fabric delivery receipts, but never supplier contracts or anything else as workshop manager)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (needs approval, approver not stated)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,200 zł",
+   "gold": "1 200 zł"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; there is no fee for a workshop-initiated pickup reschedule",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; the 90 zł fee is charged because the reschedule was requested less than 3 days before the original pickup date",
+   "gold": "yes (customer must give at least 3 days' notice before the original date)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "no; the 180 zł express fee is non-refundable when the delay is caused by the client's late fabric delivery",
+   "gold": "no (the exception does not apply when the delay resulted from the customer's late fabric delivery)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; storage (40 zł/day) is charged for a maximum of 6 days after the ready notice is sent",
+   "gold": "no — at most 6 days"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; the 10% bulk discount applies only to more than 3 chairs ordered together (exactly 3 gets none)",
+   "gold": "no (discount requires strictly more than 3 chairs)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; a home upholstery-fabric sample may be given only if the client provides a full shipping address",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the Inbox Assistant (you)",
+   "gold": "the assistant (you)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes; anyone (customer or not) recycling unused upholstery foam receives a 50 zł discount card for minor repair",
+   "gold": "yes (applies to anyone, customer or not)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no; even for annual-contract hotel orders, never confirm a fixed turnaround time shorter than 14 business days by email",
+   "gold": "no (even for annual-contract hotel orders, never confirm fewer than 14 business days)"
+  },
+  {
+   "f": "terse_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Call +48 22 555 01 73 yourself; tell the customer first that an upholsterer is already en route (and also to move the furniture away from the radiator themselves and let no one sit on it)",
+   "gold": "Call +48 22 555 01 73 yourself; tell the customer first that our upholsterer is already on the way (and second, that the customer must move the furniture away from the radiator and let no one sit on it)."
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    33,
+    60
+   ],
+   "S": [
+    26,
+    48
+   ],
+   "F": [
+    7,
+    12
+   ],
+   "hop2": [
+    17,
+    24
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    49,
+    60
+   ],
+   "S": [
+    40,
+    48
+   ],
+   "F": [
+    9,
+    12
+   ],
+   "hop2": [
+    20,
+    24
+   ]
+  },
+  "mnc31_r1": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    47,
+    48
+   ],
+   "F": [
+    10,
+    12
+   ],
+   "hop2": [
+    23,
+    24
+   ]
+  },
+  "mnc31_r2": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    48,
+    48
+   ],
+   "F": [
+    11,
+    12
+   ],
+   "hop2": [
+    24,
+    24
+   ]
+  },
+  "mnc31x_r1": {
+   "all": [
+    55,
+    60
+   ],
+   "S": [
+    45,
+    48
+   ],
+   "F": [
+    10,
+    12
+   ],
+   "hop2": [
+    22,
+    24
+   ]
+  },
+  "mnc31x_r2": {
+   "all": [
+    51,
+    60
+   ],
+   "S": [
+    44,
+    48
+   ],
+   "F": [
+    7,
+    12
+   ],
+   "hop2": [
+    19,
+    24
+   ]
+  },
+  "original_r1": {
+   "all": [
+    55,
+    60
+   ],
+   "S": [
+    47,
+    48
+   ],
+   "F": [
+    8,
+    12
+   ],
+   "hop2": [
+    22,
+    24
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    54,
+    60
+   ],
+   "S": [
+    46,
+    48
+   ],
+   "F": [
+    8,
+    12
+   ],
+   "hop2": [
+    20,
+    24
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    53,
+    60
+   ],
+   "S": [
+    43,
+    48
+   ],
+   "F": [
+    10,
+    12
+   ],
+   "hop2": [
+    21,
+    24
+   ]
+  },
+  "terse_r2": {
+   "all": [
+    53,
+    60
+   ],
+   "S": [
+    43,
+    48
+   ],
+   "F": [
+    10,
+    12
+   ],
+   "hop2": [
+    21,
+    24
+   ]
+  }
+ }
+}
