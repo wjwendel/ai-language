@@ -717,3 +717,15 @@ Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness un
 | LLMLingua-2 0.66 | 34.8% / 34.0% | 49/60 (S 40/48) | – | – |
 | LLMLingua-2 0.5 | 49.4% / 48.8% | 33/60 (S 26/48) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round68/SCORES.md, machine/round68/NOTES.md.
+
+## Round 69 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R69 — run and scored 2026-12-23 (fully blind, independent author; en/ko/pt/de, 60 q: 50 S / 10 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (261 facts: 220 S / 41 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 15.6% / 30.9% (2744 o200k; +528 over terse) | 56/60 ×2 (**60/60 ×2 audited**, 0 real misses; 4 strict misses were author regex bugs) | **A & B: 261/261 (100% — 0 S dist, 0 S lost, 0 F, 0 added, 0 jc)** | **STRICT FAIL** (regex bugs only; audited clean); strict ready counter **MNC31 0/3** |
+| MNC31x-R69 | 28.5% / 41.3% (2325 o200k; −15.3% vs MNC31, target 2332 **met** by −7) | 56/60 [60/60 audited] and 54/60 [58/60 audited; 2 real misses in r2 from `Spieluhren`→`musical clocks`] | X: 254/261 (6 S jc, **0 non-jc S, 0 S lost**, 1 F lost); Y: 257/261 (3 S jc, **0 non-jc S, 0 S lost**, 1 F lost); R73–R75 100% | **FAIL** (S jc + 2 real misses in r2); promo **0/2** |
+| original | 0 | 58/60 [60/60 audited] | – | – |
+| terse English | 31.9% / 44.0% | 58/60 and 55/60 (2 real misses in r2) | – | – |
+| summarize | 26.0% / 28.6% | 57/60 (1 real S miss §1.q13) | – | – |
+| LLMLingua-2 0.66 | 34.9% / 33.2% | 45/60 (S 37/50) | – | – |
+| LLMLingua-2 0.5 | 49.1% / 47.7% | 36/60 (S 29/50) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round69/SCORES.md, machine/round69/NOTES.md.
