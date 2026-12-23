@@ -741,3 +741,15 @@ Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness un
 | LLMLingua-2 0.66 | 34.4% / 33.0% | 47/60 (S 34/45) | – | – |
 | LLMLingua-2 0.5 | 50.1% / 48.8% | 31/60 (S 20/45) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round70/SCORES.md, machine/round70/NOTES.md.
+
+## Round 71 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R71 — run and scored 2026-12-23 (fully blind, independent author; en/ja/nl/sv, 60 q: 49 S / 11 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (196 facts: 170 S / 26 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 16.5% / 29.2% (2886 o200k; +641 over terse) | **60/60 ×2** (S 49/49, F 11/11, hop2 8/8; 0 regex bugs) | A: **190/196** (3 non-jc S dist, 3 non-jc S lost); B: **196/196 (100.0%, 0 jc)** | **STRICT FAIL** (Decode A omitted 6 S items); strict ready counter **MNC31 0/3** |
+| MNC31x-R71 | **29.6% / 40.1%** (2432 o200k; **−15.7% vs MNC31**, target 2453 MET by −21) | **60/60 ×2** (S 49/49, F 11/11, hop2 8/8) | **X & Y: 195/196 (99.5%)** — **1 S jc** (`3.12` verbless passive `Questions answered` → `must be answered`), **0 non-jc S, 0 S lost, 0 F, 0 added**; **R77 100%** | **STRICT FAIL** (1 S jc; met 15% target + 60/60 ×2 strict); promo **0/2** |
+| original | 0 | **60/60** | – | – |
+| terse English | 35.0% / 44.9% | **60/60** | – | – |
+| summarize | 10.9% / 11.2% | **60/60** | – | – |
+| LLMLingua-2 0.66 | 34.2% / 33.0% | 49/60 (S 41/49) | – | – |
+| LLMLingua-2 0.5 | 49.0% / 48.9% | 46/60 (S 39/49) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round71/SCORES.md, machine/round71/NOTES.md.
