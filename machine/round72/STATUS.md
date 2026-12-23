@@ -1,0 +1,5 @@
+# Round 72 — STATUS (finished and scored 2026-12-23 CST)
+Finished. Fully blind; en/ko/es/pl; 60 q (48 S / 12 F, 9 hop2); seal `6fd40e01…` verified; all 7 texts hashed before unsealing.
+- **MNC31 (frozen main):** 20.5% o200k / 32.8% cl100k saved (3055). Strong reader 58/60 ×2 strict (**60/60 ×2 audited**, matching `original` 58/60; 2 strict misses were author passage contradictions on §1.q12 & §3.q13). Blind decode A & B: **BOTH 296/296 (100.0%, 0 jc)**. **Strict FAIL (author contradiction q's only; audited clean) → strict ready counter MNC31 stays 0/3.**
+- **MNC31x-R72:** **31.2% o200k / 41.9% cl100k saved (2644; −13.5% vs MNC31, target 2597 missed by +47).** **R78 held 100%.** Strong reader **60/60 & 58/60 strict (60/60 ×2 audited)**, beating terse (59/60) & summarize (56/60). Decodes X **287/296** (3 non-jc S dist + 6 S jc) & Y **289/296** (3 non-jc S dist + 4 S jc), 0 S lost, 0 F, 0 added. **FAIL → promo 0/2.**
+- 7B skipped (harness unfixed). Next: round 73 per NOTES.md fix list (add R79 + author rule #4).

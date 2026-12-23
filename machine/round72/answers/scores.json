@@ -1,0 +1,5028 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 days (the text says 'days', not 'working days')",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188 (emergency technician line)",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required (the assistant is instructed to offer one); not described as only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Couriers must leave finished marionettes in the locked collection cupboard",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the client"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for clients aged 75 or older or with reduced mobility",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Haeoreum Apartment (해오름아파트) management office; it explains how to use the temporary drying racks while the basement laundry drying room's dehumidifier is being replaced",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications open from January 5",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the complex management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to a maximum of 2 spaces",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, maximum 2 spaces",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won (50% off 3,000 won)",
+   "gold": "1,500원"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, folding drying rack rental is for households that are aged 65 or have a mobility-impaired member",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "afternoon"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer (시설 담당자) of the management office",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the complex bulletin board and the management office website",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free pickup is for clients over 80",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the insurer (the requesting insurer)",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, school groups are excluded",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard (armario de recogida)",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required (the assistant is instructed to propose one); not described as only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164 (technical emergency line)",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Clara Morel confirms deposits of more than 250 euros",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "half of 80 złoty, i.e. 40 złoty",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 złoty (25% of 400)",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the claims adjuster, after Piotr Mazur signs",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, without client names",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, free pickup is reserved for clients over 70 or with reduced mobility",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173 (technician emergency line)",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the manager (kierowniczka), not the conservator",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, left music boxes are collected by owners; staff do not send them",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the assistant may confirm repair bookings of up to 3 marionettes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a repair quote must end with the 30-day validity sentence",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188 (emergency technician line)",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required: the assistant is instructed to offer a backup collection date when pickup is delayed",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Couriers delivering finished marionettes must leave them in the locked collection cupboard",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the customer (the customer may move a repair booking once, free, 5 days before the booked date)",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the client"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for other clients: those aged 75 or older, or those with reduced mobility",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The Haeoreum Apartment management office announces the dehumidifier replacement work in the basement shared laundry drying room and how to use the temporary drying racks during the work",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are accepted from January 5",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Only to the management office (forms are obtained from the complex library bulletin board)",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, each household may apply for up to 2 slots",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the maximum is 2 slots",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the notice does not state the applicant-count threshold for holding a lottery",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won (50% off the 3,000 won per-slot fee)",
+   "gold": "1,500원"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a resident aged exactly 70 picks up the booklet in person at the management office; only residents over 70 receive it by mail",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, households with a member who has mobility difficulties may apply",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the afternoon",
+   "gold": "afternoon"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Management office facilities officer (시설 담당자), Kim Seoyeon",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "On the complex bulletin board and the management office website (not on building entrance bulletin boards)",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free home pickup is reserved for clients over 80 who live alone, or clients with reduced mobility; exactly 80 is not over 80",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, beginner workshops are never confirmed on Mondays except for school groups, nor in July",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "In the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a cancelled review appointment is refunded only if the workshop itself cancels",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a restoration quote must end with that closing sentence",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required: the assistant is instructed to propose an alternative date if a pickup is delayed",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164 (technical emergency line)",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the assistant may approve discounts of up to 10%",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only a deposit of more than 250 euros must be confirmed by Clara Morel",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated (the text says the approver is not indicated)",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 złoty (half of the 80 złoty urgent repair fee)",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 złoty (25% of 400 złoty)",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, without client names",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, free home pickup is for clients over 70 or with reduced mobility; exactly 70 does not qualify",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173 (technician emergency number)",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated whether it must end with that sentence; the text only says the repair quote is valid for 30 days",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deposit is refunded only when the job was paid in full before pickup and the workshop cancels",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to 3 music boxes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The studio manager, not the head conservator",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, left-behind music boxes must be collected by their owners; staff do not send them",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The courier must leave them in the locked collection cupboard.",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant may move it once when the customer asks",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the client"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for others only",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The 해오름아파트 management office; it announces the dehumidifier replacement work in the basement shared laundry drying room and how to use the temporary drying racks during the work.",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not stated",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won",
+   "gold": "1,500원"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "afternoon"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the complex notice board and the management office website",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the insurer",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant may change it once when a client wants to change the date",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 złoty",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 złoty",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the claims adjuster, after Piotr Mazur signs it",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is reserved for others only",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager, not the head conservator",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The courier must leave them in the locked collection cupboard.",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant may move it once when the customer asks",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the client"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for others only",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The 해오름아파트 management office; it announces the dehumidifier replacement work in the basement shared laundry drying room and how to use the temporary drying racks during the work.",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won",
+   "gold": "1,500원"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "afternoon"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the complex notice board and the management office website",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the insurer",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant may change it once when a client wants to change the date",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 złoty",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 złoty",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the claims adjuster, after Piotr Mazur signs it",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is reserved for others only",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager, not the head conservator",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "They must leave them in the locked collection cupboard.",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the client"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is not available to that client; it is reserved for others only",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The 해오름아파트 management office; it announces the dehumidifier replacement work in the basement communal laundry drying room and the use of temporary drying racks during the work.",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won",
+   "gold": "1,500원"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoons",
+   "gold": "afternoon"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "management office facilities manager",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the complex notice board and the management office website",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the insurer",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 zł",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 zł",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the claims adjuster, after Piotr Mazur signs",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is reserved for others only",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is checked at 09:00 and 14:00 on working days",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, weekend workshops for school groups may never be confirmed in August",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every repair quote must end with that sentence",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (they must switch it off themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (\"should\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The courier must leave them in the locked collection cupboard",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant may move it once when a customer asks",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the client"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for others only (clients aged 75+ living alone, or clients with reduced mobility)",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The 해오름아파트 management office; it announces dehumidifier replacement work in the basement communal laundry drying room and the use of temporary drying racks during the work",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are accepted from January 5",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is required; the form must include the contact",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, each household may apply for up to 2 spaces",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, each household may apply for at most 2 spaces",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, a household holding 1 space may apply for more",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not stated; it only says \"if many applicants\"",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won (50% discount on 3,000 won)",
+   "gold": "1,500원"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, residents aged exactly 70 are not mailed it; they may collect it at the management office",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, households with physical difficulties may request the rental",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "afternoons",
+   "gold": "afternoon"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "management office facilities manager",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "the complex notice board and the management office website",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free home pickup is reserved only for clients over 80 living alone, or clients with reduced mobility",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the insurer",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even school groups may never be confirmed for one in July",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the client cancelled, and a refund is given only if the workshop itself cancels",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every restoration quote must end with that sentence",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (\"should\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client (the client must close it themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (once, free)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant may change it once when a client asks",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the assistant may approve discounts of up to 10%",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only deposits over €250 must be confirmed by Clara Morel",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 zł (half of the 80 zł urgent repair fee)",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 zł (25% of 400 zł)",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the claims adjuster, after Piotr Mazur signs it",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it is reserved for others only (clients over 70 living alone, or clients with reduced mobility)",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deposit is refunded only if the order was paid in full before collection and the workshop then cancels it",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager (not the head conservator)",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, staff don't send them; owners must collect them",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the studio inbox is checked at 09:00 and 14:00 on working days",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a weekend workshop for a school group may never be confirmed in August",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every repair quote must end with that sentence",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (\"You should offer\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "The courier must leave them in the locked collection cupboard.",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant (\"you may move it once\") when a customer asks",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the client"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "The Haeoreum Apartment management office; it announces the dehumidifier replacement work in the basement communal laundry drying room and how to use the temporary drying racks during the work.",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it must be written (required)",
+   "gold": "required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to 2 slots may be requested",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, at most 2 slots per household",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it only says a lottery is used if there are many applicants, with no number given",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won (50% off 3,000 won)",
+   "gold": "1,500원"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only residents over 70 are mailed it; a resident aged exactly 70 can pick it up at the management office",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, rental is open to households with a member who is physically infirm (\"몸이 불편한 세대\"), not only households where all members are 65+",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "afternoon"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer of the management office (관리사무소 시설 담당자)",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the complex bulletin board and the management office website (not on each building's entrance bulletin boards)",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free home pickup is reserved for clients over 80 who live alone, or any client with reduced mobility",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the insurer",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not even for school groups in July",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the client cancelled it",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every restoration quote must end with that sentence",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (\"Conviene proponer\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant (the client asks; the assistant may change it once at no cost)",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the assistant (\"puede cambiarla una vez sin coste\")",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, up to and including 10%",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only a deposit of more than 250 euros must be confirmed by Clara Morel",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 złotych (half of the 80 złoty urgent-repair fee)",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 złotych (25% of 400)",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the claims adjuster",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "every Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, free home pickup is reserved for clients over 70 who live alone, or any client with reduced mobility",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the deposit is refunded only if the order was paid in full before collection and then cancelled by the workshop",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager, not the head conservator",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, left-behind music boxes must be collected by their owners; staff do not send them",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "They must leave them in the locked collection cupboard.",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the customer",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the client"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is not available to that client; it is reserved for others only (clients aged 75+ living alone, or any client with reduced mobility)",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "It is a notice from the Haeoreum Apartment management office, announcing the dehumidifier replacement work in the basement communal laundry drying room and the use of temporary drying racks.",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won",
+   "gold": "1,500원"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "afternoon"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities manager (시설 담당자)",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "on the complex bulletin board and the management office website (not on each building entrance board)",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the insurer",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "the client",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the client",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 zł",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 zł",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the claims adjuster (after Piotr Mazur signs it)",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, free home pickup is reserved for other clients only (clients over 70 living alone, or any client with reduced mobility)",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager (not the head conservator)",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the owners must collect them"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; it is checked at 09:00 and 14:00"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Mira Hartwell",
+   "gold": "Mira Hartwell, the studio manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, weekend workshops are never confirmed in August"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every repair quote must end with that sentence"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "0142 555 0188",
+   "gold": "0142 555 0188"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "must leave them in the locked collection cupboard",
+   "gold": "he must leave them in the locked collection cupboard"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the text does not name who",
+   "gold": "no, not stated (the text only says repair bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the client"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it is reserved for clients aged 75+ living alone, or any client with reduced mobility",
+   "gold": "no; it is reserved for clients aged 75 or older who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Haeoreum Apartment management office; it announces dehumidifier replacement work in the basement communal laundry drying room and how to use the temporary drying racks during the work",
+   "gold": "해오름아파트 관리사무소; 지하 공동 빨래건조실 제습기 교체 공사와 임시 건조대 이용 방법"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only to the management office",
+   "gold": "관리사무소 (the management office)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, required",
+   "gold": "required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,500 won",
+   "gold": "1,500원"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only residents older than 70 (만 70세 초과) receive it by post"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes; a household with a member who has mobility difficulties qualifies through the second alternative"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "afternoons",
+   "gold": "afternoon"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "management office facilities manager",
+   "gold": "시설 담당자 (facilities officer / facilities manager)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "complex notice board and management office website",
+   "gold": "단지 내 게시판과 관리사무소 홈페이지 (the notice boards in the complex and the management office website)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "02-555-0148",
+   "gold": "02-555-0148"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; free home collection is reserved for clients older than 80 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the insurer",
+   "gold": "to the insurer (the aseguradora)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; even for school groups, it is never confirmed in July"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the collection cupboard",
+   "gold": "in the collection cupboard (armario de recogida); they must leave them there"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; every restoration quote must end with that sentence"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "091 555 0164",
+   "gold": "091 555 0164"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the client",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the text does not name who",
+   "gold": "no, not stated (the text only says review appointments may be changed once, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; only a deposit of more than 250 euros must be confirmed by her"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "2 working days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "40 zł",
+   "gold": "40 złotych (half of the 80 złoty rush-repair fee)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "100 zł",
+   "gold": "100 złotych (25% of 400)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the claims adjuster, after Piotr Mazur signs",
+   "gold": "to the claims adjuster (likwidator szkód)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Monday at 10:00",
+   "gold": "every Monday at 10:00"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes; it is reserved for clients older than 70 who live alone, or any client with reduced mobility"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "022 555 0173",
+   "gold": "022 555 0173"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the customer must sign it in person"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the deposit is refunded only if the job was paid in full"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "workshop manager, not head conservator",
+   "gold": "the workshop manager (kierowniczka pracowni), not the chief conservator"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no; the owners must collect them"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    44,
+    60
+   ],
+   "S": [
+    33,
+    48
+   ],
+   "F": [
+    11,
+    12
+   ],
+   "hop2": [
+    7,
+    9
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    50,
+    60
+   ],
+   "S": [
+    38,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "mnc31_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    46,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "mnc31_r2": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    46,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "mnc31x_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    48,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "mnc31x_r2": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    46,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "original_r1": {
+   "all": [
+    58,
+    60
+   ],
+   "S": [
+    46,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    56,
+    60
+   ],
+   "S": [
+    44,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    47,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  }
+ }
+}

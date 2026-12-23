@@ -753,3 +753,15 @@ Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness un
 | LLMLingua-2 0.66 | 34.2% / 33.0% | 49/60 (S 41/49) | – | – |
 | LLMLingua-2 0.5 | 49.0% / 48.9% | 46/60 (S 39/49) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round71/SCORES.md, machine/round71/NOTES.md.
+
+## Round 72 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R72 — run and scored 2026-12-23 (fully blind, independent author; en/ko/es/pl, 60 q: 48 S / 12 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (296 facts: 244 S / 52 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 20.5% / 32.8% (3055 o200k; +563 over terse) | 58/60 ×2 (**60/60 ×2 audited**, S 46/48 strict [48/48 audited], F 12/12, hop2 9/9; 2 strict misses were author passage contradictions on §1.q12 & §3.q13) | **A & B: 296/296 (100.0%)** — 0 dist, 0 lost, 0 added, 0 jc | **STRICT FAIL** (2 author passage-contradiction q's; audited clean); strict ready counter **MNC31 0/3** |
+| MNC31x-R72 | **31.2% / 41.9%** (2644 o200k; −13.5% vs MNC31, target 2597 missed by +47) | **60/60** (r1) & 58/60 (r2; **60/60 ×2 audited**, S 48/48 & 46/48, F 12/12, hop2 9/9) | X: **287/296** (3 non-jc S dist + 6 S jc, 0 lost, 0 F, 0 added); Y: **289/296** (3 non-jc S dist + 4 S jc, 0 lost, 0 F, 0 added); **R78 100%** | **FAIL** (missed 15% target by +47 + 3 non-jc S dist in X/Y); promo **0/2** |
+| original | 0 | 58/60 (**60/60 audited**) | – | – |
+| terse English | 35.1% / 45.3% | 59/60 (1 real S miss §3.q12) | – | – |
+| summarize | 24.7% / 26.4% | 56/60 (2 real S misses §1.q10, §3.q12) | – | – |
+| LLMLingua-2 0.66 | 34.9% / 33.8% | 50/60 (S 38/48) | – | – |
+| LLMLingua-2 0.5 | 49.9% / 49.1% | 44/60 (S 33/48) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round72/SCORES.md, machine/round72/NOTES.md.
