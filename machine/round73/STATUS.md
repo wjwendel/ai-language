@@ -1,0 +1,5 @@
+# Round 73 — STATUS (finished and scored 2026-12-23 CST)
+Finished. Fully blind; en/zh/de/tr; 60 q (47 S / 13 F, 9 hop2); seal `df520b62…` verified; all 7 texts hashed before unsealing.
+- **MNC31 (frozen main):** 13.9% o200k / 29.2% cl100k saved (3079). Strong reader 57/60 ×2 strict (**60/60 ×2 audited**, 0 real misses; 3 strict misses were pure author regex bugs). Blind decode A & B: **240/243 (98.8%)** — 0 non-jc S, 0 lost, 0 F, 3 S jc (B +1 minor duplicate title). **Strict FAIL → MNC31 0/3.**
+- **MNC31x-R73:** **27.7% o200k / 40.2% cl100k saved (2586; −16.0% vs MNC31, target 2617 MET by −31).** **R78 100%, R79 100%.** Strong reader **59/60 & 57/60 strict (60/60 ×2 audited)**, beating terse (56/60, 2 real misses) & summarize (58/60, 2 real S misses). Decodes X **239/243** & Y **237/243** — **0 non-jc S, 0 non-jc F, 0 lost, 0 added on BOTH** (3/4 S jc, 1/2 F jc). **Strict FAIL → promo 0/2.**
+- 7B skipped (harness unfixed). Next: round 74 per NOTES.md fix list (add R80 + author regex fixes).

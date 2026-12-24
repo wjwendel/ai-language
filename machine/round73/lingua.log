@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  56%|█████▌    | 218/391 [00:00<00:00, 2143.44it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2190.73it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (535 > 512). Running this sequence through the model will result in indexing errors
+chunks per section: [2, 2, 2, 3] max model tokens per chunk: [498, 490, 495, 499] (a transformers "N > 512" warning above comes from token-counting candidate chunks, not from model input)
+done 0.66
+done 0.5

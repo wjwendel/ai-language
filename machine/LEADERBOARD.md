@@ -765,3 +765,15 @@ Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness un
 | LLMLingua-2 0.66 | 34.9% / 33.8% | 50/60 (S 38/48) | – | – |
 | LLMLingua-2 0.5 | 49.9% / 49.1% | 44/60 (S 33/48) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round72/SCORES.md, machine/round72/NOTES.md.
+
+## Round 73 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R73 — run and scored 2026-12-23 (fully blind, independent author; en/zh/de/tr, 60 q: 47 S / 13 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (243 facts: 197 S / 46 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 13.9% / 29.2% (3079 o200k; +685 over terse) | 57/60 ×2 (**60/60 ×2 audited**, S 44/47 strict [47/47 audited], F 13/13, hop2 9/9; 3 strict misses were pure author regex bugs) | **A: 240/243 (98.8%)** & **B: 240/243 (98.8%)** — 0 non-jc S, 0 lost, 0 F, 3 S jc (B +1 minor duplicate §2 title) | **STRICT FAIL** (3 author regex bugs + 3 S jc; audited 60/60 ×2 & 0 non-jc decode errors); strict ready counter **MNC31 0/3** |
+| MNC31x-R73 | **27.7% / 40.2%** (2586 o200k; **−16.0% vs MNC31**, target 2617 **MET by −31**) | **59/60** (r1) & 57/60 (r2; **60/60 ×2 audited**, S 46/47 & 44/47 strict [47/47 audited], F 13/13, hop2 9/9) | **X: 239/243 (98.4%)** & **Y: 237/243 (97.5%)** — **0 non-jc S, 0 non-jc F, 0 lost, 0 added on BOTH** (3/4 S jc, 1/2 F jc); **R78 100%, R79 100%** | **STRICT FAIL** (3 author regex bugs + 3/4 S jc; audited clean & size target MET); promo **0/2** |
+| original | 0 | 59/60 (**60/60 audited**) | – | – |
+| terse English | 33.1% / 44.8% | 56/60 (2 real misses: S §1.q9, F §4.q1) | – | – |
+| summarize | 23.2% / 24.0% | 58/60 (2 real S misses: §1.q9, §3.q10) | – | – |
+| LLMLingua-2 0.66 | 34.7% / 34.2% | 50/60 (S 41/47) | – | – |
+| LLMLingua-2 0.5 | 50.3% / 50.2% | 43/60 (S 35/47) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round73/SCORES.md, machine/round73/NOTES.md.
