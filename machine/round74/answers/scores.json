@@ -1,0 +1,5028 @@
+{
+ "rows": [
+  {
+   "f": "llm05_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Miriam Holt",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "parts cabinet",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "within 2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facility staff (施設担当)",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 times",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nakamura Keiko (中村 恵子)",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Camille Aubert",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the insurer",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille Aubert",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "Jana Králová",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm05_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on Saturdays the assistant may confirm up to 2 assessment bookings",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the assistant may send repair quotes of 600 dollars or less",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "yes, the text does not restrict who may have a private demonstration; only asking for more than 2 per day is limited to a museum curator or a collector with an existing restoration order",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once for free; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 3 falls during the stock count (March 2 to March 6), when no demonstration may be confirmed",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, a quote confirmation must end with that closing sentence",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are accepted from January 11",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, up to 3 hours including exactly 3 hours is allowed; the extra fee applies only when use exceeds 3 hours",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen (2 hours over 3 hours at 500 yen per hour)",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, people with leg/hip disabilities may use the shuttle bus",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer (施設担当) of the management office",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted on the building's bulletin board and the cultural center homepage, not on each room's bulletin board",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 times per month",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Keiko Nakamura (中村 恵子)",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the assistant may send repair quotes of 450 euros or less",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the insurer, unless the file is open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, April 6 falls during the inventory (April 5 to 9), when no visit may be confirmed",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is reserved for clients older than 70 who live alone, or clients with reduced mobility",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount applies to orders of more than 6 thermometers",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 4 or more instruments receive a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille (Camille Aubert)",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč (one quarter of the 800 Kč inspection fee)",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, the assistant may send repair quotes of up to 3,000 Kč",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 9 falls during the inventory (March 8 to 12), when no demonstration may be confirmed",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the back door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is for clients older than 70 or with reduced mobility",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount applies to orders of more than 5 bellows",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 3 or more clocks for repair receive a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "not stated",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "llm066_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager (vedoucí dílny)",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on Saturdays the assistant may confirm at most 2 assessment bookings per day",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes up to and including 600 dollars may be sent on its own",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only a museum curator or a collector with an existing restoration order may request a private demonstration",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once, free of charge; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant must not move it",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 3 falls during the stock count (March 2 to March 6)",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not stated (no actor named)",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the side-gate lock code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every quote confirmation must end with that sentence",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (the text says \"should\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "within 2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "from January 18, 2027 (Monday) to January 29, 2027 (Friday)",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are allowed from January 11",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, up to and including 3 hours incurs no additional fee",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen (2 hours over 3 hours at 500 yen per hour)",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "at the 2nd-floor management office",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, persons with difficulty walking may use the shuttle bus, which is free",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer (of the management office)",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted on the bulletin board inside the building and on the cultural center's website",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the text only says if there are many applicants",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, lecture rooms may be used as usual",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 times per month",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nakamura Keiko (中村 恵子), facilities officer of the management office",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes up to and including 450 euros may be sent itself",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that insurer, unless the file is still open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, April 6 falls during the inventory (April 5 to 9)",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not stated (no actor named)",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only the side-door code may be given",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for clients over 70 living alone or clients with reduced mobility",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only orders of more than 6 thermometers get the discount",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 4 or more instruments receive a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (the text says \"should\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč (one quarter of the 800 Kč inspection fee)",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes up to and including 3,000 Kč may be sent itself",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant must not move it",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 9 falls during the inventory (March 8 to 12)",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, not stated (no actor named)",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the back door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for customers over 70 who live alone or customers with reduced mobility",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only orders of more than 5 bellows get the discount",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 3 or more clocks for repair receive a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended (the text says \"should\")",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager (Jana Králová)",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once, free of charge; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "from January 18, 2027 (Monday) to January 29 (Friday)",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "at the 2nd-floor management office",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 times per month",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nakamura Keiko (facilities officer)",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that insurer, unless the file is still open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille (Aubert), the workshop manager",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the back door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Saturdays allow at most 2 assessment bookings",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once, free; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, don't move it",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 3 is during the stock count (Mar 2–6)",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "from January 18, 2027 (Mon) to January 29, 2027 (Fri)",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are allowed from January 11 on (for use dates from February 1)",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen (2 extra hours at 500 yen/hour)",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "at the 2nd-floor management office",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone with impaired legs/mobility may use the shuttle bus",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer (施設担当) of the management office",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164 (reception hours 9:00–17:00)",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted on the in-building bulletin board and the Cultural Center website",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, it may be used as usual",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 times per month",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Nakamura Keiko (中村 恵子)",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the insurer, unless the file is still open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, April 6 is during inventory (Apr 5–9)",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for clients over 70 living alone",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille (the workshop manager)",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč (one quarter of the 800 Kč inspection fee)",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, don't move it",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 9 is during inventory (Mar 8–12)",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the rear door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for customers over 70 living alone",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager (Jana Králová)",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Saturdays are limited to 2 assessment bookings",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes up to 600 dollars may be sent on its own",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only a museum curator or a collector with an existing restoration order may ask",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 3 falls during the stock count (Mar 2–6)",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every quote confirmation must end with that sentence",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "from January 18, 2027 (Mon) to January 29, 2027 (Fri)",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are allowed from January 11 on",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, up to and including 3 hours is allowed without extra charge",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen (2 extra hours at 500 yen per hour)",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "the 2nd-floor management office",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone with impaired legs/mobility may use the shuttle bus",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer (施設担当) of the management office",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted on the in-building bulletin board and the Cultural Center website",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, as usual",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Keiko Nakamura (Nakamura Keiko)",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes up to 450 euros may be sent itself",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the insurer, unless the file is still open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, April 6 falls during inventory (Apr 5–9)",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for clients over 70 living alone or any client with reduced mobility",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount applies only to orders of more than 6 thermometers",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 4 or more instruments get a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille (Camille Aubert, the workshop manager)",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč (one quarter of the 800 Kč inspection fee)",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes up to 3,000 Kč may be sent itself",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 9 falls during inventory (Mar 8–12)",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the rear door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for customers over 70 living alone or any customer with reduced mobility",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount applies only to orders of more than 5 bellows",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, customers with 3 or more clocks for repair get a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "mnc31x_r2",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager (Jana Králová)",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on Saturdays the assistant may confirm up to 2 itself",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 3 falls during the stock count (March 2 to March 6)",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "from Monday, January 18, 2027 to Friday, January 29, 2027",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "to the management office on the 2nd floor only",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer at the management office",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted on the building's notice board and the culture center's website",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, as usual",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 times",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "original_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Keiko Nakamura",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that insurer, unless the file is still open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, April 6 falls during the inventory (April 5 to 9)",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille (Aubert), the workshop manager",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 9 falls during the inventory (March 8 to 12)",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the back door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "only recommended",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "original_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, on Saturdays the assistant may confirm up to 2 itself",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only a museum curator or a collector with an existing restoration order may request one",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once, free; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 3 falls during the stock count (March 2–6)",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every quote confirmation must end with that sentence",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required (instructed)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "from January 18, 2027 (Monday) to January 29, 2027 (Friday)",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications resume on January 11, but use is only for dates on or after February 1",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, up to 3 hours including exactly 3 is allowed",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen (2 extra hours at 500 yen each)",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "only at the management office on the 2nd floor",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required",
+   "gold": "required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone with mobility difficulties can use it",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer (施設担当) of the management office",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164 (9:00–17:00)",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted on the notice board inside the building and on the cultural center website",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, as usual",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 times per month",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Keiko Nakamura (中村 恵子)",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that insurer, unless the file is still open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, April 6 falls during the inventory (April 5–9)",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is for clients older than 70 who live alone, and exactly 70 is not older than 70",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only for orders of more than 6 thermometers",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 4 or more instruments",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required (instructed)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille (Aubert)",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč (one quarter of the 800 Kč assessment fee)",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, March 9 falls during the inventory (March 8–12)",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the back door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is for clients older than 70 who live alone, and exactly 70 is not older than 70",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, only for orders of more than 5 bellows",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 3 or more clocks",
+   "gold": "yes"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer (themselves)",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required (instructed)",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "summ_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager (Jana Králová)",
+   "gold": "Jana Králová, the workshop manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, Saturdays the assistant may confirm only up to 2 assessment bookings itself",
+   "gold": "no, on Saturdays the assistant may confirm up to 2 itself"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes of 600 dollars or less may be sent by the assistant",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, private demos are requestable only by a museum curator or a collector with an existing restoration order",
+   "gold": "no, private demonstrations are not just anyone's to request; only a museum curator or a collector with an existing restoration order may ask"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the assistant may move it once, free; a second move needs Miriam",
+   "gold": "the assistant (you), once, free of charge"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, if a supplier asks, don't move it",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even museum groups are never confirmed during the stock count (Mar 2–6)",
+   "gold": "no, even for museum groups a Monday demonstration is never confirmed during the stock count (March 2 to March 6)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the fee is refunded only if the shop itself cancels the assessment",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it says only that bench-slot bookings are reschedulable once",
+   "gold": "not stated (the text only says bench-slot bookings may be rescheduled once, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant may give a courier only the side-gate lock code, never a safe code",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the loading door",
+   "gold": "they must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, every quote confirmation must end with that sentence",
+   "gold": "no, every quote confirmation must end with that sentence"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "required",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§1.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "2 working days",
+   "gold": "within 2 working days"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "from January 18 (Mon) to January 29 (Fri), 2027",
+   "gold": "from January 18, 2027 to January 29, 2027"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, applications are possible from January 11",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, up to 3 hours including exactly 3 hours is allowed; the extra charge applies only over 3 hours",
+   "gold": "no, 3 hours is within the limit (3時間以内 includes 3)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q4",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "1,000 yen (2 hours over at 500 yen per hour)",
+   "gold": "1,000円 (2 hours over 3 hours, at 500円 per hour)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q5",
+   "type": "F",
+   "auto": 0,
+   "final": 0,
+   "answer": "at the 2nd-floor management office",
+   "gold": "at the management office on the 2nd floor"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "required, the form must include it",
+   "gold": "required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, anyone with impaired legs/mobility may use the shuttle bus",
+   "gold": "yes, any person with reduced mobility (足腰が不自由な方) may use the shuttle bus"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q8",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "facilities officer",
+   "gold": "facilities officer (施設担当) of the management office"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q9",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "03-5555-0164",
+   "gold": "03-5555-0164"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q10",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, they are posted on the in-building bulletin board and the Cultural Center website, not on each room's bulletin board",
+   "gold": "no, they are posted on the notice board in the building (館内の掲示板) and on the center's website"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q11",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it only says 'if many applicants'",
+   "gold": "no, not stated (the text only says 'if many apply')"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q12",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the afternoon",
+   "gold": "in the afternoon"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q13",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, lecture rooms are usable as usual during the works",
+   "gold": "yes, as usual"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q14",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "up to 2 reservations per month",
+   "gold": "up to 2 times a month"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§2.q15",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "Keiko Nakamura (facilities officer, management office)",
+   "gold": "Keiko Nakamura (中村 恵子)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q1",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes of 450 euros or less may be sent by the assistant",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "to that insurer, unless the file is still open",
+   "gold": "to the insurer (who asked for it)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even schools are never confirmed during inventory (Apr 5–9)",
+   "gold": "no, even for schools a Monday visit is never confirmed during the inventory (April 5 to 9)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the fee is refunded only if the workshop itself cancels",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it says only that lab slots are extendable once",
+   "gold": "not stated (the text only says laboratory slots may be extended once, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the assistant may give a courier only the side-door code, never a safe code",
+   "gold": "no"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet near the service door",
+   "gold": "they must leave them in the parts cabinet near the service door"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for clients over 70 living alone, and exactly 70 is not over 70",
+   "gold": "no, it is reserved for clients over 70 who live alone, and 70 is not over 70"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount applies only to orders of more than 6 thermometers",
+   "gold": "no, the discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, clients with 4+ instruments get a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "01 555 01 73",
+   "gold": "01 555 01 73"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "mandatory",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§3.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "Camille",
+   "gold": "Camille (Aubert), the workshop manager"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q1",
+   "type": "F",
+   "auto": 1,
+   "final": 1,
+   "answer": "200 Kč (one quarter of the 800 Kč inspection fee)",
+   "gold": "200 Kč (one quarter of the 800 Kč inspection fee)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q2",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, repair quotes up to 3,000 Kč may be sent by the assistant",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q3",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "not stated",
+   "gold": "needs approval, approver not stated"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q4",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, if a supplier asks, don't move it",
+   "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q5",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, even school groups are never confirmed during inventory Mar 8–12",
+   "gold": "no, even for school groups a Monday demonstration is never confirmed during the inventory (March 8 to 12)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q6",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, it says only that workshop-slot bookings are movable once",
+   "gold": "not stated (the text only says workshop-place bookings may be moved once, without naming who)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q7",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "in the parts cabinet by the rear door",
+   "gold": "they must leave them in the parts cabinet by the back door"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q8",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, free delivery is only for customers older than 70 living alone, and exactly 70 is not older than 70",
+   "gold": "no, free delivery is reserved only for clients older than 70 who live alone, and 70 is not older than 70"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q9",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "no, the discount applies only to orders of more than 5 bellows",
+   "gold": "no, the discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q10",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes, customers with 3+ clocks for repair get a written schedule",
+   "gold": "yes"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q11",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the customer themselves",
+   "gold": "the customer (themselves)"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q12",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "222 555 0146",
+   "gold": "222 555 0146"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q13",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "yes",
+   "gold": "yes, it must"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q14",
+   "type": "S",
+   "auto": 0,
+   "final": 0,
+   "answer": "mandatory",
+   "gold": "recommended, not required"
+  },
+  {
+   "f": "terse_r1",
+   "id": "§4.q15",
+   "type": "S",
+   "auto": 1,
+   "final": 1,
+   "answer": "the workshop manager",
+   "gold": "Jana Králová, the workshop manager"
+  }
+ ],
+ "summary": {
+  "llm05_r1": {
+   "all": [
+    44,
+    60
+   ],
+   "S": [
+    36,
+    48
+   ],
+   "F": [
+    8,
+    12
+   ],
+   "hop2": [
+    6,
+    9
+   ]
+  },
+  "llm066_r1": {
+   "all": [
+    50,
+    60
+   ],
+   "S": [
+    41,
+    48
+   ],
+   "F": [
+    9,
+    12
+   ],
+   "hop2": [
+    8,
+    9
+   ]
+  },
+  "mnc31_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    48,
+    48
+   ],
+   "F": [
+    11,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "mnc31_r2": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    48,
+    48
+   ],
+   "F": [
+    11,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "mnc31x_r1": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    48,
+    48
+   ],
+   "F": [
+    11,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "mnc31x_r2": {
+   "all": [
+    59,
+    60
+   ],
+   "S": [
+    48,
+    48
+   ],
+   "F": [
+    11,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "original_r1": {
+   "all": [
+    60,
+    60
+   ],
+   "S": [
+    48,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "summ_r1": {
+   "all": [
+    57,
+    60
+   ],
+   "S": [
+    45,
+    48
+   ],
+   "F": [
+    12,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  },
+  "terse_r1": {
+   "all": [
+    56,
+    60
+   ],
+   "S": [
+    45,
+    48
+   ],
+   "F": [
+    11,
+    12
+   ],
+   "hop2": [
+    9,
+    9
+   ]
+  }
+ }
+}

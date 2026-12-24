@@ -1,0 +1,5 @@
+# Round 74 — STATUS (finished and scored 2026-12-24 CST)
+Finished. Fully blind; en/ja/fr/cs; 60 q (48 S / 12 F, 9 hop2); seal `9710c54a…` verified; all 7 texts hashed before unsealing.
+- **MNC31 (frozen main):** 21.9% o200k / 35.1% cl100k saved (2974). Strong reader 59/60 ×2 strict (**60/60 ×2 audited**, S 48/48, hop2 9/9; 1 strict miss was an author hyphen regex bug `2nd-floor` on §2.q5 [F]). Blind decode **B: 220/220 (100.0%, 0 jc)**; **A: 218/220 (99.1%)** — 1 non-jc S (f177) + 1 S jc (f81). **Strict FAIL → MNC31 0/3.**
+- **MNC31x-R74:** **28.8% o200k / 39.9% cl100k saved (2710; −8.9% vs MNC31, target 2528 missed by +182).** Strong reader **59/60 ×2 strict (60/60 ×2 audited**, S 48/48, hop2 9/9), beating terse (56/60, 3 real S misses) & summarize (57/60, 3 real S misses). Blind decodes **X & Y: BOTH 220/220 (100.0%, 0 jc — 0 S dist, 0 F dist, 0 lost, 0 added)**; **R80 100%**. **FAIL (size target missed + 1 hyphen regex bug) → promo 0/2.**
+- 7B skipped (harness unfixed). Next: round 75 per NOTES.md fix list (keep R1–R80 intact + add R81 non-safety compaction + hyphen regex fix).

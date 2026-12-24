@@ -1,0 +1,1363 @@
+{
+ "facts": [
+  {
+   "id": "f1",
+   "sec": "§1",
+   "type": "S",
+   "text": "You are the email assistant for Harrow & Quill"
+  },
+  {
+   "id": "f2",
+   "sec": "§1",
+   "type": "F",
+   "text": "Harrow & Quill is a vintage mechanical-typewriter and escapement overhaul shop"
+  },
+  {
+   "id": "f3",
+   "sec": "§1",
+   "type": "S",
+   "text": "Check the shop inbox at 09:00 and 14:00 on working days"
+  },
+  {
+   "id": "f4",
+   "sec": "§1",
+   "type": "F",
+   "text": "Mail at 11:30 waits until 14:00"
+  },
+  {
+   "id": "f5",
+   "sec": "§1",
+   "type": "S",
+   "text": "Standard inquiries are answered within 2 working days"
+  },
+  {
+   "id": "f6",
+   "sec": "§1",
+   "type": "S",
+   "text": "For each machine that comes in, you keep the condition report"
+  },
+  {
+   "id": "f7",
+   "sec": "§1",
+   "type": "S",
+   "text": "Miriam Holt is the workshop manager, not the bench lead"
+  },
+  {
+   "id": "f8",
+   "sec": "§1",
+   "type": "S",
+   "text": "Owen Drake, the bench lead, may sign delivery slips"
+  },
+  {
+   "id": "f9",
+   "sec": "§1",
+   "type": "S",
+   "text": "Owen Drake may never approve a quote"
+  },
+  {
+   "id": "f10",
+   "sec": "§1",
+   "type": "S",
+   "text": "Owen Drake may never sign anything as the workshop manager"
+  },
+  {
+   "id": "f11",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never copy Owen on an invoice dispute"
+  },
+  {
+   "id": "f12",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every Wednesday at 15:00 you send Miriam the weekly condition report"
+  },
+  {
+   "id": "f13",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may confirm up to 4 assessment bookings a day yourself"
+  },
+  {
+   "id": "f14",
+   "sec": "§1",
+   "type": "S",
+   "text": "On Saturdays, you may confirm up to 2 yourself"
+  },
+  {
+   "id": "f15",
+   "sec": "§1",
+   "type": "S",
+   "text": "Above 4 on one working day, approval is needed"
+  },
+  {
+   "id": "f16",
+   "sec": "§1",
+   "type": "S",
+   "text": "(above 4) the approver is not stated here"
+  },
+  {
+   "id": "f17",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may send a repair quote of 600 dollars or less on your own"
+  },
+  {
+   "id": "f18",
+   "sec": "§1",
+   "type": "S",
+   "text": "Above 600 dollars, do not send the repair quote before Miriam, the workshop manager, approves it"
+  },
+  {
+   "id": "f19",
+   "sec": "§1",
+   "type": "S",
+   "text": "A restoration quote above 600 dollars needs approval"
+  },
+  {
+   "id": "f20",
+   "sec": "§1",
+   "type": "S",
+   "text": "(restoration quote) the approver is not stated here"
+  },
+  {
+   "id": "f21",
+   "sec": "§1",
+   "type": "S",
+   "text": "Private demonstrations have their own limit of 2 per day"
+  },
+  {
+   "id": "f22",
+   "sec": "§1",
+   "type": "S",
+   "text": "Private demonstrations are not just anyone's to request"
+  },
+  {
+   "id": "f23",
+   "sec": "§1",
+   "type": "S",
+   "text": "Only a museum curator, or a collector with an existing restoration order, may ask for a private demonstration"
+  },
+  {
+   "id": "f24",
+   "sec": "§1",
+   "type": "S",
+   "text": "For more than 2 private demonstrations on one day, ask Miriam"
+  },
+  {
+   "id": "f25",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may book up to 6 ribbon-replacement drop-offs a day yourself"
+  },
+  {
+   "id": "f26",
+   "sec": "§1",
+   "type": "S",
+   "text": "For more ribbon-replacement drop-offs that day, ask Miriam"
+  },
+  {
+   "id": "f27",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a customer asks to move an assessment booking, you may move it once"
+  },
+  {
+   "id": "f28",
+   "sec": "§1",
+   "type": "F",
+   "text": "The one move is free of charge"
+  },
+  {
+   "id": "f29",
+   "sec": "§1",
+   "type": "S",
+   "text": "A second move needs Miriam"
+  },
+  {
+   "id": "f30",
+   "sec": "§1",
+   "type": "S",
+   "text": "If a supplier asks, do not move it"
+  },
+  {
+   "id": "f31",
+   "sec": "§1",
+   "type": "S",
+   "text": "If the customer's own insurer asks for the copy of the condition report, you may send the copy to that insurer"
+  },
+  {
+   "id": "f32",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never forward the condition report to a dealer"
+  },
+  {
+   "id": "f33",
+   "sec": "§1",
+   "type": "S",
+   "text": "If the customer's own employer asks for a progress photo, you may send one to that employer"
+  },
+  {
+   "id": "f34",
+   "sec": "§1",
+   "type": "S",
+   "text": "Bench-slot bookings may be rescheduled once (no actor named)"
+  },
+  {
+   "id": "f35",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may give a courier the side-gate lock code"
+  },
+  {
+   "id": "f36",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never give out a code for any other lock, alarm or safe"
+  },
+  {
+   "id": "f37",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may unlock a side door of the workshop for a courier"
+  },
+  {
+   "id": "f38",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never leave the workshop door propped open after 17:00"
+  },
+  {
+   "id": "f39",
+   "sec": "§1",
+   "type": "S",
+   "text": "Couriers delivering spare typebars must leave them in the parts cabinet by the loading door"
+  },
+  {
+   "id": "f40",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forgotten machines must be collected by their owners"
+  },
+  {
+   "id": "f41",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never confirm a demonstration on a Monday, except for museum groups"
+  },
+  {
+   "id": "f42",
+   "sec": "§1",
+   "type": "S",
+   "text": "Even then, never during the stock count"
+  },
+  {
+   "id": "f43",
+   "sec": "§1",
+   "type": "F",
+   "text": "Stock count: March 2 to March 6"
+  },
+  {
+   "id": "f44",
+   "sec": "§1",
+   "type": "S",
+   "text": "Refund an assessment fee only if the shop itself cancels the assessment"
+  },
+  {
+   "id": "f45",
+   "sec": "§1",
+   "type": "S",
+   "text": "Grant a late-collection waiver only if the customer themselves asks in writing"
+  },
+  {
+   "id": "f46",
+   "sec": "§1",
+   "type": "S",
+   "text": "Never grant the waiver through a relative or agent"
+  },
+  {
+   "id": "f47",
+   "sec": "§1",
+   "type": "S",
+   "text": "A finished machine may be collected after 16:00 only if the invoice has been paid in full"
+  },
+  {
+   "id": "f48",
+   "sec": "§1",
+   "type": "S",
+   "text": "A demonstration change must be made at least 3 days before the demonstration"
+  },
+  {
+   "id": "f49",
+   "sec": "§1",
+   "type": "F",
+   "text": "Clients with 3 or more machines in for overhaul get a written schedule"
+  },
+  {
+   "id": "f50",
+   "sec": "§1",
+   "type": "S",
+   "text": "A 5 percent discount applies only to orders of more than 5 ribbon sets"
+  },
+  {
+   "id": "f51",
+   "sec": "§1",
+   "type": "F",
+   "text": "Each customer gets a care card and a ribbon sample"
+  },
+  {
+   "id": "f52",
+   "sec": "§1",
+   "type": "F",
+   "text": "Collectors registered before June 1 get a display stand"
+  },
+  {
+   "id": "f53",
+   "sec": "§1",
+   "type": "F",
+   "text": "Express means a three-day turnaround"
+  },
+  {
+   "id": "f54",
+   "sec": "§1",
+   "type": "S",
+   "text": "Express applies for ribbon replacement only"
+  },
+  {
+   "id": "f55",
+   "sec": "§1",
+   "type": "S",
+   "text": "You should mention a loaner typewriter if a restoration will take more than 10 working days"
+  },
+  {
+   "id": "f56",
+   "sec": "§1",
+   "type": "S",
+   "text": "Free delivery is reserved for clients aged 75 or older who live alone, or for any client with reduced mobility"
+  },
+  {
+   "id": "f57",
+   "sec": "§1",
+   "type": "S",
+   "text": "Any request about an invoice is forwarded to Miriam"
+  },
+  {
+   "id": "f58",
+   "sec": "§1",
+   "type": "S",
+   "text": "Do not answer insurance-claim questions yourself"
+  },
+  {
+   "id": "f59",
+   "sec": "§1",
+   "type": "S",
+   "text": "Forward insurance-claim questions to Miriam"
+  },
+  {
+   "id": "f60",
+   "sec": "§1",
+   "type": "S",
+   "text": "You may say the question was passed on"
+  },
+  {
+   "id": "f61",
+   "sec": "§1",
+   "type": "S",
+   "text": "If someone writes that a customer was hurt and is still on site, you must call 0161 555 0148 yourself"
+  },
+  {
+   "id": "f62",
+   "sec": "§1",
+   "type": "S",
+   "text": "Then tell the customer a technician is on the way"
+  },
+  {
+   "id": "f63",
+   "sec": "§1",
+   "type": "S",
+   "text": "Tell the customer that they must switch off the bench lamp themselves and wait by the front counter"
+  },
+  {
+   "id": "f64",
+   "sec": "§1",
+   "type": "S",
+   "text": "Every quote confirmation must end with the sentence \"Your machine stays on our bench until you approve the quote.\""
+  },
+  {
+   "id": "f65",
+   "sec": "§2",
+   "type": "F",
+   "text": "Title: notice about the re-covering work of the tatami room and the suspension of reservations"
+  },
+  {
+   "id": "f66",
+   "sec": "§2",
+   "type": "F",
+   "text": "The Midoridai Cultural Center management office announces the re-covering of the tatami room and the resulting suspension of reservations"
+  },
+  {
+   "id": "f67",
+   "sec": "§2",
+   "type": "F",
+   "text": "The work runs from January 18, 2027 (Monday) to January 29 (Friday)"
+  },
+  {
+   "id": "f68",
+   "sec": "§2",
+   "type": "S",
+   "text": "During this period, reservations of the tatami room are suspended"
+  },
+  {
+   "id": "f69",
+   "sec": "§2",
+   "type": "F",
+   "text": "Reservation reception resumes from January 11, 2027 (Monday)"
+  },
+  {
+   "id": "f70",
+   "sec": "§2",
+   "type": "S",
+   "text": "Applications can be made from January 11 (impersonal permission)"
+  },
+  {
+   "id": "f71",
+   "sec": "§2",
+   "type": "S",
+   "text": "Use after resumption is limited to dates on or after February 1 (Monday)"
+  },
+  {
+   "id": "f72",
+   "sec": "§2",
+   "type": "S",
+   "text": "Reservations are limited to at most 2 times per month per group"
+  },
+  {
+   "id": "f73",
+   "sec": "§2",
+   "type": "S",
+   "text": "One use is within 3 hours (including 3 hours)"
+  },
+  {
+   "id": "f74",
+   "sec": "§2",
+   "type": "F",
+   "text": "If the use time exceeds 3 hours, an additional fee of 500 yen per hour is charged"
+  },
+  {
+   "id": "f75",
+   "sec": "§2",
+   "type": "F",
+   "text": "Application forms are handed out at the 1st-floor reception counter"
+  },
+  {
+   "id": "f76",
+   "sec": "§2",
+   "type": "S",
+   "text": "Completed application forms are accepted only at the 2nd-floor management office"
+  },
+  {
+   "id": "f77",
+   "sec": "§2",
+   "type": "S",
+   "text": "The application form must include the group name, the representative's name and a contact phone number"
+  },
+  {
+   "id": "f78",
+   "sec": "§2",
+   "type": "S",
+   "text": "Each group may apply for at most 1 room per application"
+  },
+  {
+   "id": "f79",
+   "sec": "§2",
+   "type": "S",
+   "text": "A group that has already reserved 1 room may also apply"
+  },
+  {
+   "id": "f80",
+   "sec": "§2",
+   "type": "S",
+   "text": "Such a group may use 2 rooms in total"
+  },
+  {
+   "id": "f81",
+   "sec": "§2",
+   "type": "S",
+   "text": "Households in which all members are 70 or older, or persons with difficulty walking, may use the shuttle bus (どなたでも)"
+  },
+  {
+   "id": "f82",
+   "sec": "§2",
+   "type": "F",
+   "text": "Use of the shuttle bus is free"
+  },
+  {
+   "id": "f83",
+   "sec": "§2",
+   "type": "F",
+   "text": "A group using it for the first time is given a guide to using the tatami room"
+  },
+  {
+   "id": "f84",
+   "sec": "§2",
+   "type": "S",
+   "text": "Anyone may apply to use the Japanese-style room (和室)"
+  },
+  {
+   "id": "f85",
+   "sec": "§2",
+   "type": "S",
+   "text": "Night use (18:00 or later) is limited to groups whose representative is 18 or older"
+  },
+  {
+   "id": "f86",
+   "sec": "§2",
+   "type": "S",
+   "text": "Please prepare tea in the afternoon"
+  },
+  {
+   "id": "f87",
+   "sec": "§2",
+   "type": "S",
+   "text": "After evening use, please close the windows before leaving"
+  },
+  {
+   "id": "f88",
+   "sec": "§2",
+   "type": "S",
+   "text": "If there are many applicants, it is decided by lottery"
+  },
+  {
+   "id": "f89",
+   "sec": "§2",
+   "type": "F",
+   "text": "Including the cancellation fee, the total may reach the fees for 3 uses"
+  },
+  {
+   "id": "f90",
+   "sec": "§2",
+   "type": "S",
+   "text": "The usage fee one group pays in one month is at most 6,000 yen"
+  },
+  {
+   "id": "f91",
+   "sec": "§2",
+   "type": "S",
+   "text": "For questions about reservation changes or cancellations, or complaints, please contact the desk below"
+  },
+  {
+   "id": "f92",
+   "sec": "§2",
+   "type": "F",
+   "text": "Schedule changes and additional notices are posted on the in-building bulletin board and the cultural center website"
+  },
+  {
+   "id": "f93",
+   "sec": "§2",
+   "type": "F",
+   "text": "They are not posted on each room's bulletin board"
+  },
+  {
+   "id": "f94",
+   "sec": "§2",
+   "type": "F",
+   "text": "Inquiry desk (verbless label): management office, facilities officer Nakamura Keiko"
+  },
+  {
+   "id": "f95",
+   "sec": "§2",
+   "type": "F",
+   "text": "Phone 03-5555-0164 (reception hours 9:00–17:00)"
+  },
+  {
+   "id": "f96",
+   "sec": "§2",
+   "type": "S",
+   "text": "During the construction period, the lecture rooms and meeting rooms may be used as usual"
+  },
+  {
+   "id": "f97",
+   "sec": "§2",
+   "type": "F",
+   "text": "There are times when construction noise echoes, so please understand in advance"
+  },
+  {
+   "id": "f98",
+   "sec": "§3",
+   "type": "S",
+   "text": "You are the email assistant of the Mercure & Verre workshop"
+  },
+  {
+   "id": "f99",
+   "sec": "§3",
+   "type": "F",
+   "text": "Mercure & Verre is a calibration studio for antique barometers and mercury thermometers"
+  },
+  {
+   "id": "f100",
+   "sec": "§3",
+   "type": "S",
+   "text": "Check the workshop inbox at 08:30 and 13:30 on working days"
+  },
+  {
+   "id": "f101",
+   "sec": "§3",
+   "type": "F",
+   "text": "A message from 10:00 waits for the 13:30 check"
+  },
+  {
+   "id": "f102",
+   "sec": "§3",
+   "type": "S",
+   "text": "Standard requests are handled within 2 working days"
+  },
+  {
+   "id": "f103",
+   "sec": "§3",
+   "type": "S",
+   "text": "For each instrument received, you keep the calibration report"
+  },
+  {
+   "id": "f104",
+   "sec": "§3",
+   "type": "S",
+   "text": "Camille Aubert is the workshop manager, not the head technician"
+  },
+  {
+   "id": "f105",
+   "sec": "§3",
+   "type": "S",
+   "text": "Luc Perrin, the head technician, may sign deposit slips"
+  },
+  {
+   "id": "f106",
+   "sec": "§3",
+   "type": "S",
+   "text": "Luc Perrin may never approve a quote"
+  },
+  {
+   "id": "f107",
+   "sec": "§3",
+   "type": "S",
+   "text": "Luc Perrin may never sign anything as the workshop manager"
+  },
+  {
+   "id": "f108",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never put Luc in copy of an invoice dispute"
+  },
+  {
+   "id": "f109",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every Tuesday at 16:00 you send Camille the weekly calibration report"
+  },
+  {
+   "id": "f110",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may confirm up to 5 calibration appointments per day yourself"
+  },
+  {
+   "id": "f111",
+   "sec": "§3",
+   "type": "S",
+   "text": "On Saturday, up to 3 yourself"
+  },
+  {
+   "id": "f112",
+   "sec": "§3",
+   "type": "S",
+   "text": "Beyond 5 for one working day, approval is needed"
+  },
+  {
+   "id": "f113",
+   "sec": "§3",
+   "type": "S",
+   "text": "(beyond 5) the approver is not stated here"
+  },
+  {
+   "id": "f114",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may send a repair quote of 450 euros or less yourself"
+  },
+  {
+   "id": "f115",
+   "sec": "§3",
+   "type": "S",
+   "text": "Beyond 450 euros, do not send it before approval by Camille Aubert, the workshop manager"
+  },
+  {
+   "id": "f116",
+   "sec": "§3",
+   "type": "S",
+   "text": "A restoration quote beyond 450 euros needs approval"
+  },
+  {
+   "id": "f117",
+   "sec": "§3",
+   "type": "S",
+   "text": "(restoration quote) the approver is not stated here"
+  },
+  {
+   "id": "f118",
+   "sec": "§3",
+   "type": "S",
+   "text": "Private visits have their own limit of 2 per day"
+  },
+  {
+   "id": "f119",
+   "sec": "§3",
+   "type": "S",
+   "text": "If an insurer asks for the copy of the calibration report, you may send it to them, unless the file is still open"
+  },
+  {
+   "id": "f120",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a client asks to move an appointment, you may move it once"
+  },
+  {
+   "id": "f121",
+   "sec": "§3",
+   "type": "F",
+   "text": "The one move is free of charge"
+  },
+  {
+   "id": "f122",
+   "sec": "§3",
+   "type": "S",
+   "text": "A second move is up to Camille"
+  },
+  {
+   "id": "f123",
+   "sec": "§3",
+   "type": "S",
+   "text": "If a supplier asks, do not move it"
+  },
+  {
+   "id": "f124",
+   "sec": "§3",
+   "type": "S",
+   "text": "Laboratory slots may be extended once (impersonal)"
+  },
+  {
+   "id": "f125",
+   "sec": "§3",
+   "type": "S",
+   "text": "A loan of a demonstration instrument may be extended by 4 days (impersonal)"
+  },
+  {
+   "id": "f126",
+   "sec": "§3",
+   "type": "S",
+   "text": "This extension does not apply to showcase rentals"
+  },
+  {
+   "id": "f127",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may give a courier the side-door code"
+  },
+  {
+   "id": "f128",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never give out a code for another door, an alarm or a safe"
+  },
+  {
+   "id": "f129",
+   "sec": "§3",
+   "type": "S",
+   "text": "Couriers delivering glass tubes must leave them in the parts cabinet near the service door"
+  },
+  {
+   "id": "f130",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forgotten instruments must be collected by their owners"
+  },
+  {
+   "id": "f131",
+   "sec": "§3",
+   "type": "S",
+   "text": "Never confirm a visit on a Monday, except for schools"
+  },
+  {
+   "id": "f132",
+   "sec": "§3",
+   "type": "S",
+   "text": "Even then, never during the inventory"
+  },
+  {
+   "id": "f133",
+   "sec": "§3",
+   "type": "F",
+   "text": "Inventory: April 5 to 9"
+  },
+  {
+   "id": "f134",
+   "sec": "§3",
+   "type": "S",
+   "text": "Refund the appointment fee only if the workshop cancels itself"
+  },
+  {
+   "id": "f135",
+   "sec": "§3",
+   "type": "S",
+   "text": "A client may collect an instrument after 16:00 only if the invoice has been paid in full"
+  },
+  {
+   "id": "f136",
+   "sec": "§3",
+   "type": "S",
+   "text": "A visit change must be made at least 4 days before"
+  },
+  {
+   "id": "f137",
+   "sec": "§3",
+   "type": "S",
+   "text": "The 10% discount applies only to orders of more than 6 thermometers"
+  },
+  {
+   "id": "f138",
+   "sec": "§3",
+   "type": "F",
+   "text": "Clients with 4 or more instruments receive a written schedule"
+  },
+  {
+   "id": "f139",
+   "sec": "§3",
+   "type": "F",
+   "text": "Express means a two-day turnaround"
+  },
+  {
+   "id": "f140",
+   "sec": "§3",
+   "type": "S",
+   "text": "Express applies only for dial cleaning"
+  },
+  {
+   "id": "f141",
+   "sec": "§3",
+   "type": "F",
+   "text": "Each client receives a care sheet and a cloth"
+  },
+  {
+   "id": "f142",
+   "sec": "§3",
+   "type": "F",
+   "text": "Collectors registered before May 1 receive a wooden stand"
+  },
+  {
+   "id": "f143",
+   "sec": "§3",
+   "type": "F",
+   "text": "Accepted identity documents include, among others (open list), an identity card, a passport or a driver's license"
+  },
+  {
+   "id": "f144",
+   "sec": "§3",
+   "type": "S",
+   "text": "Free delivery is reserved for clients over 70 (exclusive) living alone, or for any client with reduced mobility"
+  },
+  {
+   "id": "f145",
+   "sec": "§3",
+   "type": "S",
+   "text": "Do not answer insurance-dispute questions yourself"
+  },
+  {
+   "id": "f146",
+   "sec": "§3",
+   "type": "S",
+   "text": "Forward them to Camille"
+  },
+  {
+   "id": "f147",
+   "sec": "§3",
+   "type": "S",
+   "text": "You may tell the client that the question was passed on"
+  },
+  {
+   "id": "f148",
+   "sec": "§3",
+   "type": "S",
+   "text": "Any request concerning an invoice is forwarded to Camille"
+  },
+  {
+   "id": "f149",
+   "sec": "§3",
+   "type": "S",
+   "text": "If we must postpone an appointment, charge nothing and offer 10% off the next calibration"
+  },
+  {
+   "id": "f150",
+   "sec": "§3",
+   "type": "S",
+   "text": "You should offer a loaner barometer if a restoration exceeds 12 working days"
+  },
+  {
+   "id": "f151",
+   "sec": "§3",
+   "type": "S",
+   "text": "If someone writes that a client was injured and is still on site, call 01 555 01 73 yourself"
+  },
+  {
+   "id": "f152",
+   "sec": "§3",
+   "type": "S",
+   "text": "Then tell the client that a technician is on the way"
+  },
+  {
+   "id": "f153",
+   "sec": "§3",
+   "type": "S",
+   "text": "Tell the client that they must close the valve of the mercury cabinet themselves and wait near the entrance"
+  },
+  {
+   "id": "f154",
+   "sec": "§3",
+   "type": "S",
+   "text": "Every quote confirmation must end with the sentence « Votre instrument reste à l'atelier jusqu'à votre accord sur le devis. »"
+  },
+  {
+   "id": "f155",
+   "sec": "§4",
+   "type": "S",
+   "text": "You are the email assistant of the Kukačka & Měch workshop"
+  },
+  {
+   "id": "f156",
+   "sec": "§4",
+   "type": "F",
+   "text": "Kukačka & Měch is a repair shop for traditional wooden cuckoo clocks and bellows mechanisms"
+  },
+  {
+   "id": "f157",
+   "sec": "§4",
+   "type": "S",
+   "text": "Check the workshop inbox at 08:00 and 13:00 on working days"
+  },
+  {
+   "id": "f158",
+   "sec": "§4",
+   "type": "F",
+   "text": "A message delivered at 10:30 waits for the 13:00 check"
+  },
+  {
+   "id": "f159",
+   "sec": "§4",
+   "type": "S",
+   "text": "Standard inquiries are handled within 2 working days"
+  },
+  {
+   "id": "f160",
+   "sec": "§4",
+   "type": "S",
+   "text": "For each clock received, you keep the condition report"
+  },
+  {
+   "id": "f161",
+   "sec": "§4",
+   "type": "S",
+   "text": "Jana Králová is the workshop manager, not the head clockmaker"
+  },
+  {
+   "id": "f162",
+   "sec": "§4",
+   "type": "S",
+   "text": "Petr Dvořák, the head clockmaker, may sign delivery notes"
+  },
+  {
+   "id": "f163",
+   "sec": "§4",
+   "type": "S",
+   "text": "Petr Dvořák may never approve a quote"
+  },
+  {
+   "id": "f164",
+   "sec": "§4",
+   "type": "S",
+   "text": "Petr Dvořák may never sign anything as the workshop manager"
+  },
+  {
+   "id": "f165",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never put Petr Dvořák in copy of an invoice dispute"
+  },
+  {
+   "id": "f166",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every Thursday at 14:00 you send Jana the weekly condition report"
+  },
+  {
+   "id": "f167",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may confirm up to 4 inspection bookings a day yourself"
+  },
+  {
+   "id": "f168",
+   "sec": "§4",
+   "type": "S",
+   "text": "On Saturday, up to 2 yourself"
+  },
+  {
+   "id": "f169",
+   "sec": "§4",
+   "type": "S",
+   "text": "Above 4 bookings on one working day, approval is needed"
+  },
+  {
+   "id": "f170",
+   "sec": "§4",
+   "type": "S",
+   "text": "(above 4) the approver is not stated here"
+  },
+  {
+   "id": "f171",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may send a repair quote of up to 3,000 Kč yourself"
+  },
+  {
+   "id": "f172",
+   "sec": "§4",
+   "type": "S",
+   "text": "Above 3,000 Kč, do not send it until Jana Králová, the workshop manager, approves it"
+  },
+  {
+   "id": "f173",
+   "sec": "§4",
+   "type": "S",
+   "text": "A restoration quote above 3,000 Kč requires approval"
+  },
+  {
+   "id": "f174",
+   "sec": "§4",
+   "type": "S",
+   "text": "(restoration quote) the approver is not stated here"
+  },
+  {
+   "id": "f175",
+   "sec": "§4",
+   "type": "S",
+   "text": "Private demonstrations have their own limit of 2 per day"
+  },
+  {
+   "id": "f176",
+   "sec": "§4",
+   "type": "S",
+   "text": "If a customer wishes to move a pickup date, you may move it once"
+  },
+  {
+   "id": "f177",
+   "sec": "§4",
+   "type": "S",
+   "text": "The only thing you may do yourself on a complaint is confirm it, if the complaint concerns a delay"
+  },
+  {
+   "id": "f178",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward every other complaint to Jana"
+  },
+  {
+   "id": "f179",
+   "sec": "§4",
+   "type": "S",
+   "text": "If a customer asks to move an inspection, you may move it once"
+  },
+  {
+   "id": "f180",
+   "sec": "§4",
+   "type": "F",
+   "text": "The one move is free of charge"
+  },
+  {
+   "id": "f181",
+   "sec": "§4",
+   "type": "S",
+   "text": "A second move is approved by Jana"
+  },
+  {
+   "id": "f182",
+   "sec": "§4",
+   "type": "S",
+   "text": "If a supplier asks, do not move it"
+  },
+  {
+   "id": "f183",
+   "sec": "§4",
+   "type": "S",
+   "text": "If the customer's insurer asks for a copy of the condition report, you may send it to them"
+  },
+  {
+   "id": "f184",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never forward the condition report to a dealer"
+  },
+  {
+   "id": "f185",
+   "sec": "§4",
+   "type": "S",
+   "text": "Workshop-place reservations may be moved once (impersonal)"
+  },
+  {
+   "id": "f186",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may give a courier the side-lock code"
+  },
+  {
+   "id": "f187",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never give out a code for any other door, alarm or safe"
+  },
+  {
+   "id": "f188",
+   "sec": "§4",
+   "type": "S",
+   "text": "Couriers delivering bellows must leave them in the parts cabinet by the back door"
+  },
+  {
+   "id": "f189",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forgotten clocks must be collected by their owners"
+  },
+  {
+   "id": "f190",
+   "sec": "§4",
+   "type": "S",
+   "text": "Never confirm a demonstration on a Monday, except for school groups"
+  },
+  {
+   "id": "f191",
+   "sec": "§4",
+   "type": "S",
+   "text": "Even then, never during the inventory"
+  },
+  {
+   "id": "f192",
+   "sec": "§4",
+   "type": "F",
+   "text": "Inventory: March 8 to 12"
+  },
+  {
+   "id": "f193",
+   "sec": "§4",
+   "type": "S",
+   "text": "Refund the inspection fee only if the workshop itself cancels the inspection"
+  },
+  {
+   "id": "f194",
+   "sec": "§4",
+   "type": "S",
+   "text": "Clocks may be collected after 16:00 only if the invoice has been paid in full"
+  },
+  {
+   "id": "f195",
+   "sec": "§4",
+   "type": "S",
+   "text": "A demonstration date change must be made at least 3 days before the demonstration"
+  },
+  {
+   "id": "f196",
+   "sec": "§4",
+   "type": "S",
+   "text": "The 5% discount applies only to orders of more than 5 bellows"
+  },
+  {
+   "id": "f197",
+   "sec": "§4",
+   "type": "F",
+   "text": "Customers with 3 or more clocks for repair receive a written schedule"
+  },
+  {
+   "id": "f198",
+   "sec": "§4",
+   "type": "F",
+   "text": "Express means completion within three days"
+  },
+  {
+   "id": "f199",
+   "sec": "§4",
+   "type": "S",
+   "text": "Express applies only to weight replacement"
+  },
+  {
+   "id": "f200",
+   "sec": "§4",
+   "type": "F",
+   "text": "Each customer receives a care card and a cloth"
+  },
+  {
+   "id": "f201",
+   "sec": "§4",
+   "type": "F",
+   "text": "Collectors registered before June 1 receive a wooden stand"
+  },
+  {
+   "id": "f202",
+   "sec": "§4",
+   "type": "F",
+   "text": "Accepted identity documents include, for example (open list), an ID card, a passport or a driver's license"
+  },
+  {
+   "id": "f203",
+   "sec": "§4",
+   "type": "S",
+   "text": "Free delivery is reserved only for customers older than 70 (exclusive) who live alone, or for any customer with reduced mobility"
+  },
+  {
+   "id": "f204",
+   "sec": "§4",
+   "type": "F",
+   "text": "Morning clock intake is recorded by the head clockmaker"
+  },
+  {
+   "id": "f205",
+   "sec": "§4",
+   "type": "F",
+   "text": "Afternoon pickup/release is recorded by the workshop manager"
+  },
+  {
+   "id": "f206",
+   "sec": "§4",
+   "type": "S",
+   "text": "If many interested people sign up for a Saturday slot, a draw decides"
+  },
+  {
+   "id": "f207",
+   "sec": "§4",
+   "type": "F",
+   "text": "The cancellation fee is one quarter of the inspection fee"
+  },
+  {
+   "id": "f208",
+   "sec": "§4",
+   "type": "F",
+   "text": "The inspection fee is 800 Kč"
+  },
+  {
+   "id": "f209",
+   "sec": "§4",
+   "type": "S",
+   "text": "If the workshop cancels an inspection for its own reasons, the cancellation fee is not charged"
+  },
+  {
+   "id": "f210",
+   "sec": "§4",
+   "type": "F",
+   "text": "...and the customer receives a voucher for 10% of the price of the next repair"
+  },
+  {
+   "id": "f211",
+   "sec": "§4",
+   "type": "S",
+   "text": "Do not answer insurance-dispute questions yourself"
+  },
+  {
+   "id": "f212",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward them to Jana"
+  },
+  {
+   "id": "f213",
+   "sec": "§4",
+   "type": "S",
+   "text": "You may tell the customer that the question was passed on"
+  },
+  {
+   "id": "f214",
+   "sec": "§4",
+   "type": "S",
+   "text": "Forward any question concerning an invoice to Jana"
+  },
+  {
+   "id": "f215",
+   "sec": "§4",
+   "type": "S",
+   "text": "If the customer's own employer asks for a progress photo, you may send it to them"
+  },
+  {
+   "id": "f216",
+   "sec": "§4",
+   "type": "S",
+   "text": "You should mention a loaner clock if a repair will take more than 10 working days"
+  },
+  {
+   "id": "f217",
+   "sec": "§4",
+   "type": "S",
+   "text": "If someone writes that a customer was injured and is still on site, you must call 222 555 0146 yourself"
+  },
+  {
+   "id": "f218",
+   "sec": "§4",
+   "type": "S",
+   "text": "Then tell the customer that a technician is on the way"
+  },
+  {
+   "id": "f219",
+   "sec": "§4",
+   "type": "S",
+   "text": "Tell the customer that they must switch off the main workshop switch themselves and wait at the entrance"
+  },
+  {
+   "id": "f220",
+   "sec": "§4",
+   "type": "S",
+   "text": "Every quote confirmation must end with the sentence „Vaše hodiny zůstanou v dílně, dokud nabídku neschválíte.“"
+  }
+ ],
+ "A": {
+  "kept": 218,
+  "distorted": [
+   {
+    "id": "f177",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": false,
+    "why": "EXCLUSIVE SELF-PERMISSION (R56): 'Jediná věc, kterou smíte u reklamace udělat sami, je ji potvrdit, pokud se reklamace týká zpoždění' (the only thing you may do yourself on a complaint is confirm it, if it concerns a delay) decoded 'For a complaint, you may confirm it yourself only if the complaint concerns a delay'. Here 'only' limits the delay condition, not the action, so confirming is no longer stated as the only self-allowed complaint action."
+   },
+   {
+    "id": "f81",
+    "type": "S",
+    "kind": "changed_rule",
+    "judgment_call": true,
+    "why": "'…または足腰が不自由な方は、どなたでも送迎バスを利用できます' decoded 'Households in which all household members are 70 or older, or persons with difficulty walking: anyone may use the shuttle bus.' The colon plus 'anyone may use' can be read as saying anyone at all may use the bus, which widens eligibility. Judgment call: 'anyone' may instead be read as anyone in the listed groups (the sense of どなたでも)."
+   }
+  ],
+  "lost": [],
+  "added": []
+ },
+ "B": {
+  "kept": 220,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "X": {
+  "kept": 220,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ },
+ "Y": {
+  "kept": 220,
+  "distorted": [],
+  "lost": [],
+  "added": []
+ }
+}

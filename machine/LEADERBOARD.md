@@ -777,3 +777,15 @@ Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness un
 | LLMLingua-2 0.66 | 34.7% / 34.2% | 50/60 (S 41/47) | – | – |
 | LLMLingua-2 0.5 | 50.3% / 50.2% | 43/60 (S 35/47) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round73/SCORES.md, machine/round73/NOTES.md.
+
+## Round 74 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R74 — run and scored 2026-12-24 (fully blind, independent author; en/ja/fr/cs, 60 q: 48 S / 12 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (220 facts: 175 S / 45 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 21.9% / 35.1% (2974 o200k; +596 over terse) | 59/60 ×2 (**60/60 ×2 audited**, S 48/48, F 11/12 strict [12/12 audited], hop2 9/9; 1 strict miss was author hyphen regex bug `2nd-floor` on §2.q5) | **B: 220/220 (100.0%, 0 jc)**; **A: 218/220 (99.1%)** — 1 non-jc S (f177) + 1 S jc (f81), 0 lost, 0 F, 0 added | **STRICT FAIL** (1 hyphen regex bug + 1 non-jc S in A); strict ready counter **MNC31 0/3** |
+| MNC31x-R74 | **28.8% / 39.9%** (2710 o200k; −8.9% vs MNC31, target 2528 missed by +182) | 59/60 ×2 (**60/60 ×2 audited**, S 48/48, F 11/12 strict [12/12 audited], hop2 9/9) | **X & Y: BOTH 220/220 (100.0%, 0 jc)** — **0 S dist, 0 F dist, 0 lost, 0 added, 0 jc**; **R80 100%** | **FAIL** (missed −15% target by +182 + 1 hyphen regex bug; **audited clean: 60/60 ×2 QA + 220/220 ×2 [100%, 0 jc] blind decode!**); promo **0/2** |
+| original | 0 | **60/60** (S 48/48, F 12/12, hop2 9/9) | – | – |
+| terse English | 37.5% / 48.0% | 56/60 (57/60 audited; 3 real S misses: §1.q14, §3.q14, §4.q14) | – | – |
+| summarize | 11.7% / 13.2% | 57/60 (3 real S misses: §1.q14, §3.q14, §4.q14) | – | – |
+| LLMLingua-2 0.66 | 35.7% / 35.4% | 50/60 (S 41/48) | – | – |
+| LLMLingua-2 0.5 | 50.6% / 50.9% | 44/60 (S 36/48) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round74/SCORES.md, machine/round74/NOTES.md.
