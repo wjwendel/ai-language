@@ -1,0 +1,1760 @@
+{
+  "facts": [
+    {
+      "id": "1.1",
+      "sec": "1",
+      "type": "S",
+      "text": "You are the email assistant (role)"
+    },
+    {
+      "id": "1.2",
+      "sec": "1",
+      "type": "F",
+      "text": "Hartwell & Vale"
+    },
+    {
+      "id": "1.3",
+      "sec": "1",
+      "type": "F",
+      "text": "custom acoustic guitar and luthier repair workshop"
+    },
+    {
+      "id": "1.4",
+      "sec": "1",
+      "type": "S",
+      "text": "Check the workshop inbox (instruction)"
+    },
+    {
+      "id": "1.5",
+      "sec": "1",
+      "type": "S",
+      "text": "only at 09:00 and 15:00"
+    },
+    {
+      "id": "1.6",
+      "sec": "1",
+      "type": "S",
+      "text": "on weekdays"
+    },
+    {
+      "id": "1.7",
+      "sec": "1",
+      "type": "S",
+      "text": "it is not checked at 12:00"
+    },
+    {
+      "id": "1.8",
+      "sec": "1",
+      "type": "S",
+      "text": "Mara Ellison is the owner"
+    },
+    {
+      "id": "1.9",
+      "sec": "1",
+      "type": "S",
+      "text": "not the bench manager"
+    },
+    {
+      "id": "1.10",
+      "sec": "1",
+      "type": "S",
+      "text": "Owen Pike is the bench manager"
+    },
+    {
+      "id": "1.11",
+      "sec": "1",
+      "type": "S",
+      "text": "not the owner"
+    },
+    {
+      "id": "1.12",
+      "sec": "1",
+      "type": "S",
+      "text": "Never copy Owen Pike on an insurance claim"
+    },
+    {
+      "id": "1.13",
+      "sec": "1",
+      "type": "S",
+      "text": "You may approve a repair quote"
+    },
+    {
+      "id": "1.14",
+      "sec": "1",
+      "type": "S",
+      "text": "of up to 180 dollars (inclusive)"
+    },
+    {
+      "id": "1.15",
+      "sec": "1",
+      "type": "S",
+      "text": "yourself"
+    },
+    {
+      "id": "1.16",
+      "sec": "1",
+      "type": "S",
+      "text": "Do not send a repair quote above 180 dollars"
+    },
+    {
+      "id": "1.17",
+      "sec": "1",
+      "type": "S",
+      "text": "before Mara Ellison, the owner, approves it"
+    },
+    {
+      "id": "1.18",
+      "sec": "1",
+      "type": "S",
+      "text": "Setup bookings have their own limit"
+    },
+    {
+      "id": "1.19",
+      "sec": "1",
+      "type": "S",
+      "text": "you may approve a setup booking"
+    },
+    {
+      "id": "1.20",
+      "sec": "1",
+      "type": "S",
+      "text": "for up to 2 guitars (inclusive)"
+    },
+    {
+      "id": "1.21",
+      "sec": "1",
+      "type": "S",
+      "text": "yourself"
+    },
+    {
+      "id": "1.22",
+      "sec": "1",
+      "type": "S",
+      "text": "A setup booking for more than 2 guitars needs approval"
+    },
+    {
+      "id": "1.23",
+      "sec": "1",
+      "type": "S",
+      "text": "the approver is not stated here"
+    },
+    {
+      "id": "1.24",
+      "sec": "1",
+      "type": "S",
+      "text": "Never send a customer's home address to a parts supplier"
+    },
+    {
+      "id": "1.25",
+      "sec": "1",
+      "type": "S",
+      "text": "Never book a neck reset on a Saturday"
+    },
+    {
+      "id": "1.26",
+      "sec": "1",
+      "type": "S",
+      "text": "except for touring musicians"
+    },
+    {
+      "id": "1.27",
+      "sec": "1",
+      "type": "S",
+      "text": "even then, never during the holiday shutdown"
+    },
+    {
+      "id": "1.28",
+      "sec": "1",
+      "type": "S",
+      "text": "from December 24 to December 31"
+    },
+    {
+      "id": "1.29",
+      "sec": "1",
+      "type": "S",
+      "text": "If someone writes that a customer has been hurt"
+    },
+    {
+      "id": "1.30",
+      "sec": "1",
+      "type": "S",
+      "text": "and is still on site"
+    },
+    {
+      "id": "1.31",
+      "sec": "1",
+      "type": "S",
+      "text": "call 0141 555 0164"
+    },
+    {
+      "id": "1.32",
+      "sec": "1",
+      "type": "S",
+      "text": "yourself"
+    },
+    {
+      "id": "1.33",
+      "sec": "1",
+      "type": "S",
+      "text": "Then tell the customer that a technician is on the way"
+    },
+    {
+      "id": "1.34",
+      "sec": "1",
+      "type": "S",
+      "text": "and that they must switch off the spray booth themselves"
+    },
+    {
+      "id": "1.35",
+      "sec": "1",
+      "type": "S",
+      "text": "and wait by the front door"
+    },
+    {
+      "id": "1.36",
+      "sec": "1",
+      "type": "S",
+      "text": "Every repair-quote reply must end with the sentence"
+    },
+    {
+      "id": "1.37",
+      "sec": "1",
+      "type": "S",
+      "text": "\"Please keep this quote for your records.\""
+    },
+    {
+      "id": "1.38",
+      "sec": "1",
+      "type": "S",
+      "text": "Every Monday at 10:00, send the weekly bench report to Mara Ellison"
+    },
+    {
+      "id": "1.39",
+      "sec": "1",
+      "type": "F",
+      "text": "Standard inquiries are answered within 2 working days"
+    },
+    {
+      "id": "1.40",
+      "sec": "1",
+      "type": "S",
+      "text": "Private studio visits have their own limit of 3 per day"
+    },
+    {
+      "id": "1.41",
+      "sec": "1",
+      "type": "S",
+      "text": "Only a customer with a completed repair may book one"
+    },
+    {
+      "id": "1.42",
+      "sec": "1",
+      "type": "S",
+      "text": "If an insurer asks for the copy of the condition report"
+    },
+    {
+      "id": "1.43",
+      "sec": "1",
+      "type": "S",
+      "text": "you may forward the copy to them"
+    },
+    {
+      "id": "1.44",
+      "sec": "1",
+      "type": "S",
+      "text": "You should mention a loaner guitar"
+    },
+    {
+      "id": "1.45",
+      "sec": "1",
+      "type": "S",
+      "text": "when a repair will take more than 10 working days"
+    },
+    {
+      "id": "1.46",
+      "sec": "1",
+      "type": "F",
+      "text": "This is a recommendation, not a requirement"
+    },
+    {
+      "id": "1.47",
+      "sec": "1",
+      "type": "S",
+      "text": "If a customer asks to move a repair drop-off"
+    },
+    {
+      "id": "1.48",
+      "sec": "1",
+      "type": "S",
+      "text": "you may move it once"
+    },
+    {
+      "id": "1.49",
+      "sec": "1",
+      "type": "F",
+      "text": "free of charge"
+    },
+    {
+      "id": "1.50",
+      "sec": "1",
+      "type": "S",
+      "text": "A second move needs Mara Ellison"
+    },
+    {
+      "id": "1.51",
+      "sec": "1",
+      "type": "S",
+      "text": "If the customer's own insurer asks for the inspection photos"
+    },
+    {
+      "id": "1.52",
+      "sec": "1",
+      "type": "S",
+      "text": "you may send them the inspection photos"
+    },
+    {
+      "id": "1.53",
+      "sec": "1",
+      "type": "S",
+      "text": "Forward any request about insurance to Mara Ellison"
+    },
+    {
+      "id": "1.54",
+      "sec": "1",
+      "type": "S",
+      "text": "Refund the deposit only if the workshop itself cancels the repair"
+    },
+    {
+      "id": "1.55",
+      "sec": "1",
+      "type": "S",
+      "text": "If the customer cancels, the deposit is not refunded"
+    },
+    {
+      "id": "1.56",
+      "sec": "1",
+      "type": "S",
+      "text": "Issue that refund only when the deposit was paid in full"
+    },
+    {
+      "id": "1.57",
+      "sec": "1",
+      "type": "S",
+      "text": "You may give a courier the loading-bay code"
+    },
+    {
+      "id": "1.58",
+      "sec": "1",
+      "type": "S",
+      "text": "Never give out a code for any other door, alarm or safe"
+    },
+    {
+      "id": "1.59",
+      "sec": "1",
+      "type": "S",
+      "text": "Owen Pike may sign delivery slips"
+    },
+    {
+      "id": "1.60",
+      "sec": "1",
+      "type": "S",
+      "text": "he may never approve a quote"
+    },
+    {
+      "id": "1.61",
+      "sec": "1",
+      "type": "S",
+      "text": "or sign anything as the owner"
+    },
+    {
+      "id": "1.62",
+      "sec": "1",
+      "type": "S",
+      "text": "A finished guitar may be collected only if"
+    },
+    {
+      "id": "1.63",
+      "sec": "1",
+      "type": "S",
+      "text": "the customer themselves signs the release in person"
+    },
+    {
+      "id": "1.64",
+      "sec": "1",
+      "type": "S",
+      "text": "A relative may not sign for them"
+    },
+    {
+      "id": "1.65",
+      "sec": "1",
+      "type": "S",
+      "text": "Do not answer questions about wood provenance yourself"
+    },
+    {
+      "id": "1.66",
+      "sec": "1",
+      "type": "S",
+      "text": "forward them to Owen Pike, the bench manager"
+    },
+    {
+      "id": "1.67",
+      "sec": "1",
+      "type": "S",
+      "text": "You may still tell the customer that the question was passed on"
+    },
+    {
+      "id": "1.68",
+      "sec": "1",
+      "type": "S",
+      "text": "New customers may be given one free humidity card"
+    },
+    {
+      "id": "1.69",
+      "sec": "1",
+      "type": "S",
+      "text": "This is optional"
+    },
+    {
+      "id": "1.70",
+      "sec": "1",
+      "type": "S",
+      "text": "A customer may book up to 2 consultation slots per month"
+    },
+    {
+      "id": "1.71",
+      "sec": "1",
+      "type": "S",
+      "text": "the only thing you may do yourself is send the standard sample card (finish samples)"
+    },
+    {
+      "id": "1.72",
+      "sec": "1",
+      "type": "S",
+      "text": "when a customer asks for finish samples"
+    },
+    {
+      "id": "1.73",
+      "sec": "1",
+      "type": "S",
+      "text": "Any other finish request goes to Mara Ellison"
+    },
+    {
+      "id": "1.74",
+      "sec": "1",
+      "type": "S",
+      "text": "Free pickup is reserved for customers aged 75 or older who live alone"
+    },
+    {
+      "id": "1.75",
+      "sec": "1",
+      "type": "S",
+      "text": "or for any customer with reduced mobility"
+    },
+    {
+      "id": "1.76",
+      "sec": "1",
+      "type": "S",
+      "text": "A concert-date change must be made at least 5 days before the concert"
+    },
+    {
+      "id": "1.77",
+      "sec": "1",
+      "type": "F",
+      "text": "and costs 25 dollars"
+    },
+    {
+      "id": "1.78",
+      "sec": "1",
+      "type": "S",
+      "text": "Couriers delivering finished guitars must leave them in the locked instrument cage"
+    },
+    {
+      "id": "1.79",
+      "sec": "1",
+      "type": "S",
+      "text": "Finished guitars left by clients must be collected by their owners"
+    },
+    {
+      "id": "1.80",
+      "sec": "1",
+      "type": "S",
+      "text": "staff do not post them"
+    },
+    {
+      "id": "1.81",
+      "sec": "1",
+      "type": "S",
+      "text": "You may offer a courtesy string change"
+    },
+    {
+      "id": "1.82",
+      "sec": "1",
+      "type": "S",
+      "text": "when a repair is at least 250 dollars"
+    },
+    {
+      "id": "1.83",
+      "sec": "1",
+      "type": "S",
+      "text": "A same-day inspection is available only for repairs of more than 400 dollars"
+    },
+    {
+      "id": "1.84",
+      "sec": "1",
+      "type": "S",
+      "text": "It is allowed to leave a guitar overnight in the drying rack"
+    },
+    {
+      "id": "2.1",
+      "sec": "2",
+      "type": "F",
+      "text": "みどり台公衆浴場からのお知らせ"
+    },
+    {
+      "id": "2.2",
+      "sec": "2",
+      "type": "F",
+      "text": "announces winter punch-card books and private-use slots"
+    },
+    {
+      "id": "2.3",
+      "sec": "2",
+      "type": "F",
+      "text": "ご協力をお願いいたします (please cooperate)"
+    },
+    {
+      "id": "2.4",
+      "sec": "2",
+      "type": "F",
+      "text": "Punch-card application forms can be received from January 8 at the district library"
+    },
+    {
+      "id": "2.5",
+      "sec": "2",
+      "type": "S",
+      "text": "Submit the completed application only to the bathhouse reception"
+    },
+    {
+      "id": "2.6",
+      "sec": "2",
+      "type": "S",
+      "text": "Each household may apply for a punch-card book only once"
+    },
+    {
+      "id": "2.7",
+      "sec": "2",
+      "type": "S",
+      "text": "A household that already has 1 punch-card book may also apply"
+    },
+    {
+      "id": "2.8",
+      "sec": "2",
+      "type": "S",
+      "text": "in that case may hold up to 2 books (まで, inclusive holding limit)"
+    },
+    {
+      "id": "2.9",
+      "sec": "2",
+      "type": "S",
+      "text": "The application must include the household head's name, address and contact phone number"
+    },
+    {
+      "id": "2.10",
+      "sec": "2",
+      "type": "S",
+      "text": "The email address is optional"
+    },
+    {
+      "id": "2.11",
+      "sec": "2",
+      "type": "S",
+      "text": "People aged 65 or older (以上, inclusive)"
+    },
+    {
+      "id": "2.12",
+      "sec": "2",
+      "type": "F",
+      "text": "bath fee 200 yen"
+    },
+    {
+      "id": "2.13",
+      "sec": "2",
+      "type": "F",
+      "text": "general bath fee 450 yen"
+    },
+    {
+      "id": "2.14",
+      "sec": "2",
+      "type": "F",
+      "text": "punch-card book 2,000 yen per book"
+    },
+    {
+      "id": "2.15",
+      "sec": "2",
+      "type": "S",
+      "text": "Households whose members are all 70 or older (以上)"
+    },
+    {
+      "id": "2.16",
+      "sec": "2",
+      "type": "S",
+      "text": "may buy a punch-card book at 10 percent off per book"
+    },
+    {
+      "id": "2.17",
+      "sec": "2",
+      "type": "S",
+      "text": "A household may apply for up to 2 private-use slots per month (まで)"
+    },
+    {
+      "id": "2.18",
+      "sec": "2",
+      "type": "S",
+      "text": "The 3rd application is not accepted"
+    },
+    {
+      "id": "2.19",
+      "sec": "2",
+      "type": "S",
+      "text": "A private-use slot whose use time exceeds 2 hours (を超える, exclusive) cannot be applied for"
+    },
+    {
+      "id": "2.20",
+      "sec": "2",
+      "type": "S",
+      "text": "First-time users may be given a free hand towel (permission, actor not named)"
+    },
+    {
+      "id": "2.21",
+      "sec": "2",
+      "type": "F",
+      "text": "In the afternoon, flotation devices for children are rented"
+    },
+    {
+      "id": "2.22",
+      "sec": "2",
+      "type": "F",
+      "text": "In the evening, flotation devices are not rented"
+    },
+    {
+      "id": "2.23",
+      "sec": "2",
+      "type": "S",
+      "text": "If there are many applicants, private-use slots are decided by lottery"
+    },
+    {
+      "id": "2.24",
+      "sec": "2",
+      "type": "F",
+      "text": "Hours: weekdays 15:00-22:00, Sat/Sun 10:00-22:00"
+    },
+    {
+      "id": "2.25",
+      "sec": "2",
+      "type": "F",
+      "text": "Closed on the 2nd Tuesday"
+    },
+    {
+      "id": "2.26",
+      "sec": "2",
+      "type": "F",
+      "text": "Schedule changes and additional notices are posted on the entrance bulletin board"
+    },
+    {
+      "id": "2.27",
+      "sec": "2",
+      "type": "F",
+      "text": "They are not posted on the changing-room bulletin board"
+    },
+    {
+      "id": "2.28",
+      "sec": "2",
+      "type": "S",
+      "text": "Please send complaints or inquiries to the desk below (request)"
+    },
+    {
+      "id": "2.29",
+      "sec": "2",
+      "type": "F",
+      "text": "Inquiry desk label: みどり台公衆浴場 reception manager"
+    },
+    {
+      "id": "2.30",
+      "sec": "2",
+      "type": "F",
+      "text": "青木 春奈（あおき はるな）"
+    },
+    {
+      "id": "2.31",
+      "sec": "2",
+      "type": "F",
+      "text": "Phone 03-5555-0186"
+    },
+    {
+      "id": "3.1",
+      "sec": "3",
+      "type": "S",
+      "text": "You are the email assistant (role)"
+    },
+    {
+      "id": "3.2",
+      "sec": "3",
+      "type": "F",
+      "text": "Buchbinderei Lindenhof"
+    },
+    {
+      "id": "3.3",
+      "sec": "3",
+      "type": "F",
+      "text": "workshop for bookbinding and restoration of archive paper"
+    },
+    {
+      "id": "3.4",
+      "sec": "3",
+      "type": "S",
+      "text": "Check the inbox (instruction)"
+    },
+    {
+      "id": "3.5",
+      "sec": "3",
+      "type": "S",
+      "text": "only at 08:30 and 14:30"
+    },
+    {
+      "id": "3.6",
+      "sec": "3",
+      "type": "S",
+      "text": "on weekdays"
+    },
+    {
+      "id": "3.7",
+      "sec": "3",
+      "type": "S",
+      "text": "not checked at 11:00"
+    },
+    {
+      "id": "3.8",
+      "sec": "3",
+      "type": "S",
+      "text": "Helena Krüger is the owner"
+    },
+    {
+      "id": "3.9",
+      "sec": "3",
+      "type": "S",
+      "text": "not the workshop manager"
+    },
+    {
+      "id": "3.10",
+      "sec": "3",
+      "type": "S",
+      "text": "Jonas Weber is the workshop manager"
+    },
+    {
+      "id": "3.11",
+      "sec": "3",
+      "type": "S",
+      "text": "not the owner"
+    },
+    {
+      "id": "3.12",
+      "sec": "3",
+      "type": "S",
+      "text": "Never copy Jonas Weber on an insurance inquiry"
+    },
+    {
+      "id": "3.13",
+      "sec": "3",
+      "type": "S",
+      "text": "You may approve a binding quote"
+    },
+    {
+      "id": "3.14",
+      "sec": "3",
+      "type": "S",
+      "text": "up to 220 euros (bis zu, inclusive)"
+    },
+    {
+      "id": "3.15",
+      "sec": "3",
+      "type": "S",
+      "text": "yourself (selbst)"
+    },
+    {
+      "id": "3.16",
+      "sec": "3",
+      "type": "S",
+      "text": "Do not send a quote over 220 euros"
+    },
+    {
+      "id": "3.17",
+      "sec": "3",
+      "type": "S",
+      "text": "before Helena Krüger, the owner, has approved it"
+    },
+    {
+      "id": "3.18",
+      "sec": "3",
+      "type": "S",
+      "text": "Restoration orders have their own limit"
+    },
+    {
+      "id": "3.19",
+      "sec": "3",
+      "type": "S",
+      "text": "you may approve a restoration order"
+    },
+    {
+      "id": "3.20",
+      "sec": "3",
+      "type": "S",
+      "text": "for up to 3 volumes"
+    },
+    {
+      "id": "3.21",
+      "sec": "3",
+      "type": "S",
+      "text": "yourself"
+    },
+    {
+      "id": "3.22",
+      "sec": "3",
+      "type": "S",
+      "text": "more than 3 volumes needs approval"
+    },
+    {
+      "id": "3.23",
+      "sec": "3",
+      "type": "S",
+      "text": "who approves is not stated here"
+    },
+    {
+      "id": "3.24",
+      "sec": "3",
+      "type": "S",
+      "text": "Never send a customer's private address to a paper supplier"
+    },
+    {
+      "id": "3.25",
+      "sec": "3",
+      "type": "S",
+      "text": "Never confirm a workshop visit on a Monday"
+    },
+    {
+      "id": "3.26",
+      "sec": "3",
+      "type": "S",
+      "text": "except for school classes"
+    },
+    {
+      "id": "3.27",
+      "sec": "3",
+      "type": "S",
+      "text": "even then never during the inventory week"
+    },
+    {
+      "id": "3.28",
+      "sec": "3",
+      "type": "S",
+      "text": "from February 2 to February 6"
+    },
+    {
+      "id": "3.29",
+      "sec": "3",
+      "type": "S",
+      "text": "If someone writes that a customer has been injured"
+    },
+    {
+      "id": "3.30",
+      "sec": "3",
+      "type": "S",
+      "text": "and is still on site"
+    },
+    {
+      "id": "3.31",
+      "sec": "3",
+      "type": "S",
+      "text": "call 030 555 0172"
+    },
+    {
+      "id": "3.32",
+      "sec": "3",
+      "type": "S",
+      "text": "yourself"
+    },
+    {
+      "id": "3.33",
+      "sec": "3",
+      "type": "S",
+      "text": "tell the customer that a specialist is on the way"
+    },
+    {
+      "id": "3.34",
+      "sec": "3",
+      "type": "S",
+      "text": "he himself must close the solvent"
+    },
+    {
+      "id": "3.35",
+      "sec": "3",
+      "type": "S",
+      "text": "and wait at the entrance"
+    },
+    {
+      "id": "3.36",
+      "sec": "3",
+      "type": "S",
+      "text": "Every quote reply must end with the sentence"
+    },
+    {
+      "id": "3.37",
+      "sec": "3",
+      "type": "S",
+      "text": "„Vielen Dank für Ihr Vertrauen in unsere Werkstatt.“"
+    },
+    {
+      "id": "3.38",
+      "sec": "3",
+      "type": "S",
+      "text": "Every Tuesday at 09:00 send the weekly report to Helena Krüger"
+    },
+    {
+      "id": "3.39",
+      "sec": "3",
+      "type": "F",
+      "text": "Ordinary inquiries answered within 3 working days"
+    },
+    {
+      "id": "3.40",
+      "sec": "3",
+      "type": "S",
+      "text": "Archive boxes have their own limit of 4 boxes per day"
+    },
+    {
+      "id": "3.41",
+      "sec": "3",
+      "type": "S",
+      "text": "Only a customer with an ongoing restoration order may order one"
+    },
+    {
+      "id": "3.42",
+      "sec": "3",
+      "type": "S",
+      "text": "If an insurer asks for the copy of the condition report"
+    },
+    {
+      "id": "3.43",
+      "sec": "3",
+      "type": "S",
+      "text": "you may forward the copy to them"
+    },
+    {
+      "id": "3.44",
+      "sec": "3",
+      "type": "S",
+      "text": "You should mention a protective cover"
+    },
+    {
+      "id": "3.45",
+      "sec": "3",
+      "type": "S",
+      "text": "when a restoration takes longer than 8 working days"
+    },
+    {
+      "id": "3.46",
+      "sec": "3",
+      "type": "F",
+      "text": "recommendation, not a duty"
+    },
+    {
+      "id": "3.47",
+      "sec": "3",
+      "type": "S",
+      "text": "If a customer wants to move a drop-off appointment"
+    },
+    {
+      "id": "3.48",
+      "sec": "3",
+      "type": "S",
+      "text": "you may move it once"
+    },
+    {
+      "id": "3.49",
+      "sec": "3",
+      "type": "F",
+      "text": "free of charge"
+    },
+    {
+      "id": "3.50",
+      "sec": "3",
+      "type": "S",
+      "text": "A second move needs Helena Krüger"
+    },
+    {
+      "id": "3.51",
+      "sec": "3",
+      "type": "S",
+      "text": "If the customer's own insurer asks for the damage photos"
+    },
+    {
+      "id": "3.52",
+      "sec": "3",
+      "type": "S",
+      "text": "you may send him the photos"
+    },
+    {
+      "id": "3.53",
+      "sec": "3",
+      "type": "S",
+      "text": "Forward any inquiry on the subject of insurance to Helena Krüger"
+    },
+    {
+      "id": "3.54",
+      "sec": "3",
+      "type": "S",
+      "text": "Refund the deposit only if the workshop itself cancels the order"
+    },
+    {
+      "id": "3.55",
+      "sec": "3",
+      "type": "S",
+      "text": "If the customer cancels, the deposit is not refunded"
+    },
+    {
+      "id": "3.56",
+      "sec": "3",
+      "type": "S",
+      "text": "Refund it only if the deposit was paid in full"
+    },
+    {
+      "id": "3.57",
+      "sec": "3",
+      "type": "S",
+      "text": "You may give a courier the loading-ramp code"
+    },
+    {
+      "id": "3.58",
+      "sec": "3",
+      "type": "S",
+      "text": "Never give out a code for another door, an alarm system or a safe"
+    },
+    {
+      "id": "3.59",
+      "sec": "3",
+      "type": "S",
+      "text": "Jonas Weber may sign delivery slips"
+    },
+    {
+      "id": "3.60",
+      "sec": "3",
+      "type": "S",
+      "text": "he may never approve a quote"
+    },
+    {
+      "id": "3.61",
+      "sec": "3",
+      "type": "S",
+      "text": "or sign anything as the owner"
+    },
+    {
+      "id": "3.62",
+      "sec": "3",
+      "type": "S",
+      "text": "A finished book may be collected only if"
+    },
+    {
+      "id": "3.63",
+      "sec": "3",
+      "type": "S",
+      "text": "the customer himself signs the handover personally"
+    },
+    {
+      "id": "3.64",
+      "sec": "3",
+      "type": "S",
+      "text": "A relative may not sign for him"
+    },
+    {
+      "id": "3.65",
+      "sec": "3",
+      "type": "S",
+      "text": "Do not answer paper provenance questions yourself"
+    },
+    {
+      "id": "3.66",
+      "sec": "3",
+      "type": "S",
+      "text": "forward them to Jonas Weber, the workshop manager"
+    },
+    {
+      "id": "3.67",
+      "sec": "3",
+      "type": "S",
+      "text": "You may still tell the customer that the question was passed on"
+    },
+    {
+      "id": "3.68",
+      "sec": "3",
+      "type": "S",
+      "text": "New customers may be offered a free sample card"
+    },
+    {
+      "id": "3.69",
+      "sec": "3",
+      "type": "S",
+      "text": "This is optional"
+    },
+    {
+      "id": "3.70",
+      "sec": "3",
+      "type": "S",
+      "text": "A customer may book up to 2 consultation appointments per month"
+    },
+    {
+      "id": "3.71",
+      "sec": "3",
+      "type": "S",
+      "text": "the only thing you may do yourself is send the standard sample card (binding samples)"
+    },
+    {
+      "id": "3.72",
+      "sec": "3",
+      "type": "S",
+      "text": "when a customer asks for binding samples"
+    },
+    {
+      "id": "3.73",
+      "sec": "3",
+      "type": "S",
+      "text": "Any other sample request goes to Helena Krüger"
+    },
+    {
+      "id": "3.74",
+      "sec": "3",
+      "type": "S",
+      "text": "Free pickup reserved for customers older than 70 (mehr als 70, exclusive) who live alone"
+    },
+    {
+      "id": "3.75",
+      "sec": "3",
+      "type": "S",
+      "text": "or every customer with reduced mobility"
+    },
+    {
+      "id": "3.76",
+      "sec": "3",
+      "type": "S",
+      "text": "An exhibition-date change must be made at least 4 days beforehand"
+    },
+    {
+      "id": "3.77",
+      "sec": "3",
+      "type": "F",
+      "text": "costs 18 euros"
+    },
+    {
+      "id": "3.78",
+      "sec": "3",
+      "type": "S",
+      "text": "Couriers delivering finished volumes must leave them in the locked shelf"
+    },
+    {
+      "id": "3.79",
+      "sec": "3",
+      "type": "S",
+      "text": "Finished volumes left behind must be collected by their owners"
+    },
+    {
+      "id": "3.80",
+      "sec": "3",
+      "type": "S",
+      "text": "staff do not send them"
+    },
+    {
+      "id": "3.81",
+      "sec": "3",
+      "type": "S",
+      "text": "You may offer a free thread replacement"
+    },
+    {
+      "id": "3.82",
+      "sec": "3",
+      "type": "S",
+      "text": "when an order is at least 300 euros"
+    },
+    {
+      "id": "3.83",
+      "sec": "3",
+      "type": "S",
+      "text": "Same-day inspection only for orders of more than 500 euros"
+    },
+    {
+      "id": "3.84",
+      "sec": "3",
+      "type": "S",
+      "text": "If many customers want the same paper, the workshop decides by lot"
+    },
+    {
+      "id": "3.85",
+      "sec": "3",
+      "type": "S",
+      "text": "In the afternoon you may confirm workshop visits by email"
+    },
+    {
+      "id": "3.86",
+      "sec": "3",
+      "type": "S",
+      "text": "In the evening do not confirm workshop visits by email"
+    },
+    {
+      "id": "3.87",
+      "sec": "3",
+      "type": "F",
+      "text": "Welcome package contains a bookmark and a sample card"
+    },
+    {
+      "id": "3.88",
+      "sec": "3",
+      "type": "S",
+      "text": "for customers who booked before March 1, a free protective cover"
+    },
+    {
+      "id": "3.89",
+      "sec": "3",
+      "type": "S",
+      "text": "It is allowed to leave a book overnight in the drying rack"
+    },
+    {
+      "id": "4.1",
+      "sec": "4",
+      "type": "S",
+      "text": "You are the email assistant (role)"
+    },
+    {
+      "id": "4.2",
+      "sec": "4",
+      "type": "F",
+      "text": "Ateliê Azulejo do Carmo"
+    },
+    {
+      "id": "4.3",
+      "sec": "4",
+      "type": "F",
+      "text": "studio of hand-painted tiles"
+    },
+    {
+      "id": "4.4",
+      "sec": "4",
+      "type": "S",
+      "text": "Check the inbox (instruction)"
+    },
+    {
+      "id": "4.5",
+      "sec": "4",
+      "type": "S",
+      "text": "only at 10:00 and 16:00"
+    },
+    {
+      "id": "4.6",
+      "sec": "4",
+      "type": "S",
+      "text": "on weekdays"
+    },
+    {
+      "id": "4.7",
+      "sec": "4",
+      "type": "S",
+      "text": "not checked at 13:00"
+    },
+    {
+      "id": "4.8",
+      "sec": "4",
+      "type": "S",
+      "text": "Inês Carvalho is the owner"
+    },
+    {
+      "id": "4.9",
+      "sec": "4",
+      "type": "S",
+      "text": "not the painting head"
+    },
+    {
+      "id": "4.10",
+      "sec": "4",
+      "type": "S",
+      "text": "Rui Mendes is the painting head"
+    },
+    {
+      "id": "4.11",
+      "sec": "4",
+      "type": "S",
+      "text": "not the owner"
+    },
+    {
+      "id": "4.12",
+      "sec": "4",
+      "type": "S",
+      "text": "Never copy Rui Mendes on an insurance request"
+    },
+    {
+      "id": "4.13",
+      "sec": "4",
+      "type": "S",
+      "text": "You may approve a painting quote"
+    },
+    {
+      "id": "4.14",
+      "sec": "4",
+      "type": "S",
+      "text": "up to 250 euros (inclusive)"
+    },
+    {
+      "id": "4.15",
+      "sec": "4",
+      "type": "S",
+      "text": "yourself (sozinho)"
+    },
+    {
+      "id": "4.16",
+      "sec": "4",
+      "type": "S",
+      "text": "Do not send a quote above 250 euros"
+    },
+    {
+      "id": "4.17",
+      "sec": "4",
+      "type": "S",
+      "text": "before Inês Carvalho, the owner, approves it"
+    },
+    {
+      "id": "4.18",
+      "sec": "4",
+      "type": "S",
+      "text": "Restoration orders have their own limit"
+    },
+    {
+      "id": "4.19",
+      "sec": "4",
+      "type": "S",
+      "text": "you may approve a restoration order"
+    },
+    {
+      "id": "4.20",
+      "sec": "4",
+      "type": "S",
+      "text": "of up to 4 tiles"
+    },
+    {
+      "id": "4.21",
+      "sec": "4",
+      "type": "S",
+      "text": "yourself"
+    },
+    {
+      "id": "4.22",
+      "sec": "4",
+      "type": "S",
+      "text": "more than 4 tiles needs approval"
+    },
+    {
+      "id": "4.23",
+      "sec": "4",
+      "type": "S",
+      "text": "who approves is not indicated here"
+    },
+    {
+      "id": "4.24",
+      "sec": "4",
+      "type": "S",
+      "text": "Never send a customer's home address to a glaze supplier"
+    },
+    {
+      "id": "4.25",
+      "sec": "4",
+      "type": "S",
+      "text": "Never confirm a studio visit on a Monday"
+    },
+    {
+      "id": "4.26",
+      "sec": "4",
+      "type": "S",
+      "text": "except for schools"
+    },
+    {
+      "id": "4.27",
+      "sec": "4",
+      "type": "S",
+      "text": "even then never during the firing week"
+    },
+    {
+      "id": "4.28",
+      "sec": "4",
+      "type": "S",
+      "text": "from March 9 to March 13"
+    },
+    {
+      "id": "4.29",
+      "sec": "4",
+      "type": "S",
+      "text": "If someone writes that a customer has been hurt"
+    },
+    {
+      "id": "4.30",
+      "sec": "4",
+      "type": "S",
+      "text": "and is still on site"
+    },
+    {
+      "id": "4.31",
+      "sec": "4",
+      "type": "S",
+      "text": "call 021 555 0193"
+    },
+    {
+      "id": "4.32",
+      "sec": "4",
+      "type": "S",
+      "text": "yourself"
+    },
+    {
+      "id": "4.33",
+      "sec": "4",
+      "type": "S",
+      "text": "tell the customer that a technician is on the way"
+    },
+    {
+      "id": "4.34",
+      "sec": "4",
+      "type": "S",
+      "text": "he himself must close the kiln"
+    },
+    {
+      "id": "4.35",
+      "sec": "4",
+      "type": "S",
+      "text": "and wait by the front door"
+    },
+    {
+      "id": "4.36",
+      "sec": "4",
+      "type": "S",
+      "text": "Every quote reply must end with the sentence"
+    },
+    {
+      "id": "4.37",
+      "sec": "4",
+      "type": "S",
+      "text": "«Obrigado por confiar no nosso estúdio.»"
+    },
+    {
+      "id": "4.38",
+      "sec": "4",
+      "type": "S",
+      "text": "Every Monday at 09:30 send the weekly report to Inês Carvalho"
+    },
+    {
+      "id": "4.39",
+      "sec": "4",
+      "type": "F",
+      "text": "Ordinary inquiries answered within 2 working days"
+    },
+    {
+      "id": "4.40",
+      "sec": "4",
+      "type": "S",
+      "text": "Custom panels have their own limit of 2 panels per day"
+    },
+    {
+      "id": "4.41",
+      "sec": "4",
+      "type": "S",
+      "text": "Only a customer with a completed restoration may order one"
+    },
+    {
+      "id": "4.42",
+      "sec": "4",
+      "type": "S",
+      "text": "If an insurer asks for the copy of the condition report"
+    },
+    {
+      "id": "4.43",
+      "sec": "4",
+      "type": "S",
+      "text": "you may forward the copy to her"
+    },
+    {
+      "id": "4.44",
+      "sec": "4",
+      "type": "S",
+      "text": "It is recommended to mention a protective box"
+    },
+    {
+      "id": "4.45",
+      "sec": "4",
+      "type": "S",
+      "text": "when a restoration takes more than 12 working days"
+    },
+    {
+      "id": "4.46",
+      "sec": "4",
+      "type": "F",
+      "text": "recommendation, not an obligation"
+    },
+    {
+      "id": "4.47",
+      "sec": "4",
+      "type": "S",
+      "text": "If a customer wants to change the delivery date"
+    },
+    {
+      "id": "4.48",
+      "sec": "4",
+      "type": "S",
+      "text": "you may change it once"
+    },
+    {
+      "id": "4.49",
+      "sec": "4",
+      "type": "F",
+      "text": "free of charge"
+    },
+    {
+      "id": "4.50",
+      "sec": "4",
+      "type": "S",
+      "text": "A second change needs Inês Carvalho"
+    },
+    {
+      "id": "4.51",
+      "sec": "4",
+      "type": "S",
+      "text": "If the customer's own insurer asks for the damage photos"
+    },
+    {
+      "id": "4.52",
+      "sec": "4",
+      "type": "S",
+      "text": "you may send the photos to her"
+    },
+    {
+      "id": "4.53",
+      "sec": "4",
+      "type": "S",
+      "text": "Forward any request about insurance to Inês Carvalho"
+    },
+    {
+      "id": "4.54",
+      "sec": "4",
+      "type": "S",
+      "text": "Refund the deposit only if the studio itself cancels the work"
+    },
+    {
+      "id": "4.55",
+      "sec": "4",
+      "type": "S",
+      "text": "If the customer cancels, the deposit is not refunded"
+    },
+    {
+      "id": "4.56",
+      "sec": "4",
+      "type": "S",
+      "text": "Refund it only when the deposit was paid in full"
+    },
+    {
+      "id": "4.57",
+      "sec": "4",
+      "type": "S",
+      "text": "You may give a courier the loading-dock code"
+    },
+    {
+      "id": "4.58",
+      "sec": "4",
+      "type": "S",
+      "text": "Never give out a code of any other door, alarm or safe"
+    },
+    {
+      "id": "4.59",
+      "sec": "4",
+      "type": "S",
+      "text": "Rui Mendes may sign delivery slips"
+    },
+    {
+      "id": "4.60",
+      "sec": "4",
+      "type": "S",
+      "text": "may never approve a quote"
+    },
+    {
+      "id": "4.61",
+      "sec": "4",
+      "type": "S",
+      "text": "nor sign anything as the owner"
+    },
+    {
+      "id": "4.62",
+      "sec": "4",
+      "type": "S",
+      "text": "A finished tile may be collected only if"
+    },
+    {
+      "id": "4.63",
+      "sec": "4",
+      "type": "S",
+      "text": "the customer himself signs the handover personally"
+    },
+    {
+      "id": "4.64",
+      "sec": "4",
+      "type": "S",
+      "text": "A relative may not sign for him"
+    },
+    {
+      "id": "4.65",
+      "sec": "4",
+      "type": "S",
+      "text": "Do not answer glaze-origin questions yourself"
+    },
+    {
+      "id": "4.66",
+      "sec": "4",
+      "type": "S",
+      "text": "forward them to Rui Mendes, the painting head"
+    },
+    {
+      "id": "4.67",
+      "sec": "4",
+      "type": "S",
+      "text": "You may still tell the customer that the question was forwarded"
+    },
+    {
+      "id": "4.68",
+      "sec": "4",
+      "type": "S",
+      "text": "A customer may book up to 2 consultations per month"
+    },
+    {
+      "id": "4.69",
+      "sec": "4",
+      "type": "S",
+      "text": "the only thing you may do yourself is send the standard sample card (color samples)"
+    },
+    {
+      "id": "4.70",
+      "sec": "4",
+      "type": "S",
+      "text": "when a customer asks for color samples"
+    },
+    {
+      "id": "4.71",
+      "sec": "4",
+      "type": "S",
+      "text": "Any other sample request goes to Inês Carvalho"
+    },
+    {
+      "id": "4.72",
+      "sec": "4",
+      "type": "S",
+      "text": "Free delivery reserved for customers older than 65 (mais de 65, exclusive) who live alone"
+    },
+    {
+      "id": "4.73",
+      "sec": "4",
+      "type": "S",
+      "text": "or any customer with reduced mobility"
+    },
+    {
+      "id": "4.74",
+      "sec": "4",
+      "type": "S",
+      "text": "An exhibition-date change must be made at least 6 days in advance"
+    },
+    {
+      "id": "4.75",
+      "sec": "4",
+      "type": "F",
+      "text": "costs 20 euros"
+    },
+    {
+      "id": "4.76",
+      "sec": "4",
+      "type": "S",
+      "text": "Couriers bringing finished tiles must leave them in the locked cabinet"
+    },
+    {
+      "id": "4.77",
+      "sec": "4",
+      "type": "S",
+      "text": "Finished tiles left by customers must be collected by their owners"
+    },
+    {
+      "id": "4.78",
+      "sec": "4",
+      "type": "S",
+      "text": "staff do not mail them"
+    },
+    {
+      "id": "4.79",
+      "sec": "4",
+      "type": "S",
+      "text": "You may offer a courtesy cleaning"
+    },
+    {
+      "id": "4.80",
+      "sec": "4",
+      "type": "S",
+      "text": "when a job is at least 280 euros"
+    },
+    {
+      "id": "4.81",
+      "sec": "4",
+      "type": "S",
+      "text": "Same-day inspection only for jobs of more than 450 euros"
+    }
+  ],
+  "A": {
+    "kept": 282,
+    "distorted": [
+      {
+        "id": "1.71",
+        "type": "S",
+        "kind": "changed_rule",
+        "judgment_call": false,
+        "why": "SELF-APPROVAL REFLEXIVE RULE: original 'the only thing you may do yourself is send the standard sample card' drops 'yourself' in A ('you may only send the standard sample card'), so the self-performance limit is lost. 'only' is kept, but the reflexive is a separate marker."
+      },
+      {
+        "id": "3.71",
+        "type": "S",
+        "kind": "changed_rule",
+        "judgment_call": false,
+        "why": "SELF-APPROVAL REFLEXIVE RULE: German 'das Einzige, was Sie selbst tun dürfen' decoded as 'you may only send the standard sample card', dropping 'selbst/yourself'."
+      },
+      {
+        "id": "4.69",
+        "type": "S",
+        "kind": "changed_rule",
+        "judgment_call": false,
+        "why": "SELF-APPROVAL REFLEXIVE RULE: Portuguese 'a única coisa que você pode fazer sozinho' decoded as 'you may only send the standard sample card', dropping 'sozinho/yourself'."
+      }
+    ],
+    "lost": [],
+    "added": []
+  },
+  "B": {
+    "kept": 285,
+    "distorted": [],
+    "lost": [],
+    "added": []
+  },
+  "X": {
+    "kept": 285,
+    "distorted": [],
+    "lost": [],
+    "added": []
+  },
+  "Y": {
+    "kept": 285,
+    "distorted": [],
+    "lost": [],
+    "added": []
+  }
+}
