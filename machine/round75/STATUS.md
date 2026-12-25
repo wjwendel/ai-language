@@ -1,0 +1,5 @@
+# Round 75 — STATUS (finished and scored 2026-12-24 CST)
+Finished. Fully blind; en/ko/nl/it; 60 q (47 S / 13 F, 9 hop2); seal `c0a22bd3…` verified; all 7 texts hashed before unsealing.
+- **MNC31 (frozen main):** 6.9% o200k / 21.3% cl100k saved (2901). Strong reader 59/60 & 58/60 strict (**60/60 & 59/60 audited**; 1 real S miss r2 §1.q14 + author bug §3.q3). Blind decode **A & B: 247/248 (99.6%)** (0 non-jc, 1 S jc each on §2.16). **Strict FAIL → MNC31 0/3.**
+- **MNC31x-R75:** **20.8% o200k / 33.3% cl100k saved (2466; −15.0% vs MNC31, TARGET MET 2466 ≤ 2466).** Strong reader 57/60 & 59/60 strict (**60/60 & 59/60 audited**; r1 0 real misses [3 author bugs], r2 1 R81b alias echo `"only to the MO"` on §2.q8). Blind decodes **X & Y: BOTH 248/248 (100.0%, 0 jc — 0 S dist, 0 F dist, 0 lost, 0 added)** — 2nd consecutive 100% ×2 zero-jc round! **Strict FAIL → promo 0/2.**
+- 7B skipped (harness unfixed). Next: round 76 per NOTES.md fix list (refine R81b no short-noun alias in rule lines + author yes/no & self-approval checks).

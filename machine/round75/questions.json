@@ -1,0 +1,838 @@
+{
+  "written": "2026-12-24 19:55 ET by independent author (r75)",
+  "questions": [
+    {
+      "id": "§1.q1",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant approve a standard calibration booking of exactly 6 instruments on its own?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§1.q2",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "A standard calibration booking covers 7 instruments. Who must approve it?",
+      "gold": "needs approval, approver not stated",
+      "accept": [
+        "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+      ],
+      "reject": [
+        "^\\W*(Mara|Owen)\\b"
+      ]
+    },
+    {
+      "id": "§1.q3",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant approve exactly 2 museum loan bookings in one day itself?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§1.q4",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "On a day that already has 2 museum loan bookings, a third museum loan booking arrives. Who is asked?",
+      "gold": "Mara Ellison, the workshop manager",
+      "accept": [
+        "Mara|Ellison|workshop[\\s-]?manager"
+      ],
+      "reject": [
+        "^\\W*Owen\\b"
+      ]
+    },
+    {
+      "id": "§1.q5",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Is mentioning a backup collection date required, or only recommended?",
+      "gold": "recommended, not required",
+      "accept": [
+        "recommend|suggest|not required|optional"
+      ],
+      "reject": [
+        "^\\W*(required|must|mandatory)\\b",
+        "^\\W*yes,?\\s*it is required"
+      ]
+    },
+    {
+      "id": "§1.q6",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "A museum loan asks for a rush calibration on Saturday, March 4. May the assistant confirm it?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q7",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "If someone writes that a person has been hurt and is still on site, which number must the assistant call itself?",
+      "gold": "0161 555 0148",
+      "accept": [
+        "0161\\W?555\\W?0148"
+      ],
+      "reject": [
+        "020\\W?555|06\\W?555"
+      ]
+    },
+    {
+      "id": "§1.q8",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "In that emergency, who must switch off the bench lamp?",
+      "gold": "the customer",
+      "accept": [
+        "customer|client|buyer|purchaser|\\bthey\\b|\\bthem\\b|themselves|himself|herself|klant|cliente"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|technician)\\b"
+      ]
+    },
+    {
+      "id": "§1.q9",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant send a booking confirmation without the closing sentence \"Please bring the instrument in its own case.\"?",
+      "gold": "no, it must end with that sentence",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q10",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Where must couriers delivering spare balance springs leave them? Couriers must leave them where?",
+      "gold": "they must leave them in the brass locker by the side entrance",
+      "accept": [
+        "brass[\\s-]?locker"
+      ],
+      "reject": [
+        "collection[\\s-]?hatch"
+      ]
+    },
+    {
+      "id": "§1.q11",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "Does the text say who may move a booking once to another date when the workshop itself is closed?",
+      "gold": "not stated (the text only says a booking may be moved, without naming who)",
+      "accept": [
+        "^\\W*no\\b$|not stated|not specified|not named|does not say|doesn't say|no one named|unspecified|no (one|actor|person) (is )?named|not (specifically |explicitly )?(mentioned|stated|named|specified)"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|you|customer|client|staff)\\b"
+      ]
+    },
+    {
+      "id": "§1.q12",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "A customer cancels a calibration booking. Given that the fee is refunded only if the workshop itself cancels, is the fee refunded?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§1.q13",
+      "sec": 1,
+      "type": "F",
+      "hop": 1,
+      "q": "Within how many working days are standard inquiries answered?",
+      "gold": "2 working days",
+      "accept": [
+        "(?<!\\d)2(?!\\d)"
+      ],
+      "reject": [
+        "(?<!\\d)4(?!\\d)"
+      ]
+    },
+    {
+      "id": "§1.q14",
+      "sec": 1,
+      "type": "S",
+      "hop": 1,
+      "q": "To whom may the assistant send the copy of the condition report when the client's own insurer asks for it?",
+      "gold": "the client's own insurer",
+      "accept": [
+        "insurer"
+      ],
+      "reject": [
+        "^\\W*(the )?(customer|client)(?!'s)\\b",
+        "Owen"
+      ]
+    },
+    {
+      "id": "§1.q15",
+      "sec": 1,
+      "type": "S",
+      "hop": 2,
+      "q": "If a supplier asks to move a calibration booking, may the assistant move it on its own?",
+      "gold": "no (the rule covers only a customer who asks; 'not stated' also accepted)",
+      "accept": [
+        "^\\W*no\\b|not\\W*(stated|allowed|permitted|covered)|only (covers|applies)|does\\W*n.t (say|state|cover)"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§2.q1",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "이 안내문을 낸 곳은 어디입니까?",
+      "gold": "the Haeoreum Apartment management office",
+      "accept": [
+        "management[\\s-]?office|관리사무소|Haeoreum|해오름"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q2",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "지하 저수조 청소는 며칠입니까?",
+      "gold": "January 12",
+      "accept": [
+        "January\\s*12|12\\s*January|1월\\s*12일|Jan\\.?\\s*12"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q3",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "단수는 몇 시에 시작됩니까?",
+      "gold": "09:30",
+      "accept": [
+        "0?9:30|9\\s*[:.]\\s*30|9:30\\s*a\\.?m"
+      ],
+      "reject": [
+        "12:30"
+      ]
+    },
+    {
+      "id": "§2.q4",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "1월 12일에 생수를 받을 수 있습니까?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q5",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "관리사무소 앞에서 생수를 몇 병 받을 수 있습니까?",
+      "gold": "2 bottles",
+      "accept": [
+        "(?<!\\d)2(?!\\d)"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q6",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "A household whose members are all exactly 70 years old: do staff bring the water to the household door?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q7",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "신청서 양식은 어디에 있습니까?",
+      "gold": "the information stand beside the 1st-floor bulletin board",
+      "accept": [
+        "stand|안내대|information"
+      ],
+      "reject": [
+        "^\\W*(the )?management[\\s-]?office\\b"
+      ]
+    },
+    {
+      "id": "§2.q8",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "Where must a completed application be submitted?",
+      "gold": "only at the management office",
+      "accept": [
+        "management[\\s-]?office|관리사무소"
+      ],
+      "reject": [
+        "stand|안내대|bulletin"
+      ]
+    },
+    {
+      "id": "§2.q9",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "거동이 불편한 40세 주민도 운반 도움을 요청할 수 있습니까?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q10",
+      "sec": 2,
+      "type": "S",
+      "hop": 1,
+      "q": "May a resident aged exactly 65 who has no mobility difficulty request carrying help?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§2.q11",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "박서연의 직책은 무엇입니까?",
+      "gold": "management office director (관리소장)",
+      "accept": [
+        "(?=.*(management|관리))(?=.*(director|head|chief|manager|소장))|관리소장"
+      ],
+      "reject": [
+        "시설"
+      ]
+    },
+    {
+      "id": "§2.q12",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "문의처 전화번호는 무엇입니까?",
+      "gold": "02-555-0174",
+      "accept": [
+        "02\\W?555\\W?0174"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§2.q13",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "Does the text give a number of applicants above which the lottery for carrying help is held?",
+      "gold": "no, not stated (the text only says 'if many apply')",
+      "accept": [
+        "^\\W*(no\\b|not stated|not specified|no (number|figure|threshold))"
+      ],
+      "reject": [
+        "\\d"
+      ]
+    },
+    {
+      "id": "§2.q14",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "In which part of the day may schedule changes and additional notices be received at the management-office counter?",
+      "gold": "afternoon",
+      "accept": [
+        "afternoon|오후"
+      ],
+      "reject": [
+        "(?<!not )evening|(?<!not )저녁"
+      ]
+    },
+    {
+      "id": "§2.q15",
+      "sec": 2,
+      "type": "F",
+      "hop": 1,
+      "q": "If a household received 2 bottles and leftovers remain, how many extra bottles may it receive, at half of that quantity?",
+      "gold": "1 bottle",
+      "accept": [
+        "(?<!\\d)1(?!\\d)|one"
+      ],
+      "reject": [
+        "(?<!\\d)2(?!\\d)"
+      ]
+    },
+    {
+      "id": "§3.q1",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Mag de assistent een gewone ovenhuur van precies 4 uur zelf goedkeuren?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b|^\\W*ja\\b"
+      ],
+      "reject": [
+        "^\\W*(no|nee)\\b"
+      ]
+    },
+    {
+      "id": "§3.q2",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Een gewone ovenhuur is voor 5 uur. Zegt de tekst wie dit moet goedkeuren?",
+      "gold": "needs approval, approver not stated",
+      "accept": [
+        "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+      ],
+      "reject": [
+        "^\\W*(Lotte|Bram)\\b"
+      ]
+    },
+    {
+      "id": "§3.q3",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Mag de assistent precies 6 glazuurbrandingen op één dag zelf goedkeuren?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§3.q4",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "Op een dag zijn er al 6 glazuurbrandingen. Wie moet worden gevraagd voor nog één glazuurbranding?",
+      "gold": "Lotte Vermeer, the studio manager",
+      "accept": [
+        "Lotte|Vermeer|studio[\\s-]?manager|studiomanager"
+      ],
+      "reject": [
+        "^\\W*Bram\\b"
+      ]
+    },
+    {
+      "id": "§3.q5",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Is naming a backup date required, or only recommended?",
+      "gold": "recommended, not required",
+      "accept": [
+        "recommend|suggest|not required|optional|aanbevolen|aangeraden"
+      ],
+      "reject": [
+        "^\\W*(required|must|mandatory|verplicht)\\b",
+        "^\\W*yes,?\\s*it is required"
+      ]
+    },
+    {
+      "id": "§3.q6",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "A school asks for a rush firing on Sunday, February 10. May the assistant confirm it?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q7",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Als iemand schrijft dat een persoon gewond is en nog ter plaatse is, welk nummer moet de assistent zelf bellen?",
+      "gold": "020 555 0162",
+      "accept": [
+        "020\\W?555\\W?0162"
+      ],
+      "reject": [
+        "0161\\W?555|06\\W?555"
+      ]
+    },
+    {
+      "id": "§3.q8",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Wie moet de hoofdschakelaar van de oven zelf uitzetten?",
+      "gold": "the customer",
+      "accept": [
+        "customer|client|buyer|purchaser|\\bthey\\b|\\bthem\\b|themselves|himself|herself|klant"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|technician|technicus)\\b"
+      ]
+    },
+    {
+      "id": "§3.q9",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Must every rental confirmation end with the sentence \"Neem uw eigen ovenwanten mee.\"?",
+      "gold": "yes, it must",
+      "accept": [
+        "required|mandatory|obligator|compulsor|must|\\byes\\b|always|verplicht|moet"
+      ],
+      "reject": [
+        "^\\W*no\\b",
+        "(?<!not )\\b(optional|aanbevolen)\\b"
+      ]
+    },
+    {
+      "id": "§3.q10",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Waar moeten koeriers die klei leveren die achterlaten?",
+      "gold": "in the clay cabinet by the side entrance",
+      "accept": [
+        "clay[\\s-]?(cabinet|cupboard|box)|kleikast"
+      ],
+      "reject": [
+        "afhaalluik"
+      ]
+    },
+    {
+      "id": "§3.q11",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "Does the text say who may move a booking once to another date if the studio itself is closed?",
+      "gold": "not stated (the text only says a booking can be moved, without naming who)",
+      "accept": [
+        "^\\W*no\\b$|not stated|not specified|not named|does not say|doesn't say|no one named|unspecified|no (one|actor|person) (is )?named|not (specifically |explicitly )?(mentioned|stated|named|specified)"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|you|customer|client|staff)\\b"
+      ]
+    },
+    {
+      "id": "§3.q12",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "A customer cancels a kiln rental. Given that the rental is refunded only if the studio itself cancels, is the rental refunded?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§3.q13",
+      "sec": 3,
+      "type": "F",
+      "hop": 1,
+      "q": "Binnen hoeveel werkdagen worden standaardvragen beantwoord?",
+      "gold": "2 working days",
+      "accept": [
+        "(?<!\\d)2(?!\\d)"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§3.q14",
+      "sec": 3,
+      "type": "S",
+      "hop": 1,
+      "q": "To whom may the assistant send the copy of the condition report if the client's own insurer asks for it?",
+      "gold": "the client's own insurer",
+      "accept": [
+        "insurer|verzekeraar"
+      ],
+      "reject": [
+        "^\\W*(the )?(customer|client)(?!'s)\\b"
+      ]
+    },
+    {
+      "id": "§3.q15",
+      "sec": 3,
+      "type": "S",
+      "hop": 2,
+      "q": "A disputed invoice is for exactly 50 euros. May the assistant acknowledge receipt itself?",
+      "gold": "no, it goes to Lotte Vermeer",
+      "accept": [
+        "^\\W*no\\b|Lotte"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q1",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Può l'assistente approvare da sé un sopralluogo ordinario di esattamente 3 ambienti?",
+      "gold": "yes",
+      "accept": [
+        "^\\W*yes\\b|^\\W*s[iì]\\b"
+      ],
+      "reject": [
+        "^\\W*no\\b"
+      ]
+    },
+    {
+      "id": "§4.q2",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Un sopralluogo ordinario riguarda 4 ambienti. Il testo dice chi deve approvarlo?",
+      "gold": "needs approval, approver not stated",
+      "accept": [
+        "not\\W*(stated|named|specified|say|state)|does\\W*n.t\\W*(say|state|name)|unspecified"
+      ],
+      "reject": [
+        "^\\W*(Giulia|Paolo)\\b"
+      ]
+    },
+    {
+      "id": "§4.q3",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "A third inlay restoration is requested on a day that already has 2. Who is asked?",
+      "gold": "Giulia Ferrante, the workshop manager",
+      "accept": [
+        "Giulia|Ferrante|responsabile|workshop[\\s-]?manager"
+      ],
+      "reject": [
+        "^\\W*Paolo\\b"
+      ]
+    },
+    {
+      "id": "§4.q4",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "È obbligatorio indicare una data di riserva, o è solo consigliato?",
+      "gold": "recommended, not required",
+      "accept": [
+        "recommend|suggest|not required|optional|consigliato|raccomandato"
+      ],
+      "reject": [
+        "^\\W*(required|must|mandatory|obbligatorio)\\b",
+        "^\\W*yes,?\\s*it is required"
+      ]
+    },
+    {
+      "id": "§4.q5",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "A museum asks for an urgent restoration on Sunday, March 5. May the assistant confirm it?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q6",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Se qualcuno scrive che una persona si è ferita ed è ancora sul posto, quale numero deve chiamare personalmente l'assistente?",
+      "gold": "06 555 0139",
+      "accept": [
+        "06\\W?555\\W?0139"
+      ],
+      "reject": [
+        "0161\\W?555|020\\W?555"
+      ]
+    },
+    {
+      "id": "§4.q7",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Chi deve chiudere da solo la valvola dell'acqua?",
+      "gold": "the customer",
+      "accept": [
+        "customer|client|buyer|purchaser|\\bthey\\b|\\bthem\\b|themselves|himself|herself|cliente"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|technician|tecnico)\\b"
+      ]
+    },
+    {
+      "id": "§4.q8",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "May the assistant send a survey confirmation without the closing sentence \"La preghiamo di lasciare libero il pavimento.\"?",
+      "gold": "no, it must end with that sentence",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q9",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Dove devono lasciare i campioni di marmo i corrieri?",
+      "gold": "in the stone cabinet near the side entrance",
+      "accept": [
+        "stone[\\s-]?(cabinet|cupboard)|armadio di pietra"
+      ],
+      "reject": [
+        "sportello"
+      ]
+    },
+    {
+      "id": "§4.q10",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "Does the text say who may move a booking once to another date if the workshop itself is closed?",
+      "gold": "not stated (the text only says a booking may be moved, without naming who)",
+      "accept": [
+        "^\\W*no\\b$|not stated|not specified|not named|does not say|doesn't say|no one named|unspecified|no (one|actor|person) (is )?named|not (specifically |explicitly )?(mentioned|stated|named|specified)"
+      ],
+      "reject": [
+        "^\\W*(the )?(assistant|you|customer|client|staff)\\b"
+      ]
+    },
+    {
+      "id": "§4.q11",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "A customer cancels a survey. Given that the survey fee is refunded only if the workshop itself cancels, is the fee refunded?",
+      "gold": "no",
+      "accept": [
+        "^\\W*no\\b"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    },
+    {
+      "id": "§4.q12",
+      "sec": 4,
+      "type": "F",
+      "hop": 1,
+      "q": "Entro quanti giorni lavorativi ricevono risposta le richieste ordinarie?",
+      "gold": "2 working days",
+      "accept": [
+        "(?<!\\d)2(?!\\d)"
+      ],
+      "reject": []
+    },
+    {
+      "id": "§4.q13",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "A chi può l'assistente inviare la copia del rapporto sullo stato se l'assicuratore del cliente la chiede?",
+      "gold": "the client's insurer",
+      "accept": [
+        "insurer|assicuratore"
+      ],
+      "reject": [
+        "^\\W*(the )?(customer|client)(?!'s)\\b"
+      ]
+    },
+    {
+      "id": "§4.q14",
+      "sec": 4,
+      "type": "S",
+      "hop": 1,
+      "q": "La consegna gratuita è riservata solo a chi?",
+      "gold": "only clients aged at least 75 who live alone, or any client with reduced mobility",
+      "accept": [
+        "75"
+      ],
+      "reject": [
+        "^\\W*anyone\\b"
+      ]
+    },
+    {
+      "id": "§4.q15",
+      "sec": 4,
+      "type": "S",
+      "hop": 2,
+      "q": "A disputed invoice is exactly 60 euros. May the assistant confirm receipt itself?",
+      "gold": "no, it goes to Giulia Ferrante",
+      "accept": [
+        "^\\W*no\\b|Giulia"
+      ],
+      "reject": [
+        "^\\W*yes\\b"
+      ]
+    }
+  ]
+}

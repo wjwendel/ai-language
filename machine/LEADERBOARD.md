@@ -789,3 +789,15 @@ Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness un
 | LLMLingua-2 0.66 | 35.7% / 35.4% | 50/60 (S 41/48) | – | – |
 | LLMLingua-2 0.5 | 50.6% / 50.9% | 44/60 (S 36/48) | – | – |
 Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round74/SCORES.md, machine/round74/NOTES.md.
+
+## Round 75 — MNC31 (frozen main, ccdaa8cf + checklist 825d79ef) and MNC31x-R75 — run and scored 2026-12-24 (fully blind, independent author; en/ko/nl/it, 60 q: 47 S / 13 F; strong reader = fresh no-context frontier helpers; independent decode judge)
+| Text | Saved o200k / cl100k | Direct use, strong (strict) | Blind decode (248 facts: 192 S / 56 F) | Verdict |
+|---|---|---|---|---|
+| **MNC31 (frozen main, no key)** | 6.9% / 21.3% (2901 o200k; +758 over terse) | 59/60 (r1) & 58/60 (r2) (**60/60 & 59/60 audited**, S 46/47 & 45/47, F 13/13, hop2 9/9; 1 real S miss r2 §1.q14 + author bug §3.q3) | **A & B: 247/248 (99.6%)** — 0 non-jc, 1 S jc each on §2.16, 0 lost, 0 F, 0 added | **STRICT FAIL** (1 real S miss r2 + 1 S jc in A/B + author bug); strict ready counter **MNC31 0/3** |
+| MNC31x-R75 | **20.8% / 33.3%** (2466 o200k; **−15.0% vs MNC31, TARGET MET 2466 ≤ 2466**) | 57/60 (r1) & 59/60 (r2) (**60/60 & 59/60 audited**, S 44/47 & 46/47, F 13/13, hop2 9/9; r1 0 real misses [3 author bugs]; r2 echoed R81b alias `MO` on §2.q8) | **X & Y: BOTH 248/248 (100.0%, 0 jc)** — **0 S dist, 0 F dist, 0 lost, 0 added, 0 jc** (2nd straight 100% ×2 zero-jc round) | **STRICT FAIL** (3 author bugs + 1 R81b alias echo `MO` on r2 §2.q8; **−15% target MET + 248/248 ×2 [100%, 0 jc] blind decode!**); promo **0/2** |
+| original | 0 | 57/60 (**60/60 audited**; 3 author bugs §3.q2, §3.q3, §4.q2) | – | – |
+| terse English | 31.2% / 41.9% | **60/60** (S 47/47, F 13/13, hop2 9/9) | – | – |
+| summarize | 2.4% / 3.2% | 57/60 (60/60 audited; same 3 author bugs) | – | – |
+| LLMLingua-2 0.66 | 34.5% / 33.3% | 51/60 (S 40/47) | – | – |
+| LLMLingua-2 0.5 | 49.4% / 48.6% | 45/60 (S 34/47) | – | – |
+Not a new best. One reader family, 1–2 runs, one judge. 7B skipped (harness unfixed). Details: machine/round75/SCORES.md, machine/round75/NOTES.md.
