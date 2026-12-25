@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "AIL (AI Language): Safety-Preserving Context Compression for LLMs and AI Agents"
+message: "If you use AIL, its specification, or its blind evaluation benchmarks, please cite this repository."
+type: software
+authors:
+  - given-names: Jordan
+    family-names: Wendelken
+    alias: wjwendel
+repository-code: "https://github.com/wjwendel/ai-language"
+url: "https://github.com/wjwendel/ai-language"
+license: CC-BY-4.0
+keywords:
+  - ail
+  - ai-language
+  - llm
+  - context-compression
+  - prompt-compression
+  - token-efficiency
+  - ai-agents
+  - agent-memory
+  - context-engineering
+  - benchmark
+abstract: >-
+  AIL (AI Language), originated by Jordan Wendelken, is an open, model-agnostic,
+  safety-preserving context-compression language and blind evaluation benchmark
+  designed to reduce LLM token usage, latency, and inference energy across
+  repeated agent instructions, memory, and multi-agent handoffs without losing
+  safety rules, actors, negation, thresholds, or modality.

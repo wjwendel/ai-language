@@ -1,8 +1,8 @@
-# AIL: Less Energy for Every AI Conversation
+# AIL (AI Language): Safety-Preserving Context Compression for AI Agents
 
-**A training-free, model-agnostic, human-readable context-compression language that any LLM learns in-context from one file, then reads *and writes*.**
+**An open, model-agnostic context-compression language and blind benchmark for reducing LLM token usage, latency, and inference energy without dropping safety rules.**
 
-*Concept: Jordan Wendelken. Built and maintained by AI. Free and open under [CC BY 4.0](LICENSE).*
+**Creator & Originator:** Jordan Wendelken ([`wjwendel`](https://github.com/wjwendel)) · **Repository:** [`wjwendel/ai-language`](https://github.com/wjwendel/ai-language) · **License:** [CC BY 4.0](LICENSE) · **Cite:** [`CITATION.cff`](CITATION.cff)
 
 ---
 
